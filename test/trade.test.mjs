@@ -16,7 +16,9 @@ const sets = existsSync(ROOT)
       .flatMap((t) => readdirSync(join(ROOT, t)).map((d) => join(ROOT, t, d)))
       .filter((d) => existsSync(join(d, "manifest.json")))
   : [];
-const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(gov\.uk|legislation\.gov\.uk)\//;
+// Official publishers: the UK government (gov.uk), the EU institutions (europa.eu: TARIC, CIRCABC, EUR-Lex, TEDB) and
+// the Government of India (gov.in, nic.in).
+const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(gov\.uk|europa\.eu|gov\.in|nic\.in)\//;
 
 test("every trade folder has a manifest", () => {
   assert.ok(sets.length >= 1, "no trade/<tariff>/<date>/manifest.json found");
