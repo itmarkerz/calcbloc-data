@@ -1,0 +1,2886 @@
+{
+ "destination": "gb",
+ "version": "2026-11-22",
+ "agreements": [
+  {
+   "id": "al-gb-ptca",
+   "title": "UK-Albania Partnership, Trade and Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "al",
+    "gb"
+   ],
+   "signed": "2021-02-05",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Partnership, Trade and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Albania, signed on 5th February 2021 ('the Albania Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-132ec6b04ff1",
+    "src-5cfa1fac4f61",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "andean-gb-ta",
+   "title": "UK-Andean Countries Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "co",
+    "ec",
+    "gb",
+    "pe"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Andean Countries Origin Reference Document Version 1.3, Dated 28th December 2021 (version 1.3, 31 May 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-8ff0c22033f1",
+    "src-b4715796f899",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "au-gb-fta",
+   "title": "Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and Australia",
+   "type": "fta",
+   "parties": [
+    "au",
+    "gb"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Australia Origin Reference Document (version 1.1, 20 February 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-48d985a1da99",
+    "src-333750dccfa9",
+    "src-94b008ffea95",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "ca-gb-tca",
+   "title": "UK-Canada Trade Continuity Agreement",
+   "type": "fta",
+   "parties": [
+    "ca",
+    "gb"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Canada Origin Reference Document (version 1.3, 5 December 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-8593d94ce971",
+    "src-3ede1c6b2abc",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "cariforum-gb-epa",
+   "title": "CARIFORUM-UK Economic Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "ag",
+    "bb",
+    "bs",
+    "bz",
+    "dm",
+    "do",
+    "gb",
+    "gd",
+    "gy",
+    "jm",
+    "kn",
+    "lc",
+    "sr",
+    "tt",
+    "vc"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The CARIFORUM Origin Reference Document (version 1.2, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-066189f308ce",
+    "src-97ad96660bdf",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "central-america-gb-aa",
+   "title": "UK-Central America Association Agreement",
+   "type": "fta",
+   "parties": [
+    "cr",
+    "gb",
+    "gt",
+    "hn",
+    "ni",
+    "pa",
+    "sv"
+   ],
+   "signed": "2019-07-18",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Origin Reference Document implementing the Agreement between the United Kingdom and Central America signed on 18 July 2019 ('the Central America Origin Reference Document') (version 1.2, 22 February 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-620521f38ab2",
+    "src-2fd2b3856a48",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "ch-gb-li-ta",
+   "title": "UK-Switzerland-Liechtenstein Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "ch",
+    "gb",
+    "li"
+   ],
+   "signed": "2019-02-11",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and the Swiss Confederation signed on 11 February 2019 and the Additional Agreement between the United Kingdom of Great Britain and Northern Ireland, the Swiss Confederation and the Principality of Liechtenstein signed on 11 February 2019 ('the Switzerland and Liechtenstein Origin Reference Document') (version 1.0, 22 February 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-fee2357714dd",
+    "src-c005e7ff71eb",
+    "src-305a8e701b2f",
+    "src-f7427e263523",
+    "src-1d1ebf2cf7d8",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "ci-gb-epa",
+   "title": "UK-Côte d'Ivoire Stepping Stone Economic Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "ci",
+    "gb"
+   ],
+   "signed": "2020-10-15",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Stepping Stone Economic Partnership Agreement between the Republic of Côte d'Ivoire and the United Kingdom of Great Britain and Northern Ireland, signed on 15 October 2020 ('the Côte d'Ivoire Origin Reference Document') (version 1.2, 16 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-921e191ac2da",
+    "src-ca327378bc9a",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "cl-gb-aa",
+   "title": "UK-Chile Association Agreement",
+   "type": "fta",
+   "parties": [
+    "cl",
+    "gb"
+   ],
+   "signed": "2019-01-30",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement establishing an Association between the United Kingdom of Great Britain and Northern Ireland and the Republic of Chile signed on 30 January 2019 ('the Chile Origin Reference Document') (version 1.2, 22 February 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-2488f46068d4",
+    "src-7f664c6e8f7f",
+    "src-9204b37a01b2",
+    "src-94b008ffea95",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "cm-gb-epa",
+   "title": "UK-Cameroon Economic Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "cm",
+    "gb"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Cameroon Origin Reference Document (version 1.3, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-7f3edda78f8f",
+    "src-7a6aa92d3492",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "cptpp",
+   "title": "UK-Comprehensive and Progressive Agreement for Trans-Pacific Partnership Agreement (CPTPP)",
+   "type": "fta",
+   "parties": [
+    "au",
+    "bn",
+    "ca",
+    "cl",
+    "gb",
+    "jp",
+    "mx",
+    "my",
+    "nz",
+    "pe",
+    "sg",
+    "vn"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The CPTPP Origin Reference Document, version 1.1, dated 30 September 2024 (version 1.1, 30 September 2024). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-f80024f625d6",
+    "src-94b008ffea95",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "eg-gb-aa",
+   "title": "UK-Egypt Association Agreement",
+   "type": "fta",
+   "parties": [
+    "eg",
+    "gb"
+   ],
+   "signed": "2020-12-05",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement establishing an Association between the United Kingdom of Great Britain and Northern Ireland and the Arab Republic of Egypt, signed on 5th December 2020 ('the Egypt Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-f07248a08900",
+    "src-72c60a29a4d2",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "esa-gb-epa",
+   "title": "ESA-UK Economic Partnership Agreement (EPA)",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "mu",
+    "sc",
+    "zw"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement establishing an Economic Partnership Agreement between the Eastern and Southern African States, on the one part, and the United Kingdom of Great Britain and Northern Ireland, on the other part, signed by the Republic of Mauritius, the Republic of the Seychelles and the Republic of Zimbabwe on 31st January 2019 ('the Eastern and Southern African States Origin Reference Document') (version 1.1, 28th December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-03be3e0bd702",
+    "src-7e4eb41d02a7",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "eu-gb-tca",
+   "title": "UK / EU Trade and Co-operation Agreement",
+   "type": "fta",
+   "parties": [
+    "eu",
+    "gb"
+   ],
+   "signed": "2020-12-30",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Trade and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland, of the one part, and the European Union and the European Atomic Energy Community, of the other part, signed on 30 December 2020 ('the European Union Origin Reference Document') (version 1.2, 20 December 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-dd7ca29be8f1",
+    "src-e124cbb34462",
+    "src-f11cfd4cce29",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "fo-gb-fta",
+   "title": "UK-Faroe Islands Free Trade Agreement (FTA)",
+   "type": "fta",
+   "parties": [
+    "fo",
+    "gb"
+   ],
+   "signed": "2019-01-31",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and the Kingdom of Denmark in respect of the Faroe Islands, signed on 31st January 2019 ('the Faroe Islands Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-e1e637a555aa",
+    "src-91c8da119f7d",
+    "src-7a9244c30708",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-dcts-comprehensive",
+   "title": "Developing Countries Trading Scheme (DCTS) - Comprehensive Preferences",
+   "type": "gsp",
+   "parties": [
+    "af",
+    "ao",
+    "bd",
+    "bf",
+    "bi",
+    "bj",
+    "bt",
+    "cd",
+    "cf",
+    "dj",
+    "er",
+    "et",
+    "gb",
+    "gm",
+    "gn",
+    "gw",
+    "ht",
+    "kh",
+    "ki",
+    "km",
+    "la",
+    "lr",
+    "ls",
+    "mg",
+    "ml",
+    "mm",
+    "mr",
+    "mw",
+    "mz",
+    "ne",
+    "np",
+    "rw",
+    "sb",
+    "sd",
+    "sl",
+    "sn",
+    "so",
+    "ss",
+    "st",
+    "td",
+    "tg",
+    "tl",
+    "tv",
+    "tz",
+    "ug",
+    "ye",
+    "zm"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Customs (Origin of Chargeable Goods: Developing Countries Trading Scheme) Regulations 2023 (version 2023 No. 557, 19 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-1963353bc919",
+    "src-6eebcca0a5dc",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-dcts-enhanced",
+   "title": "Developing Countries Trading Scheme (DCTS) - Enhanced Preferences",
+   "type": "gsp",
+   "parties": [
+    "bo",
+    "cg",
+    "ck",
+    "cv",
+    "dz",
+    "fm",
+    "gb",
+    "kg",
+    "lk",
+    "mn",
+    "ng",
+    "nu",
+    "ph",
+    "pk",
+    "sy",
+    "tj",
+    "uz",
+    "vu"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Customs (Origin of Chargeable Goods: Developing Countries Trading Scheme) Regulations 2023 (version 2023 No. 557, 19 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-1963353bc919",
+    "src-6eebcca0a5dc",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-dcts-standard",
+   "title": "Developing Countries Trading Scheme (DCTS) - Standard Preferences",
+   "type": "gsp",
+   "parties": [
+    "gb",
+    "id",
+    "in"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Customs (Origin of Chargeable Goods: Developing Countries Trading Scheme) Regulations 2023 (version 2023 No. 557, 19 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-1963353bc919",
+    "src-6eebcca0a5dc",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-ge-spca",
+   "title": "UK-Georgia Strategic Partnership and Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "ge"
+   ],
+   "signed": "2019-10-21",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Origin Reference Document implementing the Agreement establishing a Strategic Partnership and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland and Georgia signed on 21st October 2019 ('the Georgia Origin Reference Document') (version 1.2, 22 February 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-76118a9a70c6",
+    "src-77336511031e",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-gh-itpa",
+   "title": "UK-Ghana Interim Trade Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "gh"
+   ],
+   "signed": "2021-03-02",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Interim Trade Partnership Agreement between the Republic of Ghana, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part, signed on 2nd March 2021 ('the Ghana Origin Reference Document') (version 1.2, 16 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-d9c96b447b59",
+    "src-f7427e263523",
+    "src-1d1ebf2cf7d8",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-il-tpa",
+   "title": "UK-Israel Trade and Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "il"
+   ],
+   "signed": "2019-02-18",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Trade and Partnership Agreement between the United Kingdom of Great Britain and Northern Ireland and the Government of the State of Israel, signed on 18th February 2019 (“the Israel Origin Reference Document”) (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-9a00386997d6",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-in-ceta",
+   "title": "COMPREHENSIVE ECONOMIC AND TRADE AGREEMENT BETWEEN THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND AND THE GOVERNMENT OF THE REPUBLIC OF INDIA",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "in"
+   ],
+   "signed": "2025-07-24",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Comprehensive Economic and Trade Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of India signed on 24 July 2025 (“the India Origin Reference Document”) (version 1.0, 13 January 2026). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-18f585d8e6c1",
+    "src-5bfc2212fc65",
+    "src-06ab4ed746cc",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-is-no-tig",
+   "title": "Agreement on Trade in Goods between Iceland, Norway and the UK",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "is",
+    "no"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement between the United Kingdom of Great Britain and Northern Ireland, Iceland and the Kingdom of Norway on Trade in Goods, dated 8th July 2021 ('the Iceland Origin Reference Document') (version 2.0, 5 August 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-98015e5afd22",
+    "src-b39af41989a8",
+    "src-305a8e701b2f",
+    "src-f7427e263523",
+    "src-1d1ebf2cf7d8",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-jo-aa",
+   "title": "UK-Jordan Association Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "jo"
+   ],
+   "signed": "2019-11-05",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement Establishing an Association between the United Kingdom of Great Britain and Northern Ireland and the Hashemite Kingdom of Jordan, signed on 5 November 2019 ('the Jordan Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-5333dae0e9ea",
+    "src-c57b6be038c1",
+    "src-f7427e263523",
+    "src-1d1ebf2cf7d8",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-jp-cepa",
+   "title": "UK-Japan Comprehensive Economic Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "jp"
+   ],
+   "signed": "2020-10-23",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement between the United Kingdom of Great Britain and Northern Ireland and Japan for a Comprehensive Economic Partnership, signed on 23 October 2020 ('the Japan Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-3f76104baa5c",
+    "src-8459365fd074",
+    "src-cf39390f1e74",
+    "src-42bccfb598df",
+    "src-ea15cf2279dd",
+    "src-94b008ffea95",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-ke-epa",
+   "title": "Comprehensive Economic Partnership Agreement UK Kenya",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "ke"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Kenya Origin Reference Document (version 1.2, 16 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-a176c3cf1754",
+    "src-fc01f85dfafe",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-kr-ta",
+   "title": "UK-South Korea Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "kr"
+   ],
+   "signed": "2019-08-22",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Korea, signed on 22 August 2019 ('the Korea Origin Reference Document') (version 1.2, 7th November 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-2b0539dfe7ca",
+    "src-8902ba8d2e06",
+    "src-5cd2da9cda44",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-lb-aa",
+   "title": "UK-Lebanon Association Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "lb"
+   ],
+   "signed": "2019-09-19",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement establishing an association between the United Kingdom of Great Britain and Northern Ireland and The Republic of Lebanon signed on 19th September 2019 (“the Lebanon Origin Reference Document”) (version 2.1, 28th December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-99197e190138",
+    "src-f4798413547f",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-ma-aa",
+   "title": "UK-Morocco Association Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "ma"
+   ],
+   "signed": "2019-10-26",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement establishing an association between the United Kingdom of Great Britain and Northern Ireland and the Kingdom of Morocco, signed on 26th October 2019 ('the Morocco Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-b694a0128224",
+    "src-563040645235",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-md-sptca",
+   "title": "UK-Moldova Strategic Partnership, Trade and Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "md"
+   ],
+   "signed": "2020-12-24",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Strategic Partnership, Trade and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Moldova, signed on 24th December 2020 ('the Moldova Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-884ad8a4857c",
+    "src-a849b24b1f5a",
+    "src-5f05dfb1b4b7",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-mk-ptca",
+   "title": "UK-North Macedonia Partnership, Trade and Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "mk"
+   ],
+   "signed": "2020-12-03",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Partnership, Trade and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of North Macedonia, signed on 3 December 2020 ('the North Macedonia Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-d33bef8db4e5",
+    "src-7f3964b056ac",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-mx-tca",
+   "title": "UK-Mexico Trade Continuity Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "mx"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Mexico Origin Reference Document (version 1.2, 5 December 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-a6d8d813d95d",
+    "src-fb3da3a011cf",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-nz-fta",
+   "title": "Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and New Zealand",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "nz"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The New Zealand Origin Reference Document (version 1.1, 20 February 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-d09b387e694b",
+    "src-71f95a03d3ed",
+    "src-55c2eb9c019f",
+    "src-94b008ffea95",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-oct",
+   "title": "Arrangement for import duty on trade in goods from certain British Overseas Territories",
+   "type": "other",
+   "parties": [
+    "ai",
+    "aq",
+    "bm",
+    "fk",
+    "gb",
+    "gs",
+    "io",
+    "ky",
+    "ms",
+    "pn",
+    "sh",
+    "tc",
+    "vg"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Arrangement for import duty on trade in goods from certain British Overseas Territories (9 November 2020). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-544597b948cb",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-pacific-epa",
+   "title": "UK-Pacific Economic Partnership Agreement (EPA)",
+   "type": "fta",
+   "parties": [
+    "fj",
+    "gb",
+    "pg",
+    "sb",
+    "ws"
+   ],
+   "rulesOfOrigin": {
+    "summary": "Origin is set by The Pacific States Origin Reference Document (version 2.3, 22 February 2022). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-72ddcea3e195",
+    "src-3feca8d1e409",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-ps-ptpa",
+   "title": "UK-Palestinian Authority Political, Trade and Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "ps"
+   ],
+   "signed": "2019-02-18",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Interim Political, Trade and Partnership Agreement between the United Kingdom of Great Britain and Northern Ireland, of the one part, and Palestine Liberation Organization ('PLO') for the benefit of the Palestinian Authority of the West Bank and the Gaza Strip ('the Palestinian Authority'), of the other part, signed on 18th February 2019 ('the Palestine Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-f763e6479257",
+    "src-86114733002b",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-rs-ptca",
+   "title": "UK-Serbia Partnership, Trade and Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "rs"
+   ],
+   "signed": "2021-04-16",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Serbia signed on 16th April 2021 ('the Serbia Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-549a88addc85",
+    "src-5ecbdaaf4bf5",
+    "src-f7427e263523",
+    "src-1d1ebf2cf7d8",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-sacum-epa",
+   "title": "SACUM-UK Economic Partnership Agreement (EPA)",
+   "type": "fta",
+   "parties": [
+    "bw",
+    "gb",
+    "ls",
+    "mz",
+    "na",
+    "sz",
+    "za"
+   ],
+   "signed": "2019-10-09",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Economic Partnership Agreement between the Southern African Customs Union Member States and Mozambique, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part, signed on 9 October 2019 (“the Southern African Customs Union and Mozambique Origin Reference Document”) (version 1.2, 16 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-9aa7db7d8b75",
+    "src-17d5df90bfc8",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-sg-fta",
+   "title": "UK-Singapore Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "sg"
+   ],
+   "signed": "2020-12-10",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Singapore, signed on 10th December 2020 ('the Singapore Origin Reference Document') (version 1.2, 16 June 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-8392857a79de",
+    "src-776251305822",
+    "src-94b008ffea95",
+    "src-786e8099b7d9",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-tn-aa",
+   "title": "UK-Tunisia Association Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "tn"
+   ],
+   "signed": "2019-10-04",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement Establishing an Association between the United Kingdom of Great Britain and Northern Ireland and the Republic of Tunisia, signed on 4th October 2019 (“the Tunisia Origin Reference Document”) (version 1.1, 28th December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-f653ad9bd77b",
+    "src-898b6376c5b6",
+    "src-9204b37a01b2",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-tr-ta",
+   "title": "UK-Turkey Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "tr"
+   ],
+   "signed": "2020-12-29",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Turkey signed on 29th December 2020 ('the Turkey Origin Reference Document') (version 1.4, 20th December 2023). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-db4b10ac663c",
+    "src-2867c78bf0ba",
+    "src-7bff7ce12d83",
+    "src-9204b37a01b2",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-ua-pftspa",
+   "title": "UK-Ukraine Political, Free Trade and Strategic Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "ua"
+   ],
+   "signed": "2020-10-08",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Political, Free Trade and Strategic Partnership Agreement between the United Kingdom of Great Britain and Northern Ireland, of the one part, and Ukraine, of the other part, signed on 8 October 2020 ('the Ukraine Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-68e423342644",
+    "src-c88218f36d9a",
+    "src-307da307eb45",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-us-pta",
+   "title": "Preferential arrangements for goods from United States under The Customs (Preferential Trade Arrangements and Tariff Quotas) (US) (Amendment) Regulations 2025; The Customs (Tariff and Miscellaneous Amendments) Regulations 2026",
+   "type": "partial_scope",
+   "parties": [
+    "gb",
+    "us"
+   ],
+   "rulesOfOrigin": {
+    "summary": "The UK Trade Tariff lists no rules-of-origin scheme for this arrangement; the conditions, including origin and any quota, are those of The Customs (Preferential Trade Arrangements and Tariff Quotas) (US) (Amendment) Regulations 2025 (2025 No. 753); The Customs (Tariff and Miscellaneous Amendments) Regulations 2026 (2026 No.36).",
+    "source": "src-ddec147bc029"
+   },
+   "sources": [
+    "src-ddec147bc029",
+    "src-06ab4ed746cc"
+   ]
+  },
+  {
+   "id": "gb-vn-fta",
+   "title": "UK-Vietnam Free Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "vn"
+   ],
+   "signed": "2020-12-29",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Free Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and the Socialist Republic of Viet Nam, signed on 29th December 2020 (“the Viet Nam Origin Reference Document”) (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-0b35645875ef",
+    "src-17012c7e03ba",
+    "src-94b008ffea95",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  },
+  {
+   "id": "gb-xk-ptca",
+   "title": "UK-Kosovo Partnership, Trade and Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "gb",
+    "xk"
+   ],
+   "signed": "2019-12-03",
+   "rulesOfOrigin": {
+    "summary": "Origin is set by Origin Reference Document implementing the Partnership, Trade and Cooperation Agreement between the United Kingdom of Great Britain and Northern Ireland and the Republic of Kosovo, signed on 3rd December 2019 ('the Kosovo Origin Reference Document') (version 1.1, 28 December 2021). A preference is claimed with a proof of origin listed by the scheme; without one the third-country duty applies.",
+    "source": "src-e3de2cc0cc95"
+   },
+   "sources": [
+    "src-38e440374d7a",
+    "src-ee381473f3b9",
+    "src-7a9244c30708",
+    "src-f7427e263523",
+    "src-e3de2cc0cc95"
+   ]
+  }
+ ],
+ "schemes": [
+  {
+   "schemeCode": "albania",
+   "agreement": "al-gb-ptca",
+   "geoAreas": [
+    "AL"
+   ],
+   "countries": [
+    "AL"
+   ],
+   "links": [
+    {
+     "text": "UK-Albania partnership, Trade and Cooperation Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-albania-partnership-trade-and-cooperation-agreement"
+    },
+    {
+     "text": "Continuing the United Kingdom’s trade relationship with Albania",
+     "url": "https://www.gov.uk/government/publications/continuing-the-uks-trade-relationship-with-albania-parliamentary-report/continuing-the-united-kingdoms-trade-relationship-with-albania-web-version"
+    }
+   ]
+  },
+  {
+   "schemeCode": "andean",
+   "agreement": "andean-gb-ta",
+   "geoAreas": [
+    "CO",
+    "EC",
+    "PE"
+   ],
+   "countries": [
+    "CO",
+    "EC",
+    "PE"
+   ],
+   "links": [
+    {
+     "text": "UK-Andean countries trade agreement",
+     "url": "https://www.gov.uk/government/collections/uk-andean-countries-trade-agreement"
+    },
+    {
+     "text": "Trade with the Andean countries",
+     "url": "https://www.gov.uk/guidance/summary-of-uk-andean-countries-trade-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "australia",
+   "agreement": "au-gb-fta",
+   "geoAreas": [
+    "2056",
+    "AU"
+   ],
+   "countries": [
+    "AU"
+   ],
+   "links": [
+    {
+     "text": "UK-Australia Free Trade Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-australia-free-trade-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "canada",
+   "agreement": "ca-gb-tca",
+   "geoAreas": [
+    "CA"
+   ],
+   "countries": [
+    "CA"
+   ],
+   "links": [
+    {
+     "text": "Trade with Canada",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-canada-trade-continuity-agreement"
+    },
+    {
+     "text": "UK-Canada Trade Continuity Agreement (TCA)",
+     "url": "https://www.gov.uk/guidance/uk-canada-trade-continuity-agreement-tca"
+    }
+   ]
+  },
+  {
+   "schemeCode": "cariforum",
+   "agreement": "cariforum-gb-epa",
+   "geoAreas": [
+    "1033"
+   ],
+   "countries": [
+    "AG",
+    "BB",
+    "BS",
+    "BZ",
+    "DM",
+    "DO",
+    "GD",
+    "GY",
+    "JM",
+    "KN",
+    "LC",
+    "SR",
+    "TT",
+    "VC"
+   ],
+   "links": [
+    {
+     "text": "CARIFORUM-UK economic partnership agreement",
+     "url": "https://www.gov.uk/government/collections/cariforum-uk-economic-partnership-agreement"
+    },
+    {
+     "text": "Trade with the CARIFORUM States",
+     "url": "https://www.gov.uk/guidance/summary-of-the-cariforum-uk-economic-partnership-agreement-epa"
+    }
+   ]
+  },
+  {
+   "schemeCode": "central-america",
+   "agreement": "central-america-gb-aa",
+   "geoAreas": [
+    "2200",
+    "CR",
+    "GT",
+    "HN",
+    "NI",
+    "PA",
+    "SV"
+   ],
+   "countries": [
+    "CR",
+    "GT",
+    "HN",
+    "NI",
+    "PA",
+    "SV"
+   ],
+   "links": [
+    {
+     "text": "UK-Central America association agreement",
+     "url": "https://www.gov.uk/government/collections/uk-central-america-association-agreement"
+    },
+    {
+     "text": "Trade with Central America",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-central-america-association-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "switzerland-liechtenstein",
+   "agreement": "ch-gb-li-ta",
+   "geoAreas": [
+    "CH",
+    "LI"
+   ],
+   "countries": [
+    "CH",
+    "LI"
+   ],
+   "links": [
+    {
+     "text": "UK-Switzerland-Liechtenstein Trade Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-switzerland-liechtenstein-trade-agreement"
+    },
+    {
+     "text": "Trade with Switzerland",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-switzerland-trade-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "cotedivoire",
+   "agreement": "ci-gb-epa",
+   "geoAreas": [
+    "CI"
+   ],
+   "countries": [
+    "CI"
+   ],
+   "links": [
+    {
+     "text": "UK-Côte d’Ivoire Stepping Stone Economic Partnership Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-cote-divoire-stepping-stone-economic-partnership-agreement"
+    },
+    {
+     "text": "Trade with Côte d’Ivoire",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-cote-divoire-stepping-stone-economic-partnership-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "chile",
+   "agreement": "cl-gb-aa",
+   "geoAreas": [
+    "2053",
+    "CL"
+   ],
+   "countries": [
+    "CL"
+   ],
+   "links": [
+    {
+     "text": "UK-Chile Association Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-chile-association-agreement"
+    },
+    {
+     "text": "Trade with Chile",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-chile-association-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "cameroon",
+   "agreement": "cm-gb-epa",
+   "geoAreas": [
+    "CM"
+   ],
+   "countries": [
+    "CM"
+   ],
+   "links": [
+    {
+     "text": "UK-Cameroon Economic Partnership Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-cameroon-economic-partnership-agreement"
+    },
+    {
+     "text": "Trade with Cameroon",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-cameroon-economic-partnership-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "cptpp",
+   "agreement": "cptpp",
+   "geoAreas": [
+    "2051",
+    "2054",
+    "2055",
+    "2058",
+    "2061",
+    "2062"
+   ],
+   "countries": [
+    "AU",
+    "BN",
+    "CA",
+    "CL",
+    "JP",
+    "MX",
+    "MY",
+    "NZ",
+    "PE",
+    "SG",
+    "VN"
+   ],
+   "links": [
+    {
+     "text": "The UK and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)",
+     "url": "https://www.gov.uk/government/collections/the-uk-and-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnershipcptpp"
+    }
+   ]
+  },
+  {
+   "schemeCode": "egypt",
+   "agreement": "eg-gb-aa",
+   "geoAreas": [
+    "EG"
+   ],
+   "countries": [
+    "EG"
+   ],
+   "links": [
+    {
+     "text": "UK-Egypt Association Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-egypt-associationagreement"
+    },
+    {
+     "text": "Trade with Egypt",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-egypt-association-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "esa",
+   "agreement": "esa-gb-epa",
+   "geoAreas": [
+    "1034"
+   ],
+   "countries": [
+    "KM",
+    "MG",
+    "MU",
+    "SC",
+    "ZW"
+   ],
+   "links": [
+    {
+     "text": "ESA-UK economic partnership agreement (EPA)",
+     "url": "https://www.gov.uk/government/collections/esa-uk-economic-partnership-agreement-epa--2"
+    },
+    {
+     "text": "Trade with Eastern and Southern African (ESA) States",
+     "url": "https://www.gov.uk/guidance/summary-of-the-esa-uk-economic-partnership-agreement-epa"
+    }
+   ]
+  },
+  {
+   "schemeCode": "eu",
+   "agreement": "eu-gb-tca",
+   "geoAreas": [
+    "1013",
+    "AD",
+    "SM",
+    "XC",
+    "XL"
+   ],
+   "countries": [
+    "AD",
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "EU",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "XC",
+    "XL"
+   ],
+   "links": [
+    {
+     "text": "UK/EU and EAEC: Trade and Cooperation Agreement",
+     "url": "https://www.gov.uk/government/publications/ukeu-and-eaec-trade-and-cooperation-agreement-ts-no82021"
+    },
+    {
+     "text": "Claiming preferential rates of duty between the UK and EU",
+     "url": "https://www.gov.uk/guidance/claiming-preferential-rates-of-duty-between-the-uk-and-eu"
+    },
+    {
+     "text": "Rules of origin for goods moving between the UK and EU",
+     "url": "https://www.gov.uk/government/publications/rules-of-origin-for-goods-moving-between-the-uk-and-eu"
+    }
+   ]
+  },
+  {
+   "schemeCode": "faroe-islands",
+   "agreement": "fo-gb-fta",
+   "geoAreas": [
+    "FO"
+   ],
+   "countries": [
+    "FO"
+   ],
+   "links": [
+    {
+     "text": "UK-Faroe Islands free trade agreement (FTA)",
+     "url": "https://www.gov.uk/government/collections/uk-faroe-islands-free-trade-agreement-fta"
+    },
+    {
+     "text": "Trade with the Faroe Islands",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-faroe-islands-free-trade-agreement-fta"
+    }
+   ]
+  },
+  {
+   "schemeCode": "dcts-comprehensive",
+   "agreement": "gb-dcts-comprehensive",
+   "geoAreas": [
+    "1062"
+   ],
+   "countries": [
+    "AF",
+    "AO",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "BT",
+    "CD",
+    "CF",
+    "DJ",
+    "ER",
+    "ET",
+    "GM",
+    "GN",
+    "GW",
+    "HT",
+    "KH",
+    "KI",
+    "KM",
+    "LA",
+    "LR",
+    "LS",
+    "MG",
+    "ML",
+    "MM",
+    "MR",
+    "MW",
+    "MZ",
+    "NE",
+    "NP",
+    "RW",
+    "SB",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "TD",
+    "TG",
+    "TL",
+    "TV",
+    "TZ",
+    "UG",
+    "YE",
+    "ZM"
+   ],
+   "links": [
+    {
+     "text": "Developing Countries Trading Scheme (DCTS) - policy report",
+     "url": "https://www.gov.uk/government/publications/developing-countries-trading-scheme-dcts-new-policy-report"
+    }
+   ]
+  },
+  {
+   "schemeCode": "dcts-enhanced",
+   "agreement": "gb-dcts-enhanced",
+   "geoAreas": [
+    "1061"
+   ],
+   "countries": [
+    "BO",
+    "CG",
+    "CK",
+    "CV",
+    "DZ",
+    "FM",
+    "KG",
+    "LK",
+    "MN",
+    "NG",
+    "NU",
+    "PH",
+    "PK",
+    "SY",
+    "TJ",
+    "UZ",
+    "VU"
+   ],
+   "links": [
+    {
+     "text": "Developing Countries Trading Scheme (DCTS) - policy report",
+     "url": "https://www.gov.uk/government/publications/developing-countries-trading-scheme-dcts-new-policy-report"
+    }
+   ]
+  },
+  {
+   "schemeCode": "dcts-standard",
+   "agreement": "gb-dcts-standard",
+   "geoAreas": [
+    "1060"
+   ],
+   "countries": [
+    "ID",
+    "IN"
+   ],
+   "links": [
+    {
+     "text": "Developing Countries Trading Scheme (DCTS) - policy report",
+     "url": "https://www.gov.uk/government/publications/developing-countries-trading-scheme-dcts-new-policy-report"
+    }
+   ]
+  },
+  {
+   "schemeCode": "georgia",
+   "agreement": "gb-ge-spca",
+   "geoAreas": [
+    "GE"
+   ],
+   "countries": [
+    "GE"
+   ],
+   "links": [
+    {
+     "text": "UK-Georgia strategic partnership and cooperation agreement",
+     "url": "https://www.gov.uk/government/collections/uk-georgia-strategic-partnership-and-cooperation-agreement--2"
+    },
+    {
+     "text": "Trade with Georgia",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-georgia-strategic-partnership-and-cooperation-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "ghana",
+   "agreement": "gb-gh-itpa",
+   "geoAreas": [
+    "GH"
+   ],
+   "countries": [
+    "GH"
+   ],
+   "links": [
+    {
+     "text": "UK-Ghana Interim Trade Partnership Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-ghana-interim-trade-partnership-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "israel",
+   "agreement": "gb-il-tpa",
+   "geoAreas": [
+    "IL"
+   ],
+   "countries": [
+    "IL"
+   ],
+   "links": [
+    {
+     "text": "UK-Israel trade and partnership agreement",
+     "url": "https://www.gov.uk/government/collections/uk-israel-trade-and-partnership-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "india",
+   "agreement": "gb-in-ceta",
+   "geoAreas": [
+    "IN"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "links": [
+    {
+     "text": "Comprehensive Economic and Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and India",
+     "url": "https://www.gov.uk/government/collections/comprehensive-economic-and-trade-agreement-between-the-united-kingdom-of-great-britain-and-northern-ireland-and-india"
+    },
+    {
+     "text": "UK-India CETA origin declaration - GOV.UK",
+     "url": "https://www.gov.uk/government/publications/uk-india-ceta-origin-declaration"
+    }
+   ]
+  },
+  {
+   "schemeCode": "iceland-norway",
+   "agreement": "gb-is-no-tig",
+   "geoAreas": [
+    "IS",
+    "NO"
+   ],
+   "countries": [
+    "IS",
+    "NO"
+   ],
+   "links": [
+    {
+     "text": "Agreement on trade in goods between Iceland, Norway and the UK",
+     "url": "https://www.gov.uk/government/collections/agreement-on-trade-in-goods-between-iceland-norway-and-the-uk"
+    },
+    {
+     "text": "Trade with Iceland and Norway",
+     "url": "https://www.gov.uk/guidance/summary-of-agreement-on-trade-in-goods-between-iceland-norway-and-the-uk"
+    }
+   ]
+  },
+  {
+   "schemeCode": "jordan",
+   "agreement": "gb-jo-aa",
+   "geoAreas": [
+    "JO"
+   ],
+   "countries": [
+    "JO"
+   ],
+   "links": [
+    {
+     "text": "UK-Jordan association agreement",
+     "url": "https://www.gov.uk/government/collections/uk-jordan-association-agreement"
+    },
+    {
+     "text": "Trade with Jordan",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-jordanassociationagreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "japan",
+   "agreement": "gb-jp-cepa",
+   "geoAreas": [
+    "2052",
+    "JP"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "links": [
+    {
+     "text": "UK/Japan: Agreement for a Comprehensive Economic Partnership",
+     "url": "https://www.gov.uk/government/publications/ukjapan-agreement-for-a-comprehensive-economic-partnership-cs-japan-no12020"
+    },
+    {
+     "text": "Trade with Japan",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement"
+    },
+    {
+     "text": "UK-Japan CEPA: rules of origin explainer",
+     "url": "https://www.gov.uk/government/publications/uk-japan-cepa-rules-of-origin-explainer"
+    },
+    {
+     "text": "UK-Japan CEPA: benefits for the UK",
+     "url": "https://www.gov.uk/government/publications/the-uk-japan-comprehensive-economic-partnership-benefits-for-the-uk"
+    }
+   ]
+  },
+  {
+   "schemeCode": "kenya",
+   "agreement": "gb-ke-epa",
+   "geoAreas": [
+    "KE"
+   ],
+   "countries": [
+    "KE"
+   ],
+   "links": [
+    {
+     "text": "UK-Kenya Economic Partnership Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-kenya-economic-partnership-agreement"
+    },
+    {
+     "text": "Trading with Kenya",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-kenya-economic-partnership-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "south-korea",
+   "agreement": "gb-kr-ta",
+   "geoAreas": [
+    "KR"
+   ],
+   "countries": [
+    "KR"
+   ],
+   "links": [
+    {
+     "text": "UK-South Korea trade agreement",
+     "url": "https://www.gov.uk/government/collections/uk-south-korea-trade-agreement"
+    },
+    {
+     "text": "Trade with South Korea",
+     "url": "https://www.gov.uk/guidance/summary-of-uk-south-korea-trade-agreement"
+    },
+    {
+     "text": "Continuing the UK's trade relationship with South Korea: parliamentary report",
+     "url": "https://www.gov.uk/government/publications/continuing-the-uks-trade-relationship-with-south-korea-parliamentary-report"
+    }
+   ]
+  },
+  {
+   "schemeCode": "lebanon",
+   "agreement": "gb-lb-aa",
+   "geoAreas": [
+    "LB"
+   ],
+   "countries": [
+    "LB"
+   ],
+   "links": [
+    {
+     "text": "UK-Lebanon association agreement",
+     "url": "https://www.gov.uk/government/collections/uk-lebanon-association-agreement"
+    },
+    {
+     "text": "Trade with Lebanon",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-lebanon-association-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "morocco",
+   "agreement": "gb-ma-aa",
+   "geoAreas": [
+    "MA"
+   ],
+   "countries": [
+    "MA"
+   ],
+   "links": [
+    {
+     "text": "UK-Morocco association agreement",
+     "url": "https://www.gov.uk/government/collections/uk-morocco-association-agreement"
+    },
+    {
+     "text": "Trade with Morocco",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-morocco-association-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "moldova",
+   "agreement": "gb-md-sptca",
+   "geoAreas": [
+    "MD"
+   ],
+   "countries": [
+    "MD"
+   ],
+   "links": [
+    {
+     "text": "UK-Moldova Strategic Partnership, Trade and Cooperation Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-moldova-strategic-partnership-trade-and-cooperation-agreement"
+    },
+    {
+     "text": "Trade with Moldova",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-moldova-strategic-partnership-trade-and-cooperation-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "north-macedonia",
+   "agreement": "gb-mk-ptca",
+   "geoAreas": [
+    "MK"
+   ],
+   "countries": [
+    "MK"
+   ],
+   "links": [
+    {
+     "text": "UK-North Macedonia Partnership, Trade and Cooperation agreement",
+     "url": "https://www.gov.uk/government/collections/uk-north-macedonia-partnership-trade-andcooperationagreement"
+    },
+    {
+     "text": "Trade with North Macedonia",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-north-macedonia-partnership-trade-and-cooperation-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "mexico",
+   "agreement": "gb-mx-tca",
+   "geoAreas": [
+    "MX"
+   ],
+   "countries": [
+    "MX"
+   ],
+   "links": [
+    {
+     "text": "UK-Mexico Trade Continuity Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-mexico-trade-continuity-agreement"
+    },
+    {
+     "text": "Trade with Mexico",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-mexico-trade-continuity-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "new-zealand",
+   "agreement": "gb-nz-fta",
+   "geoAreas": [
+    "2057",
+    "NZ"
+   ],
+   "countries": [
+    "NZ"
+   ],
+   "links": [
+    {
+     "text": "Trade with New Zealand",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-new-zealand-trade-continuity-agreement"
+    },
+    {
+     "text": "UK-New Zealand Trade Continuity Agreement (TCA)",
+     "url": "https://www.gov.uk/guidance/uk-new-zealand-trade-continuity-agreement-tca"
+    }
+   ]
+  },
+  {
+   "schemeCode": "oct",
+   "agreement": "gb-oct",
+   "geoAreas": [
+    "2080"
+   ],
+   "countries": [
+    "AI",
+    "AQ",
+    "BM",
+    "FK",
+    "GS",
+    "IO",
+    "KY",
+    "MS",
+    "PN",
+    "SH",
+    "TC",
+    "VG"
+   ],
+   "links": [
+    {
+     "text": "Arrangement for import duty on trade in goods from certain British Overseas Territories",
+     "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-free-access-for-goods-from-british-overseas-territories-eu-exit-regulations-2020"
+    }
+   ]
+  },
+  {
+   "schemeCode": "pacific",
+   "agreement": "gb-pacific-epa",
+   "geoAreas": [
+    "FJ",
+    "PG",
+    "SB",
+    "WS"
+   ],
+   "countries": [
+    "FJ",
+    "PG",
+    "SB",
+    "WS"
+   ],
+   "links": [
+    {
+     "text": "UK-Pacific economic partnership agreement (EPA)",
+     "url": "https://www.gov.uk/government/collections/uk-pacific-economic-partnership-agreement"
+    },
+    {
+     "text": "Trade with the Pacific States",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-pacific-economic-partnership-agreement-epa"
+    }
+   ]
+  },
+  {
+   "schemeCode": "palestinian-authority",
+   "agreement": "gb-ps-ptpa",
+   "geoAreas": [
+    "PS"
+   ],
+   "countries": [
+    "PS"
+   ],
+   "links": [
+    {
+     "text": "Trade with the Palestinian Authority",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-palestinian-authority-political-trade-and-partnership-agreement"
+    },
+    {
+     "text": "Interim Political, Trade and Partnership Agreement between UK and PLO for the benefit of the Palestinian Authority [MS No.14/2019]",
+     "url": "https://www.gov.uk/government/publications/ms-no142019-interim-political-trade-and-partnership-agreement-between-uk-and-plo-for-the-benefit-of-the-palestinian-authority"
+    }
+   ]
+  },
+  {
+   "schemeCode": "serbia",
+   "agreement": "gb-rs-ptca",
+   "geoAreas": [
+    "XS"
+   ],
+   "countries": [
+    "XS"
+   ],
+   "links": [
+    {
+     "text": "UK-Serbia partnership, trade and cooperation agreement",
+     "url": "https://www.gov.uk/government/collections/uk-serbia-partnership-trade-and-cooperation-agreement"
+    },
+    {
+     "text": "Trade with Serbia",
+     "url": "https://www.gov.uk/guidance/trade-with-serbia"
+    }
+   ]
+  },
+  {
+   "schemeCode": "sacum",
+   "agreement": "gb-sacum-epa",
+   "geoAreas": [
+    "1035",
+    "BW",
+    "LS",
+    "MZ",
+    "NA",
+    "SZ",
+    "ZA"
+   ],
+   "countries": [
+    "BW",
+    "LS",
+    "MZ",
+    "NA",
+    "SZ",
+    "ZA"
+   ],
+   "links": [
+    {
+     "text": "SACUM-UK economic partnership agreement (EPA)",
+     "url": "https://www.gov.uk/government/collections/sacum-uk-economic-partnership-agreement-epa"
+    },
+    {
+     "text": "Trade with Southern African Customs Union Member States and Mozambique (SACUM)",
+     "url": "https://www.gov.uk/guidance/summary-of-the-sacum-uk-economic-partnership-agreement-epa"
+    }
+   ]
+  },
+  {
+   "schemeCode": "singapore",
+   "agreement": "gb-sg-fta",
+   "geoAreas": [
+    "2060",
+    "SG"
+   ],
+   "countries": [
+    "SG"
+   ],
+   "links": [
+    {
+     "text": "UK-Singapore Trade Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-singapore-trade-agreement"
+    },
+    {
+     "text": "Trade with Singapore",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-singapore-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "tunisia",
+   "agreement": "gb-tn-aa",
+   "geoAreas": [
+    "TN"
+   ],
+   "countries": [
+    "TN"
+   ],
+   "links": [
+    {
+     "text": "UK-Tunisia association agreement",
+     "url": "https://www.gov.uk/government/collections/uk-tunisia-association-agreement"
+    },
+    {
+     "text": "Trade with Tunisia",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-tunisia-association-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "turkey",
+   "agreement": "gb-tr-ta",
+   "geoAreas": [
+    "TR"
+   ],
+   "countries": [
+    "TR"
+   ],
+   "links": [
+    {
+     "text": "UK-Turkey trade agreement",
+     "url": "https://www.gov.uk/government/collections/uk-turkey-trade-agreement"
+    },
+    {
+     "text": "Trade with Turkey",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-turkey-trade-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "ukraine",
+   "agreement": "gb-ua-pftspa",
+   "geoAreas": [
+    "UA"
+   ],
+   "countries": [
+    "UA"
+   ],
+   "links": [
+    {
+     "text": "UK-Ukraine political, free trade and strategic partnership agreement",
+     "url": "https://www.gov.uk/government/collections/uk-ukraine-political-free-trade-and-strategic-partnership-agreement"
+    },
+    {
+     "text": "Trade with Ukraine",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-ukraine-political-free-trade-and-strategic-partnership-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "legal:US",
+   "agreement": "gb-us-pta",
+   "geoAreas": [
+    "US"
+   ],
+   "countries": [
+    "US"
+   ],
+   "links": [
+    {
+     "text": "2025 No. 753: The Customs (Preferential Trade Arrangements and Tariff Quotas) (US) (Amendment) Regulations 2025",
+     "url": "https://www.legislation.gov.uk/uksi/2025/753/contents/made"
+    },
+    {
+     "text": "2026 No.36: The Customs (Tariff and Miscellaneous Amendments) Regulations 2026",
+     "url": "https://www.legislation.gov.uk/uksi/2026/36/contents/made"
+    }
+   ]
+  },
+  {
+   "schemeCode": "vietnam",
+   "agreement": "gb-vn-fta",
+   "geoAreas": [
+    "2059",
+    "VN"
+   ],
+   "countries": [
+    "VN"
+   ],
+   "links": [
+    {
+     "text": "UK-Vietnam Free Trade Agreement",
+     "url": "https://www.gov.uk/government/collections/uk-vietnam-free-trade-agreement"
+    },
+    {
+     "text": "Trade with Vietnam",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-vietnam-agreement"
+    }
+   ]
+  },
+  {
+   "schemeCode": "kosovo",
+   "agreement": "gb-xk-ptca",
+   "geoAreas": [
+    "XK"
+   ],
+   "countries": [
+    "XK"
+   ],
+   "links": [
+    {
+     "text": "UK-Kosovo partnership, trade and cooperation agreement",
+     "url": "https://www.gov.uk/government/collections/uk-kosovopartnership-trade-and-cooperationagreement"
+    },
+    {
+     "text": "Trade with Kosovo",
+     "url": "https://www.gov.uk/guidance/summary-of-the-uk-kosovopartnership-trade-and-cooperationagreement"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-03be3e0bd702",
+   "url": "https://www.gov.uk/government/collections/esa-uk-economic-partnership-agreement-epa--2",
+   "title": "ESA-UK economic partnership agreement (EPA)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-066189f308ce",
+   "url": "https://www.gov.uk/government/collections/cariforum-uk-economic-partnership-agreement",
+   "title": "CARIFORUM-UK economic partnership agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-06ab4ed746cc",
+   "url": "https://www.legislation.gov.uk/uksi/2026/36/contents/made",
+   "title": "2026 No.36: The Customs (Tariff and Miscellaneous Amendments) Regulations 2026",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-0b35645875ef",
+   "url": "https://www.gov.uk/government/collections/uk-vietnam-free-trade-agreement",
+   "title": "UK-Vietnam Free Trade Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-132ec6b04ff1",
+   "url": "https://www.gov.uk/government/collections/uk-albania-partnership-trade-and-cooperation-agreement",
+   "title": "UK-Albania partnership, Trade and Cooperation Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-17012c7e03ba",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-vietnam-agreement",
+   "title": "Trade with Vietnam",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-17d5df90bfc8",
+   "url": "https://www.gov.uk/guidance/summary-of-the-sacum-uk-economic-partnership-agreement-epa",
+   "title": "Trade with Southern African Customs Union Member States and Mozambique (SACUM)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-18f585d8e6c1",
+   "url": "https://www.gov.uk/government/collections/comprehensive-economic-and-trade-agreement-between-the-united-kingdom-of-great-britain-and-northern-ireland-and-india",
+   "title": "Comprehensive Economic and Trade Agreement between the United Kingdom of Great Britain and Northern Ireland and India",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-1963353bc919",
+   "url": "https://www.gov.uk/government/publications/developing-countries-trading-scheme-dcts-new-policy-report",
+   "title": "Developing Countries Trading Scheme (DCTS) - policy report",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-1d1ebf2cf7d8",
+   "url": "https://www.legislation.gov.uk/uksi/2021/241",
+   "title": "S.I. 2021/241: The Customs Tariff (Preferential Trade Arrangements) (EU Exit) (Amendment) Regulations 2021",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-2488f46068d4",
+   "url": "https://www.gov.uk/government/collections/uk-chile-association-agreement",
+   "title": "UK-Chile Association Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-2867c78bf0ba",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-turkey-trade-agreement",
+   "title": "Trade with Turkey",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-2b0539dfe7ca",
+   "url": "https://www.gov.uk/government/collections/uk-south-korea-trade-agreement",
+   "title": "UK-South Korea trade agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-2fd2b3856a48",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-central-america-association-agreement",
+   "title": "Trade with Central America",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-305a8e701b2f",
+   "url": "https://www.legislation.gov.uk/uksi/2021/1192/contents/made",
+   "title": "2021 No. 1192: The Customs Tariff (Preferential Trade Arrangements and Tariff Quotas) (EU Exit) (Amendment) (No. 4) Regulations 2021",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-307da307eb45",
+   "url": "https://www.legislation.gov.uk/uksi/2022/525/made",
+   "title": "Ukraine FTA amendment 2022: The Customs Tariff (Preferential Trade Arrangements and Tariff Quotas) (Ukraine) (Amendment) Regulations 2022",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-333750dccfa9",
+   "url": "https://www.legislation.gov.uk/uksi/2023/195/contents/made",
+   "title": "2023 No. 195: The Customs Tariff (Preferential Trade Arrangements and Tariff Quotas) (Australia) (Amendment) Regulations 2023",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-38e440374d7a",
+   "url": "https://www.gov.uk/government/collections/uk-kosovopartnership-trade-and-cooperationagreement",
+   "title": "UK-Kosovo partnership, trade and cooperation agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-3ede1c6b2abc",
+   "url": "https://www.gov.uk/guidance/uk-canada-trade-continuity-agreement-tca",
+   "title": "UK-Canada Trade Continuity Agreement (TCA)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-3f76104baa5c",
+   "url": "https://www.gov.uk/government/publications/ukjapan-agreement-for-a-comprehensive-economic-partnership-cs-japan-no12020",
+   "title": "UK/Japan: Agreement for a Comprehensive Economic Partnership",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-3feca8d1e409",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-pacific-economic-partnership-agreement-epa",
+   "title": "Trade with the Pacific States",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-42bccfb598df",
+   "url": "https://www.gov.uk/government/publications/the-uk-japan-comprehensive-economic-partnership-benefits-for-the-uk",
+   "title": "UK-Japan CEPA: benefits for the UK",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-48d985a1da99",
+   "url": "https://www.gov.uk/government/collections/uk-australia-free-trade-agreement",
+   "title": "UK-Australia Free Trade Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-5333dae0e9ea",
+   "url": "https://www.gov.uk/government/collections/uk-jordan-association-agreement",
+   "title": "UK-Jordan association agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-544597b948cb",
+   "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-free-access-for-goods-from-british-overseas-territories-eu-exit-regulations-2020",
+   "title": "Arrangement for import duty on trade in goods from certain British Overseas Territories",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-549a88addc85",
+   "url": "https://www.gov.uk/government/collections/uk-serbia-partnership-trade-and-cooperation-agreement",
+   "title": "UK-Serbia partnership, trade and cooperation agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-55c2eb9c019f",
+   "url": "https://www.legislation.gov.uk/uksi/2023/194/contents/made",
+   "title": "2023 No. 194: The Customs Tariff (Preferential Trade Arrangements) (New Zealand) (Amendment) Regulations 2023",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-563040645235",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-morocco-association-agreement",
+   "title": "Trade with Morocco",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-5bfc2212fc65",
+   "url": "https://www.gov.uk/government/publications/uk-india-ceta-origin-declaration",
+   "title": "UK-India CETA origin declaration - GOV.UK",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-5cd2da9cda44",
+   "url": "https://www.gov.uk/government/publications/continuing-the-uks-trade-relationship-with-south-korea-parliamentary-report",
+   "title": "Continuing the UK's trade relationship with South Korea: parliamentary report",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-5cfa1fac4f61",
+   "url": "https://www.gov.uk/government/publications/continuing-the-uks-trade-relationship-with-albania-parliamentary-report/continuing-the-united-kingdoms-trade-relationship-with-albania-web-version",
+   "title": "Continuing the United Kingdom’s trade relationship with Albania",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-5ecbdaaf4bf5",
+   "url": "https://www.gov.uk/guidance/trade-with-serbia",
+   "title": "Trade with Serbia",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-5f05dfb1b4b7",
+   "url": "https://www.legislation.gov.uk/uksi/2023/774/made",
+   "title": "2023 No. 774: The Customs (Tariff and Miscellaneous Amendments) Regulations 2023",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-620521f38ab2",
+   "url": "https://www.gov.uk/government/collections/uk-central-america-association-agreement",
+   "title": "UK-Central America association agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-68e423342644",
+   "url": "https://www.gov.uk/government/collections/uk-ukraine-political-free-trade-and-strategic-partnership-agreement",
+   "title": "UK-Ukraine political, free trade and strategic partnership agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-6eebcca0a5dc",
+   "url": "https://www.legislation.gov.uk/uksi/2023/561/contents/made",
+   "title": "2023 No. 561: The Trade Preference Scheme (Developing Countries Trading Scheme) Regulations 2023",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-71f95a03d3ed",
+   "url": "https://www.gov.uk/guidance/uk-new-zealand-trade-continuity-agreement-tca",
+   "title": "UK-New Zealand Trade Continuity Agreement (TCA)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-72c60a29a4d2",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-egypt-association-agreement",
+   "title": "Trade with Egypt",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-72ddcea3e195",
+   "url": "https://www.gov.uk/government/collections/uk-pacific-economic-partnership-agreement",
+   "title": "UK-Pacific economic partnership agreement (EPA)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-76118a9a70c6",
+   "url": "https://www.gov.uk/government/collections/uk-georgia-strategic-partnership-and-cooperation-agreement--2",
+   "title": "UK-Georgia strategic partnership and cooperation agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-77336511031e",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-georgia-strategic-partnership-and-cooperation-agreement",
+   "title": "Trade with Georgia",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-776251305822",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-singapore-agreement",
+   "title": "Trade with Singapore",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-786e8099b7d9",
+   "url": "https://www.gov.uk/government/publications/uksingapore-free-trade-agreement-cs-singapore-no12020",
+   "title": "CS Singapore No.1/2020: UK/Singapore: Free Trade Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7a6aa92d3492",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-cameroon-economic-partnership-agreement",
+   "title": "Trade with Cameroon",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7a9244c30708",
+   "url": "https://www.legislation.gov.uk/uksi/2020/1430",
+   "title": "S.I. 2020/1430: The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7bff7ce12d83",
+   "url": "https://www.legislation.gov.uk/uksi/2023/1192/contents/made",
+   "title": "2023 No. 1192: The Customs (Tariff and Miscellaneous Amendments) (No. 2) Regulations 2023",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7e4eb41d02a7",
+   "url": "https://www.gov.uk/guidance/summary-of-the-esa-uk-economic-partnership-agreement-epa",
+   "title": "Trade with Eastern and Southern African (ESA) States",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7f3964b056ac",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-north-macedonia-partnership-trade-and-cooperation-agreement",
+   "title": "Trade with North Macedonia",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7f3edda78f8f",
+   "url": "https://www.gov.uk/government/collections/uk-cameroon-economic-partnership-agreement",
+   "title": "UK-Cameroon Economic Partnership Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-7f664c6e8f7f",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-chile-association-agreement",
+   "title": "Trade with Chile",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-8392857a79de",
+   "url": "https://www.gov.uk/government/collections/uk-singapore-trade-agreement",
+   "title": "UK-Singapore Trade Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-8459365fd074",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement",
+   "title": "Trade with Japan",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-8593d94ce971",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-canada-trade-continuity-agreement",
+   "title": "Trade with Canada",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-86114733002b",
+   "url": "https://www.gov.uk/government/publications/ms-no142019-interim-political-trade-and-partnership-agreement-between-uk-and-plo-for-the-benefit-of-the-palestinian-authority",
+   "title": "Interim Political, Trade and Partnership Agreement between UK and PLO for the benefit of the Palestinian Authority [MS No.14/2019]",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-884ad8a4857c",
+   "url": "https://www.gov.uk/government/collections/uk-moldova-strategic-partnership-trade-and-cooperation-agreement",
+   "title": "UK-Moldova Strategic Partnership, Trade and Cooperation Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-8902ba8d2e06",
+   "url": "https://www.gov.uk/guidance/summary-of-uk-south-korea-trade-agreement",
+   "title": "Trade with South Korea",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-898b6376c5b6",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-tunisia-association-agreement",
+   "title": "Trade with Tunisia",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-8ff0c22033f1",
+   "url": "https://www.gov.uk/government/collections/uk-andean-countries-trade-agreement",
+   "title": "UK-Andean countries trade agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-91c8da119f7d",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-faroe-islands-free-trade-agreement-fta",
+   "title": "Trade with the Faroe Islands",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-9204b37a01b2",
+   "url": "https://www.legislation.gov.uk/uksi/2023/433/contents/made",
+   "title": "2023 No. 433: The Customs Tariff (Preferential Trade Arrangements and Miscellaneous Amendments) Regulations 2023",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-921e191ac2da",
+   "url": "https://www.gov.uk/government/collections/uk-cote-divoire-stepping-stone-economic-partnership-agreement",
+   "title": "UK-Côte d’Ivoire Stepping Stone Economic Partnership Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-94b008ffea95",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/6/contents",
+   "title": "2024 c. 6: Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-97ad96660bdf",
+   "url": "https://www.gov.uk/guidance/summary-of-the-cariforum-uk-economic-partnership-agreement-epa",
+   "title": "Trade with the CARIFORUM States",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-98015e5afd22",
+   "url": "https://www.gov.uk/government/collections/agreement-on-trade-in-goods-between-iceland-norway-and-the-uk",
+   "title": "Agreement on trade in goods between Iceland, Norway and the UK",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-99197e190138",
+   "url": "https://www.gov.uk/government/collections/uk-lebanon-association-agreement",
+   "title": "UK-Lebanon association agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-9a00386997d6",
+   "url": "https://www.gov.uk/government/collections/uk-israel-trade-and-partnership-agreement",
+   "title": "UK-Israel trade and partnership agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-9aa7db7d8b75",
+   "url": "https://www.gov.uk/government/collections/sacum-uk-economic-partnership-agreement-epa",
+   "title": "SACUM-UK economic partnership agreement (EPA)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-a176c3cf1754",
+   "url": "https://www.gov.uk/government/collections/uk-kenya-economic-partnership-agreement",
+   "title": "UK-Kenya Economic Partnership Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-a6d8d813d95d",
+   "url": "https://www.gov.uk/government/collections/uk-mexico-trade-continuity-agreement",
+   "title": "UK-Mexico Trade Continuity Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-a849b24b1f5a",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-moldova-strategic-partnership-trade-and-cooperation-agreement",
+   "title": "Trade with Moldova",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-b39af41989a8",
+   "url": "https://www.gov.uk/guidance/summary-of-agreement-on-trade-in-goods-between-iceland-norway-and-the-uk",
+   "title": "Trade with Iceland and Norway",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-b4715796f899",
+   "url": "https://www.gov.uk/guidance/summary-of-uk-andean-countries-trade-agreement",
+   "title": "Trade with the Andean countries",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-b694a0128224",
+   "url": "https://www.gov.uk/government/collections/uk-morocco-association-agreement",
+   "title": "UK-Morocco association agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-c005e7ff71eb",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-switzerland-trade-agreement",
+   "title": "Trade with Switzerland",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-c57b6be038c1",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-jordanassociationagreement",
+   "title": "Trade with Jordan",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-c88218f36d9a",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-ukraine-political-free-trade-and-strategic-partnership-agreement",
+   "title": "Trade with Ukraine",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-ca327378bc9a",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-cote-divoire-stepping-stone-economic-partnership-agreement",
+   "title": "Trade with Côte d’Ivoire",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-cf39390f1e74",
+   "url": "https://www.gov.uk/government/publications/uk-japan-cepa-rules-of-origin-explainer",
+   "title": "UK-Japan CEPA: rules of origin explainer",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-d09b387e694b",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-new-zealand-trade-continuity-agreement",
+   "title": "Trade with New Zealand",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-d33bef8db4e5",
+   "url": "https://www.gov.uk/government/collections/uk-north-macedonia-partnership-trade-andcooperationagreement",
+   "title": "UK-North Macedonia Partnership, Trade and Cooperation agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-d9c96b447b59",
+   "url": "https://www.gov.uk/government/collections/uk-ghana-interim-trade-partnership-agreement",
+   "title": "UK-Ghana Interim Trade Partnership Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-db4b10ac663c",
+   "url": "https://www.gov.uk/government/collections/uk-turkey-trade-agreement",
+   "title": "UK-Turkey trade agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-dd7ca29be8f1",
+   "url": "https://www.gov.uk/government/publications/ukeu-and-eaec-trade-and-cooperation-agreement-ts-no82021",
+   "title": "UK/EU and EAEC: Trade and Cooperation Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-ddec147bc029",
+   "url": "https://www.legislation.gov.uk/uksi/2025/753/contents/made",
+   "title": "2025 No. 753: The Customs (Preferential Trade Arrangements and Tariff Quotas) (US) (Amendment) Regulations 2025",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-e124cbb34462",
+   "url": "https://www.gov.uk/guidance/claiming-preferential-rates-of-duty-between-the-uk-and-eu",
+   "title": "Claiming preferential rates of duty between the UK and EU",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-e1e637a555aa",
+   "url": "https://www.gov.uk/government/collections/uk-faroe-islands-free-trade-agreement-fta",
+   "title": "UK-Faroe Islands free trade agreement (FTA)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-e3de2cc0cc95",
+   "url": "https://www.trade-tariff.service.gov.uk/uk/api/rules_of_origin_schemes",
+   "title": "UK Trade Tariff: rules of origin schemes",
+   "publisher": "HM Revenue & Customs and Department for Business and Trade (UK Trade Tariff)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-ea15cf2279dd",
+   "url": "https://www.legislation.gov.uk/uksi/2022/899/made",
+   "title": "2022 No.899: The Customs Tariff (Preferential Trade Arrangements) (Amendment) (No. 2) Regulations 2022",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-ee381473f3b9",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-kosovopartnership-trade-and-cooperationagreement",
+   "title": "Trade with Kosovo",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f07248a08900",
+   "url": "https://www.gov.uk/government/collections/uk-egypt-associationagreement",
+   "title": "UK-Egypt Association Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f11cfd4cce29",
+   "url": "https://www.gov.uk/government/publications/rules-of-origin-for-goods-moving-between-the-uk-and-eu",
+   "title": "Rules of origin for goods moving between the UK and EU",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f4798413547f",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-lebanon-association-agreement",
+   "title": "Trade with Lebanon",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f653ad9bd77b",
+   "url": "https://www.gov.uk/government/collections/uk-tunisia-association-agreement",
+   "title": "UK-Tunisia association agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f7427e263523",
+   "url": "https://www.legislation.gov.uk/uksi/2020/1457",
+   "title": "S.I. 2020/1457: The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
+   "publisher": "legislation.gov.uk (The National Archives)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f763e6479257",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-palestinian-authority-political-trade-and-partnership-agreement",
+   "title": "Trade with the Palestinian Authority",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-f80024f625d6",
+   "url": "https://www.gov.uk/government/collections/the-uk-and-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnershipcptpp",
+   "title": "The UK and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-fb3da3a011cf",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-mexico-trade-continuity-agreement",
+   "title": "Trade with Mexico",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-fc01f85dfafe",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-kenya-economic-partnership-agreement",
+   "title": "Trading with Kenya",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  },
+  {
+   "id": "src-fee2357714dd",
+   "url": "https://www.gov.uk/government/collections/uk-switzerland-liechtenstein-trade-agreement",
+   "title": "UK-Switzerland-Liechtenstein Trade Agreement",
+   "publisher": "UK Government (GOV.UK)",
+   "retrievedAt": "2026-11-21",
+   "checkedAt": "2026-11-21"
+  }
+ ]
+}
