@@ -22,6 +22,15 @@ trade/<tariff>/<YYYY-MM-DD>/        one folder per tariff and the date its measu
 Every row carries `source` (the document it was read from: the UK Trade Tariff API document, or the TARIC extraction
 file on CIRCABC) and `page` (the public tariff page for the code).
 
+### India specifics
+
+- One row per 8-digit tariff item; `mfn` is the printed standard rate of basic customs duty (measure type `BCD`, all
+  origins) and `BCP` the printed preferential-area rate where there is one. Only the plain printed forms are parsed
+  ("10%", "Free", "Rs. 30 per kg", "20% or Rs. 45 per piece, whichever is higher"); every other rate is text.
+- Items whose rate could not be read from the PDF keep their code and description with a text duty that says so
+  (`counts.rates_not_read`); nothing is estimated. The manifest records the vintage of each chapter file (CBIC reuses
+  chapter files from earlier compilations where a chapter did not change).
+
 ### EU (TARIC) specifics
 
 - One row per code declarable on the reference date, with the measures attached to the code and to every ancestor
@@ -42,6 +51,7 @@ file on CIRCABC) and `page` (the public tariff page for the code).
 |---|---|---|---|
 | `uk/2026-11-22` | United Kingdom (gb) | [UK Trade Tariff](https://www.trade-tariff.service.gov.uk/) API, HM Revenue & Customs and the Department for Business and Trade | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 | `eu/2026-11-01` | European Union (eu): the common customs tariff of the 27 member states | [TARIC](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en) monthly database extractions (reference date 2026-11-01) published by the European Commission, Directorate-General for Taxation and Customs Union, on CIRCABC (interest group "TARIC and Quota data and information"); quota volumes from the weekly report on tariff quota imports; legal act titles from the Publications Office (EUR-Lex) | © European Union. Reuse authorised provided the source is acknowledged ([Commission Decision 2011/833/EU](https://eur-lex.europa.eu/eli/dec/2011/833/oj); Commission content under [CC BY 4.0](https://commission.europa.eu/legal-notice_en)). TARIC is not legally binding: the Official Journal of the European Union is |
+| `in/2025-06-30` | India (in): the First Schedule to the Customs Tariff Act, 1975 (import tariff), basic customs duty only | The Central Board of Indirect Taxes and Customs' compiled [Customs Tariff "Tariff (as on 30.06.2025)"](https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy), one PDF per chapter, read chapter by chapter: standard and preferential-area rates as printed. Not included: effective rates under exemption notifications, the Social Welfare Surcharge, AIDC, IGST, compensation cess and FTA notifications. Chapter 4's file on cbic.gov.in is an index of exemptions, not the chapter, so chapter 4 is missing | Public law (an Act of Parliament) in an official CBIC compilation; no reuse licence is stated on cbic.gov.in (the owner checks CBIC's terms). The Act as amended and the Gazette notifications are authoritative |
 
 Contains public sector information licensed under the Open Government Licence v3.0 (UK) and data from the European
 Commission's TARIC database (© European Union, reused under Commission Decision 2011/833/EU, source acknowledged). The compilation is offered under

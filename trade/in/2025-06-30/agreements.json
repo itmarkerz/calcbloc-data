@@ -1,0 +1,16 @@
+{
+ "destination": "in",
+ "version": "2025-06-30",
+ "agreements": [],
+ "schemes": [],
+ "sources": [
+  {
+   "id": "src-87106991974f",
+   "url": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy",
+   "title": "CBIC: Tariff (as on 30.06.2025) (published 07-10-2025)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "retrievedAt": "2026-11-22",
+   "checkedAt": "2026-11-22"
+  }
+ ]
+}

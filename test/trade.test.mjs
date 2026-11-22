@@ -40,7 +40,8 @@ for (const dir of sets) {
       assert.equal(rows.length, f.rows, `${f.path} rows`);
       codes += rows.length;
       for (const r of rows) {
-        assert.match(r.code, /^\d{10}$/);
+        // 10-digit commodity codes (UK, EU TARIC) or 8-digit tariff items (India).
+        assert.match(r.code, /^\d{8}(\d{2})?$/);
         assert.equal(r.code.slice(0, 2), f.chapter, `${r.code} in ${f.path}`);
         assert.match(r.source, OFFICIAL, `${r.code} source`);
         assert.match(r.page, OFFICIAL, `${r.code} page`);
