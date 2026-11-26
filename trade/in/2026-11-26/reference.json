@@ -1,0 +1,1520 @@
+{
+ "measureTypes": {
+  "BCD": {
+   "description": "Basic customs duty: standard rate in the First Schedule to the Customs Tariff Act, 1975 (column 4)"
+  },
+  "BCP": {
+   "description": "Basic customs duty: rate for preferential areas in the First Schedule (column 5)"
+  },
+  "BCE": {
+   "description": "Basic customs duty: effective rate under Notification No. 45/2025-Customs (Customs Act, 1962, section 25(1))"
+  },
+  "IGT": {
+   "description": "Integrated tax on imports (Customs Tariff Act, 1975, section 3(7)) at the rate of Notification No. 9/2025-Integrated Tax (Rate)"
+  },
+  "AID": {
+   "description": "Agriculture Infrastructure and Development Cess (Finance Act, 2021, section 124; Notification No. 11/2021-Customs)"
+  },
+  "SWS": {
+   "description": "Social Welfare Surcharge (Finance Act, 2018, section 110): 10% of the customs duties"
+  },
+  "HCS": {
+   "description": "Health Cess (Finance Act, 2020, section 141): not loaded"
+  },
+  "RIC": {
+   "description": "Road and Infrastructure Cess: not loaded"
+  },
+  "NCD": {
+   "description": "National Calamity Contingent Duty and other levies on tobacco: not loaded"
+  }
+ },
+ "geoAreas": [
+  {
+   "id": "1011",
+   "description": "All countries (standard rate)",
+   "members": [
+    "AC",
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AI",
+    "AL",
+    "AM",
+    "AN",
+    "AO",
+    "AQ",
+    "AR",
+    "AS",
+    "AT",
+    "AU",
+    "AW",
+    "AX",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BQ",
+    "BR",
+    "BS",
+    "BT",
+    "BU",
+    "BV",
+    "BW",
+    "BY",
+    "BZ",
+    "CA",
+    "CC",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CP",
+    "CQ",
+    "CR",
+    "CS",
+    "CU",
+    "CV",
+    "CW",
+    "CX",
+    "CY",
+    "CZ",
+    "DD",
+    "DE",
+    "DG",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DY",
+    "DZ",
+    "EA",
+    "EC",
+    "EE",
+    "EG",
+    "EH",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FK",
+    "FM",
+    "FO",
+    "FR",
+    "FX",
+    "GA",
+    "GB",
+    "GD",
+    "GE",
+    "GF",
+    "GG",
+    "GH",
+    "GI",
+    "GL",
+    "GM",
+    "GN",
+    "GP",
+    "GQ",
+    "GR",
+    "GS",
+    "GT",
+    "GU",
+    "GW",
+    "GY",
+    "HK",
+    "HM",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "HV",
+    "IC",
+    "ID",
+    "IE",
+    "IL",
+    "IM",
+    "IO",
+    "IQ",
+    "IR",
+    "IS",
+    "IT",
+    "JE",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "KY",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MF",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MP",
+    "MQ",
+    "MR",
+    "MS",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NC",
+    "NE",
+    "NF",
+    "NG",
+    "NH",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NR",
+    "NU",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PF",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PM",
+    "PN",
+    "PR",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RE",
+    "RH",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SH",
+    "SI",
+    "SJ",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SU",
+    "SV",
+    "SX",
+    "SY",
+    "SZ",
+    "TA",
+    "TC",
+    "TD",
+    "TF",
+    "TG",
+    "TH",
+    "TJ",
+    "TK",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TP",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "UK",
+    "UM",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VD",
+    "VE",
+    "VG",
+    "VI",
+    "VN",
+    "VU",
+    "WF",
+    "WS",
+    "XK",
+    "YD",
+    "YE",
+    "YT",
+    "YU",
+    "ZA",
+    "ZM",
+    "ZR",
+    "ZW"
+   ]
+  },
+  {
+   "id": "AC",
+   "description": "Ascension Island"
+  },
+  {
+   "id": "AD",
+   "description": "Andorra"
+  },
+  {
+   "id": "AE",
+   "description": "United Arab Emirates"
+  },
+  {
+   "id": "AF",
+   "description": "Afghanistan"
+  },
+  {
+   "id": "AG",
+   "description": "Antigua & Barbuda"
+  },
+  {
+   "id": "AI",
+   "description": "Anguilla"
+  },
+  {
+   "id": "AL",
+   "description": "Albania"
+  },
+  {
+   "id": "AM",
+   "description": "Armenia"
+  },
+  {
+   "id": "AN",
+   "description": "Curaçao"
+  },
+  {
+   "id": "AO",
+   "description": "Angola"
+  },
+  {
+   "id": "AQ",
+   "description": "Antarctica"
+  },
+  {
+   "id": "AR",
+   "description": "Argentina"
+  },
+  {
+   "id": "AS",
+   "description": "American Samoa"
+  },
+  {
+   "id": "AT",
+   "description": "Austria"
+  },
+  {
+   "id": "AU",
+   "description": "Australia"
+  },
+  {
+   "id": "AW",
+   "description": "Aruba"
+  },
+  {
+   "id": "AX",
+   "description": "Åland Islands"
+  },
+  {
+   "id": "AZ",
+   "description": "Azerbaijan"
+  },
+  {
+   "id": "BA",
+   "description": "Bosnia & Herzegovina"
+  },
+  {
+   "id": "BB",
+   "description": "Barbados"
+  },
+  {
+   "id": "BD",
+   "description": "Bangladesh"
+  },
+  {
+   "id": "BE",
+   "description": "Belgium"
+  },
+  {
+   "id": "BF",
+   "description": "Burkina Faso"
+  },
+  {
+   "id": "BG",
+   "description": "Bulgaria"
+  },
+  {
+   "id": "BH",
+   "description": "Bahrain"
+  },
+  {
+   "id": "BI",
+   "description": "Burundi"
+  },
+  {
+   "id": "BJ",
+   "description": "Benin"
+  },
+  {
+   "id": "BL",
+   "description": "St. Barthélemy"
+  },
+  {
+   "id": "BM",
+   "description": "Bermuda"
+  },
+  {
+   "id": "BN",
+   "description": "Brunei"
+  },
+  {
+   "id": "BO",
+   "description": "Bolivia"
+  },
+  {
+   "id": "BQ",
+   "description": "Caribbean Netherlands"
+  },
+  {
+   "id": "BR",
+   "description": "Brazil"
+  },
+  {
+   "id": "BS",
+   "description": "Bahamas"
+  },
+  {
+   "id": "BT",
+   "description": "Bhutan"
+  },
+  {
+   "id": "BU",
+   "description": "Myanmar (Burma)"
+  },
+  {
+   "id": "BV",
+   "description": "Bouvet Island"
+  },
+  {
+   "id": "BW",
+   "description": "Botswana"
+  },
+  {
+   "id": "BY",
+   "description": "Belarus"
+  },
+  {
+   "id": "BZ",
+   "description": "Belize"
+  },
+  {
+   "id": "CA",
+   "description": "Canada"
+  },
+  {
+   "id": "CC",
+   "description": "Cocos (Keeling) Islands"
+  },
+  {
+   "id": "CD",
+   "description": "Congo - Kinshasa"
+  },
+  {
+   "id": "CF",
+   "description": "Central African Republic"
+  },
+  {
+   "id": "CG",
+   "description": "Congo - Brazzaville"
+  },
+  {
+   "id": "CH",
+   "description": "Switzerland"
+  },
+  {
+   "id": "CI",
+   "description": "Côte d’Ivoire"
+  },
+  {
+   "id": "CK",
+   "description": "Cook Islands"
+  },
+  {
+   "id": "CL",
+   "description": "Chile"
+  },
+  {
+   "id": "CM",
+   "description": "Cameroon"
+  },
+  {
+   "id": "CN",
+   "description": "China"
+  },
+  {
+   "id": "CO",
+   "description": "Colombia"
+  },
+  {
+   "id": "CP",
+   "description": "Clipperton Island"
+  },
+  {
+   "id": "CQ",
+   "description": "Sark"
+  },
+  {
+   "id": "CR",
+   "description": "Costa Rica"
+  },
+  {
+   "id": "CS",
+   "description": "Serbia"
+  },
+  {
+   "id": "CU",
+   "description": "Cuba"
+  },
+  {
+   "id": "CV",
+   "description": "Cape Verde"
+  },
+  {
+   "id": "CW",
+   "description": "Curaçao"
+  },
+  {
+   "id": "CX",
+   "description": "Christmas Island"
+  },
+  {
+   "id": "CY",
+   "description": "Cyprus"
+  },
+  {
+   "id": "CZ",
+   "description": "Czechia"
+  },
+  {
+   "id": "DD",
+   "description": "Germany"
+  },
+  {
+   "id": "DE",
+   "description": "Germany"
+  },
+  {
+   "id": "DG",
+   "description": "Diego Garcia"
+  },
+  {
+   "id": "DJ",
+   "description": "Djibouti"
+  },
+  {
+   "id": "DK",
+   "description": "Denmark"
+  },
+  {
+   "id": "DM",
+   "description": "Dominica"
+  },
+  {
+   "id": "DO",
+   "description": "Dominican Republic"
+  },
+  {
+   "id": "DY",
+   "description": "Benin"
+  },
+  {
+   "id": "DZ",
+   "description": "Algeria"
+  },
+  {
+   "id": "EA",
+   "description": "Ceuta & Melilla"
+  },
+  {
+   "id": "EC",
+   "description": "Ecuador"
+  },
+  {
+   "id": "EE",
+   "description": "Estonia"
+  },
+  {
+   "id": "EG",
+   "description": "Egypt"
+  },
+  {
+   "id": "EH",
+   "description": "Western Sahara"
+  },
+  {
+   "id": "ER",
+   "description": "Eritrea"
+  },
+  {
+   "id": "ES",
+   "description": "Spain"
+  },
+  {
+   "id": "ET",
+   "description": "Ethiopia"
+  },
+  {
+   "id": "FI",
+   "description": "Finland"
+  },
+  {
+   "id": "FJ",
+   "description": "Fiji"
+  },
+  {
+   "id": "FK",
+   "description": "Falkland Islands"
+  },
+  {
+   "id": "FM",
+   "description": "Micronesia"
+  },
+  {
+   "id": "FO",
+   "description": "Faroe Islands"
+  },
+  {
+   "id": "FR",
+   "description": "France"
+  },
+  {
+   "id": "FX",
+   "description": "France"
+  },
+  {
+   "id": "GA",
+   "description": "Gabon"
+  },
+  {
+   "id": "GB",
+   "description": "United Kingdom"
+  },
+  {
+   "id": "GD",
+   "description": "Grenada"
+  },
+  {
+   "id": "GE",
+   "description": "Georgia"
+  },
+  {
+   "id": "GF",
+   "description": "French Guiana"
+  },
+  {
+   "id": "GG",
+   "description": "Guernsey"
+  },
+  {
+   "id": "GH",
+   "description": "Ghana"
+  },
+  {
+   "id": "GI",
+   "description": "Gibraltar"
+  },
+  {
+   "id": "GL",
+   "description": "Greenland"
+  },
+  {
+   "id": "GM",
+   "description": "Gambia"
+  },
+  {
+   "id": "GN",
+   "description": "Guinea"
+  },
+  {
+   "id": "GP",
+   "description": "Guadeloupe"
+  },
+  {
+   "id": "GQ",
+   "description": "Equatorial Guinea"
+  },
+  {
+   "id": "GR",
+   "description": "Greece"
+  },
+  {
+   "id": "GS",
+   "description": "South Georgia & South Sandwich Islands"
+  },
+  {
+   "id": "GT",
+   "description": "Guatemala"
+  },
+  {
+   "id": "GU",
+   "description": "Guam"
+  },
+  {
+   "id": "GW",
+   "description": "Guinea-Bissau"
+  },
+  {
+   "id": "GY",
+   "description": "Guyana"
+  },
+  {
+   "id": "HK",
+   "description": "Hong Kong SAR China"
+  },
+  {
+   "id": "HM",
+   "description": "Heard & McDonald Islands"
+  },
+  {
+   "id": "HN",
+   "description": "Honduras"
+  },
+  {
+   "id": "HR",
+   "description": "Croatia"
+  },
+  {
+   "id": "HT",
+   "description": "Haiti"
+  },
+  {
+   "id": "HU",
+   "description": "Hungary"
+  },
+  {
+   "id": "HV",
+   "description": "Burkina Faso"
+  },
+  {
+   "id": "IC",
+   "description": "Canary Islands"
+  },
+  {
+   "id": "ID",
+   "description": "Indonesia"
+  },
+  {
+   "id": "IE",
+   "description": "Ireland"
+  },
+  {
+   "id": "IL",
+   "description": "Israel"
+  },
+  {
+   "id": "IM",
+   "description": "Isle of Man"
+  },
+  {
+   "id": "IN",
+   "description": "India"
+  },
+  {
+   "id": "IO",
+   "description": "British Indian Ocean Territory"
+  },
+  {
+   "id": "IQ",
+   "description": "Iraq"
+  },
+  {
+   "id": "IR",
+   "description": "Iran"
+  },
+  {
+   "id": "IS",
+   "description": "Iceland"
+  },
+  {
+   "id": "IT",
+   "description": "Italy"
+  },
+  {
+   "id": "JE",
+   "description": "Jersey"
+  },
+  {
+   "id": "JM",
+   "description": "Jamaica"
+  },
+  {
+   "id": "JO",
+   "description": "Jordan"
+  },
+  {
+   "id": "JP",
+   "description": "Japan"
+  },
+  {
+   "id": "KE",
+   "description": "Kenya"
+  },
+  {
+   "id": "KG",
+   "description": "Kyrgyzstan"
+  },
+  {
+   "id": "KH",
+   "description": "Cambodia"
+  },
+  {
+   "id": "KI",
+   "description": "Kiribati"
+  },
+  {
+   "id": "KM",
+   "description": "Comoros"
+  },
+  {
+   "id": "KN",
+   "description": "St. Kitts & Nevis"
+  },
+  {
+   "id": "KP",
+   "description": "North Korea"
+  },
+  {
+   "id": "KR",
+   "description": "South Korea"
+  },
+  {
+   "id": "KW",
+   "description": "Kuwait"
+  },
+  {
+   "id": "KY",
+   "description": "Cayman Islands"
+  },
+  {
+   "id": "KZ",
+   "description": "Kazakhstan"
+  },
+  {
+   "id": "LA",
+   "description": "Laos"
+  },
+  {
+   "id": "LB",
+   "description": "Lebanon"
+  },
+  {
+   "id": "LC",
+   "description": "St. Lucia"
+  },
+  {
+   "id": "LI",
+   "description": "Liechtenstein"
+  },
+  {
+   "id": "LK",
+   "description": "Sri Lanka"
+  },
+  {
+   "id": "LR",
+   "description": "Liberia"
+  },
+  {
+   "id": "LS",
+   "description": "Lesotho"
+  },
+  {
+   "id": "LT",
+   "description": "Lithuania"
+  },
+  {
+   "id": "LU",
+   "description": "Luxembourg"
+  },
+  {
+   "id": "LV",
+   "description": "Latvia"
+  },
+  {
+   "id": "LY",
+   "description": "Libya"
+  },
+  {
+   "id": "MA",
+   "description": "Morocco"
+  },
+  {
+   "id": "MC",
+   "description": "Monaco"
+  },
+  {
+   "id": "MD",
+   "description": "Moldova"
+  },
+  {
+   "id": "ME",
+   "description": "Montenegro"
+  },
+  {
+   "id": "MF",
+   "description": "St. Martin"
+  },
+  {
+   "id": "MG",
+   "description": "Madagascar"
+  },
+  {
+   "id": "MH",
+   "description": "Marshall Islands"
+  },
+  {
+   "id": "MK",
+   "description": "North Macedonia"
+  },
+  {
+   "id": "ML",
+   "description": "Mali"
+  },
+  {
+   "id": "MM",
+   "description": "Myanmar (Burma)"
+  },
+  {
+   "id": "MN",
+   "description": "Mongolia"
+  },
+  {
+   "id": "MO",
+   "description": "Macao SAR China"
+  },
+  {
+   "id": "MP",
+   "description": "Northern Mariana Islands"
+  },
+  {
+   "id": "MQ",
+   "description": "Martinique"
+  },
+  {
+   "id": "MR",
+   "description": "Mauritania"
+  },
+  {
+   "id": "MS",
+   "description": "Montserrat"
+  },
+  {
+   "id": "MT",
+   "description": "Malta"
+  },
+  {
+   "id": "MU",
+   "description": "Mauritius"
+  },
+  {
+   "id": "MV",
+   "description": "Maldives"
+  },
+  {
+   "id": "MW",
+   "description": "Malawi"
+  },
+  {
+   "id": "MX",
+   "description": "Mexico"
+  },
+  {
+   "id": "MY",
+   "description": "Malaysia"
+  },
+  {
+   "id": "MZ",
+   "description": "Mozambique"
+  },
+  {
+   "id": "NA",
+   "description": "Namibia"
+  },
+  {
+   "id": "NC",
+   "description": "New Caledonia"
+  },
+  {
+   "id": "NE",
+   "description": "Niger"
+  },
+  {
+   "id": "NF",
+   "description": "Norfolk Island"
+  },
+  {
+   "id": "NG",
+   "description": "Nigeria"
+  },
+  {
+   "id": "NH",
+   "description": "Vanuatu"
+  },
+  {
+   "id": "NI",
+   "description": "Nicaragua"
+  },
+  {
+   "id": "NL",
+   "description": "Netherlands"
+  },
+  {
+   "id": "NO",
+   "description": "Norway"
+  },
+  {
+   "id": "NP",
+   "description": "Nepal"
+  },
+  {
+   "id": "NR",
+   "description": "Nauru"
+  },
+  {
+   "id": "NU",
+   "description": "Niue"
+  },
+  {
+   "id": "NZ",
+   "description": "New Zealand"
+  },
+  {
+   "id": "OM",
+   "description": "Oman"
+  },
+  {
+   "id": "PA",
+   "description": "Panama"
+  },
+  {
+   "id": "PE",
+   "description": "Peru"
+  },
+  {
+   "id": "PF",
+   "description": "French Polynesia"
+  },
+  {
+   "id": "PG",
+   "description": "Papua New Guinea"
+  },
+  {
+   "id": "PH",
+   "description": "Philippines"
+  },
+  {
+   "id": "PK",
+   "description": "Pakistan"
+  },
+  {
+   "id": "PL",
+   "description": "Poland"
+  },
+  {
+   "id": "PM",
+   "description": "St. Pierre & Miquelon"
+  },
+  {
+   "id": "PN",
+   "description": "Pitcairn Islands"
+  },
+  {
+   "id": "PR",
+   "description": "Puerto Rico"
+  },
+  {
+   "id": "PREF",
+   "description": "Preferential areas notified under section 4 of the Customs Tariff Act, 1975"
+  },
+  {
+   "id": "PS",
+   "description": "Palestinian Territories"
+  },
+  {
+   "id": "PT",
+   "description": "Portugal"
+  },
+  {
+   "id": "PW",
+   "description": "Palau"
+  },
+  {
+   "id": "PY",
+   "description": "Paraguay"
+  },
+  {
+   "id": "QA",
+   "description": "Qatar"
+  },
+  {
+   "id": "RE",
+   "description": "Réunion"
+  },
+  {
+   "id": "RH",
+   "description": "Zimbabwe"
+  },
+  {
+   "id": "RO",
+   "description": "Romania"
+  },
+  {
+   "id": "RS",
+   "description": "Serbia"
+  },
+  {
+   "id": "RU",
+   "description": "Russia"
+  },
+  {
+   "id": "RW",
+   "description": "Rwanda"
+  },
+  {
+   "id": "SA",
+   "description": "Saudi Arabia"
+  },
+  {
+   "id": "SB",
+   "description": "Solomon Islands"
+  },
+  {
+   "id": "SC",
+   "description": "Seychelles"
+  },
+  {
+   "id": "SD",
+   "description": "Sudan"
+  },
+  {
+   "id": "SE",
+   "description": "Sweden"
+  },
+  {
+   "id": "SG",
+   "description": "Singapore"
+  },
+  {
+   "id": "SH",
+   "description": "St. Helena"
+  },
+  {
+   "id": "SI",
+   "description": "Slovenia"
+  },
+  {
+   "id": "SJ",
+   "description": "Svalbard & Jan Mayen"
+  },
+  {
+   "id": "SK",
+   "description": "Slovakia"
+  },
+  {
+   "id": "SL",
+   "description": "Sierra Leone"
+  },
+  {
+   "id": "SM",
+   "description": "San Marino"
+  },
+  {
+   "id": "SN",
+   "description": "Senegal"
+  },
+  {
+   "id": "SO",
+   "description": "Somalia"
+  },
+  {
+   "id": "SR",
+   "description": "Suriname"
+  },
+  {
+   "id": "SS",
+   "description": "South Sudan"
+  },
+  {
+   "id": "ST",
+   "description": "São Tomé & Príncipe"
+  },
+  {
+   "id": "SU",
+   "description": "Russia"
+  },
+  {
+   "id": "SV",
+   "description": "El Salvador"
+  },
+  {
+   "id": "SX",
+   "description": "Sint Maarten"
+  },
+  {
+   "id": "SY",
+   "description": "Syria"
+  },
+  {
+   "id": "SZ",
+   "description": "Eswatini"
+  },
+  {
+   "id": "TA",
+   "description": "Tristan da Cunha"
+  },
+  {
+   "id": "TC",
+   "description": "Turks & Caicos Islands"
+  },
+  {
+   "id": "TD",
+   "description": "Chad"
+  },
+  {
+   "id": "TF",
+   "description": "French Southern Territories"
+  },
+  {
+   "id": "TG",
+   "description": "Togo"
+  },
+  {
+   "id": "TH",
+   "description": "Thailand"
+  },
+  {
+   "id": "TJ",
+   "description": "Tajikistan"
+  },
+  {
+   "id": "TK",
+   "description": "Tokelau"
+  },
+  {
+   "id": "TL",
+   "description": "Timor-Leste"
+  },
+  {
+   "id": "TM",
+   "description": "Turkmenistan"
+  },
+  {
+   "id": "TN",
+   "description": "Tunisia"
+  },
+  {
+   "id": "TO",
+   "description": "Tonga"
+  },
+  {
+   "id": "TP",
+   "description": "Timor-Leste"
+  },
+  {
+   "id": "TR",
+   "description": "Türkiye"
+  },
+  {
+   "id": "TT",
+   "description": "Trinidad & Tobago"
+  },
+  {
+   "id": "TV",
+   "description": "Tuvalu"
+  },
+  {
+   "id": "TW",
+   "description": "Taiwan"
+  },
+  {
+   "id": "TZ",
+   "description": "Tanzania"
+  },
+  {
+   "id": "UA",
+   "description": "Ukraine"
+  },
+  {
+   "id": "UG",
+   "description": "Uganda"
+  },
+  {
+   "id": "UK",
+   "description": "United Kingdom"
+  },
+  {
+   "id": "UM",
+   "description": "U.S. Outlying Islands"
+  },
+  {
+   "id": "US",
+   "description": "United States"
+  },
+  {
+   "id": "UY",
+   "description": "Uruguay"
+  },
+  {
+   "id": "UZ",
+   "description": "Uzbekistan"
+  },
+  {
+   "id": "VA",
+   "description": "Vatican City"
+  },
+  {
+   "id": "VC",
+   "description": "St. Vincent & Grenadines"
+  },
+  {
+   "id": "VD",
+   "description": "Vietnam"
+  },
+  {
+   "id": "VE",
+   "description": "Venezuela"
+  },
+  {
+   "id": "VG",
+   "description": "British Virgin Islands"
+  },
+  {
+   "id": "VI",
+   "description": "U.S. Virgin Islands"
+  },
+  {
+   "id": "VN",
+   "description": "Vietnam"
+  },
+  {
+   "id": "VU",
+   "description": "Vanuatu"
+  },
+  {
+   "id": "WF",
+   "description": "Wallis & Futuna"
+  },
+  {
+   "id": "WS",
+   "description": "Samoa"
+  },
+  {
+   "id": "XK",
+   "description": "Kosovo"
+  },
+  {
+   "id": "YD",
+   "description": "Yemen"
+  },
+  {
+   "id": "YE",
+   "description": "Yemen"
+  },
+  {
+   "id": "YT",
+   "description": "Mayotte"
+  },
+  {
+   "id": "YU",
+   "description": "Serbia"
+  },
+  {
+   "id": "ZA",
+   "description": "South Africa"
+  },
+  {
+   "id": "ZM",
+   "description": "Zambia"
+  },
+  {
+   "id": "ZR",
+   "description": "Congo - Kinshasa"
+  },
+  {
+   "id": "ZW",
+   "description": "Zimbabwe"
+  }
+ ],
+ "legalActs": [
+  {
+   "id": "cta-1975-first-schedule",
+   "code": "Customs Tariff Act, 1975 (51 of 1975), First Schedule (Import Tariff)",
+   "title": "Tariff (as on 30.06.2025), compiled by the Central Board of Indirect Taxes and Customs",
+   "url": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy"
+  },
+  {
+   "id": "in-fa-2026",
+   "code": "Finance Act, 2026 (4 of 2026), section 136 and the Second to Fifth Schedules",
+   "title": "The Finance Act, 2026: amendments of the First Schedule to the Customs Tariff Act, 1975 (Gazette of India, Extraordinary, Part II, Section 1, 30 March 2026)",
+   "url": "https://egazette.gov.in/WriteReadData/2026/269757.pdf",
+   "validFrom": "2026-03-30"
+  },
+  {
+   "id": "in-n48-2025-cus",
+   "code": "Notification No. 48/2025-Customs",
+   "title": "Seeks to (i) remove export duty on Cane Molasses (HS 1703 10 00) (ii) reduce BCD on Crude olive pomace oil (HS 1510 10 00)",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-48-2025.pdf",
+   "validFrom": "2025-11-14"
+  },
+  {
+   "id": "in-n02-2026-cus",
+   "code": "Notification No. 02/2026-Customs",
+   "title": "Seeks to further amend notification No. 45/2025-Customs dated the 24th October, 2025 to notify Basic Customs Duty relatedchanges",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-02-2026.pdf",
+   "validFrom": "2026-02-01"
+  },
+  {
+   "id": "in-n06-2026-cus",
+   "code": "Notification No. 06/2026-Customs",
+   "title": "Seeks to amend List 14 to TABLE I of notification No. 45/2025-Customs dated 24.10.2025 to bring it in congruence with updated Appendix 4B of Handbook of Procedure, 2023.",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-06-2026.pdf",
+   "validFrom": "2026-03-12"
+  },
+  {
+   "id": "in-n-cus",
+   "code": "Notification No. 14/2026-Customs (as corrected on 19.05.2026)",
+   "title": "Corrigendum to Notification No. 14/2026-Customs dated 30.04.2026",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/corr-14-2026.pdf",
+   "validFrom": "2026-05-19"
+  },
+  {
+   "id": "in-n15-2026-cus",
+   "code": "Notification No. 15/2026-Customs",
+   "title": "Seeks to further amend notification No. 45/2025-Customs dated the 24th October, 2025, so as to notify BCD related changes.",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-15-2026.pdf",
+   "validFrom": "2026-05-12"
+  },
+  {
+   "id": "in-n25-2026-cus",
+   "code": "Notification No. 25/2026-Customs",
+   "title": "Seeks to amend Notification No. 45/2025-Customs dated 24.10.2025 so as to provide BCD exemption on specified goods used in the manufacture of display assemblies falling under heading 8524 for automotive, medical or industrial applications, subject to specified conditions.",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-25-2026.pdf",
+   "validFrom": "2026-07-08"
+  },
+  {
+   "id": "in-n31-2026-cus",
+   "code": "Notification No. 31/2026-Customs",
+   "title": "Seeks to modify Basic Customs Duty (BCD) on crude and refined edible oils.",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-31-2026.pdf",
+   "validFrom": "2026-09-23"
+  },
+  {
+   "id": "in-n34-2026-cus",
+   "code": "Notification No. 34/2026-Customs",
+   "title": "Seeks to amend notification No. 45/2025-Customs dated 24.10.2025",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-34-2026.pdf",
+   "validFrom": "2026-10-28"
+  },
+  {
+   "id": "in-n45-2025-cus",
+   "code": "Notification No. 45/2025-Customs, dated 24 October 2025 (G.S.R. 781(E))",
+   "title": "Seeks to supersede 31 customs exemption notifications and prescribes effective rates of customs duty, IGST and compensation cess for goods imported into India.",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-45-2025.pdf",
+   "validFrom": "2025-10-25"
+  },
+  {
+   "id": "in-igst-9-2025",
+   "code": "Notification No. 9/2025-Integrated Tax (Rate), dated 17 September 2025 (G.S.R. 642(E)), as amended",
+   "title": "Rates of integrated tax on goods (Schedules I to VII), superseding Notification No. 1/2017-Integrated Tax (Rate)",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/gst/notifications/09-2025-ITR-Eng.pdf",
+   "validFrom": "2025-09-22"
+  },
+  {
+   "id": "in-igst-10-2025",
+   "code": "Notification No. 10/2025-Integrated Tax (Rate), dated 17 September 2025",
+   "title": "Goods exempted from integrated tax on inter-State supply, superseding Notification No. 2/2017-Integrated Tax (Rate)",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/gst/notifications/10-2025-ITR-Eng.pdf",
+   "validFrom": "2025-09-22"
+  },
+  {
+   "id": "in-cta-s3-7",
+   "code": "Customs Tariff Act, 1975, section 3(7) and (8)",
+   "title": "Integrated tax on imported goods at the rate leviable under section 5 of the IGST Act on a like article on its supply in India, on the value plus customs duties",
+   "url": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy"
+  },
+  {
+   "id": "in-n11-2021-cus",
+   "code": "Notification No. 11/2021-Customs, dated 1 February 2021 (G.S.R. 69(E)), as amended",
+   "title": "Effective rates of the Agriculture Infrastructure and Development Cess (section 124 of the Finance Act, 2021); S. No. 17: all goods other than those of the serial numbers above, Nil",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2021/cs-tarr2021/cs11-2021.pdf",
+   "validFrom": "2021-02-02"
+  },
+  {
+   "id": "in-n11-2018-cus",
+   "code": "Notification No. 11/2018-Customs, dated 2 February 2018 (G.S.R. 114(E)), as amended",
+   "title": "Goods exempted from the whole of the Social Welfare Surcharge (section 110 of the Finance Act, 2018)",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2018/cs-tarr2018/cs11-2018.pdf",
+   "validFrom": "2018-02-02"
+  }
+ ],
+ "quotas": []
+}

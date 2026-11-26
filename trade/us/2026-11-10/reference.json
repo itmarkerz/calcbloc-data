@@ -1,5 +1,8 @@
 {
  "measureTypes": {
+  "232": {
+   "description": "Section 232 duty on aluminum, steel, copper and derivative articles (chapter 99, subchapter III, U.S. note 16; headings 9903.82.02-9903.82.26): shown with its conditions, not added to totals"
+  },
   "301": {
    "description": "Section 301 additional duty on products of China (chapter 99, subchapter III, U.S. notes 20 and 31)"
   },
@@ -1670,6 +1673,84 @@
    "code": "HTSUS chapter 99, subchapter III, U.S. note 31",
    "title": "Section 301 four-year review modifications on products of China (89 FR 76581)",
    "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  {
+   "id": "us-ch99-note16",
+   "code": "HTSUS chapter 99, subchapter III, U.S. note 16",
+   "title": "Section 232 actions on aluminum, steel and copper and their derivative articles (headings 9903.82.01-9903.82.26)",
+   "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  {
+   "id": "us-99038202",
+   "code": "HTSUS heading 9903.82.02",
+   "title": "Except as provided for in headings 9903.82.14, 9903.85.67 and 9903.85.68, articles of aluminum, of steel or of copper and derivative aluminum or steel articles, as provided for in subdivisions (c)(i)–(v) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.02"
+  },
+  {
+   "id": "us-99038204",
+   "code": "HTSUS heading 9903.82.04",
+   "title": "Articles of aluminum or of steel and derivative aluminum or steel articles the product of the United Kingdom, as provided for in subdivisions (c)(i)–(iv) and (d) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.04"
+  },
+  {
+   "id": "us-99038205",
+   "code": "HTSUS heading 9903.82.05",
+   "title": "Derivative aluminum or steel articles the product of the United Kingdom, as provided for in subdivisions (c)(vi)–(vii) and (d) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.05"
+  },
+  {
+   "id": "us-99038206",
+   "code": "HTSUS heading 9903.82.06",
+   "title": "Except as provided for in headings 9903.82.15 and 9903.85.68, articles of copper and derivative aluminum and steel articles, as provided for in subdivisions (c)(ii), (iv), (vi)–(viii), (xi) and (e) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.06"
+  },
+  {
+   "id": "us-99038207",
+   "code": "HTSUS heading 9903.82.07",
+   "title": "Except as provided for in headings 9903.82.12, 9903.82.17 and 9903.85.68, derivative aluminum and steel articles with an ad valorem (or ad valorem equivalent) rate of duty under column 1 less than 10 percent, as provided for in subdivisions (c)(ix)–(x) and (e) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.07"
+  },
+  {
+   "id": "us-99038209",
+   "code": "HTSUS heading 9903.82.09",
+   "title": "Except as provided for in headings 9903.82.16, 9903.82.20–9903.82.26 and 9903.85.68, articles of copper and derivative aluminum and steel articles, as provided for in subdivisions (c)(vi)–(viii) and (xi) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.09"
+  },
+  {
+   "id": "us-99038212",
+   "code": "HTSUS heading 9903.82.12",
+   "title": "Except as provided for in headings 9903.82.17 and 9903.85.68, derivative aluminum and steel articles the product of any country identified in general note 3(b), as provided for in subdivisions (c)(ix)–(x) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.12"
+  },
+  {
+   "id": "us-99038214",
+   "code": "HTSUS heading 9903.82.14",
+   "title": "Articles of steel or of copper and derivative steel the product of the Russian Federation, as provided for in subdivisions (c)(iii)–(v) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.14"
+  },
+  {
+   "id": "us-99038215",
+   "code": "HTSUS heading 9903.82.15",
+   "title": "Articles of copper and derivative steel the product of the Russian Federation, as provided for in subdivisions (c)(iv), (vii), (viii), (xi) and (e) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.15"
+  },
+  {
+   "id": "us-99038216",
+   "code": "HTSUS heading 9903.82.16",
+   "title": "Articles of copper and derivative steel the product of the Russian Federation, as provided for in subdivisions (c)(vii)–(viii) and (xi) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.16"
+  },
+  {
+   "id": "us-99038217",
+   "code": "HTSUS heading 9903.82.17",
+   "title": "Derivative steel articles the product of the Russian Federation, as provided for in subdivision (c)(x) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.17"
+  },
+  {
+   "id": "us-99038222",
+   "code": "HTSUS heading 9903.82.22",
+   "title": "Derivative steel articles the product of Argentina, Ecuador, El Salvador, Guatemala, Japan, the Republic of Korea, Liechtenstein, Switzerland, Taiwan, the United Kingdom, or a member nation of the European Union, as provided for in subdivision (c)(xi) of U.S. note 16 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.82.22"
   },
   {
    "id": "us-99038801",
