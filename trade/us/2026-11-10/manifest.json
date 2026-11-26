@@ -7,7 +7,7 @@
  "retrievedAt": "2026-11-26",
  "source": {
   "publisher": "U.S. International Trade Commission (USITC)",
-  "title": "Harmonized Tariff Schedule of the United States, 2026 HTS Revision 23 (Revision 23 (2026), in effect from 2026-11-10): General (column 1), Special and column 2 rates of duty, units and footnotes of every line of chapters 1 to 98 from the HTS REST export; program symbols and beneficiary countries from the General Notes; Section 301 additional duties on products of China linked to the goods U.S. notes 20 and 31 to subchapter III of chapter 99 enumerate; chapter 99 headings as rows. Section 232 duties of U.S. note 16 (aluminum, steel, copper and derivatives, headings 9903.82.02-9903.82.26 that name the lists of note 16(c)) linked to the listed provisions as conditional measures (origin, metal content and base-rate conditions kept as the heading's wording, not added to totals); not linked: other Section 232 programs and chapter 99 duties whose U.S. notes define the goods by description, content or origin; IEEPA headings (ended by Executive Order 14389, 91 FR 9437) and the expired Section 122 surcharge (9903.03.01–9903.03.11). Measures are read as in force on the release date",
+  "title": "Harmonized Tariff Schedule of the United States, 2026 HTS Revision 23 (Revision 23 (2026), in effect from 2026-11-10): General (column 1), Special and column 2 rates of duty, units and footnotes of every line of chapters 1 to 98 from the HTS REST export; program symbols and beneficiary countries from the General Notes; Section 301 additional duties on products of China linked to the goods U.S. notes 20 and 31 to subchapter III of chapter 99 enumerate; chapter 99 headings as rows. Section 232 duties of U.S. note 16 (aluminum, steel, copper and derivatives, headings 9903.82.02-9903.82.26 that name the lists of note 16(c)) linked to the listed provisions as conditional measures (origin, metal content and base-rate conditions kept as the heading's wording, not added to totals); Section 232 duties of U.S. notes 33 (passenger vehicles, light trucks and parts, headings 9903.94), 37 (timber, lumber, upholstered wooden furniture, kitchen cabinets and vanities, 9903.76), 38 (medium- and heavy-duty vehicles, buses and parts, 9903.74) and 39 (semiconductors, 9903.79) linked the same way to the HTS provisions the subdivisions they name enumerate; not linked: Section 232 headings whose subdivisions define the goods by description or chapter only, civil aircraft (9903.96), Russian aluminum (9903.85) and chapter 99 duties whose U.S. notes define the goods by description, content or origin; IEEPA headings (ended by Executive Order 14389, 91 FR 9437) and the expired Section 122 surcharge (9903.03.01–9903.03.11). Measures are read as in force on the release date",
   "url": "https://hts.usitc.gov/",
   "api": "https://hts.usitc.gov/reststop/exportList",
   "licence": "Works of the U.S. Government are not subject to copyright in the United States (17 U.S.C. 105); the HTSUS is published by the USITC for public use. U.S. Customs and Border Protection makes the final determination of classification and duty."
@@ -16,7 +16,7 @@
   "commodity_codes": 20422,
   "chapter_99_headings": 1456,
   "chapters": 98,
-  "measures": 272164,
+  "measures": 273777,
   "third_country_measures": 41963,
   "preferential_measures": 204879,
   "section_301_measures": 18203,
@@ -27,7 +27,12 @@
   "section_232_note16_headings": 12,
   "section_232_measures": 7119,
   "section_232_codes": 1981,
-  "section_232_list_entries_unmatched": 22
+  "section_232_list_entries_unmatched": 22,
+  "section_232_other_headings": 17,
+  "section_232_other_measures": 1613,
+  "section_232_other_codes": 608,
+  "section_232_other_list_entries_unmatched": 7,
+  "section_232_other_headings_without_list": 15
  },
  "files": [
   {
@@ -346,8 +351,8 @@
    "path": "tariff-ch40.ndjson.gz",
    "kind": "tariff",
    "rows": 198,
-   "bytes": 19840,
-   "sha256": "0c1c1b51996b2b18cabab2d0c926d6470799ad09e719845994df2de7bb0d5560",
+   "bytes": 27103,
+   "sha256": "6e899b0f675daaf68580dcf00c92748caf9b4b7fad49c4468a6bb1f965f3bc74",
    "chapter": "40"
   },
   {
@@ -378,8 +383,8 @@
    "path": "tariff-ch44.ndjson.gz",
    "kind": "tariff",
    "rows": 556,
-   "bytes": 42910,
-   "sha256": "d591a091afd911206cd250486efc61a3fe2dca0d1235f95168d05a7c1dc6a908",
+   "bytes": 44682,
+   "sha256": "ba0ed2156815246daa8944ff8f8597e15f6397c27dfb6e05aefe5b041b9e8065",
    "chapter": "44"
   },
   {
@@ -586,8 +591,8 @@
    "path": "tariff-ch70.ndjson.gz",
    "kind": "tariff",
    "rows": 280,
-   "bytes": 31224,
-   "sha256": "ce2ff296899f647a662a4fb7896fb241335ec6be4c75da999fae896e72af4762",
+   "bytes": 32447,
+   "sha256": "f83ca208d28af62ced9af3c9c99058ace9546ed5e8b0bfb80da3c9431241cd5b",
    "chapter": "70"
   },
   {
@@ -610,8 +615,8 @@
    "path": "tariff-ch73.ndjson.gz",
    "kind": "tariff",
    "rows": 573,
-   "bytes": 101723,
-   "sha256": "415ce01417fd76be3a908bbd79607892fb752e904f74233bdaa9b47b3d6fc9e0",
+   "bytes": 103208,
+   "sha256": "25be556ac307266f275ade16238314410b9b6b97022f59bff837ca417fbe672f",
    "chapter": "73"
   },
   {
@@ -682,24 +687,24 @@
    "path": "tariff-ch83.ndjson.gz",
    "kind": "tariff",
    "rows": 89,
-   "bytes": 18916,
-   "sha256": "5a4bd199b0e28acaa57c3f25d6b48a9ee4a9430691b36d3e75de76bb6c6b353a",
+   "bytes": 22283,
+   "sha256": "eed88fd7643f0b96aefb31420d63d31cd02a6bed5f2e46a23c2080331f78890c",
    "chapter": "83"
   },
   {
    "path": "tariff-ch84.ndjson.gz",
    "kind": "tariff",
    "rows": 1706,
-   "bytes": 218278,
-   "sha256": "41dbb54517335f362e000913258c85cda90c037923a3de9c6e2eaf5a5e0908c9",
+   "bytes": 246309,
+   "sha256": "1cf18df6975b3bfd249f91f5fdab45d535b531d6776a8053f1a497ead2441fc9",
    "chapter": "84"
   },
   {
    "path": "tariff-ch85.ndjson.gz",
    "kind": "tariff",
    "rows": 982,
-   "bytes": 111090,
-   "sha256": "4ffbbd171f55e25978e89d24c998855859f314c3364b01434268d6211a293e71",
+   "bytes": 132758,
+   "sha256": "e3b822e1d7b9ea82c3166ec8141a37fb8867cb018b03ffaf2e82a3a1ef733315",
    "chapter": "85"
   },
   {
@@ -714,8 +719,8 @@
    "path": "tariff-ch87.ndjson.gz",
    "kind": "tariff",
    "rows": 402,
-   "bytes": 60217,
-   "sha256": "202bbe29311fecb4eb39ba0091bbe9b9ba0cd16a3245b00b7d893879b560ebfc",
+   "bytes": 92034,
+   "sha256": "9a8e6f450f23fcb3aef8fb603a82293a8db0bc847fb3fdebfce6497395181516",
    "chapter": "87"
   },
   {
@@ -738,8 +743,8 @@
    "path": "tariff-ch90.ndjson.gz",
    "kind": "tariff",
    "rows": 421,
-   "bytes": 35575,
-   "sha256": "cf59d9e2b8145164a76b9147ead64f90b6899ad9f2f36064943cc614e42cdd27",
+   "bytes": 37974,
+   "sha256": "aebc725a54249ae2bf2a58eeb74b03915e8b2e8229689a8dad9a8abad68ddb0d",
    "chapter": "90"
   },
   {
@@ -770,8 +775,8 @@
    "path": "tariff-ch94.ndjson.gz",
    "kind": "tariff",
    "rows": 275,
-   "bytes": 23996,
-   "sha256": "d3d6da03d2a75be04110d42e11550119e8077b29410e040c36b7cac119c2b63d",
+   "bytes": 26264,
+   "sha256": "02c4faba4f4af5406a7bf002aba889723f53054fd005a0c5fc0c481933d3e947",
    "chapter": "94"
   },
   {
@@ -817,9 +822,9 @@
   {
    "path": "reference.json",
    "kind": "reference",
-   "rows": 337,
-   "bytes": 34842,
-   "sha256": "46734e3d98fe9ef3c5118078fa0c8265c4c5a0676b9e8ff6dbb8eb554578714c"
+   "rows": 359,
+   "bytes": 42149,
+   "sha256": "0e8559f368fe8a0f2ed925cc4af9bb2e296d527f095befd35936c97532d90173"
   },
   {
    "path": "agreements.json",

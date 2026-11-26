@@ -1,7 +1,7 @@
 {
  "measureTypes": {
   "232": {
-   "description": "Section 232 duty on aluminum, steel, copper and derivative articles (chapter 99, subchapter III, U.S. note 16; headings 9903.82.02-9903.82.26): shown with its conditions, not added to totals"
+   "description": "Section 232 duty (chapter 99, subchapter III): aluminum, steel, copper and derivative articles (U.S. note 16; headings 9903.82.02-9903.82.26), passenger vehicles, light trucks and parts (note 33; 9903.94), timber, lumber and wood products (note 37; 9903.76), medium- and heavy-duty vehicles, buses and parts (note 38; 9903.74) and semiconductors (note 39; 9903.79): shown with its conditions, not added to totals"
   },
   "301": {
    "description": "Section 301 additional duty on products of China (chapter 99, subchapter III, U.S. notes 20 and 31)"
@@ -626,6 +626,39 @@
   {
    "id": "ET",
    "description": "Ethiopia"
+  },
+  {
+   "id": "EU27",
+   "description": "Member states of the European Union (\"products of the European Union\" in U.S. notes 33 and 37 to subchapter III of chapter 99)",
+   "members": [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "GR",
+    "HU",
+    "IE",
+    "IT",
+    "LV",
+    "LT",
+    "LU",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE"
+   ]
   },
   {
    "id": "FI",
@@ -1751,6 +1784,132 @@
    "code": "HTSUS heading 9903.82.22",
    "title": "Derivative steel articles the product of Argentina, Ecuador, El Salvador, Guatemala, Japan, the Republic of Korea, Liechtenstein, Switzerland, Taiwan, the United Kingdom, or a member nation of the European Union, as provided for in subdivision (c)(xi) of U.S. note 16 to this subchapter",
    "url": "https://hts.usitc.gov/search?query=9903.82.22"
+  },
+  {
+   "id": "us-ch99-note33",
+   "code": "HTSUS chapter 99, subchapter III, U.S. note 33",
+   "title": "Section 232 actions on passenger vehicles, light trucks and their parts",
+   "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  {
+   "id": "us-99039401",
+   "code": "HTSUS heading 9903.94.01",
+   "title": "Except for products described in headings 9903.94.02, 9903.94.03, 9903.94.04, 9903.94.31, 9903.94.40, 9903.94.41, 9903.94.50, 9903.94.51, 9903.94.60, and 9903.94.61, passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans, and cargo vans) and light trucks, as specified in note 33 to this subchapter, as provided for in subdivision (b) of U.S. note 33 to this subchap",
+   "url": "https://hts.usitc.gov/search?query=9903.94.01"
+  },
+  {
+   "id": "us-99039405",
+   "code": "HTSUS heading 9903.94.05",
+   "title": "Except for products described in headings 9903.94.06, 9903.94.32, 9903.94.33, 9903.94.42, 9903.94.43, 9903.94.44, 9903.94.45, 9903.94.52, 9903.94.53, 9903.94.54, 9903.94.55, 9903.94.62, 9903.94.63, 9903.94.66 and 9903.94.67, automobile parts, as provided for in subdivision (g) of U.S. note 33 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.94.05"
+  },
+  {
+   "id": "us-99039431",
+   "code": "HTSUS heading 9903.94.31",
+   "title": "Effective with respect to entries on or after June 30, 2025, passenger vehicles that are products of the United Kingdom as specified in subdivision (i) of U.S. note 33 to this subchapter, when entered under the terms of subdivision (i) of U.S. note 33 to this subchapter.",
+   "url": "https://hts.usitc.gov/search?query=9903.94.31"
+  },
+  {
+   "id": "us-99039463",
+   "code": "HTSUS heading 9903.94.63",
+   "title": "Parts of passenger vehicles and light trucks that are products of South Korea as specified in subdivisions (g) and (t) of U.S. note 33 to this subchapter, with an ad valorem (or ad valorem equivalent as provided for in subdivision (m) of U.S. note 33 to this subchapter) rate of duty under column 1-General or column 1-Special less than 15 percent",
+   "url": "https://hts.usitc.gov/search?query=9903.94.63"
+  },
+  {
+   "id": "us-99039467",
+   "code": "HTSUS heading 9903.94.67",
+   "title": "Parts of passenger vehicles and light trucks that are products of Taiwan as provided for in subdivisions (g) and (u) of U.S. note 33 to this subchapter, with an ad valorem (or ad valorem equivalent as provided for in subdivision (m) of U.S. note 33 to this subchapter) rate of duty under column 1-General or column 1-Special less than 15 percent",
+   "url": "https://hts.usitc.gov/search?query=9903.94.67"
+  },
+  {
+   "id": "us-ch99-note37",
+   "code": "HTSUS chapter 99, subchapter III, U.S. note 37",
+   "title": "Section 232 actions on softwood timber and lumber, upholstered wooden furniture and kitchen cabinets and vanities",
+   "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  {
+   "id": "us-99037601",
+   "code": "HTSUS heading 9903.76.01",
+   "title": "Softwood timber and lumber products provided for in subdivision (b) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.01"
+  },
+  {
+   "id": "us-99037602",
+   "code": "HTSUS heading 9903.76.02",
+   "title": "Upholstered wooden furniture products provided for in subdivision (d) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.02"
+  },
+  {
+   "id": "us-99037603",
+   "code": "HTSUS heading 9903.76.03",
+   "title": "Completed kitchen cabinets and vanities and parts of kitchen cabinets and vanities provided for in subdivision (f) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.03"
+  },
+  {
+   "id": "us-99037620",
+   "code": "HTSUS heading 9903.76.20",
+   "title": "Wood products of the United Kingdom as provided for in subdivisions (d) and (f) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.20"
+  },
+  {
+   "id": "us-99037621",
+   "code": "HTSUS heading 9903.76.21",
+   "title": "Wood products of Japan as provided for in subdivisions (d) and (f) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.21"
+  },
+  {
+   "id": "us-99037622",
+   "code": "HTSUS heading 9903.76.22",
+   "title": "Wood products of the European Union as provided for in subdivisions (d) and (f) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.22"
+  },
+  {
+   "id": "us-99037623",
+   "code": "HTSUS heading 9903.76.23",
+   "title": "Wood products of South Korea as provided for in subdivisions (d) and (f) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.23"
+  },
+  {
+   "id": "us-99037624",
+   "code": "HTSUS heading 9903.76.24",
+   "title": "Wood products of Taiwan as provided for in subdivisions (d) and (f) of U.S. note 37 of this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.76.24"
+  },
+  {
+   "id": "us-ch99-note38",
+   "code": "HTSUS chapter 99, subchapter III, U.S. note 38",
+   "title": "Section 232 actions on medium- and heavy-duty vehicles, buses and their parts",
+   "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  {
+   "id": "us-99037401",
+   "code": "HTSUS heading 9903.74.01",
+   "title": "Medium- and heavy-duty vehicles as provided for in subdivision (b) of U.S. note 38 to this subchapter.",
+   "url": "https://hts.usitc.gov/search?query=9903.74.01"
+  },
+  {
+   "id": "us-99037402",
+   "code": "HTSUS heading 9903.74.02",
+   "title": "Buses and other vehicles classified in HTSUS heading 8702 as provided for in subdivision (c) of U.S. note 38 to this subchapter.",
+   "url": "https://hts.usitc.gov/search?query=9903.74.02"
+  },
+  {
+   "id": "us-99037408",
+   "code": "HTSUS heading 9903.74.08",
+   "title": "Medium- and heavy-duty vehicle parts, as provided for in subdivision (i) of U.S. note 38 to this subchapter.",
+   "url": "https://hts.usitc.gov/search?query=9903.74.08"
+  },
+  {
+   "id": "us-ch99-note39",
+   "code": "HTSUS chapter 99, subchapter III, U.S. note 39",
+   "title": "Section 232 actions on semiconductor articles",
+   "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  {
+   "id": "us-99037901",
+   "code": "HTSUS heading 9903.79.01",
+   "title": "Semiconductor articles as provided for in subdivisions (a) and (b) of U.S. note 39 to this subchapter",
+   "url": "https://hts.usitc.gov/search?query=9903.79.01"
   },
   {
    "id": "us-99038801",
