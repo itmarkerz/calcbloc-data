@@ -7,7 +7,7 @@
  "retrievedAt": "2026-11-26",
  "source": {
   "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Department of Revenue, Ministry of Finance, Government of India; the Gazette of India",
-  "title": "India import tariff as in force on 2026-11-26: the First Schedule to the Customs Tariff Act, 1975 from CBIC's compilation (as on 30.06.2025; 91 of its chapter files are as on 30.06.2024) as amended by the Finance (No. 2) Act, 2024 (Third and Fourth Schedules), the Finance Act, 2025 (Second and Third Schedules) and the Finance Act, 2026 (Second to Fifth Schedules), read from the Gazette of India; effective rates of basic customs duty under Notification No. 45/2025-Customs as amended by Notifications 48/2025-Customs, 02/2026-Customs, 06/2026-Customs, Corrigendum, 15/2026-Customs, 25/2026-Customs, 31/2026-Customs, 34/2026-Customs; IGST on imports at the rates of Notification No. 9/2025-Integrated Tax (Rate) as amended (19/2025, 01/2026, 02/2026) where one rate covers every good of the tariff item, with the exemptions of Notification No. 10/2025-Integrated Tax (Rate) shown; Social Welfare Surcharge 10% and AIDC Nil on tariff items no SWS or AIDC notification names (others shown, not computed); Health Cess, Road and Infrastructure Cess, NCCD and levies on tobacco flagged, not loaded. FTA notifications are not loaded",
+  "title": "India import tariff as in force on 2026-11-26: the First Schedule to the Customs Tariff Act, 1975 from CBIC's compilation (as on 30.06.2025; 91 of its chapter files are as on 30.06.2024) as amended by the Finance (No. 2) Act, 2024 (Third and Fourth Schedules), the Finance Act, 2025 (Second and Third Schedules) and the Finance Act, 2026 (Second to Fifth Schedules), read from the Gazette of India; effective rates of basic customs duty under Notification No. 45/2025-Customs as amended by Notifications 48/2025-Customs, 02/2026-Customs, 06/2026-Customs, Corrigendum, 15/2026-Customs, 25/2026-Customs, 31/2026-Customs, 34/2026-Customs; IGST on imports at the rates of Notification No. 9/2025-Integrated Tax (Rate) as amended (19/2025, 01/2026, 02/2026) where one rate covers every good of the tariff item, with the exemptions of Notification No. 10/2025-Integrated Tax (Rate) shown; Social Welfare Surcharge 10% and AIDC Nil on tariff items no SWS or AIDC notification names (others shown, not computed); Health Cess, Road and Infrastructure Cess, NCCD and levies on tobacco flagged, not loaded; trade agreements: 16 agreement records from CBIC's tariff-concession notifications (origin provisos quoted; preferential rates not loaded)",
   "url": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy",
   "api": "https://taxinformation.cbic.gov.in/api/cbic-notification-msts/fetchNotificationByCategory/1000002/Tariff",
   "licence": "Official compilation of the First Schedule to the Customs Tariff Act, 1975 published by CBIC (Government of India). No reuse licence is stated on cbic.gov.in; reproduced as public law with the source acknowledged, pending the owner's check of CBIC's terms. The Act as amended and the Gazette notifications are authoritative. Notifications are read from CBIC's tax information portal (taxinformation.cbic.gov.in) and the Finance Act, 2026 from the Gazette of India (egazette.gov.in); no reuse licence is stated on either; reproduced as public law with the source acknowledged, pending the owner's check."
@@ -18,7 +18,7 @@
   "measures": 159118,
   "third_country_measures": 12476,
   "preferential_measures": 729,
-  "agreements": 0,
+  "agreements": 16,
   "duties_as_text": 248,
   "finance_act_2024_lines": 178,
   "finance_act_2025_lines": 740,
@@ -816,9 +816,9 @@
   {
    "path": "agreements.json",
    "kind": "agreements",
-   "rows": 0,
-   "bytes": 1066,
-   "sha256": "8acc9e51a3ee4d109b69eda862946b420cc1ffc69dd3fef53055a83b089ce4f8"
+   "rows": 16,
+   "bytes": 67357,
+   "sha256": "8e52c7d6a3cea6f967d3eeb3e3182837e37af4e6cb6c8e0ccbde8d98a428b81f"
   }
  ]
 }

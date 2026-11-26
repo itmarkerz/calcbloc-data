@@ -1,8 +1,642 @@
 {
  "destination": "in",
  "version": "2026-11-26",
- "agreements": [],
- "schemes": [],
+ "agreements": [
+  {
+   "id": "in-lk-fta",
+   "title": "Free Trade Agreement between the Democratic Socialist Republic of Sri Lanka and the Republic of India",
+   "type": "fta",
+   "parties": [
+    "in",
+    "lk"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 26/2000-Customs of 2000-03-01). Origin and proof (Notification No. 26/2000-Customs): \"the importer proves to the satisfaction of the Deputy Commissioner of Customs or the Assistant Commissioner of Customs, as the case may be in accordance with the Customs Tariff (Department of Origin under the Free Trade Agreement between the Democratic Socialist Republic of Sri Lanka and the Republic of India) Rules, 2000 published with the notification of the Government of the India in the Ministry of Finance (Department of Revenue) No. 19/2000-Customs (N.T), dated the 1st March, 2000 that the goods in respect of which the benefit of this exemption is claimed are of the origin of Sri Lanka\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-cf630d100bae"
+   },
+   "sources": [
+    "src-cf630d100bae"
+   ]
+  },
+  {
+   "id": "in-th-ehs",
+   "title": "Indo-Thailand Free Trade Area",
+   "type": "partial_scope",
+   "parties": [
+    "in",
+    "th"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 85/2004-Customs of 2004-08-31). Origin and proof (Notification No. 85/2004-Customs): \"when imported into India from Thailand, from so much of the duty of customs leviable thereon which is specified in the said First Schedule as is in excess of the amount calculated at fifty per cent. of the rate specified in the corresponding entry in column (4) of the said Table subject to the condition that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the exemption under this notification is claimed are of the origin of Thailand, in accordance with provisions of Interim Rules of Origin, published with the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 101/2004-Customs (N.T.), dated the 31st August, 2004.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-ff98e5719587"
+   },
+   "sources": [
+    "src-ff98e5719587",
+    "src-41a45c3be86e"
+   ]
+  },
+  {
+   "id": "in-sg-ceca",
+   "title": "India Singapore Comprehensive Economic Cooperation Agreement",
+   "type": "fta",
+   "parties": [
+    "in",
+    "sg"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 10/2008-Customs of 2008-01-15). Origin and proof (Notification No. 10/2008-Customs): \"when imported into India from the Republic of Singapore, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Republic of Singapore, in accordance with the provisions of the Rules of Origin, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 59/2005-Customs (N.T.), dated the 20th July, 2005.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version; Notification No. 73/2005-Customs, which the second protocol also amended (Notification No. 61/2018-Customs), is not read.",
+    "source": "src-ed0b38560268"
+   },
+   "sources": [
+    "src-ed0b38560268",
+    "src-b2b18d1de2a6"
+   ]
+  },
+  {
+   "id": "in-kr-cepa",
+   "title": "India-Korea Comprehensive Economic Partnership Agreement",
+   "type": "fta",
+   "parties": [
+    "in",
+    "kr"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 152/2009-Customs of 2009-12-31). Origin and proof (Notification No. 152/2009-Customs): \"when imported into India from the Republic of Korea, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Republic of Korea, in accordance with the provisions of the Customs Tariff (Determination of Origin of Goods under the Preferential Trade Agreement between the Governments of the Republic of India and the Republic of Korea) Rules, 2009, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 187/2009-Customs (N.T.), dated the 31st December, 2009.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-815709ad1218"
+   },
+   "sources": [
+    "src-815709ad1218",
+    "src-18e0ffb2d068"
+   ]
+  },
+  {
+   "id": "in-asean-tig",
+   "title": "India ASEAN Trade in Goods Agreement",
+   "type": "fta",
+   "parties": [
+    "in",
+    "asean"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 46/2011-Customs of 2011-06-01; latest tranche: Notification No. 63/2022-Customs (\"This notification shall come into force with effect from the 1st day of January, 2023.\")). Origin and proof (Notification No. 46/2011-Customs): \"Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of the countries as mentioned in Appendix I, in accordance with provisions of the Customs Tariff [Determination of Origin of Goods under the Preferential Trade Agreement between the Governments of Member States of the Association of Southeast Asian Nations (ASEAN) and the Republic of India] Rules, 2009, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 189/2009-Customs (N.T.), dated the 31st December 2009.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version; the Appendices are those of the notification as issued (Cambodia is not listed in them).",
+    "source": "src-2e04d23a1844"
+   },
+   "sources": [
+    "src-2e04d23a1844",
+    "src-f137589fc7b7"
+   ]
+  },
+  {
+   "id": "in-my-ceca",
+   "title": "India-Malaysia Comprehensive Economic Cooperation Agreement (IMCECA)",
+   "type": "fta",
+   "parties": [
+    "in",
+    "my"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 53/2011-Customs of 2011-07-01). Origin and proof (Notification No. 53/2011-Customs): \"when imported into India from Malaysia, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Malaysia, in accordance with provisions of the Customs Tariff [Determination of Origin of Goods under the Preferential Trade Agreement between the Governments of the Republic of India and Malaysia] Rules, 2011, published vide the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 43/2011-Customs (N.T.), dated the 1st July, 2011.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-37ef11f4ad6f"
+   },
+   "sources": [
+    "src-37ef11f4ad6f",
+    "src-6ecd74a79bdf"
+   ]
+  },
+  {
+   "id": "in-jp-cepa",
+   "title": "India-Japan CEPA (IJCEPA)",
+   "type": "fta",
+   "parties": [
+    "in",
+    "jp"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 69/2011-Customs of 2011-07-29). Origin and proof (Notification No. 69/2011-Customs): \"when imported into India from Japan, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Japan, in terms of rules as may be notified in this regard by Central Government by publication in the official gazette.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-d478f6d80dd4"
+   },
+   "sources": [
+    "src-d478f6d80dd4",
+    "src-3afc50eeeb17"
+   ]
+  },
+  {
+   "id": "in-cl-pta",
+   "title": "India-Chile Preferential Trade Agreement (PTA)",
+   "type": "partial_scope",
+   "parties": [
+    "in",
+    "cl"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 101/2007-Customs of 2007-09-11). Origin and proof (Notification No. 101/2007-Customs): \"when imported into India from the Republic of Chile, from so much of that portion of the applied rate of duty of customs leviable thereon as is specified in the corresponding entry in column (4) of the said Table: Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of the Republic of Chile, in accordance with provisions of the Determination of Origin of Goods under the Preferential Trading Agreement between the Republic of India and the Republic of Chile Rules, 2007, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No.84/2007-Customs (N.T.), dated the 17th August, 2007.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-c349f5791064"
+   },
+   "sources": [
+    "src-c349f5791064",
+    "src-c60f93b6f46f"
+   ]
+  },
+  {
+   "id": "in-safta",
+   "title": "Agreement on South Asian Free Trade Area (SAFTA)",
+   "type": "fta",
+   "parties": [
+    "in",
+    "af",
+    "bd",
+    "bt",
+    "lk",
+    "mv",
+    "np",
+    "pk"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 99/2011-Customs of 2011-11-09; Notification No. 125/2011-Customs of 2011-12-30). Origin and proof (Notification No. 125/2011-Customs): \"are of the origin of the country listed in the APPENDIX in accordance with the Rules of Determination of Origin of Goods under the Agreement on South Asian Free Trade Area (SAFTA), 2006, published in the notification of the Government of India in the Ministry of Finance (Department Revenue) No 75/2006-Customs(NT) dated the 30th June,2006.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version; the Appendices are those of Notifications No. 99/2011-Customs (least developed SAARC members) and No. 125/2011-Customs (Pakistan and Sri Lanka) as issued; later amendments are not consolidated.",
+    "source": "src-37f174431050"
+   },
+   "sources": [
+    "src-5e07600bb9d6",
+    "src-37f174431050"
+   ]
+  },
+  {
+   "id": "in-mu-cecpa",
+   "title": "India-Mauritius Comprehensive Economic Cooperation and Partnership Agreement (CECPA)",
+   "type": "fta",
+   "parties": [
+    "in",
+    "mu"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 25/2021-Customs of 2021-03-31; latest tranche: Notification No. 10/2026-Customs (\"This notification shall come into force on the 1st day of April, 2026.\")). Origin and proof (Notification No. 25/2021-Customs): \"when imported into Republic of India from Republic of Mauritius: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Republic of Mauritius, in terms of rules as may be notified in this regard by the Central Government by publication in the official Gazette read with Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020;\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-46ef1f3aa09e"
+   },
+   "sources": [
+    "src-46ef1f3aa09e",
+    "src-c03995a79904"
+   ]
+  },
+  {
+   "id": "in-ae-cepa",
+   "title": "India UAE CEPA",
+   "type": "fta",
+   "parties": [
+    "in",
+    "ae"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 22/2022-Customs of 2022-04-30; latest tranche: Notification No. 09/2026-Customs (\"This notification shall come into force on the 1st day of April, 2026.\")). Origin and proof (Notification No. 22/2022-Customs): \"when imported into Republic of India from The United Arab Emirates: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of The United Arab Emirates, in terms of rules as may be notified in this regard by the Central Government by publication in the Official Gazette of India read with Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-d800edc1ef33"
+   },
+   "sources": [
+    "src-d800edc1ef33",
+    "src-fcac69792472"
+   ]
+  },
+  {
+   "id": "in-au-ecta",
+   "title": "India Australia ECTA",
+   "type": "fta",
+   "parties": [
+    "in",
+    "au"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 62/2022-Customs of 2022-12-26; latest tranche: Notification No. 50/2025-Customs (\"This notification shall come into force with effect from the 1st day of January, 2026.\")). Origin and proof (Notification No. 62/2022-Customs): \"when imported into Republic of India from Australia: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Australia, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the official Gazette.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-4cc972d5c134"
+   },
+   "sources": [
+    "src-4cc972d5c134",
+    "src-45599c20cd9a"
+   ]
+  },
+  {
+   "id": "in-efta-tepa",
+   "title": "India-EFTA (Switzerland, Norway, Iceland)",
+   "type": "fta",
+   "parties": [
+    "in",
+    "ch",
+    "is",
+    "no"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 41/2025-Customs of 2025-09-30; Notification No. 42/2025-Customs of 2025-09-30; Notification No. 43/2025-Customs of 2025-09-30; latest tranche: Notification No. 51/2025-Customs (\"This notification shall come into force with effect from the 1st day of January, 2026.\"), Notification No. 52/2025-Customs (\"This notification shall come into force with effect from the 1st day of January, 2026.\"), Notification No. 53/2025-Customs (\"This notification shall come into force with effect from the 1st day of January, 2026.\")). Origin and proof (Notification No. 41/2025-Customs): \"when imported into Republic of India from Switzerland: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Switzerland, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the official Gazette.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version; Liechtenstein is not named in the notifications.",
+    "source": "src-fe297e005c06"
+   },
+   "sources": [
+    "src-fe297e005c06",
+    "src-3fbc5041b426",
+    "src-df588208ca0a",
+    "src-33f3cb3976c0",
+    "src-82f003e8f0d0",
+    "src-c3d23782e2df"
+   ]
+  },
+  {
+   "id": "in-om-cepa",
+   "title": "India-Oman CEPA",
+   "type": "fta",
+   "parties": [
+    "in",
+    "om"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 20/2026-Customs of 2026-05-31). Origin and proof (Notification No. 20/2026-Customs): \"when imported into the Republic of India from the Sultanate of Oman: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of the Sultanate of Oman, in accordance with the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 read with rules as may be notified in this regard by the Central Government by publication in the official Gazette.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-7bef2c27f7c5"
+   },
+   "sources": [
+    "src-7bef2c27f7c5"
+   ]
+  },
+  {
+   "id": "in-gb-ceta",
+   "title": "India-UK Comprehensive Economic and Trade Agreement (CETA)",
+   "type": "fta",
+   "parties": [
+    "in",
+    "gb"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 29/2026-Customs of 2026-07-14). Origin and proof (Notification No. 29/2026-Customs): \"when imported into Republic of India from United Kingdom: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of United Kingdom, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the Official Gazette.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-56588c227954"
+   },
+   "sources": [
+    "src-56588c227954"
+   ]
+  },
+  {
+   "id": "in-nz-fta",
+   "title": "India - New Zealand Free Trade Agreement",
+   "type": "fta",
+   "parties": [
+    "in",
+    "nz"
+   ],
+   "rulesOfOrigin": {
+    "summary": "India applies the agreement's tariff concessions by notification under section 25(1) of the Customs Act, 1962 (Notification No. 32/2026-Customs of 2026-10-16). Origin and proof (Notification No. 32/2026-Customs): \"when imported into Republic of India from New Zealand: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of New Zealand, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the Official Gazette.\" The preference is claimed with proof of origin; without it the standard and effective rates apply. The preferential rates are not loaded in this tariff version.",
+    "source": "src-3c9e6eabd8fd"
+   },
+   "sources": [
+    "src-3c9e6eabd8fd"
+   ]
+  }
+ ],
+ "schemes": [
+  {
+   "schemeCode": "lk-fta",
+   "agreement": "in-lk-fta",
+   "geoAreas": [
+    "LK"
+   ],
+   "countries": [
+    "LK"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 26/2000-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2000/cs-tarr2000/cs26-2k.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "th-ehs",
+   "agreement": "in-th-ehs",
+   "geoAreas": [
+    "TH"
+   ],
+   "countries": [
+    "TH"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 85/2004-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2004/cs-tarr2004/cs85-2k4.pdf"
+    },
+    {
+     "text": "Notification No. 38/2012-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2012/cs-tarr2012/cs38-2012.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "sg-ceca",
+   "agreement": "in-sg-ceca",
+   "geoAreas": [
+    "SG"
+   ],
+   "countries": [
+    "SG"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 10/2008-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2008/cs-tarr2008/cs10-2k8.pdf"
+    },
+    {
+     "text": "Notification No. 61/2018-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2018/cs-tarr2018/cs61-2018.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "kr-cepa",
+   "agreement": "in-kr-cepa",
+   "geoAreas": [
+    "KR"
+   ],
+   "countries": [
+    "KR"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 152/2009-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2009/cs-tarr2009/cs152-2k9.pdf"
+    },
+    {
+     "text": "Notification No. 37/2020-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2020/cs-tarr2020/cs37-2020.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "asean-tig",
+   "agreement": "in-asean-tig",
+   "geoAreas": [
+    "MY",
+    "SG",
+    "TH",
+    "VN",
+    "MM",
+    "ID",
+    "BN",
+    "LA",
+    "PH"
+   ],
+   "countries": [
+    "MY",
+    "SG",
+    "TH",
+    "VN",
+    "MM",
+    "ID",
+    "BN",
+    "LA",
+    "PH"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 46/2011-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs46-2k11.pdf"
+    },
+    {
+     "text": "Notification No. 63/2022-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2022/cs-tarr2022/cs63-2022.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "my-ceca",
+   "agreement": "in-my-ceca",
+   "geoAreas": [
+    "MY"
+   ],
+   "countries": [
+    "MY"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 53/2011-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs53-2k11.pdf"
+    },
+    {
+     "text": "Notification No. 42/2019-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2019/cs-tarr2019/cs42-2019-new.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "jp-cepa",
+   "agreement": "in-jp-cepa",
+   "geoAreas": [
+    "JP"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 69/2011-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs69-2k11.pdf"
+    },
+    {
+     "text": "Notification No. 20/2021-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2021/cs-tarr2021/cs20-2021.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "cl-pta",
+   "agreement": "in-cl-pta",
+   "geoAreas": [
+    "CL"
+   ],
+   "countries": [
+    "CL"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 101/2007-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2007/cs-tarr2007/cs101-2k7.pdf"
+    },
+    {
+     "text": "Notification No. 19/2017-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2017/cs-tarr2017/cs19-2017.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "safta",
+   "agreement": "in-safta",
+   "geoAreas": [
+    "BD",
+    "BT",
+    "MV",
+    "NP",
+    "AF",
+    "PK",
+    "LK"
+   ],
+   "countries": [
+    "BD",
+    "BT",
+    "MV",
+    "NP",
+    "AF",
+    "PK",
+    "LK"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 99/2011-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs99-2k11.pdf"
+    },
+    {
+     "text": "Notification No. 125/2011-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2011/cs-tarr2011/cs125-2k11.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "mu-cecpa",
+   "agreement": "in-mu-cecpa",
+   "geoAreas": [
+    "MU"
+   ],
+   "countries": [
+    "MU"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 25/2021-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2021/cs-tarr2021/cs25-2021.pdf"
+    },
+    {
+     "text": "Notification No. 10/2026-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-10-2026.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "ae-cepa",
+   "agreement": "in-ae-cepa",
+   "geoAreas": [
+    "AE"
+   ],
+   "countries": [
+    "AE"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 22/2022-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2022/cs-tarr2022/cs22-2022.pdf"
+    },
+    {
+     "text": "Notification No. 09/2026-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-09-2026.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "au-ecta",
+   "agreement": "in-au-ecta",
+   "geoAreas": [
+    "AU"
+   ],
+   "countries": [
+    "AU"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 62/2022-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2022/cs-tarr2022/cst-62-2022.pdf"
+    },
+    {
+     "text": "Notification No. 50/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-50-2025.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "efta-tepa",
+   "agreement": "in-efta-tepa",
+   "geoAreas": [
+    "CH",
+    "NO",
+    "IS"
+   ],
+   "countries": [
+    "CH",
+    "NO",
+    "IS"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 41/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-41-2025.pdf"
+    },
+    {
+     "text": "Notification No. 42/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-42-2025.pdf"
+    },
+    {
+     "text": "Notification No. 43/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-43-2025.pdf"
+    },
+    {
+     "text": "Notification No. 51/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-51-2025.pdf"
+    },
+    {
+     "text": "Notification No. 52/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-52-2025.pdf"
+    },
+    {
+     "text": "Notification No. 53/2025-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-53-2025.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "om-cepa",
+   "agreement": "in-om-cepa",
+   "geoAreas": [
+    "OM"
+   ],
+   "countries": [
+    "OM"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 20/2026-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-20-2026.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "gb-ceta",
+   "agreement": "in-gb-ceta",
+   "geoAreas": [
+    "GB"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 29/2026-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-29-2026.pdf"
+    }
+   ]
+  },
+  {
+   "schemeCode": "nz-fta",
+   "agreement": "in-nz-fta",
+   "geoAreas": [
+    "NZ"
+   ],
+   "countries": [
+    "NZ"
+   ],
+   "links": [
+    {
+     "text": "Notification No. 32/2026-Customs",
+     "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-32-2026.pdf"
+    }
+   ]
+  }
+ ],
  "sources": [
   {
    "id": "src-87106991974f",
@@ -20,6 +654,326 @@
    "documentDate": "2025-10-24",
    "retrievedAt": "2026-11-26",
    "checkedAt": "2026-11-26"
+  },
+  {
+   "id": "src-cf630d100bae",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2000/cs-tarr2000/cs26-2k.pdf",
+   "title": "CBIC tax information portal: Notification No. 26/2000-Customs (This notification provides partial exemption to specified goods imported in accordance with the Customs Tariff (Department of Origin under the Free Trade Agreement between the Democratic Socialist Republic of Sri Lanka and the Republic of India) Rules, 2000)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2000-03-01",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "the importer proves to the satisfaction of the Deputy Commissioner of Customs or the Assistant Commissioner of Customs, as the case may be in accordance with the Customs Tariff (Department of Origin under the Free Trade Agreement between the Democratic Socialist Republic of Sri Lanka and the Republic of India) Rules, 2000 published with the notification of the Government of the India in the Ministry of Finance (Department of Revenue) No. 19/2000-Customs (N.T), dated the 1st March, 2000 that the goods in respect of which the benefit of this exemption is claimed are of the origin of Sri Lanka"
+  },
+  {
+   "id": "src-ff98e5719587",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2004/cs-tarr2004/cs85-2k4.pdf",
+   "title": "CBIC tax information portal: Notification No. 85/2004-Customs (Exempts goods - imported into India from Thailand)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2004-08-31",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into India from Thailand, from so much of the duty of customs leviable thereon which is specified in the said First Schedule as is in excess of the amount calculated at fifty per cent. of the rate specified in the corresponding entry in column (4) of the said Table subject to the condition that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the exemption under this notification is claimed are of the origin of Thailand, in accordance with provisions of Interim Rules of Origin, published with the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 101/2004-Customs (N.T.), dated the 31st August, 2004."
+  },
+  {
+   "id": "src-41a45c3be86e",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2012/cs-tarr2012/cs38-2012.pdf",
+   "title": "CBIC tax information portal: Notification No. 38/2012-Customs (Seeks to amend Notification No.85/2004-Customs, dated 31st August, 2004 (Indo-Thailand Free Trade Area).)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2012-05-29",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "CBIC portal description: Seeks to amend Notification No.85/2004-Customs, dated 31st August, 2004 (Indo-Thailand Free Trade Area)."
+  },
+  {
+   "id": "src-ed0b38560268",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2008/cs-tarr2008/cs10-2k8.pdf",
+   "title": "CBIC tax information portal: Notification No. 10/2008-Customs (Grants further concessions to specified goods imported from Singapore [read with Notification No. 59/2005-Customs (N.T.)])",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2008-01-15",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into India from the Republic of Singapore, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Republic of Singapore, in accordance with the provisions of the Rules of Origin, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 59/2005-Customs (N.T.), dated the 20th July, 2005."
+  },
+  {
+   "id": "src-b2b18d1de2a6",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2018/cs-tarr2018/cs61-2018.pdf",
+   "title": "CBIC tax information portal: Notification No. 61/2018-Customs (seeks to further amend the Notification No73/2005 - Customs, dated the 22nd July, 2005 and Notification No10/2008- Customs, dated the 15th January, 2008 to bring about necessary changes as per the second protocol amending the India Singapore Comprehensive Economic Cooperation Agreement.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2018-09-14",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "CBIC portal description: seeks to further amend the Notification No73/2005 - Customs, dated the 22nd July, 2005 and Notification No10/2008- Customs, dated the 15th January, 2008 to bring about necessary changes as per the second protocol amending the India Singapore Comprehensive Economic Cooperation Agreement."
+  },
+  {
+   "id": "src-815709ad1218",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2009/cs-tarr2009/cs152-2k9.pdf",
+   "title": "CBIC tax information portal: Notification No. 152/2009-Customs (Exemption of Customs duty on certain goods when imported into India from the Republic of Korea)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2009-12-31",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into India from the Republic of Korea, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Republic of Korea, in accordance with the provisions of the Customs Tariff (Determination of Origin of Goods under the Preferential Trade Agreement between the Governments of the Republic of India and the Republic of Korea) Rules, 2009, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 187/2009-Customs (N.T.), dated the 31st December, 2009."
+  },
+  {
+   "id": "src-18e0ffb2d068",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2020/cs-tarr2020/cs37-2020.pdf",
+   "title": "CBIC tax information portal: Notification No. 37/2020-Customs (Seeks to further amend notification no. 152/2009 dated 31.12.2009, regarding the rate of duty of customs on imports of \"Polybutadiene Rubber\" originating in Korea RP and imported under the India-Korea Comprehensive Economic Partnership Agreement)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2020-10-20",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "CBIC portal description: Seeks to further amend notification no. 152/2009 dated 31.12.2009, regarding the rate of duty of customs on imports of \"Polybutadiene Rubber\" originating in Korea RP and imported under the India-Korea Comprehensive Economic Partnership Agreement"
+  },
+  {
+   "id": "src-2e04d23a1844",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs46-2k11.pdf",
+   "title": "CBIC tax information portal: Notification No. 46/2011-Customs (Seeks to supersede Notification No.153/2009-Customs, dated 31.12.2009 and to provide duty concessions to Philippines and other ASEAN countries in view of ASEAN- India FTA (AIFTA))",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2011-06-01",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in,- column (4) of the said Table, when imported into the Republic of India from a country listed in APPENDIX I; or column (5) of the said Table, when imported into the Republic of India from a country listed in APPENDIX II. [...] Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of the countries as mentioned in Appendix I, in accordance with provisions of the Customs Tariff [Determination of Origin of Goods under the Preferential Trade Agreement between the Governments of Member States of the Association of Southeast Asian Nations (ASEAN) and the Republic of India] Rules, 2009, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 189/2009-Customs (N.T.), dated the 31st December 2009. [...] Appendix I S.No. Name of the Country 1. Malaysia 2. Singapore 3. Thailand 4. Vietnam 5. Myanmar 6. Indonesia 7. Brunei Darussalam 8. Lao People's Democratic Republic Appendix II S.No. Name of the Country 1. Philippines"
+  },
+  {
+   "id": "src-f137589fc7b7",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2022/cs-tarr2022/cs63-2022.pdf",
+   "title": "CBIC tax information portal: Notification No. 63/2022-Customs (Seeks to give effect to the fourteenth and final tranche of tariff concessions under India ASEAN Trade in Goods Agreement.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2022-12-27",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force with effect from the 1st day of January, 2023."
+  },
+  {
+   "id": "src-37ef11f4ad6f",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs53-2k11.pdf",
+   "title": "CBIC tax information portal: Notification No. 53/2011-Customs (Provides tariff concession to specified goods imported from Malaysia under India-Malaysia CECA)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2011-07-01",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into India from Malaysia, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Malaysia, in accordance with provisions of the Customs Tariff [Determination of Origin of Goods under the Preferential Trade Agreement between the Governments of the Republic of India and Malaysia] Rules, 2011, published vide the notification of the Government of India in the Ministry of Finance (Department of Revenue), No. 43/2011-Customs (N.T.), dated the 1st July, 2011."
+  },
+  {
+   "id": "src-6ecd74a79bdf",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2019/cs-tarr2019/cs42-2019-new.pdf",
+   "title": "CBIC tax information portal: Notification No. 42/2019-Customs (Seeks to amend notification No. 53/2011-Customs dated 01st July, 2011 so as to provide deeper tariff concessions in respect of specified goods imported from Malaysia under the India-Malaysia Comprehensive Economic Cooperation Agreement (IMCECA) w.e.f. 01.01.2020.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2019-12-31",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "CBIC portal description: Seeks to amend notification No. 53/2011-Customs dated 01st July, 2011 so as to provide deeper tariff concessions in respect of specified goods imported from Malaysia under the India-Malaysia Comprehensive Economic Cooperation Agreement (IMCECA) w.e.f. 01.01.2020."
+  },
+  {
+   "id": "src-d478f6d80dd4",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs69-2k11.pdf",
+   "title": "CBIC tax information portal: Notification No. 69/2011-Customs (Regarding exemption to specific goods when imported into India from Japan)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2011-07-29",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into India from Japan, from so much of the duty of customs leviable thereon as is in excess of the amount calculated at the rate specified in the corresponding entry in column (4) of the aforesaid Table: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Japan, in terms of rules as may be notified in this regard by Central Government by publication in the official gazette."
+  },
+  {
+   "id": "src-3afc50eeeb17",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2021/cs-tarr2021/cs20-2021.pdf",
+   "title": "CBIC tax information portal: Notification No. 20/2021-Customs (Amend notification No. 69/2011-Customs dated 29.07.2011 to extend deeper tariff concessions to imports of specified goods from Japan under India-Japan CEPA (IJCEPA) with effect from 1st April, 2021)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2021-03-30",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "CBIC portal description: Amend notification No. 69/2011-Customs dated 29.07.2011 to extend deeper tariff concessions to imports of specified goods from Japan under India-Japan CEPA (IJCEPA) with effect from 1st April, 2021"
+  },
+  {
+   "id": "src-c349f5791064",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2007/cs-tarr2007/cs101-2k7.pdf",
+   "title": "CBIC tax information portal: Notification No. 101/2007-Customs (Tariff concessions on specified items under Indo-Chile Preferential Trading Agreement)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2007-09-11",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into India from the Republic of Chile, from so much of that portion of the applied rate of duty of customs leviable thereon as is specified in the corresponding entry in column (4) of the said Table: Provided that the importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of the Republic of Chile, in accordance with provisions of the Determination of Origin of Goods under the Preferential Trading Agreement between the Republic of India and the Republic of Chile Rules, 2007, published in the notification of the Government of India in the Ministry of Finance (Department of Revenue), No.84/2007-Customs (N.T.), dated the 17th August, 2007."
+  },
+  {
+   "id": "src-c60f93b6f46f",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2017/cs-tarr2017/cs19-2017.pdf",
+   "title": "CBIC tax information portal: Notification No. 19/2017-Customs (Seeks to amend notification No. 101/2007-Customs dated 11th September 2007 so as to notify the expanded schedule of tariff preferences under the India-Chile Preferential Trade Agreement (PTA).)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2017-05-16",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "CBIC portal description: Seeks to amend notification No. 101/2007-Customs dated 11th September 2007 so as to notify the expanded schedule of tariff preferences under the India-Chile Preferential Trade Agreement (PTA)."
+  },
+  {
+   "id": "src-5e07600bb9d6",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/jsp/notfns-2011/cs-tarr2011/cs99-2k11.pdf",
+   "title": "CBIC tax information portal: Notification No. 99/2011-Customs (Extends Customs duty exemption to least developed countries amongst the SAARC countries)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2011-11-09",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "hereby exempts all goods other than those mentioned in the ANNEXURE to this notification, from the whole of the duty of customs leviable thereon under the First Schedule to the Customs Tariff Act, 1975 (51 of 1975), when imported into India from a country listed in APPENDIX to this notification. [...] APPENDIX S. No. Country (1) (2) 1. People's Republic of Bangladesh 2. Kingdom of Bhutan 3. Republic of Maldives 4. Nepal 5. Islamic Republic of Afghanistan"
+  },
+  {
+   "id": "src-37f174431050",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2011/cs-tarr2011/cs125-2k11.pdf",
+   "title": "CBIC tax information portal: Notification No. 125/2011-Customs (Supersedes notification no 67/2006-Cus and 68/2006-Cus both dated 30-06-2006 and provides deeper tariff cuts to NLDCs (Srilanka & Pakistan) under SAFTA.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2011-12-30",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "are of the origin of the country listed in the APPENDIX in accordance with the Rules of Determination of Origin of Goods under the Agreement on South Asian Free Trade Area (SAFTA), 2006, published in the notification of the Government of India in the Ministry of Finance (Department Revenue) No 75/2006-Customs(NT) dated the 30th June,2006. [...] APPENDIX S. No Country (1) (2) 1. Islamic Republic of Pakistan 2. Democratic Socialist Republic of Sri Lanka"
+  },
+  {
+   "id": "src-46ef1f3aa09e",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2021/cs-tarr2021/cs25-2021.pdf",
+   "title": "CBIC tax information portal: Notification No. 25/2021-Customs (Seeks to notify implementation of India-Mauritius Comprehensive Economic Cooperation and Partnership Agreement (CECPA))",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2021-03-31",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into Republic of India from Republic of Mauritius: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Republic of Mauritius, in terms of rules as may be notified in this regard by the Central Government by publication in the official Gazette read with Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020;"
+  },
+  {
+   "id": "src-c03995a79904",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-10-2026.pdf",
+   "title": "CBIC tax information portal: Notification No. 10/2026-Customs (Seeks to amend notification no. 25/2021-Customs to notify the sixth tranche of tariff concessions under India-Mauritius CECPA.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2026-03-31",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force on the 1st day of April, 2026."
+  },
+  {
+   "id": "src-d800edc1ef33",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2022/cs-tarr2022/cs22-2022.pdf",
+   "title": "CBIC tax information portal: Notification No. 22/2022-Customs (Seeks to give effect to the first tranche of India UAE CEPA)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2022-04-30",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into Republic of India from The United Arab Emirates: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of The United Arab Emirates, in terms of rules as may be notified in this regard by the Central Government by publication in the Official Gazette of India read with Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020. [...] This notification shall come into force with effect from the 1st day of May, 2022."
+  },
+  {
+   "id": "src-fcac69792472",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-09-2026.pdf",
+   "title": "CBIC tax information portal: Notification No. 09/2026-Customs (Seeks to amend notification no. 22/2022-Customs to notify the fifth tranche of tariff concessions under India-UAE CEPA.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2026-03-31",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force on the 1st day of April, 2026."
+  },
+  {
+   "id": "src-4cc972d5c134",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2022/cs-tarr2022/cst-62-2022.pdf",
+   "title": "CBIC tax information portal: Notification No. 62/2022-Customs (Seeks to give effect to the first tranche of tariff concessions under India Australia ECTA)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2022-12-26",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into Republic of India from Australia: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Australia, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the official Gazette. [...] shall come into force with effect from the 29th day of December, 2022."
+  },
+  {
+   "id": "src-45599c20cd9a",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-50-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 50/2025-Customs (Seeks to give effect to the fifth tranche of tariff concessions under India-Australia ECTA.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-12-30",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force with effect from the 1st day of January, 2026."
+  },
+  {
+   "id": "src-fe297e005c06",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-41-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 41/2025-Customs (Seeks to give effect to the first tranche of tariff concessions under India-EFTA (Switzerland))",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-09-30",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into Republic of India from Switzerland: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Switzerland, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the official Gazette. [...] This notification shall come into force with effect from the 1st day of October, 2025."
+  },
+  {
+   "id": "src-3fbc5041b426",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-42-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 42/2025-Customs (Seeks to give effect to the first tranche of tariff concessions under India-EFTA (Norway))",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-09-30",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into Republic of India from Norway: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Norway, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the official Gazette."
+  },
+  {
+   "id": "src-df588208ca0a",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-43-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 43/2025-Customs (Seeks to give effect to the first tranche of tariff concessions under India-EFTA (Iceland))",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-09-30",
+   "retrievedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "quote": "when imported into Republic of India from Iceland: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of Iceland, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the official Gazette."
+  },
+  {
+   "id": "src-33f3cb3976c0",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-51-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 51/2025-Customs (Seeks to give effect to the second tranche of tariff concessions under India-EFTA (Switzerland).)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-12-30",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force with effect from the 1st day of January, 2026."
+  },
+  {
+   "id": "src-82f003e8f0d0",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-52-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 52/2025-Customs (Seeks to give effect to the second tranche of tariff concessions under India-EFTA (Norway).)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-12-30",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force with effect from the 1st day of January, 2026."
+  },
+  {
+   "id": "src-c3d23782e2df",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-53-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 53/2025-Customs (Seeks to give effect to the second tranche of tariff concessions under India-EFTA (Iceland).)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-12-30",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "This notification shall come into force with effect from the 1st day of January, 2026."
+  },
+  {
+   "id": "src-7bef2c27f7c5",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-20-2026.pdf",
+   "title": "CBIC tax information portal: Notification No. 20/2026-Customs (Seeks to give effect to the first tranche of tariff concessions under India-Oman CEPA.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2026-05-31",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "when imported into the Republic of India from the Sultanate of Oman: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of the Sultanate of Oman, in accordance with the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 read with rules as may be notified in this regard by the Central Government by publication in the official Gazette. [...] shall come into force on the 1st day of June, 2026."
+  },
+  {
+   "id": "src-56588c227954",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-29-2026.pdf",
+   "title": "CBIC tax information portal: Notification No. 29/2026-Customs (Seeks to give effect to the first tranche of tariff concessions under India-UK Comprehensive Economic and Trade Agreement (CETA))",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2026-07-14",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "when imported into Republic of India from United Kingdom: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of United Kingdom, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the Official Gazette. [...] shall come into force with effect from 15th day of July, 2026."
+  },
+  {
+   "id": "src-3c9e6eabd8fd",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2026/cs-tarr2026/cst-32-2026.pdf",
+   "title": "CBIC tax information portal: Notification No. 32/2026-Customs (Seeks to give effect to the first tranche of tariff concessions under India - New Zealand Free Trade Agreement.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2026-10-16",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26",
+   "quote": "when imported into Republic of India from New Zealand: Provided that the exemption shall be available only if importer proves to the satisfaction of the Deputy Commissioner of Customs or Assistant Commissioner of Customs, as the case may be, that the goods in respect of which the benefit of this exemption is claimed are of the origin of New Zealand, in terms of the Customs (Administration of Rules of Origin under Trade Agreements) Rules, 2020 and rules as may be notified in this regard by the Central Government by publication in the Official Gazette. [...] shall come into force with effect from the 20th day of October, 2026."
   }
  ]
 }
