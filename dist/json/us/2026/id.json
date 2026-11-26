@@ -13,50 +13,50 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 17,
+  "last_verified": "2026-11-22",
+  "row_count": 26,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=id",
   "sources": [
     {
       "title": "Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "url": "https://tax.idaho.gov/wp-content/uploads/pubs/EPB00744/EPB00744_07-23-2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Withholding tables updated for 2026 (July 31, 2026)",
       "url": "https://tax.idaho.gov/pressrelease/withholding-tables-updated-for-2026/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Computing Withholding",
       "url": "https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Income You Must Withhold On",
       "url": "https://tax.idaho.gov/taxes/income-tax/withholding/income-you-must-withhold-on/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2025 Idaho Individual Income Tax Instructions (EIN00046)",
       "url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Commissioners' Quarterly Business Meeting minutes, April 28, 2026 (EPB00687)",
       "url": "https://tax.idaho.gov/wp-content/uploads/pubs/EPB00687/EPB00687_07-22-2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Rev. Proc. 2025-32 (2026 inflation adjustments)",
       "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Idaho Department of Labor, 2026 Tax Rate Class Array",
       "url": "https://www.labor.idaho.gov/wp-content/uploads/2024/12/Tax-rate_Class-array_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Idaho State Tax Commission: Business Income Tax Basics (Business income tax rates)",
@@ -67,6 +67,27 @@
       "title": "Idaho State Tax Commission: Property Tax",
       "url": "https://tax.idaho.gov/taxes/property/",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and Use Taxes: Basics Guide",
+      "url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Cigarette Tax Rate",
+      "url": "https://tax.idaho.gov/taxes/product-excise-taxes/cigarette-and-tobacco-taxes/cigarette/tax-rate/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Travel and Convention Tax",
+      "url": "https://tax.idaho.gov/taxes/taxes-on-sales/travel-and-convention-tax/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -124,7 +145,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission, 2025 Individual Income Tax Instructions (EIN00046, 03-02-2026); Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "source_url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -151,7 +172,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission, 2025 Individual Income Tax Instructions (EIN00046, 03-02-2026); Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "source_url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -178,7 +199,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission, 2025 Individual Income Tax Instructions (EIN00046, 03-02-2026); Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "source_url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -205,7 +226,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission, 2025 Individual Income Tax Instructions (EIN00046, 03-02-2026); Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "source_url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -232,7 +253,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission, 2025 Individual Income Tax Instructions (EIN00046, 03-02-2026); Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "source_url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -259,7 +280,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission, 2025 Individual Income Tax Instructions (EIN00046, 03-02-2026); Table for Percentage Computation Method of Withholding (EPB00744, 07-23-2026)",
       "source_url": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -286,7 +307,7 @@
       "status": "verified",
       "source_title": "Idaho State Tax Commission: Computing Withholding — Supplemental wages",
       "source_url": "https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -313,7 +334,7 @@
       "status": "verified",
       "source_title": "Idaho Department of Labor, 2026 Tax Rate Class Array",
       "source_url": "https://www.labor.idaho.gov/wp-content/uploads/2024/12/Tax-rate_Class-array_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -340,7 +361,7 @@
       "status": "verified",
       "source_title": "Idaho Department of Labor, 2026 Tax Rate Class Array",
       "source_url": "https://www.labor.idaho.gov/wp-content/uploads/2024/12/Tax-rate_Class-array_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -367,7 +388,7 @@
       "status": "verified",
       "source_title": "Idaho Department of Labor, 2026 Tax Rate Class Array",
       "source_url": "https://www.labor.idaho.gov/wp-content/uploads/2024/12/Tax-rate_Class-array_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -394,7 +415,7 @@
       "status": "verified",
       "source_title": "Idaho Department of Labor, 2026 Tax Rate Class Array",
       "source_url": "https://www.labor.idaho.gov/wp-content/uploads/2024/12/Tax-rate_Class-array_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     },
     {
@@ -557,6 +578,249 @@
       "source_title": "Idaho State Tax Commission: Homeowner's Exemption",
       "source_url": "https://tax.idaho.gov/taxes/property/homeowners/exemption/",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Idaho sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Taxes: Basics Guide",
+      "source_url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Idaho sales and use tax",
+      "group": "other",
+      "label": "City sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Some resort cities levy a local sales tax",
+      "unit": "text",
+      "basis": "",
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Local Sales Tax",
+      "source_url": "https://tax.idaho.gov/taxes/sales-use/sales-tax/local-sales-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Idaho sales and use tax",
+      "group": "other",
+      "label": "Special-district sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Some areas have auditorium districts",
+      "unit": "text",
+      "basis": "",
+      "note": "The page names auditorium districts as a local tax; their rates and bases are set locally.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Local Sales Tax",
+      "source_url": "https://tax.idaho.gov/taxes/sales-use/sales-tax/local-sales-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Idaho sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Taxes: Basics Guide",
+      "source_url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Idaho sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Sales in Idaho by a retailer without a physical presence, current or previous year: must collect above this amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Online Sellers Guide",
+      "source_url": "https://tax.idaho.gov/taxes/sales-use/guides-for-certain-groups/online-sellers/online-guide/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Idaho excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.57,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax. The rate history on the page dates the current rate to 2003.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cigarette Tax Rate",
+      "source_url": "https://tax.idaho.gov/taxes/product-excise-taxes/cigarette-and-tobacco-taxes/cigarette/tax-rate/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Idaho excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.32,
+      "unit": "money",
+      "basis": "",
+      "note": "Fuels tax on gasoline and gasohol. A transfer fee of 1 cent per gallon also applies.",
+      "effective_from": "2015-07-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Fuel Distributors Tax Rate",
+      "source_url": "https://tax.idaho.gov/taxes/product-excise-taxes/fuels-taxes-and-fees/distributor-fuels/tax-rate/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Idaho excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.32,
+      "unit": "money",
+      "basis": "",
+      "note": "Fuels tax on diesel and biodiesel.",
+      "effective_from": "2015-07-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Fuel Distributors Tax Rate",
+      "source_url": "https://tax.idaho.gov/taxes/product-excise-taxes/fuels-taxes-and-fees/distributor-fuels/tax-rate/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "id",
+      "region_name": "Idaho",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Idaho lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Travel and convention tax on hotel and motel rooms, vacation-home rentals and private campgrounds (stays of 30 days or less). In addition to the state sales tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Travel and Convention Tax",
+      "source_url": "https://tax.idaho.gov/taxes/taxes-on-sales/travel-and-convention-tax/",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/idaho"
     }
   ]

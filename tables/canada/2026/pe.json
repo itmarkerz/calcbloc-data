@@ -14,8 +14,7 @@
   "effectiveTo": "2026-12-31",
   "status": "unverified",
   "underReview": [
-    "property-tax",
-    "property-transfer"
+    "property-tax"
   ],
   "dataVerified": false,
   "sections": [
@@ -59,7 +58,7 @@
       "source": {
         "title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
         "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-        "retrievedAt": "2026-10-25"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true,
       "basis": "Taxable income, per year"
@@ -84,7 +83,7 @@
       "source": {
         "title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
         "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-        "retrievedAt": "2026-10-25"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true
     },
@@ -103,7 +102,7 @@
       "source": {
         "title": "CRA: GST/HST rates by province",
         "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true
     },
@@ -132,7 +131,7 @@
       "source": {
         "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
         "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-        "retrievedAt": "2026-11-06"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true,
       "basis": "Taxable income allocated to the province or territory",
@@ -165,41 +164,41 @@
       "kind": "values",
       "rows": [
         {
-          "label": "Real property transfer tax (not confirmed)",
+          "label": "Real property transfer tax",
           "value": 0.01,
           "unit": "rate",
-          "note": "Of the greater of the purchase price and the assessed value, seen only in a search extract"
+          "note": "Of the greater of the consideration for the transfer and the assessed value; first-time home buyers are exempt (s. 5)"
         }
       ],
       "source": {
-        "title": "Government of Prince Edward Island: Real Property Transfer Tax (page behind a bot check)",
-        "url": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax",
-        "retrievedAt": "2026-11-13",
+        "title": "Prince Edward Island: Real Property Transfer Tax Act, R.S.P.E.I. cap. R-5.1 (office consolidation current to May 29, 2026), section 3",
+        "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf",
+        "retrievedAt": "2026-11-22",
         "effectiveTo": null
       },
-      "verified": false
+      "verified": true
     }
   ],
   "sources": [
     {
       "title": "T4127 Payroll Deductions Formulas – 123rd Edition (July 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "T4127 Payroll Deductions Formulas – 122nd Edition (January 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Income Tax Act (Prince Edward Island), consolidated to May 29, 2026, section 7",
       "url": "https://www.princeedwardisland.ca/sites/default/files/0432/I-01-Income%20Tax%20Act.pdf",
-      "retrievedAt": "2026-10-17"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Government of Prince Edward Island (pages behind a bot check)",
@@ -207,14 +206,14 @@
       "retrievedAt": "2026-11-13"
     },
     {
-      "title": "Government of Prince Edward Island: Real Property Transfer Tax (page behind a bot check)",
-      "url": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax",
-      "retrievedAt": "2026-11-13"
+      "title": "Prince Edward Island: Real Property Transfer Tax Act, R.S.P.E.I. cap. R-5.1 (office consolidation current to May 29, 2026), section 3",
+      "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf",
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "CRA: GST/HST rates by province",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     }
   ],
   "requested_year": "2026",
@@ -222,6 +221,20 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 2,
+  "version_date": "2026-11-22",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-22"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "provincial-income-tax",
@@ -234,8 +247,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "",
       "from": 0,
       "to": 33928,
@@ -254,8 +273,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "",
       "from": 33928,
       "to": 65820,
@@ -274,8 +299,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "",
       "from": 65820,
       "to": 106890,
@@ -294,8 +325,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "",
       "from": 106890,
       "to": 142520,
@@ -314,8 +351,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "",
       "from": 142520,
       "to": 200000,
@@ -334,8 +377,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "",
       "from": 200000,
       "to": null,
@@ -354,8 +403,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "relief.credit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "Credit rate on personal amounts (lowest rate)",
       "from": null,
       "to": null,
@@ -374,8 +429,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Prince Edward Island) and Chapter 5 Option 2 table (PE V and KP)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "relief.credit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "Basic personal amount",
       "from": null,
       "to": null,
@@ -394,8 +455,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: GST/HST rates by province",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "HST",
       "from": null,
       "to": null,
@@ -414,8 +481,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "business.cit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "Lower rate (small business income up to the business limit)",
       "from": null,
       "to": null,
@@ -434,8 +507,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "business.cit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "Higher (general) rate",
       "from": null,
       "to": null,
@@ -454,8 +533,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "business.cit",
+      "jurisdiction": "ca-pe",
+      "level": "state",
       "label": "Business limit",
       "from": null,
       "to": null,
@@ -476,6 +561,12 @@
       "source_url": "https://www.princeedwardisland.ca/en/topic/real-property-transfer-tax",
       "retrieved_at": "2026-11-13",
       "status": "under_review",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "ca-pe",
+      "level": "municipal",
       "label": "Property tax (not confirmed)",
       "from": null,
       "to": null,
@@ -488,15 +579,21 @@
       "section": "Prince Edward Island real property transfer tax",
       "group": "other",
       "basis": "",
-      "note": "Of the greater of the purchase price and the assessed value, seen only in a search extract",
+      "note": "Of the greater of the consideration for the transfer and the assessed value; first-time home buyers are exempt (s. 5)",
       "tax_year": "2026",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "source_title": "Government of Prince Edward Island: Real Property Transfer Tax (page behind a bot check)",
-      "source_url": "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax",
-      "retrieved_at": "2026-11-13",
-      "status": "under_review",
-      "label": "Real property transfer tax (not confirmed)",
+      "source_title": "Prince Edward Island: Real Property Transfer Tax Act, R.S.P.E.I. cap. R-5.1 (office consolidation current to May 29, 2026), section 3",
+      "source_url": "https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "property.transfer",
+      "jurisdiction": "ca-pe",
+      "level": "state",
+      "label": "Real property transfer tax",
       "from": null,
       "to": null,
       "rate": 0.01,

@@ -13,47 +13,50 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 59,
+  "last_verified": "2026-11-22",
+  "row_count": 71,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/california",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ca",
   "sources": [
     {
       "title": "DE 44 (Rev. 52 (4-26)), 2026 California Employer's Guide",
       "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Withholding Schedules — Method B, Exact Calculation Method",
       "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/26methb.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
-      "title": "California EDD: Rates and Withholding (dateModified 2026-10-30), Historical Information, 2026",
+      "title": "Contribution Rates, Withholding Schedules, and Meals and Lodging Values",
       "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrievedAt": "2026-11-09",
-      "effectiveFrom": "2026-01-01",
-      "effectiveTo": "2026-12-31"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "DE 4 (Rev. 56 (1-26)), Employee's Withholding Allowance Certificate",
       "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de4.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Information Sheet: Types of Payments (DE 231TP)",
       "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
-      "title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
+      "title": "Tax News, October 2026: 2026 Indexing",
       "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Instructions for Form 540-ES (Behavioral Health Services Tax worksheet)",
       "url": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
+      "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "California Franchise Tax Board: Business tax rates (last updated 09/24/2025)",
@@ -69,6 +72,20 @@
       "title": "California Revenue and Taxation Code Section 11911 (Documentary Transfer Tax Act)",
       "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "California City & County Sales & Use Tax Rates",
+      "url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Tax Rates - Special Taxes and Fees",
+      "url": "https://www.cdtfa.ca.gov/taxes-and-fees/tax-rates-stfd.htm",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2025-07-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -125,8 +142,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -152,8 +169,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -179,8 +196,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -206,8 +223,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -233,8 +250,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -260,8 +277,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -287,8 +304,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -314,8 +331,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -341,8 +358,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -368,8 +385,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -395,8 +412,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -422,8 +439,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -449,8 +466,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -476,8 +493,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -503,8 +520,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -530,8 +547,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -557,8 +574,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -584,8 +601,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -611,8 +628,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -638,8 +655,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -665,8 +682,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -692,8 +709,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -719,8 +736,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -746,8 +763,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -773,8 +790,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -800,8 +817,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -827,8 +844,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -854,8 +871,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -881,8 +898,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -908,8 +925,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -935,8 +952,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -962,8 +979,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -989,8 +1006,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1016,8 +1033,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1043,8 +1060,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1070,8 +1087,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1097,8 +1114,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1124,8 +1141,8 @@
       "effective_to": "2026-12-31",
       "status": "verified",
       "source_title": "California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)",
-      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/index.html",
-      "retrieved_at": "2026-11-09",
+      "source_url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1152,7 +1169,7 @@
       "status": "verified",
       "source_title": "California EDD Publication DE 44 (Rev. 52 (4-26)), 2026 California Employer's Guide — How to Withhold PIT on Supplemental Wages",
       "source_url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1179,7 +1196,7 @@
       "status": "verified",
       "source_title": "California EDD Publication DE 44 (Rev. 52 (4-26)), 2026 California Employer's Guide — How to Withhold PIT on Supplemental Wages",
       "source_url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1206,7 +1223,7 @@
       "status": "verified",
       "source_title": "California EDD: Contribution Rates, Withholding Schedules, and Meals and Lodging Values (2026)",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1233,7 +1250,7 @@
       "status": "verified",
       "source_title": "California EDD: Contribution Rates, Withholding Schedules, and Meals and Lodging Values (2026)",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1260,7 +1277,7 @@
       "status": "verified",
       "source_title": "California EDD, Rates and Withholding (2026)",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1287,7 +1304,7 @@
       "status": "verified",
       "source_title": "California EDD, Rates and Withholding (2026)",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1314,7 +1331,7 @@
       "status": "verified",
       "source_title": "California EDD, Rates and Withholding (2026)",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1341,7 +1358,7 @@
       "status": "verified",
       "source_title": "California EDD, Rates and Withholding (2026)",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1368,7 +1385,7 @@
       "status": "verified",
       "source_title": "California EDD: Rates and Withholding (dateModified 2026-10-30), Historical Information, 2026",
       "source_url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     },
     {
@@ -1693,6 +1710,330 @@
       "source_title": "California Revenue and Taxation Code Section 11911 (Documentary Transfer Tax Act)",
       "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0725,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Statewide sales and use tax rate. The statewide rate includes the uniform local tax that applies everywhere in the state; district taxes come on top.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "California City & County Sales & Use Tax Rates",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "Special-district sales tax: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.001,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Lowest district tax rate (each district tax).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "California City & County Sales & Use Tax Rates",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "Special-district sales tax: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Highest district tax rate (each district tax); some areas have more than one district tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "California City & County Sales & Use Tax Rates",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: food products for human consumption (hot prepared food and meals are taxable under the section's exceptions).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue and Taxation Code section 6359 (food products)",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: medicines prescribed for a human being by an authorised prescriber and dispensed by a registered pharmacist.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue and Taxation Code section 6369 (prescription medicines)",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6369",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0725,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The statewide 7.25% is the sales and use tax rate; district use taxes apply on top in districts that levy them.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "California City & County Sales & Use Tax Rates",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "California sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 500000,
+      "unit": "money",
+      "basis": "",
+      "note": "Retailer's total combined sales of tangible personal property for delivery in California (with related persons), preceding or current calendar year: must register and collect use tax above this amount. The same $500,000 test applies to collecting district use taxes (RTC section 7262).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Guide for Out-of-State Retailers (Wayfair and AB 147)",
+      "source_url": "https://www.cdtfa.ca.gov/industry/wayfair.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "California excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 2.87,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax ($0.1435 per cigarette).",
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Rates - Special Taxes and Fees",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/tax-rates-stfd.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "California excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.612,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor vehicle fuel excise tax, July 2025 to June 2026.",
+      "effective_from": "2025-07-01",
+      "effective_to": "2026-06-30",
+      "status": "verified",
+      "source_title": "Tax Rates for Fuels",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-tax-rates-for-fuels.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "California excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.634,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor vehicle fuel excise tax, July 2026 to June 2027. Sales tax and a prepayment also apply to motor fuel in California.",
+      "effective_from": "2026-07-01",
+      "effective_to": "2027-06-30",
+      "status": "verified",
+      "source_title": "Tax Rates for Fuels",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-tax-rates-for-fuels.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "California excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.466,
+      "unit": "money",
+      "basis": "",
+      "note": "Diesel fuel excise tax, July 2025 to June 2026.",
+      "effective_from": "2025-07-01",
+      "effective_to": "2026-06-30",
+      "status": "verified",
+      "source_title": "Tax Rates for Fuels",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-tax-rates-for-fuels.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ca",
+      "region_name": "California",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "California excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.482,
+      "unit": "money",
+      "basis": "",
+      "note": "Diesel fuel excise tax, July 2026 to June 2027.",
+      "effective_from": "2026-07-01",
+      "effective_to": "2027-06-30",
+      "status": "verified",
+      "source_title": "Tax Rates for Fuels",
+      "source_url": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-tax-rates-for-fuels.htm",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/california"
     }
   ]

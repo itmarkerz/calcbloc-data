@@ -13,55 +13,70 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 33,
+  "last_verified": "2026-11-22",
+  "row_count": 39,
   "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/canada/2026?region=qc",
   "sources": [
     {
       "title": "TP-1015.F-V Formulas to Calculate Source Deductions and Contributions (2026-01)",
       "url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Paramètres du régime d’imposition des particuliers pour l’année d’imposition 2026 (novembre 2025)",
       "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2026.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Ministère des Finances du Québec, Information Bulletin 2026-3, Increase in the small business deduction rate (April 29, 2026)",
       "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Centre de services scolaire des Hautes-Rivières: Année scolaire 2026-2027, Taxe scolaire (2 July 2026)",
       "url": "https://www.cssdhr.gouv.qc.ca/wp-content/uploads/2026/07/2026-07-02_Comm_Pres_Taxe_Scol.pdf",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Québec.ca: Droits sur les mutations immobilières (dernière mise à jour 17 février 2026)",
       "url": "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "Revenu Québec: Tax on lodging, calculating and collecting",
+      "url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/tax-on-lodging/calculating-and-collecting/",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "Gouvernement du Québec, ministère de l'Environnement: Cap-and-Trade System, compliance coverage",
+      "url": "https://www.environnement.gouv.qc.ca/changements/carbone/Couverture-en.htm",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "Revenu Québec: Foreign employees entitled to a five-year tax exemption",
+      "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/special-cases-source-deductions-and-employer-contributions/foreign-employees-entitled-to-a-five-year-tax-exemption/",
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Revenu Québec: Basic rules for applying the GST/HST and QST",
       "url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/gsthst-and-qst/basic-rules-for-applying-the-gsthst-and-qst/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Revenu Québec, Contribution Related to Labour Standards; form LE-39.0.2-V (2026-01), Calculation of the Contribution Related to Labour Standards, lines 28-36",
       "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/contribution-related-to-labour-standards/",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Revenu Québec, Contribution to the Workforce Skills Development and Recognition Fund",
       "url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/contribution-to-the-workforce-skills-development-and-recognition-fund/",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     }
   ],
   "licence": "CC BY 4.0",
@@ -119,7 +134,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, Principal changes and section 2.1.1 Step 2",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -146,7 +161,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, Principal changes and section 2.1.1 Step 2",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -173,7 +188,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, Principal changes and section 2.1.1 Step 2",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -200,7 +215,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, Principal changes and section 2.1.1 Step 2",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -227,7 +242,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, Principal changes and section 2.1.1 Step 2",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -254,7 +269,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, Principal changes and section 2.1.1 Step 2",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -281,7 +296,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, section 2.1.1 Step 1 (variable H) and Principal changes (deduction for workers)",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -308,7 +323,7 @@
       "status": "verified",
       "source_title": "TP-1015.F-V, Formulas to Calculate Source Deductions and Contributions 2026 (2026-01 version), Revenu Québec, section 2.1.1 Step 1 (variable H) and Principal changes (deduction for workers)",
       "source_url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282026-01%29.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -335,7 +350,7 @@
       "status": "verified",
       "source_title": "Revenu Québec: Basic rules for applying the GST/HST and QST",
       "source_url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/gsthst-and-qst/basic-rules-for-applying-the-gsthst-and-qst/",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -362,7 +377,7 @@
       "status": "verified",
       "source_title": "Revenu Québec: Basic rules for applying the GST/HST and QST",
       "source_url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/gsthst-and-qst/basic-rules-for-applying-the-gsthst-and-qst/",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -389,7 +404,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -416,7 +431,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -443,7 +458,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -470,7 +485,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -497,7 +512,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -524,7 +539,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Total Payroll Threshold and Health Services Fund Contribution Rate (rates for 2026); Ministère des Finances du Québec, Information Bulletin 2025-8 (November 25, 2025), section 3",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/employer-contribution-to-the-health-services-fund/total-payroll-threshold-and-health-services-fund-contribution-rate/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -551,7 +566,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Contribution Related to Labour Standards; form LE-39.0.2-V (2026-01), Calculation of the Contribution Related to Labour Standards, lines 28-36",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/contribution-related-to-labour-standards/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -578,7 +593,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Contribution Related to Labour Standards; form LE-39.0.2-V (2026-01), Calculation of the Contribution Related to Labour Standards, lines 28-36",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/contribution-related-to-labour-standards/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -605,7 +620,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Contribution to the Workforce Skills Development and Recognition Fund",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/contribution-to-the-workforce-skills-development-and-recognition-fund/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -632,7 +647,7 @@
       "status": "verified",
       "source_title": "Revenu Québec, Contribution to the Workforce Skills Development and Recognition Fund",
       "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-contributions/contribution-to-the-workforce-skills-development-and-recognition-fund/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -659,7 +674,7 @@
       "status": "verified",
       "source_title": "Ministère des Finances du Québec, Information Bulletin 2026-3, Increase in the small business deduction rate (April 29, 2026)",
       "source_url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -686,7 +701,7 @@
       "status": "verified",
       "source_title": "Ministère des Finances du Québec, Information Bulletin 2026-3, Increase in the small business deduction rate (April 29, 2026)",
       "source_url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -713,7 +728,7 @@
       "status": "verified",
       "source_title": "Ministère des Finances du Québec, Information Bulletin 2026-3, Increase in the small business deduction rate (April 29, 2026)",
       "source_url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -740,7 +755,7 @@
       "status": "verified",
       "source_title": "Ministère des Finances du Québec, Information Bulletin 2026-3, Increase in the small business deduction rate (April 29, 2026)",
       "source_url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -767,7 +782,7 @@
       "status": "verified",
       "source_title": "Centre de services scolaire des Hautes-Rivières: Année scolaire 2026-2027, Taxe scolaire (2 July 2026)",
       "source_url": "https://www.cssdhr.gouv.qc.ca/wp-content/uploads/2026/07/2026-07-02_Comm_Pres_Taxe_Scol.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -794,7 +809,7 @@
       "status": "verified",
       "source_title": "Centre de services scolaire des Hautes-Rivières: Année scolaire 2026-2027, Taxe scolaire (2 July 2026)",
       "source_url": "https://www.cssdhr.gouv.qc.ca/wp-content/uploads/2026/07/2026-07-02_Comm_Pres_Taxe_Scol.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -821,7 +836,7 @@
       "status": "verified",
       "source_title": "Centre de services scolaire des Hautes-Rivières: Année scolaire 2026-2027, Taxe scolaire (2 July 2026)",
       "source_url": "https://www.cssdhr.gouv.qc.ca/wp-content/uploads/2026/07/2026-07-02_Comm_Pres_Taxe_Scol.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -848,7 +863,7 @@
       "status": "verified",
       "source_title": "Québec.ca: Droits sur les mutations immobilières (dernière mise à jour 17 février 2026)",
       "source_url": "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -875,7 +890,7 @@
       "status": "verified",
       "source_title": "Québec.ca: Droits sur les mutations immobilières (dernière mise à jour 17 février 2026)",
       "source_url": "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -902,7 +917,7 @@
       "status": "verified",
       "source_title": "Québec.ca: Droits sur les mutations immobilières (dernière mise à jour 17 février 2026)",
       "source_url": "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -929,7 +944,7 @@
       "status": "verified",
       "source_title": "Québec.ca: Droits sur les mutations immobilières (17 février 2026); Ministère des Finances du Québec, Bulletin d'information 2026-2 (17 avril 2026)",
       "source_url": "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -956,7 +971,7 @@
       "status": "verified",
       "source_title": "Québec.ca: Droits sur les mutations immobilières (17 février 2026); Ministère des Finances du Québec, Bulletin d'information 2026-2 (17 avril 2026)",
       "source_url": "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     },
     {
@@ -983,7 +998,169 @@
       "status": "verified",
       "source_title": "Ministère des Finances du Québec: Bulletin d'information 2026-2 (17 avril 2026)",
       "source_url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-2.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "qc",
+      "region_name": "Quebec",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Quebec tax on lodging",
+      "group": "other",
+      "label": "Tax on lodging: usual rate",
+      "from": null,
+      "to": null,
+      "rate": 0.035,
+      "value": null,
+      "unit": "rate",
+      "basis": "Price of an overnight stay, in the tourism regions where the tax applies",
+      "note": "",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenu Québec: Tax on lodging, calculating and collecting",
+      "source_url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/tax-on-lodging/calculating-and-collecting/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "qc",
+      "region_name": "Quebec",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Quebec tax on lodging",
+      "group": "other",
+      "label": "Tax on lodging: fixed amount per overnight stay (listed cases)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 3.5,
+      "unit": "money",
+      "basis": "Price of an overnight stay, in the tourism regions where the tax applies",
+      "note": "",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenu Québec: Tax on lodging, calculating and collecting",
+      "source_url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/tax-on-lodging/calculating-and-collecting/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "qc",
+      "region_name": "Quebec",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "carbon-tax",
+      "section": "Quebec cap-and-trade system for greenhouse gas emission allowances",
+      "group": "other",
+      "label": "Emitters covered from the year emissions reach (t CO2e)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 25000,
+      "unit": "number",
+      "basis": "",
+      "note": "",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Gouvernement du Québec, ministère de l'Environnement: Cap-and-Trade System, compliance coverage",
+      "source_url": "https://www.environnement.gouv.qc.ca/changements/carbone/Couverture-en.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "qc",
+      "region_name": "Quebec",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "carbon-tax",
+      "section": "Quebec cap-and-trade system for greenhouse gas emission allowances",
+      "group": "other",
+      "label": "Fuel distributors covered from the year they distribute more than (litres)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Gouvernement du Québec, ministère de l'Environnement: Cap-and-Trade System, compliance coverage",
+      "source_url": "https://www.environnement.gouv.qc.ca/changements/carbone/Couverture-en.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "qc",
+      "region_name": "Quebec",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "inbound",
+      "section": "Quebec tax holiday for foreign researchers, experts and specialists",
+      "group": "income-tax",
+      "label": "New certificates",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Not accepted for applications filed after March 25, 2025 (tax holiday eliminated)",
+      "unit": "text",
+      "basis": "",
+      "note": "",
+      "effective_from": "2025-03-26",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Revenu Québec: Foreign employees entitled to a five-year tax exemption",
+      "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/special-cases-source-deductions-and-employer-contributions/foreign-employees-entitled-to-a-five-year-tax-exemption/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "qc",
+      "region_name": "Quebec",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "inbound",
+      "section": "Quebec tax holiday for foreign researchers, experts and specialists",
+      "group": "income-tax",
+      "label": "Existing certificate holders",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Keep the five-year exemption where the certificate was held or applied for by March 25, 2025",
+      "unit": "text",
+      "basis": "",
+      "note": "",
+      "effective_from": "2025-03-26",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenu Québec: Foreign employees entitled to a five-year tax exemption",
+      "source_url": "https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/special-cases-source-deductions-and-employer-contributions/foreign-employees-entitled-to-a-five-year-tax-exemption/",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/quebec"
     }
   ]

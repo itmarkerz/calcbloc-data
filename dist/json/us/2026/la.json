@@ -17,45 +17,45 @@
     "property-tax-under-review",
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 20,
+  "last_verified": "2026-11-22",
+  "row_count": 25,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=la",
   "sources": [
     {
       "title": "R-1306 (1/26) Louisiana Withholding Tables and Formulas",
       "url": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "R-1210 (1/26) Withholding Tax Formula Method",
       "url": "https://dam.ldr.la.gov/taxforms/R-1210-1-26.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
-      "title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
+      "title": "Revenue Information Bulletin 26-005: Notice Concerning Updated Withholding Tables Effective January 2026",
       "url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Declaration of Emergency: Income Tax Withholding Tables (LAC 61:I.1501)",
       "url": "https://dam.ldr.la.gov/lawspolicies/Emergency%20Rule%20LAC%2061.I.1501%20Withholding%20Tables%20signed.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Notice of Intent: Income Tax Withholding Tables (LAC 61:I.1501), Louisiana Register",
       "url": "https://dam.ldr.la.gov/lawspolicies/1501-OSR.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Rule: Income Tax Withholding Tables (LAC 61:I.1501), final adoption, Louisiana Register Vol. 52, No. 5 (May 20, 2026), pp. 749-751",
       "url": "https://dam.ldr.la.gov/lawspolicies/Witholding%20Tables.pdf",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Revenue Information Bulletin 25-012: Louisiana Individual Income Tax Reform",
       "url": "https://dam.ldr.la.gov/lawspolicies/RIB-25-012-Louisiana-Individual-Income-Tax-Reform-1.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "La. R.S. 47:111 (withholding definitions) and 47:112 (income tax withheld at source)",
@@ -65,7 +65,7 @@
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Louisiana Department of Revenue: Corporate Income and Franchise Tax",
@@ -89,6 +89,13 @@
       "url": "https://legis.la.gov/legis/LawPrint.aspx?d=765125",
       "retrievedAt": "2026-11-13",
       "effectiveFrom": "2011-11-30",
+      "effectiveTo": null
+    },
+    {
+      "title": "Revenue Information Bulletin No. 25-007: State Sales Tax Rate Effective January 1, 2025",
+      "url": "https://dam.ldr.la.gov/lawspolicies/RIB%2025-007%20-%20State%20Sales%20Tax%20Rate.pdf",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2025-01-01",
       "effectiveTo": null
     }
   ],
@@ -147,7 +154,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -174,7 +181,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -201,7 +208,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -228,7 +235,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -255,7 +262,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -282,7 +289,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -309,7 +316,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -336,7 +343,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -363,7 +370,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, Revenue Information Bulletin 26-005: Updated Withholding Tables",
       "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2026-005-Updated%20Withholding%20Tables.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -390,7 +397,7 @@
       "status": "verified",
       "source_title": "Louisiana Department of Revenue, R-1306 (1/26) Louisiana Withholding Tables and Formulas",
       "source_url": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -417,7 +424,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -444,7 +451,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -471,7 +478,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -498,7 +505,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     },
     {
@@ -661,6 +668,141 @@
       "source_title": "Louisiana Legislature: Constitution Art. VII, Sec. 2.3 (Power to tax; limitation; sale or transfer of immovable property)",
       "source_url": "https://legis.la.gov/legis/LawPrint.aspx?d=765125",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "la",
+      "region_name": "Louisiana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Louisiana sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate. 5% from 1 January 2025 (Act 11 of the 2024 Third Extraordinary Session). Certain construction contracts are not subject to the additional 0.55% (La. R.S. 47:305.11).",
+      "effective_from": "2025-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue Information Bulletin No. 25-007: State Sales Tax Rate Effective January 1, 2025",
+      "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2025-007%20-%20State%20Sales%20Tax%20Rate.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "la",
+      "region_name": "Louisiana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Louisiana sales and use tax",
+      "group": "other",
+      "label": "Digital products",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The 5% state rate applies to digital products.",
+      "effective_from": "2025-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue Information Bulletin No. 25-007: State Sales Tax Rate Effective January 1, 2025",
+      "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2025-007%20-%20State%20Sales%20Tax%20Rate.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "la",
+      "region_name": "Louisiana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Louisiana sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The state rate applies to the sale and the use of tangible personal property, certain services and digital products.",
+      "effective_from": "2025-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue Information Bulletin No. 25-007: State Sales Tax Rate Effective January 1, 2025",
+      "source_url": "https://dam.ldr.la.gov/lawspolicies/RIB%2025-007%20-%20State%20Sales%20Tax%20Rate.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "la",
+      "region_name": "Louisiana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Louisiana sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's annual sales delivered into Louisiana: economic nexus at $100,000. Under review: remotesellers.louisiana.gov refuses automated access (HTTP 403 on 2026-11-21); the thresholds were read only in a search-engine copy of the Commission's page. Check whether the 200-transaction test still applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Announcements: Louisiana Sales and Use Tax Commission for Remote Sellers",
+      "source_url": "https://remotesellers.louisiana.gov/Announcement",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "la",
+      "region_name": "Louisiana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Louisiana sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "Remote seller's annual transactions delivered into Louisiana: economic nexus at 200. Counted in transactions. Under review: remotesellers.louisiana.gov refuses automated access (HTTP 403 on 2026-11-21); the thresholds were read only in a search-engine copy of the Commission's page. Check whether the 200-transaction test still applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Announcements: Louisiana Sales and Use Tax Commission for Remote Sellers",
+      "source_url": "https://remotesellers.louisiana.gov/Announcement",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/louisiana"
     }
   ]

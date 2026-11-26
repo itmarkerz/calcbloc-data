@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 36,
   "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/canada/2026?region=bc",
@@ -21,12 +21,12 @@
     {
       "title": "T4127 Payroll Deductions Formulas – 123rd Edition (July 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "T4127 Payroll Deductions Formulas – 122nd Edition (January 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "B.C. personal income tax rates",
@@ -36,17 +36,17 @@
     {
       "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Community Charter, s. 197 (current to November 10, 2026); Speculation and Vacancy Tax Act, ss. 15-17 (current to November 10, 2026)",
       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03026_07",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Property Transfer Tax Act, s. 3 (current to November 10, 2026)",
       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Government of British Columbia: Provincial sales tax (PST)",
@@ -114,7 +114,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -141,7 +141,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -168,7 +168,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -195,7 +195,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -222,7 +222,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -249,7 +249,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -276,7 +276,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -303,7 +303,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -330,7 +330,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -357,7 +357,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia) and Chapter 5 Option 2, factor S",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -384,7 +384,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia) and Chapter 5 Option 2, factor S",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -411,7 +411,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia) and Chapter 5 Option 2, factor S",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -654,7 +654,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -681,7 +681,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -708,7 +708,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -735,7 +735,7 @@
       "status": "verified",
       "source_title": "Community Charter, s. 197 (current to November 10, 2026); Speculation and Vacancy Tax Act, ss. 15-17 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03026_07",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -762,7 +762,7 @@
       "status": "verified",
       "source_title": "Speculation and Vacancy Tax Act, s. 15 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/18046",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -789,7 +789,7 @@
       "status": "verified",
       "source_title": "Speculation and Vacancy Tax Act, ss. 16-17 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/18046",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -816,7 +816,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, s. 3 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -843,7 +843,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, s. 3 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -870,7 +870,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, s. 3 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -897,7 +897,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, ss. 2.02, 3.01, 4-5, 12.01-12.02 (current to November 10, 2026); Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -924,7 +924,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/74_88",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -951,7 +951,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, ss. 2.02, 3.01, 4-5, 12.01-12.02 (current to November 10, 2026); Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -978,7 +978,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, ss. 2.02, 3.01, 4-5, 12.01-12.02 (current to November 10, 2026); Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -1005,7 +1005,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, ss. 2.02, 3.01, 4-5, 12.01-12.02 (current to November 10, 2026); Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -1032,7 +1032,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, ss. 2.02, 3.01, 4-5, 12.01-12.02 (current to November 10, 2026); Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     },
     {
@@ -1059,7 +1059,7 @@
       "status": "verified",
       "source_title": "Property Transfer Tax Act, ss. 2.02, 3.01, 4-5, 12.01-12.02 (current to November 10, 2026); Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)",
       "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/british-columbia"
     }
   ]

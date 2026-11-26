@@ -13,55 +13,55 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 76,
+  "last_verified": "2026-11-22",
+  "row_count": 87,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=md",
   "sources": [
     {
       "title": "Maryland Employer Withholding Guide (effective January 2026)",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Maryland Withholding Tax Facts, January 2026 – December 2026",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Maryland withholding tables (wage-bracket tables by local rate, e.g. 3.20 percent)",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/regtab320.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form MW507 Employee's Maryland Withholding Exemption Certificate (2026)",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/2026/mw507.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Maryland State and Local Income Tax Withholding Information (Central Payroll Bureau memo, Feb. 4, 2026)",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax Alert: Changes to Standard and Itemized Deductions and to State and Local Income Tax Rates from the 2025 Legislative Session (rev. Dec. 22, 2025)",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/alerts/tax-alert-changes-to-standard-and-itemized-deductions-and-to-state-and-local-income-tax-rates-from-the-2025-legislative-session.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "FAMLI Frequently Asked Questions (April 2026)",
       "url": "https://paidleave.maryland.gov/files/famli-faqs-april-2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Payment Voucher Worksheet for Estimated Tax and Extension Payments (PVW)",
       "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2026-pv-worksheet.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Maryland Department of Labor, Tax Rates and Quarterly Reporting",
       "url": "https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Comptroller of Maryland: 2025 Maryland Corporation Income Tax Return Instructions (PDF)",
@@ -77,6 +77,34 @@
       "title": "Maryland Code, Tax-Property § 13-203 (Maryland General Assembly)",
       "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtp&section=13-203&enactments=false",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Tax-General § 11-104: Sales and use tax rates",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-104&enactments=false",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Maryland Code, Tax-General § 7-309: Estate tax",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=7-309&enactments=false",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2019-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Maryland Code, Tax-General § 12-105: Rates",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=12-105&enactments=false",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Maryland Code, Transportation § 13-809: Vehicle excise tax",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=13-809&enactments=false",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -134,7 +162,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -161,7 +189,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -188,7 +216,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -215,7 +243,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -242,7 +270,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -269,7 +297,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -296,7 +324,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -323,7 +351,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -350,7 +378,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -377,7 +405,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -404,7 +432,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -431,7 +459,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -458,7 +486,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -485,7 +513,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -512,7 +540,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -539,7 +567,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -566,7 +594,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -593,7 +621,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -620,7 +648,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -647,7 +675,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -674,7 +702,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -701,7 +729,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -728,7 +756,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -755,7 +783,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -782,7 +810,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -809,7 +837,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -836,7 +864,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -863,7 +891,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -890,7 +918,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -917,7 +945,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -944,7 +972,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -971,7 +999,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -998,7 +1026,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1025,7 +1053,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1052,7 +1080,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1079,7 +1107,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), Tax Rate Schedules I and II",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1106,7 +1134,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Employer Withholding Guide (effective January 2026), Local Tax Rates and 'Lump Sum Distribution of Annual Bonus' rates, p.9",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1133,7 +1161,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Employer Withholding Guide (effective January 2026), Local Tax Rates and 'Lump Sum Distribution of Annual Bonus' rates, p.9",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1160,7 +1188,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Employer Withholding Guide (effective January 2026), Local Tax Rates and 'Lump Sum Distribution of Annual Bonus' rates, p.9",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1187,7 +1215,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Employer Withholding Guide (effective January 2026), Local Tax Rates and 'Lump Sum Distribution of Annual Bonus' rates, p.9",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1214,7 +1242,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1241,7 +1269,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1268,7 +1296,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1295,7 +1323,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1322,7 +1350,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1349,7 +1377,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1376,7 +1404,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1403,7 +1431,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1430,7 +1458,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1457,7 +1485,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1484,7 +1512,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1511,7 +1539,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1538,7 +1566,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1565,7 +1593,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1592,7 +1620,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1619,7 +1647,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1646,7 +1674,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1673,7 +1701,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1700,7 +1728,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1727,7 +1755,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1754,7 +1782,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1781,7 +1809,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1808,7 +1836,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1835,7 +1863,7 @@
       "status": "verified",
       "source_title": "Comptroller of Maryland, Maryland Withholding Tax Facts, January 2026 – December 2026 (COM RAD 098, rev. 12/25), County Rates",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1862,7 +1890,7 @@
       "status": "verified",
       "source_title": "Maryland Department of Labor, Tax Rates and Quarterly Reporting",
       "source_url": "https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1889,7 +1917,7 @@
       "status": "verified",
       "source_title": "Maryland Department of Labor, Tax Rates and Quarterly Reporting",
       "source_url": "https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1916,7 +1944,7 @@
       "status": "verified",
       "source_title": "Maryland Department of Labor, Tax Rates and Quarterly Reporting",
       "source_url": "https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -1943,7 +1971,7 @@
       "status": "verified",
       "source_title": "Maryland Department of Labor, Tax Rates and Quarterly Reporting",
       "source_url": "https://labor.maryland.gov/unemployment-insurance/employer-agent/tax-rate.shtml",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     },
     {
@@ -2160,6 +2188,303 @@
       "source_title": "Comptroller of Maryland: Business and personal tax tip #30, A Brief Look at Maryland Taxes (PDF)",
       "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/tips/misc/taxtip30.pdf",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maryland sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Sales and use tax on taxable prices of $1 or more: 6 cents per exact dollar (a bracket schedule applies to the cents). Since 1 July 2025 data, IT and software publishing services (NAICS 518, 519, 5132, 5415) are taxed at 3%.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax-General § 11-104: Sales and use tax rates",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-104&enactments=false",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maryland sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: food for consumption off the premises sold by a vendor operating a substantial grocery or market business (with the statute's exceptions).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax-General § 11-206: Food",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-206&enactments=false",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maryland sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: sales of medicine, and drugs or medical supplies sold to or by a physician or hospital.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax-General § 11-211: Medical items",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-211&enactments=false",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maryland sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Tax-General § 11-104 sets one sales and use tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax-General § 11-104: Sales and use tax rates",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-104&enactments=false",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maryland sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's gross revenue from sales delivered into Maryland, previous or current calendar year: must collect above this amount. Either test triggers collection.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Updates from the 2025 Legislative Session (webinar presentation)",
+      "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/legal-publications/2025-tax-updates-webinar-presentation.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maryland sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "Remote seller's separate transactions for delivery into Maryland, previous or current calendar year. Counted in transactions. Either test triggers collection.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Updates from the 2025 Legislative Session (webinar presentation)",
+      "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/legal-publications/2025-tax-updates-webinar-presentation.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Maryland estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: exemption",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 5000000,
+      "unit": "money",
+      "basis": "",
+      "note": "Maryland estate tax exemption amount (decedents dying on or after 1 January 2019), plus any deceased spousal unused exclusion amount.",
+      "effective_from": "2019-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Maryland Code, Tax-General § 7-309: Estate tax",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=7-309&enactments=false",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Maryland estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: top rate",
+      "from": null,
+      "to": null,
+      "rate": 0.16,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Maximum Maryland estate tax, as a share of the taxable estate above the exemption.",
+      "effective_from": "2019-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Maryland Code, Tax-General § 7-309: Estate tax",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=7-309&enactments=false",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Maryland estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Of the clear value of property passing to heirs other than the exempt close relatives. Exempt: spouse, children and their descendants (and their spouses), parents, grandparents, brothers and sisters.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Maryland Code, Tax-General § 7-204: Inheritance tax rate",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=7-204&enactments=false",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Maryland excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 5,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax. Other tobacco products: 60% of the wholesale price (different rates for cigars and pipe tobacco).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Maryland Code, Tax-General § 12-105: Rates",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=12-105&enactments=false",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "md",
+      "region_name": "Maryland",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vehicle-taxes",
+      "section": "Maryland vehicle taxes and registration fees",
+      "group": "other",
+      "label": "Vehicle registration tax or fee rate",
+      "from": null,
+      "to": null,
+      "rate": 0.065,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Vehicle excise (titling) tax on the fair market value of the vehicle. Rental vehicles 3.5%; minimum tax $100.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Maryland Code, Transportation § 13-809: Vehicle excise tax",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=13-809&enactments=false",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maryland"
     }
   ]

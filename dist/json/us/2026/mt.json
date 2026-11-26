@@ -13,35 +13,35 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 25,
+  "last_verified": "2026-11-22",
+  "row_count": 31,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/montana",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=mt",
   "sources": [
     {
       "title": "Montana Employer and Information Agent Guide with Montana Withholding Tax Tables (V4 November 2025)",
       "url": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Updated Montana Wage Withholding Tables and MW-4 Now Available (December 8, 2025)",
       "url": "https://revenue.mt.gov/news/recent-news/2026-withholding-updates",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "HB337: 2026–2027 Montana Individual Income Tax Changes",
       "url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Rev. Proc. 2025-32 (2026 inflation adjustments)",
       "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Montana Department of Labor & Industry, Unemployment Insurance Contributions Bureau, Rate Explanation (2026)",
       "url": "https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Montana Department of Revenue: Corporate Income Tax",
@@ -57,6 +57,27 @@
       "title": "Montana Legislature: Montana Constitution, Article VIII, Section 17",
       "url": "https://archive.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0170/0000-0080-0010-0170.html",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales Tax Guidance for Montana Business and Residents",
+      "url": "https://revenue.mt.gov/taxes/general-sales-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "MCA 16-11-111: Cigarette, tobacco products, and moist snuff sales tax",
+      "url": "https://mca.legmt.gov/bills/mca/title_0160/chapter_0110/part_0010/section_0110/0160-0110-0010-0110.html",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Lodging Facility Sales and Use Tax",
+      "url": "https://revenue.mt.gov/taxes/miscellaneous/lodging-facility",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -114,7 +135,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -141,7 +162,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -168,7 +189,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -195,7 +216,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -222,7 +243,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -249,7 +270,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -276,7 +297,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -303,7 +324,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -330,7 +351,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -357,7 +378,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -384,7 +405,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, HB337: 2026–2027 Montana Individual Income Tax Changes (November 14, 2025)",
       "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -411,7 +432,7 @@
       "status": "verified",
       "source_title": "Montana Department of Revenue, Montana Employer and Information Agent Guide (V4 November 2025) — Supplemental Wages",
       "source_url": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -438,7 +459,7 @@
       "status": "verified",
       "source_title": "Montana Department of Labor & Industry, Unemployment Insurance Contributions Bureau, Rate Explanation (2026)",
       "source_url": "https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -465,7 +486,7 @@
       "status": "verified",
       "source_title": "Montana Department of Labor & Industry, Unemployment Insurance Contributions Bureau, Rate Explanation (2026)",
       "source_url": "https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -492,7 +513,7 @@
       "status": "verified",
       "source_title": "Montana Department of Labor & Industry, Unemployment Insurance Contributions Bureau, Rate Explanation (2026)",
       "source_url": "https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -519,7 +540,7 @@
       "status": "verified",
       "source_title": "Montana Department of Labor & Industry, Unemployment Insurance Contributions Bureau, Rate Explanation (2026)",
       "source_url": "https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     },
     {
@@ -763,6 +784,168 @@
       "source_title": "Montana Legislature: Montana Constitution, Article VIII, Section 17",
       "source_url": "https://archive.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0170/0000-0080-0010-0170.html",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "mt",
+      "region_name": "Montana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Montana sales and use tax",
+      "group": "other",
+      "label": "State sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "No general sales tax in Montana.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Sales Tax Guidance for Montana Business and Residents",
+      "source_url": "https://revenue.mt.gov/taxes/general-sales-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "mt",
+      "region_name": "Montana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Montana sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.03,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Local resort tax in designated resort communities and areas (maximum rate). A local sales tax on lodging, restaurants, bars, destination recreation and similar sales, approved by local voters; the Department of Revenue does not administer it.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Local Resort Tax",
+      "source_url": "https://revenue.mt.gov/taxes/miscellaneous/local-resort-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "mt",
+      "region_name": "Montana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Montana excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.7,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "MCA 16-11-111: Cigarette, tobacco products, and moist snuff sales tax",
+      "source_url": "https://mca.legmt.gov/bills/mca/title_0160/chapter_0110/part_0010/section_0110/0160-0110-0010-0110.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "mt",
+      "region_name": "Montana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Montana excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.33,
+      "unit": "money",
+      "basis": "",
+      "note": "Gasoline tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "MCA 15-70-403: Gasoline, special fuel, and aviation fuel tax -- incidence -- rates",
+      "source_url": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0700/part_0040/section_0030/0150-0700-0040-0030.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "mt",
+      "region_name": "Montana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Montana excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of special fuel (diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.2975,
+      "unit": "money",
+      "basis": "",
+      "note": "Special fuel tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "MCA 15-70-403: Gasoline, special fuel, and aviation fuel tax -- incidence -- rates",
+      "source_url": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0700/part_0040/section_0030/0150-0700-0040-0030.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "mt",
+      "region_name": "Montana",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Montana lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.08,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Lodging facility sales tax (4%) plus lodging facility use tax (4%).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Lodging Facility Sales and Use Tax",
+      "source_url": "https://revenue.mt.gov/taxes/miscellaneous/lodging-facility",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/montana"
     }
   ]

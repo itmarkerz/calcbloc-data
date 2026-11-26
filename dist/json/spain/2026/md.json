@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 17,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=md",
@@ -39,11 +39,9 @@
       "retrievedAt": "2026-10-20"
     },
     {
-      "title": "Decreto Legislativo 1/2010, de 21 de octubre, texto refundido de las disposiciones legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado, artículos 28, 32 y 36 (BOE, texto consolidado, última actualización publicada el 10/07/2026)",
+      "title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrievedAt": "2026-11-13",
-      "effectiveFrom": "2014-01-01",
-      "effectiveTo": null
+      "retrievedAt": "2026-11-22"
     }
   ],
   "licence": "CC BY 4.0",
@@ -101,7 +99,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -128,7 +126,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -155,7 +153,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -182,7 +180,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -209,7 +207,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -236,7 +234,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -263,7 +261,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -290,7 +288,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -317,7 +315,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -344,7 +342,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -371,7 +369,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -398,7 +396,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {
@@ -425,7 +423,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2010 (Madrid), arts. 1 and 2–2 quater, as amended by Ley 13/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/madrid"
     },
     {

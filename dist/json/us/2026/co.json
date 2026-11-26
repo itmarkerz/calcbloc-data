@@ -15,25 +15,25 @@
   "under_review_sections": [
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 23,
+  "last_verified": "2026-11-22",
+  "row_count": 32,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=co",
   "sources": [
     {
       "title": "DR 1098 (10/21/25), 2026 Colorado Withholding Worksheet for Employers",
       "url": "https://tax.colorado.gov/sites/tax/files/documents/DR_1098_Colorado_Withholding_Worksheet_for_Employees.pdf",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Colorado Wage Withholding Tax Guide (Revised January 2026)",
       "url": "https://tax.colorado.gov/sites/tax/files/documents/Wage_Withholding_Tax_Guide_Jan_2026.pdf",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Individual Income Tax Guide",
       "url": "https://tax.colorado.gov/individual-income-tax-guide",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Economic & Revenue Forecast, September 2026",
@@ -43,42 +43,42 @@
     {
       "title": "FAMLI Premium and Benefits Calculator",
       "url": "https://famli.colorado.gov/individuals-and-families/how-famli-works/premium-and-benefits-calculator",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "FAMLI Announces Lower Premium Rate Starting in 2027 (Oct. 6, 2026)",
       "url": "https://cdle.colorado.gov/press-releases/press-release-colorados-family-and-medical-leave-insurance-famli-announces-lower",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax Guide Topic No. 61, Occupational Privilege Taxes (Revised 04/2026)",
       "url": "https://denvergov.org/files/assets/public/v/2/finance/documents/treasury/tax-guides/2026/taxguidetopic61_occupationalprivilegetaxes.pdf",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupational Privilege Tax (OPT)",
       "url": "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupational Privilege Tax",
       "url": "https://www.glendale.co.us/355/Occupational-Privilege-Tax",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupational Privilege Tax",
       "url": "https://ci.sheridan.co.us/288/Occupational-Privilege-Tax",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupational Privilege Tax (repeal effective Jan. 1, 2025)",
       "url": "https://www.auroragov.org/business_services/taxes/occupational_privilege_tax",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Colorado CDLE, Introductory Rates (2026)",
       "url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/introductory-rates",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Colorado Department of Revenue: DR 0112EP 2026 Corporate Estimated Income Tax",
@@ -99,6 +99,20 @@
       "title": "Colorado Secretary of State: Constitution of the State of Colorado, Article X, Section 20",
       "url": "https://www.coloradosos.gov/pubs/info_center/laws/COConstitution/ArticleXSection20.html",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales Tax Guide",
+      "url": "https://tax.colorado.gov/sales-tax-guide",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Cigarette Tax",
+      "url": "https://tax.colorado.gov/cigarette-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2024-07-01",
+      "effectiveTo": "2027-06-30"
     }
   ],
   "licence": "CC BY 4.0",
@@ -264,7 +278,7 @@
       "status": "verified",
       "source_title": "Colorado Department of Revenue, Colorado Wage Withholding Tax Guide (Revised January 2026)",
       "source_url": "https://tax.colorado.gov/sites/tax/files/documents/Wage_Withholding_Tax_Guide_Jan_2026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -289,9 +303,9 @@
       "effective_from": "2026-01-01",
       "effective_to": "2026-12-31",
       "status": "verified",
-      "source_title": "Colorado FAMLI Division: Premium and Benefits Calculator (2026 premiums)",
-      "source_url": "https://famli.colorado.gov/individuals-and-families/how-famli-works/premium-and-benefits-calculator",
-      "retrieved_at": "2026-10-23",
+      "source_title": "Colorado Department of Labor and Employment press release: FAMLI premium rate drops from 0.88% in 2026 to 0.86% in 2027 (October 2026)",
+      "source_url": "https://cdle.colorado.gov/press-releases/press-release-colorados-family-and-medical-leave-insurance-famli-announces-lower",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -316,9 +330,9 @@
       "effective_from": "2026-01-01",
       "effective_to": "2026-12-31",
       "status": "verified",
-      "source_title": "Colorado FAMLI Division: Premium and Benefits Calculator (2026 premiums)",
-      "source_url": "https://famli.colorado.gov/individuals-and-families/how-famli-works/premium-and-benefits-calculator",
-      "retrieved_at": "2026-10-23",
+      "source_title": "Colorado Department of Labor and Employment press release: FAMLI premium rate drops from 0.88% in 2026 to 0.86% in 2027 (October 2026)",
+      "source_url": "https://cdle.colorado.gov/press-releases/press-release-colorados-family-and-medical-leave-insurance-famli-announces-lower",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -345,7 +359,7 @@
       "status": "verified",
       "source_title": "City and County of Denver Tax Guide Topic No. 61, Occupational Privilege Taxes (Revised 04/2026)",
       "source_url": "https://denvergov.org/files/assets/public/v/2/finance/documents/treasury/tax-guides/2026/taxguidetopic61_occupationalprivilegetaxes.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -372,7 +386,7 @@
       "status": "verified",
       "source_title": "City of Greenwood Village: Occupational Privilege Tax (OPT)",
       "source_url": "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -399,7 +413,7 @@
       "status": "verified",
       "source_title": "City of Glendale, Colorado: Occupational Privilege Tax",
       "source_url": "https://www.glendale.co.us/355/Occupational-Privilege-Tax",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -426,7 +440,7 @@
       "status": "verified",
       "source_title": "City of Sheridan, Colorado: Occupational Privilege Tax",
       "source_url": "https://ci.sheridan.co.us/288/Occupational-Privilege-Tax",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -453,7 +467,7 @@
       "status": "verified",
       "source_title": "Colorado CDLE, Introductory Rates (2026)",
       "source_url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/introductory-rates",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -480,7 +494,7 @@
       "status": "verified",
       "source_title": "Colorado CDLE, Introductory Rates (2026)",
       "source_url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/introductory-rates",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -507,7 +521,7 @@
       "status": "verified",
       "source_title": "Colorado CDLE, Introductory Rates (2026)",
       "source_url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/introductory-rates",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -534,7 +548,7 @@
       "status": "verified",
       "source_title": "Colorado CDLE, Introductory Rates (2026)",
       "source_url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/introductory-rates",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     },
     {
@@ -751,6 +765,249 @@
       "source_title": "Colorado Secretary of State: Constitution of the State of Colorado, Article X, Section 20",
       "source_url": "https://www.coloradosos.gov/pubs/info_center/laws/COConstitution/ArticleXSection20.html",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Colorado sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.029,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax Guide",
+      "source_url": "https://tax.colorado.gov/sales-tax-guide",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Colorado sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Cities, counties and special districts levy sales taxes; the Department administers many of them, while home-rule cities may collect their own",
+      "unit": "text",
+      "basis": "",
+      "note": "State-administered local rates are in Department publication DR 1002 (Colorado Sales/Use Tax Rates).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax Guide",
+      "source_url": "https://tax.colorado.gov/sales-tax-guide",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Colorado sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt from state sales and use tax: food for home consumption as defined for SNAP; prepared food and food for immediate consumption are taxable. Local governments may tax food.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Private Letter Ruling PLR-25-004: Sales tax exemption for items sold by bakery",
+      "source_url": "https://tax.colorado.gov/sites/default/files/documents/PLR-25-004.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Colorado sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: prescription drugs dispensed in accordance with a practitioner's prescription.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales & Use Tax Topics: Medical Exemptions (revised July 2022)",
+      "source_url": "https://tax.colorado.gov/sites/default/files/documents/SUTT_Medical_Exemptions_July_2022.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Colorado sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.029,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Same rate as the state sales tax; some cities, counties and special districts also levy a use tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Consumer Use Tax Guide",
+      "source_url": "https://tax.colorado.gov/consumer-use-tax-guide",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Colorado sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Retail sales into Colorado by a retailer with no physical location there, current or previous calendar year: must be licensed and collect from this amount. A retailer below $100,000 in both the current and previous year is exempt from licensing and collection.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax Guide",
+      "source_url": "https://tax.colorado.gov/sales-tax-guide",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Colorado excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per cigarette)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.112,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax, 1 July 2024 to 30 June 2027. Rises to 13.2 cents per cigarette from 1 July 2027; modified risk tobacco products 7.2 cents. Sales tax also applies.",
+      "effective_from": "2024-07-01",
+      "effective_to": "2027-06-30",
+      "status": "verified",
+      "source_title": "Cigarette Tax",
+      "source_url": "https://tax.colorado.gov/cigarette-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Colorado excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.22,
+      "unit": "money",
+      "basis": "",
+      "note": "State excise tax on gasoline and gasohol. A road usage fee also applies per gallon: $0.05 from July 2025 to June 2026, $0.06 from July 2026 to June 2027, plus smaller fees.",
+      "effective_from": "2019-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Fuel Tax Guide",
+      "source_url": "https://tax.colorado.gov/fuel-tax-guide",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "co",
+      "region_name": "Colorado",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Colorado excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.205,
+      "unit": "money",
+      "basis": "",
+      "note": "State excise tax on diesel engine fuel. A road usage fee ($0.05 from July 2025, $0.06 from July 2026) and a bridge and tunnel impact fee ($0.07) also apply per gallon of special fuel.",
+      "effective_from": "2019-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Fuel Tax Guide",
+      "source_url": "https://tax.colorado.gov/fuel-tax-guide",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/colorado"
     }
   ]

@@ -13,30 +13,30 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 24,
+  "last_verified": "2026-11-22",
+  "row_count": 33,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=nc",
   "sources": [
     {
       "title": "NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers",
       "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form NC-4 Employee's Withholding Allowance Certificate (Web 10-25)",
       "url": "https://www.ncdor.gov/employees-withholding-allowance-certificate-0/open",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form NC-4 EZ Employee's Withholding Allowance Certificate (Web 10-25)",
       "url": "https://www.ncdor.gov/employees-withholding-allowance-certificate/open",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2025 Personal Taxes Bulletin (revised February 2026)",
       "url": "https://www.ncdor.gov/documents/bulletins/2025-personal-taxes-bulletin/open",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Session Law 2026-41 (Senate Bill 257), Section 44.1: G.S. 105-153.7 rate schedule",
@@ -46,7 +46,7 @@
     {
       "title": "North Carolina DES, Tax Rate Information",
       "url": "https://www.des.nc.gov/employers/tax-rate-information",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NCDOR: Corporate Income and Franchise Tax Rates",
@@ -62,6 +62,20 @@
       "title": "NCDOR Statistical Abstract: Table 51, Excise [Stamp] Tax on Conveyances (PDF)",
       "url": "https://ncdor.gov/documents/reports/table51-8/open",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Historical Total General State, Local, and Transit Sales and Use Tax Rates",
+      "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/historical-total-general-state-local-and-transit-sales-and-use-tax-rates",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Fuels Tax Rates",
+      "url": "https://www.ncdor.gov/taxes-forms/motor-fuels-tax/motor-fuels-tax-rates",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     }
   ],
   "licence": "CC BY 4.0",
@@ -119,7 +133,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -146,7 +160,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -173,7 +187,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -200,7 +214,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -227,7 +241,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -254,7 +268,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -281,7 +295,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -308,7 +322,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -335,7 +349,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -362,7 +376,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30, 2026 Income Tax Withholding Tables and Instructions for Employers (Web 11-25), 'New for 2026'",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -389,7 +403,7 @@
       "status": "verified",
       "source_title": "NCDOR NC-30 (2026), Section 12 Supplemental Wages",
       "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -416,7 +430,7 @@
       "status": "verified",
       "source_title": "North Carolina DES, Tax Rate Information",
       "source_url": "https://www.des.nc.gov/employers/tax-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -443,7 +457,7 @@
       "status": "verified",
       "source_title": "North Carolina DES, Tax Rate Information",
       "source_url": "https://www.des.nc.gov/employers/tax-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -470,7 +484,7 @@
       "status": "verified",
       "source_title": "North Carolina DES, Tax Rate Information",
       "source_url": "https://www.des.nc.gov/employers/tax-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -497,7 +511,7 @@
       "status": "verified",
       "source_title": "North Carolina DES, Tax Rate Information",
       "source_url": "https://www.des.nc.gov/employers/tax-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     },
     {
@@ -741,6 +755,249 @@
       "source_title": "NCDOR Statistical Abstract: Table 51, Excise [Stamp] Tax on Conveyances (PDF)",
       "source_url": "https://ncdor.gov/documents/reports/table51-8/open",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "North Carolina sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0475,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "General state rate of sales and use tax. In force since 1 July 2011.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Historical Total General State, Local, and Transit Sales and Use Tax Rates",
+      "source_url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/historical-total-general-state-local-and-transit-sales-and-use-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "North Carolina sales and use tax",
+      "group": "other",
+      "label": "County sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Counties levy local sales and use taxes on top of the 4.75% state rate; Durham, Mecklenburg, Orange and Wake also levy a 0.50% transit tax, and Mecklenburg an additional 1% from 1 July 2026",
+      "unit": "text",
+      "basis": "",
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Historical Total General State, Local, and Transit Sales and Use Tax Rates",
+      "source_url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/historical-total-general-state-local-and-transit-sales-and-use-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "North Carolina sales and use tax",
+      "group": "other",
+      "label": "Special-district sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Local transit sales and use tax (Durham, Mecklenburg, Orange and Wake counties).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Historical Total General State, Local, and Transit Sales and Use Tax Rates",
+      "source_url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/historical-total-general-state-local-and-transit-sales-and-use-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "North Carolina sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The state rate does not apply to qualifying food; a 2% local rate applies instead (candy, soft drinks, most prepared food, dietary supplements and vending-machine food are non-qualifying).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Food, Non-Qualifying Food, and Prepaid Meal Plans",
+      "source_url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/taxable-items/food-non-qualifying-food-and-prepaid-meal-plans",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "North Carolina sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0475,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The general state rate applies to sales and use tax alike.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Historical Total General State, Local, and Transit Sales and Use Tax Rates",
+      "source_url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/historical-total-general-state-local-and-transit-sales-and-use-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "North Carolina sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's gross sales sourced to North Carolina, previous or current calendar year: must register and collect above this amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Remote Sales",
+      "source_url": "https://ncdor.gov/remote-sales",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "North Carolina excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of motor fuel (gasoline and diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.41,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel excise tax for calendar 2026. Suspended (0 cents) from 10 October to 30 November 2026 under Session Law 2026-62; an inspection tax also applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Motor Fuels Tax Rates",
+      "source_url": "https://www.ncdor.gov/taxes-forms/motor-fuels-tax/motor-fuels-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "North Carolina excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of motor fuel (gasoline and diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel excise tax during the suspension period.",
+      "effective_from": "2026-10-10",
+      "effective_to": "2026-11-30",
+      "status": "verified",
+      "source_title": "Important Notice: Temporary Suspension of Motor Fuel Excise Tax and Dyed Diesel Enforcement",
+      "source_url": "https://ncdor.gov/important-notice-temporary-suspension-motor-fuel-excise-tax-and-dyed-diesel-enforcement",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nc",
+      "region_name": "North Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "North Carolina excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.45,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette excise tax (2.25 cents per cigarette).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tobacco Products Tax Bulletin (2025)",
+      "source_url": "https://www.ncdor.gov/documents/bulletins/2025-tobacco-products-tax-bulletin/open",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/north-carolina"
     }
   ]

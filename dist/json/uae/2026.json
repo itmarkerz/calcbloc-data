@@ -15,112 +15,110 @@
     "property-tax-under-review",
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-14",
-  "row_count": 125,
+  "last_verified": "2026-11-21",
+  "row_count": 166,
   "page_url": "https://calcbloc.com/uae/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/uae/2026",
   "sources": [
     {
-      "title": "u.ae: Taxation",
+      "title": "Taxation",
       "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
-      "retrievedAt": "2026-11-14",
-      "effectiveTo": null
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Cabinet Decision No. 49 of 2023 (natural persons)",
       "url": "https://tax.gov.ae/DataFolder/Files/Legislation/05-06-2023/3/Cabinet%20Decision%20No.%2049%20of%202023%20-%20for%20publishing.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Taxation of natural persons under the Corporate Tax Law (CTGTNP1)",
       "url": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%2025%2011%202023.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Cabinet Decision No. 116 of 2022 (Corporate Tax rates)",
       "url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Extension of Small Business Relief until 31 December 2029",
       "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Basic Tax Information Bulletin: Free Zone Persons",
       "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CT%20Bulletin/Basic%20Tax%20Information%20bulletin-%20Free%20Zone%20Person-English.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
-      "title": "Top-up Tax",
+      "title": "Domestic Minimum Top-up Tax",
       "url": "https://mof.gov.ae/en/public-finance/tax/uae-domestic-minimum-top-up-tax/",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Mandatory Registration (VAT)",
       "url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Voluntary Registration (VAT)",
       "url": "https://tax.gov.ae/en/content/voluntary.registration.aspx",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
-      "title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
+      "title": "Pensions and social security for UAE citizens",
       "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrievedAt": "2026-11-14",
-      "effectiveTo": null
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Pension Law: A Comprehensive Guide",
       "url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Insurance against job loss",
       "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "End of service benefits for workers in the private sector",
       "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Work permits",
       "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Starting a business in a free zone",
       "url": "https://u.ae/en/information-and-services/business/Doing-business/doing-business-in-free-zones/starting-a-business-in-a-free-zone",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "FAQs (freelancer permit)",
       "url": "https://rakez.com/en/faqs",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Residence visa for working outside the UAE",
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Issuance of the virtual work residence permit",
       "url": "https://www.gdrfad.gov.ae/en/services/f52024e3-b812-11ed-5210-4cd98f768936",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Green Residence Guide",
       "url": "https://icp.gov.ae/en/services/uae-green-residency/",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Golden visa",
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Federal Decree-Law No. 33 of 2021 regarding the regulation of employment relationship (Art. 51)",
@@ -135,82 +133,82 @@
     {
       "title": "Federal Decree-Law No. 47 of 2022 and its amendments (consolidated)",
       "url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Small Business Relief",
       "url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Ministerial Decision No. 131 of 2026 (Small Business Relief to 2029)",
       "url": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Basis of Taxation - Natural Person",
       "url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.natural.person.aspx",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Basis of Taxation Non-Residents",
       "url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.nonresidents.aspx",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Other taxes",
       "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Cabinet Decision No. 85 of 2022 (tax residency)",
       "url": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Federal Decree-Law No. 33 of 2021 (employment relationships)",
       "url": "https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Employment contracts: duration and models in the private sector",
       "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/employment-contracts-duration-and-models-in-the-private-sector",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Executive Council Resolution No. 30 of 2013 (Land Department fees)",
       "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Property Sale Registration",
       "url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "First-Time Home Buyer Programme",
       "url": "https://dubailand.gov.ae/en/eservices/first-time-home-buyer-overview/",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Executive Council Resolution No. 49 of 2018 (municipal service fees, Abu Dhabi)",
       "url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Sale Registration Of A Real Estate/ Real Estate Unit",
       "url": "https://ajman.ae/en/servicecatalog/services/3162",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Expatriates buying a property in the UAE",
       "url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Leasing a property in the UAE",
       "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "The UAE Government portal (u.ae): Payment of salaries/wages (last updated 14 October 2026)",
@@ -218,6 +216,36 @@
       "retrievedAt": "2026-11-09",
       "effectiveFrom": "2022-02-02",
       "effectiveTo": null
+    },
+    {
+      "title": "Ministry of Finance: Value Added Tax (VAT)",
+      "url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "Federal Tax Authority: Calculating excise tax according to a tiered-volumetric model for sweetened drinks",
+      "url": "https://tax.gov.ae/en/content/calculating.excise.tax.according.aspx",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "u.ae (UAE Government portal): Customs clearance and customs duty",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "Dubai Customs: Passenger Customs Guide (Version No. 6, 2025)",
+      "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "Dubai Executive Council Resolution No. (2) of 2014 Approving the Tourism Dirham Fee in the Emirate of Dubai (Dubai Legislation Portal, consolidated)",
+      "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(2)%20of%202014.html",
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "GPSSA FAQ: distribution of contributions due for insured individuals (Federal Law No. 7 of 1999); Federal Decree-Law No. 57 of 2023 (contribution salary limits)",
@@ -293,7 +321,7 @@
       "status": "verified",
       "source_title": "u.ae: Taxation; Cabinet Decision No. 49 of 2023 (natural persons and Corporate Tax)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -320,7 +348,7 @@
       "status": "verified",
       "source_title": "u.ae: Taxation; Cabinet Decision No. 49 of 2023 (natural persons and Corporate Tax)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -347,7 +375,7 @@
       "status": "verified",
       "source_title": "u.ae: Taxation; Cabinet Decision No. 49 of 2023 (natural persons and Corporate Tax)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -374,7 +402,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Cabinet Decision No. 116 of 2022 on the annual Taxable Income subject to Corporate Tax; MoF Small Business Relief extension (7 August 2026); FTA Free Zone Persons bulletin; MoF Top-up Tax",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -401,7 +429,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Cabinet Decision No. 116 of 2022 on the annual Taxable Income subject to Corporate Tax; MoF Small Business Relief extension (7 August 2026); FTA Free Zone Persons bulletin; MoF Top-up Tax",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -428,7 +456,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Cabinet Decision No. 116 of 2022 on the annual Taxable Income subject to Corporate Tax; MoF Small Business Relief extension (7 August 2026); FTA Free Zone Persons bulletin; MoF Top-up Tax",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -455,7 +483,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Cabinet Decision No. 116 of 2022 on the annual Taxable Income subject to Corporate Tax; MoF Small Business Relief extension (7 August 2026); FTA Free Zone Persons bulletin; MoF Top-up Tax",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -482,7 +510,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Cabinet Decision No. 116 of 2022 on the annual Taxable Income subject to Corporate Tax; MoF Small Business Relief extension (7 August 2026); FTA Free Zone Persons bulletin; MoF Top-up Tax",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -509,7 +537,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Small Business Relief (page last updated 6 May 2024)",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -536,7 +564,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Ministerial Decision No. 131 of 2026 Amending Certain Provisions of Ministerial Decision No. 73 of 2023 on Small Business Relief (issued 29 July 2026)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -563,7 +591,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Top-up Tax, Applying Top-up Tax in the UAE; MoF news of 7 February 2025 (Cabinet Decision No. 142 of 2024)",
       "source_url": "https://mof.gov.ae/en/public-finance/tax/uae-domestic-minimum-top-up-tax/",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -590,7 +618,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation - Natural Person",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.natural.person.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -617,7 +645,7 @@
       "status": "verified",
       "source_title": "u.ae: Other taxes (updated 28 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -644,7 +672,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -671,7 +699,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -698,7 +726,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -725,7 +753,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -752,7 +780,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -779,7 +807,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -806,7 +834,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -833,7 +861,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -860,7 +888,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -995,7 +1023,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Pension Fund: Pension Law, A Comprehensive Guide (8 April 2026)",
       "source_url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1022,7 +1050,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Pension Fund: Pension Law, A Comprehensive Guide (8 April 2026)",
       "source_url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1049,7 +1077,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Pension Fund: Pension Law, A Comprehensive Guide (8 April 2026)",
       "source_url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1076,7 +1104,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Pension Fund: Pension Law, A Comprehensive Guide (8 April 2026)",
       "source_url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1103,7 +1131,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Pension Fund: Pension Law, A Comprehensive Guide (8 April 2026)",
       "source_url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1130,7 +1158,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Pension Fund: Pension Law, A Comprehensive Guide (8 April 2026)",
       "source_url": "https://www.pension.gov.ae/Publications/20260408%20-%20Pension%20Guide_En.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1157,7 +1185,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1184,7 +1212,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1211,7 +1239,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1238,7 +1266,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1265,7 +1293,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1292,7 +1320,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1319,7 +1347,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1346,7 +1374,7 @@
       "status": "verified",
       "source_title": "The UAE Government portal (u.ae): End of service benefits for employees in the private sector (Article 51 of the UAE Labour Law)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1373,7 +1401,7 @@
       "status": "verified",
       "source_title": "The UAE Government portal (u.ae): End of service benefits for employees in the private sector (Article 51 of the UAE Labour Law)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1400,7 +1428,7 @@
       "status": "verified",
       "source_title": "The UAE Government portal (u.ae): End of service benefits for employees in the private sector (Article 51 of the UAE Labour Law)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1427,7 +1455,7 @@
       "status": "verified",
       "source_title": "The UAE Government portal (u.ae): End of service benefits for employees in the private sector (Article 51 of the UAE Labour Law)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1454,7 +1482,7 @@
       "status": "verified",
       "source_title": "The UAE Government portal (u.ae): End of service benefits for employees in the private sector (Article 51 of the UAE Labour Law)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1481,7 +1509,7 @@
       "status": "verified",
       "source_title": "u.ae: End of service benefits for workers in the private sector (updated 15 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1508,7 +1536,7 @@
       "status": "verified",
       "source_title": "u.ae: End of service benefits for workers in the private sector (updated 15 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1535,7 +1563,7 @@
       "status": "verified",
       "source_title": "u.ae: End of service benefits for workers in the private sector (updated 15 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1616,7 +1644,7 @@
       "status": "verified",
       "source_title": "u.ae: Work permits (updated 19 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1643,7 +1671,7 @@
       "status": "verified",
       "source_title": "u.ae: Starting a business in a free zone (updated 27 October 2026); RAKEZ FAQs",
       "source_url": "https://u.ae/en/information-and-services/business/Doing-business/doing-business-in-free-zones/starting-a-business-in-a-free-zone",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1670,7 +1698,7 @@
       "status": "verified",
       "source_title": "u.ae: Taxation; Cabinet Decision No. 49 of 2023 (natural persons and Corporate Tax)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1697,7 +1725,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1724,7 +1752,7 @@
       "status": "verified",
       "source_title": "u.ae: Residence visa for working outside the UAE (updated 7 August 2026); GDRFA Dubai: Issuance of the virtual work residence permit",
       "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1751,7 +1779,7 @@
       "status": "verified",
       "source_title": "u.ae: Residence visa for working outside the UAE (updated 7 August 2026); GDRFA Dubai: Issuance of the virtual work residence permit",
       "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1778,7 +1806,7 @@
       "status": "verified",
       "source_title": "ICP: Green Residence Guide (updated 12 September 2026)",
       "source_url": "https://icp.gov.ae/en/services/uae-green-residency/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1805,7 +1833,7 @@
       "status": "verified",
       "source_title": "ICP: Green Residence Guide (updated 12 September 2026)",
       "source_url": "https://icp.gov.ae/en/services/uae-green-residency/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1832,7 +1860,7 @@
       "status": "verified",
       "source_title": "ICP: Green Residence Guide (updated 12 September 2026)",
       "source_url": "https://icp.gov.ae/en/services/uae-green-residency/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1859,7 +1887,7 @@
       "status": "verified",
       "source_title": "u.ae: Golden visa (updated 28 July 2026; table source: ICP)",
       "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1886,7 +1914,7 @@
       "status": "verified",
       "source_title": "u.ae: Golden visa (updated 28 July 2026; table source: ICP)",
       "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1913,7 +1941,7 @@
       "status": "verified",
       "source_title": "u.ae: Golden visa (updated 28 July 2026; table source: ICP)",
       "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1940,7 +1968,7 @@
       "status": "verified",
       "source_title": "u.ae: Other taxes (updated 28 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1967,7 +1995,7 @@
       "status": "verified",
       "source_title": "u.ae: Taxation; Cabinet Decision No. 49 of 2023 (natural persons and Corporate Tax)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -1994,7 +2022,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation Non-Residents",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.nonresidents.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2021,7 +2049,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Cabinet Decision No. 85 of 2022 on the Determination of Tax Residency (unofficial translation)",
       "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2048,7 +2076,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Cabinet Decision No. 85 of 2022 on the Determination of Tax Residency (unofficial translation)",
       "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2075,7 +2103,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Cabinet Decision No. 85 of 2022 on the Determination of Tax Residency (unofficial translation)",
       "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2102,7 +2130,7 @@
       "status": "verified",
       "source_title": "u.ae: Other taxes (updated 28 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2129,7 +2157,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2156,7 +2184,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2183,7 +2211,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2210,7 +2238,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2237,7 +2265,7 @@
       "status": "verified",
       "source_title": "u.ae: Insurance against job loss (updated 8 December 2025)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2264,7 +2292,7 @@
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2318,7 +2346,7 @@
       "status": "verified",
       "source_title": "u.ae: Federal Decree-Law No. (33) of 2021 Regarding the Regulation of Employment Relationships (English translation published on the UAE government portal)",
       "source_url": "https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2345,7 +2373,7 @@
       "status": "verified",
       "source_title": "u.ae: Federal Decree-Law No. (33) of 2021 Regarding the Regulation of Employment Relationships (English translation published on the UAE government portal)",
       "source_url": "https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2372,7 +2400,7 @@
       "status": "verified",
       "source_title": "u.ae: Work permits (updated 19 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2399,7 +2427,7 @@
       "status": "verified",
       "source_title": "u.ae: Work permits (updated 19 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2426,7 +2454,7 @@
       "status": "verified",
       "source_title": "u.ae: Federal Decree-Law No. (33) of 2021 Regarding the Regulation of Employment Relationships (English translation published on the UAE government portal)",
       "source_url": "https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2453,7 +2481,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated English text, v13.1.26; amended by Decree-Laws 60/2023, 40/2024 and 28/2025)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2480,7 +2508,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation - Natural Person",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.natural.person.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2507,7 +2535,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2534,7 +2562,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Small Business Relief (page last updated 6 May 2024)",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2561,7 +2589,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Small Business Relief (page last updated 6 May 2024)",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2588,7 +2616,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Small Business Relief (page last updated 6 May 2024)",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2615,7 +2643,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Small Business Relief (page last updated 6 May 2024)",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2642,7 +2670,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Ministerial Decision No. 131 of 2026 Amending Certain Provisions of Ministerial Decision No. 73 of 2023 on Small Business Relief (issued 29 July 2026)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2669,7 +2697,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2696,7 +2724,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Mandatory Registration; Voluntary Registration; u.ae: Register for VAT (updated 28 October 2026)",
       "source_url": "https://www.tax.gov.ae/en/content/mandatory.registration.aspx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2723,7 +2751,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated English text, v13.1.26; amended by Decree-Laws 60/2023, 40/2024 and 28/2025)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2750,7 +2778,7 @@
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation Non-Residents",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.nonresidents.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2777,7 +2805,7 @@
       "status": "verified",
       "source_title": "Ministry of Finance: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated English text, v13.1.26; amended by Decree-Laws 60/2023, 40/2024 and 28/2025)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2804,7 +2832,7 @@
       "status": "verified",
       "source_title": "u.ae: Other taxes (updated 28 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2831,7 +2859,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2858,7 +2886,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2885,7 +2913,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2912,7 +2940,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -2939,7 +2967,7 @@
       "status": "verified",
       "source_title": "u.ae: Expatriates buying a property in the UAE (updated 2 November 2026)",
       "source_url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3020,7 +3048,7 @@
       "status": "verified",
       "source_title": "Dubai Legislation Portal: Executive Council Resolution No. (30) of 2013 Determining the Fees of the Land Department (issued 18 September 2013), Schedule",
       "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3047,7 +3075,7 @@
       "status": "verified",
       "source_title": "Dubai Land Department: Property Sale Registration (site last updated 10 November 2026)",
       "source_url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3074,7 +3102,7 @@
       "status": "verified",
       "source_title": "Dubai Land Department: Property Sale Registration (site last updated 10 November 2026)",
       "source_url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3101,7 +3129,7 @@
       "status": "verified",
       "source_title": "Dubai Land Department: Property Sale Registration (site last updated 10 November 2026)",
       "source_url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3128,7 +3156,7 @@
       "status": "verified",
       "source_title": "Dubai Land Department: Property Sale Registration (site last updated 10 November 2026)",
       "source_url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3155,7 +3183,7 @@
       "status": "verified",
       "source_title": "Dubai Land Department: Property Sale Registration (site last updated 10 November 2026)",
       "source_url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3182,7 +3210,7 @@
       "status": "verified",
       "source_title": "Dubai Legislation Portal: Executive Council Resolution No. (30) of 2013 Determining the Fees of the Land Department (issued 18 September 2013), Schedule",
       "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3209,7 +3237,7 @@
       "status": "verified",
       "source_title": "Dubai Land Department: First-Time Home Buyer Programme",
       "source_url": "https://dubailand.gov.ae/en/eservices/first-time-home-buyer-overview/",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3236,7 +3264,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3263,7 +3291,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3290,7 +3318,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3317,7 +3345,7 @@
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3344,7 +3372,7 @@
       "status": "verified",
       "source_title": "Government of Ajman service directory: Department of Land and Real Estate Regulation, Sale Registration Of A Real Estate/ Real Estate Unit (last update 11 November 2026)",
       "source_url": "https://ajman.ae/en/servicecatalog/services/3162",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3371,7 +3399,7 @@
       "status": "verified",
       "source_title": "Government of Ajman service directory: Department of Land and Real Estate Regulation, Sale Registration Of A Real Estate/ Real Estate Unit (last update 11 November 2026)",
       "source_url": "https://ajman.ae/en/servicecatalog/services/3162",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3398,7 +3426,7 @@
       "status": "verified",
       "source_title": "u.ae: Expatriates buying a property in the UAE (updated 2 November 2026)",
       "source_url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3436,8 +3464,845 @@
       "currency": "AED",
       "tax_year": "2026",
       "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Zero-rated: exports of goods and services to outside the GCC",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Zero-rated: international transportation and related supplies",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Zero-rated: certain sea, air and land means of transport (e.g. aircraft and ships)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Zero-rated: investment-grade precious metals (e.g. gold and silver of 99% purity)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Zero-rated: first supply of new residential property within three years of construction",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Zero-rated: designated education and healthcare services and related goods and services",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Commercial property (sales and leases)",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Exempt: residential property (sales and leases, other than the zero-rated first supply)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Exempt; input tax on related costs cannot be recovered",
+      "unit": "text",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vat-categories",
+      "section": "VAT: zero-rated and exempt supplies",
+      "group": "other",
+      "label": "Banking-sector activities",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Partly exempt: input tax is apportioned between taxable and exempt supplies",
+      "unit": "text",
+      "basis": "",
+      "note": "The standard rate (5%) and the registration thresholds are in the VAT section above.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Tobacco and tobacco products",
+      "from": null,
+      "to": null,
+      "rate": 1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rates of 100% apply to the excise price (the higher of the retail price and the price on the FTA's published list). Sweetened drinks are taxed per litre by sugar content from 1 January 2026 (tiered volumetric model).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Liquids for electronic smoking devices",
+      "from": null,
+      "to": null,
+      "rate": 1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rates of 100% apply to the excise price (the higher of the retail price and the price on the FTA's published list). Sweetened drinks are taxed per litre by sugar content from 1 January 2026 (tiered volumetric model).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Electronic smoking devices and tools",
+      "from": null,
+      "to": null,
+      "rate": 1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rates of 100% apply to the excise price (the higher of the retail price and the price on the FTA's published list). Sweetened drinks are taxed per litre by sugar content from 1 January 2026 (tiered volumetric model).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Energy drinks",
+      "from": null,
+      "to": null,
+      "rate": 1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rates of 100% apply to the excise price (the higher of the retail price and the price on the FTA's published list). Sweetened drinks are taxed per litre by sugar content from 1 January 2026 (tiered volumetric model).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Sweetened drinks with 8 g or more sugar or sweeteners per 100 ml (AED per litre)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.09,
+      "unit": "money",
+      "basis": "",
+      "note": "Rates of 100% apply to the excise price (the higher of the retail price and the price on the FTA's published list). Sweetened drinks are taxed per litre by sugar content from 1 January 2026 (tiered volumetric model).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Sweetened drinks with 5 g to under 8 g per 100 ml (AED per litre)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.79,
+      "unit": "money",
+      "basis": "",
+      "note": "Cabinet Decision No. 197 of 2025 and the Ministry of Finance give AED 0.79; the FTA's calculation page shows AED 0.97.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Excise tax (Cabinet Decision No. 197 of 2025, from 1 January 2026)",
+      "group": "other",
+      "label": "Sweetened drinks with less than 5 g per 100 ml, or only artificial sweeteners",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0,
+      "unit": "money",
+      "basis": "",
+      "note": "Rates of 100% apply to the excise price (the higher of the retail price and the price on the FTA's published list). Sweetened drinks are taxed per litre by sugar content from 1 January 2026 (tiered volumetric model).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Dubai: five-star or higher hotel or resort, luxury hotel apartment (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 20,
+      "unit": "money",
+      "basis": "",
+      "note": "Charged per occupied room per night (Dubai: for at most 30 consecutive nights, per u.ae). Other charges hotels and restaurants may add (u.ae): 10% municipality fees, a city tax of 6% to 10%, a 6% tourism fee and a 10% service charge, depending on the emirate.",
+      "effective_from": "2014-03-31",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Executive Council Resolution No. (2) of 2014 Approving the Tourism Dirham Fee in the Emirate of Dubai (Dubai Legislation Portal, consolidated)",
+      "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(2)%20of%202014.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Dubai: four-star hotel or resort, deluxe hotel apartment, luxury holiday home (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 15,
+      "unit": "money",
+      "basis": "",
+      "note": "Charged per occupied room per night (Dubai: for at most 30 consecutive nights, per u.ae). Other charges hotels and restaurants may add (u.ae): 10% municipality fees, a city tax of 6% to 10%, a 6% tourism fee and a 10% service charge, depending on the emirate.",
+      "effective_from": "2014-03-31",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Executive Council Resolution No. (2) of 2014 Approving the Tourism Dirham Fee in the Emirate of Dubai (Dubai Legislation Portal, consolidated)",
+      "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(2)%20of%202014.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Dubai: three- and two-star hotels, standard hotel apartment, standard holiday home (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 10,
+      "unit": "money",
+      "basis": "",
+      "note": "Charged per occupied room per night (Dubai: for at most 30 consecutive nights, per u.ae). Other charges hotels and restaurants may add (u.ae): 10% municipality fees, a city tax of 6% to 10%, a 6% tourism fee and a 10% service charge, depending on the emirate.",
+      "effective_from": "2014-03-31",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Executive Council Resolution No. (2) of 2014 Approving the Tourism Dirham Fee in the Emirate of Dubai (Dubai Legislation Portal, consolidated)",
+      "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(2)%20of%202014.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Dubai: one-star or budget hotel, guest house (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 7,
+      "unit": "money",
+      "basis": "",
+      "note": "Charged per occupied room per night (Dubai: for at most 30 consecutive nights, per u.ae). Other charges hotels and restaurants may add (u.ae): 10% municipality fees, a city tax of 6% to 10%, a 6% tourism fee and a 10% service charge, depending on the emirate.",
+      "effective_from": "2014-03-31",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Executive Council Resolution No. (2) of 2014 Approving the Tourism Dirham Fee in the Emirate of Dubai (Dubai Legislation Portal, consolidated)",
+      "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(2)%20of%202014.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Ras Al Khaimah: tourism fee per room per night (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 15,
+      "unit": "money",
+      "basis": "",
+      "note": "Charged per occupied room per night (Dubai: for at most 30 consecutive nights, per u.ae). Other charges hotels and restaurants may add (u.ae): 10% municipality fees, a city tax of 6% to 10%, a 6% tourism fee and a 10% service charge, depending on the emirate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Other taxes (updated 28 October 2026)",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Abu Dhabi: fee on the hotel bill (as announced in May 2016)",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Plus AED 15 per room per night as announced then; current amounts not confirmed.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "u.ae: Other taxes (updated 28 October 2026): Abu Dhabi hotel fees as announced in May 2016 (NOT READ in a current Abu Dhabi source)",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tourism Dirham and hotel fees by emirate",
+      "group": "other",
+      "label": "Municipality fees on hotel and restaurant bills (where charged)",
+      "from": null,
+      "to": null,
+      "rate": 0.1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "As listed by u.ae; the rate depends on the emirate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Other taxes (updated 28 October 2026)",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "General customs duty (share of the CIF value)",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Customs clearance and customs duty",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Dubai: alcohol",
+      "from": null,
+      "to": null,
+      "rate": 0.5,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Customs clearance and customs duty",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Dubai: cigarettes",
+      "from": null,
+      "to": null,
+      "rate": 1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Customs clearance and customs duty",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Goods of GCC origin (at least 40% GCC raw materials)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Treated as local goods (no customs duty)",
+      "unit": "text",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Customs clearance and customs duty",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Traveller allowance: gifts up to (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 3000,
+      "unit": "money",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Customs: Passenger Customs Guide (Version No. 6, 2025)",
+      "source_url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Traveller allowance: tobacco",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "200 cigarettes, or 50 cigars, or 500 g of tobacco",
+      "unit": "text",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Customs: Passenger Customs Guide (Version No. 6, 2025)",
+      "source_url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Traveller allowance: alcohol",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Up to 4 litres, or 2 cartons of 24 cans of beer (355 ml each); excess confiscated",
+      "unit": "text",
+      "basis": "",
+      "note": "The UAE applies the GCC common external tariff (Harmonized System codes, GCC extensions). Import VAT is charged at the standard 5% rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Customs: Passenger Customs Guide (Version No. 6, 2025)",
+      "source_url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "customs",
+      "section": "Customs duty, import VAT and travel allowances",
+      "group": "other",
+      "label": "Declaration of cash, cheques, precious metals or stones above (AED)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 60000,
+      "unit": "money",
+      "basis": "",
+      "note": "Passengers aged 18 and over; amounts held by minors count towards the accompanying adult's limit.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Customs: Passenger Customs Guide (Version No. 6, 2025)",
+      "source_url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Corporate tax [national]",
       "from": null,
@@ -3446,13 +4311,13 @@
       "value": "0% on taxable income up to AED 375,000, 9% above; 0% on the qualifying income of Qualifying Free Zone Persons; 15% minimum effective rate (domestic top-up tax) for multinational groups with revenue of €750 million or more from 2025; natural persons only above AED 1,000,000 of business turnover; Dubai: 20% tax on foreign banks (corporate tax deducted). Paid by companies and other juridical persons, natural persons in business above the turnover threshold, and non-residents with a permanent establishment in the UAE. Federal Decree-Law No. 47 of 2022, Art. 3; Cabinet Decisions No. 116 of 2022, No. 49 of 2023 and No. 142 of 2024; Dubai Law No. 1 of 2024.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2023-06-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "Ministry of Finance: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated English text, v13.1.26; amended by Decree-Laws 60/2023, 40/2024 and 28/2025)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3464,7 +4329,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Tax on branch profits and distributed profits [national]",
       "from": null,
@@ -3473,13 +4338,13 @@
       "value": "none: no branch profits tax; 0% withholding tax on UAE-source income of non-residents; dividends from UAE companies are exempt income for the receiving company. Paid by no one (the withholding rate is 0%). Federal Decree-Law No. 47 of 2022, Art. 11(5), 12(3), 22 and 45.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2023-06-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "Ministry of Finance: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated English text, v13.1.26; amended by Decree-Laws 60/2023, 40/2024 and 28/2025)",
       "source_url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3491,7 +4356,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Self-employed contributions (pensions and social security) [national]",
       "from": null,
@@ -3500,13 +4365,13 @@
       "value": "none for expatriates: the pension schemes cover UAE nationals (employees: 11% insured, 15% employer) and GCC nationals under their own country's law; a GPSSA scheme for self-employed UAE nationals is under review. Paid by no one for expatriate self-employed people. Federal Decree-Law No. 57 of 2023; Federal Law No. 7 of 1999; GCC Insurance Protection Extension.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "u.ae: Pensions and social security for UAE citizens (updated 14 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-uae-government-sector/pensions-and-social-security-for-uae-citizens",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3518,7 +4383,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Contractor or employee: Labour Law test and freelance permits [national]",
       "from": null,
@@ -3527,13 +4392,13 @@
       "value": "no withholding on payments to contractors; an employee works under the employer's supervision and direction for a wage; freelancers work under a freelance permit; a natural person's business pays Corporate Tax only above AED 1,000,000 of turnover. Paid by the contractor (Corporate Tax and VAT where the thresholds are passed). Federal Decree-Law No. 33 of 2021, Art. 1 and 7; Federal Decree-Law No. 47 of 2022, Art. 45; Cabinet Decision No. 49 of 2023.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "u.ae: Federal Decree-Law No. (33) of 2021 Regarding the Regulation of Employment Relationships (English translation published on the UAE government portal)",
       "source_url": "https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3545,7 +4410,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Simplified regime: Small Business Relief [national]",
       "from": null,
@@ -3554,13 +4419,13 @@
       "value": "revenue up to AED 3,000,000 in the current and all previous tax periods; treated as having no taxable income; tax periods ending on or before 31 December 2029; VAT registration mandatory above AED 375,000. Paid by no one: it is a relief that resident persons can elect. Federal Decree-Law No. 47 of 2022, Art. 21; Ministerial Decisions No. 73 of 2023 and No. 131 of 2026.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2023-06-01",
       "effective_to": "2029-12-31",
       "status": "verified",
       "source_title": "Federal Tax Authority: Corporate Tax topics, Small Business Relief (page last updated 6 May 2024)",
       "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/small.business.relief.23.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3572,7 +4437,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Non-resident tax on employment income [national]",
       "from": null,
@@ -3581,13 +4446,13 @@
       "value": "none: no income tax on individuals, and wages are outside Corporate Tax for resident and non-resident natural persons; tax residence after 183 days (90 days with conditions). Paid by no one. Cabinet Decision No. 49 of 2023, Art. 2; Cabinet Decision No. 85 of 2022, Art. 4.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "u.ae: Other taxes (updated 28 October 2026)",
       "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3599,7 +4464,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Property tax: emirate fees on rent and vacant land [emirate]",
       "from": null,
@@ -3608,13 +4473,13 @@
       "value": "no federal property tax confirmed (under review); Abu Dhabi: 5% of the rental value a year from tenants (at least AED 450; nationals exempt for their homes) and 1% to 4% a year on vacant non-residential land; Dubai housing fee on rent under review. Paid by tenants, and owners of vacant non-residential land in Abu Dhabi. Abu Dhabi Executive Council Resolution No. 49 of 2018, Art. 4 and 8.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2018-05-27",
       "effective_to": null,
       "status": "verified",
       "source_title": "Abu Dhabi Real Estate Centre: Chairman of the Executive Council Resolution No. (49) of 2018 Concerning Municipal Service Fees in the Emirate of Abu Dhabi (issued 27 May 2018), in Real Estate Legislations",
       "source_url": "https://adrec.gov.ae/-/media/503822FDAC82458AA6CB89BAF21C15E1.ashx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     },
     {
@@ -3626,7 +4491,7 @@
       "tax_year": "2026",
       "is_current_year": true,
       "section_id": "tax-inventory",
-      "section": "Taxes and charges: corporate, contractor, non-resident and property",
+      "section": "Taxes and charges in the UAE: the full list",
       "group": "other",
       "label": "Property transfer fees (registration fees) [emirate]",
       "from": null,
@@ -3635,13 +4500,283 @@
       "value": "Dubai: 4% of the sale value (2% seller, 2% buyer); Abu Dhabi: 1% to 4% set by the Executive Committee, in equal shares (rate applied under review); Ajman: 2% for UAE and GCC citizens, 3% for others, paid by the buyer. Paid by buyers and sellers. Dubai Executive Council Resolution No. 30 of 2013; Abu Dhabi Executive Council Resolution No. 49 of 2018; Ajman Department of Land and Real Estate Regulation fee list.",
       "unit": "text",
       "basis": "",
-      "note": "This list covers corporate tax, self-employment and contractor rules, non-resident pay and property charges; income tax, pensions, VAT and gratuity are in the sections above. Each row has its own official source.",
+      "note": "Personal income tax (none), corporate tax, VAT, pensions, unemployment insurance and gratuity are in the sections above. Each row has its own official source. Not stored, for lack of an official page read: church tax, wealth, inheritance and gift taxes, Emiratisation contributions, local business licence fees, vehicle fees, environmental taxes, departure charges, stamp duties and broadcasting fees.",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "Dubai Legislation Portal: Executive Council Resolution No. (30) of 2013 Determining the Fees of the Land Department (issued 18 September 2013), Schedule",
       "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Surcharges on income tax [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "none: there is no income tax on individuals. Paid by no one. u.ae: the UAE does not levy income tax on individuals.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A2",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "u.ae (UAE Government portal): Other taxes (updated 28 October 2026)",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Local income tax on individuals (emirate level) [emirate]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "none for individuals; Dubai taxes foreign banks at 20% (Law No. 1 of 2024). Paid by no one (foreign banks in Dubai pay the bank tax). u.ae: the UAE does not levy income tax on individuals.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A3",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "u.ae (UAE Government portal): Other taxes (updated 28 October 2026)",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Capital gains tax for individuals [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "none: personal investment income is not a business activity, so it is outside Corporate Tax. Paid by no one. Cabinet Decision No. 49 of 2023 (FTA guidance).",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A5",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation - Natural Person",
+      "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.natural.person.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Withholding tax on payments to non-residents (dividends, interest, royalties) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "0% on UAE-source income of non-residents. Paid by no one (0% rate). Federal Decree-Law No. 47 of 2022 (FTA guidance).",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A6; detailed table: distributed-profits",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation Non-Residents",
+      "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.nonresidents.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Tax on rental income and pension income of individuals [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "none: real estate investment income and wages are not business activities. Paid by no one. Cabinet Decision No. 49 of 2023 (FTA guidance).",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A7",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Federal Tax Authority: Corporate Tax topics, Basis of Taxation - Natural Person",
+      "source_url": "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.natural.person.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "VAT: zero-rated and exempt supplies [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "0% on exports outside the GCC, international transport, investment precious metals, first sales of new homes, designated education and healthcare; residential property exempt. Paid by consumers (collected by registered businesses). VAT law (Ministry of Finance: zero-rated sectors and real estate).",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item D1; detailed table: vat-categories",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Value Added Tax (VAT)",
+      "source_url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Municipal sales tax on hotel and restaurant bills (municipality fees) [emirate]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "10% municipality fees and city taxes of 6% to 10% where charged, depending on the emirate. Paid by hotel and restaurant customers. emirate rules (as listed by u.ae).",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item D2; detailed table: tourist-tax",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Other taxes (updated 28 October 2026)",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Excise tax [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "100% on tobacco, electronic smoking products and energy drinks; sweetened drinks AED 1.09 per litre (8 g sugar or more per 100 ml) or AED 0.79 (5 g to under 8 g). Paid by importers, producers and stockpilers (passed on in the price). Federal Decree-Law No. 7 of 2017 on Excise Tax; Cabinet Decision No. 197 of 2025.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item D3; detailed table: excise",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cabinet Decision No. 197 of 2025 on excise goods, tax rates and the excise price (Federal Tax Authority; as published by the Ministry of Finance)",
+      "source_url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Tourist tax: Tourism Dirham and hotel tourism fees [emirate]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Dubai AED 7 to 20 per room per night by category; Ras Al Khaimah AED 15. Paid by hotel guests. Dubai Executive Council Resolution No. 2 of 2014; emirate rules.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item F3; detailed table: tourist-tax",
+      "effective_from": "2014-03-31",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Dubai Executive Council Resolution No. (2) of 2014 Approving the Tourism Dirham Fee in the Emirate of Dubai (Dubai Legislation Portal, consolidated)",
+      "source_url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(2)%20of%202014.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/uae/tax-tables/2026"
+    },
+    {
+      "country": "uae",
+      "country_name": "United Arab Emirates",
+      "region_code": "",
+      "region_name": "",
+      "currency": "AED",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Taxes and charges in the UAE: the full list",
+      "group": "other",
+      "label": "Customs: duty, import VAT, traveller allowances and cash declaration [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "5% of CIF value in general (Dubai: 50% on alcohol, 100% on cigarettes); gifts up to AED 3,000 duty free; cash above AED 60,000 declared. Paid by importers and travellers. GCC customs union tariff (u.ae); Dubai Customs Passenger Customs Guide.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item G1; detailed table: customs",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "u.ae (UAE Government portal): Customs clearance and customs duty",
+      "source_url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/uae/tax-tables/2026"
     }
   ]

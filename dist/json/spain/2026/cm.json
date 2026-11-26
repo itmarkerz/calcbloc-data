@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 10,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-la-mancha",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=cm",
@@ -39,10 +39,9 @@
       "retrievedAt": "2026-10-20"
     },
     {
-      "title": "Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha, artículos 19 y 21 (BOE, texto consolidado, última actualización publicada el 30/03/2026)",
+      "title": "Ley 8/2013 (Castilla-La Mancha), art. 13 bis",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
-      "retrievedAt": "2026-11-13",
-      "effectiveTo": null
+      "retrievedAt": "2026-11-22"
     }
   ],
   "licence": "CC BY 4.0",
@@ -100,7 +99,7 @@
       "status": "verified",
       "source_title": "Ley 8/2013 (Castilla-La Mancha), art. 13 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-la-mancha"
     },
     {
@@ -127,7 +126,7 @@
       "status": "verified",
       "source_title": "Ley 8/2013 (Castilla-La Mancha), art. 13 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-la-mancha"
     },
     {
@@ -154,7 +153,7 @@
       "status": "verified",
       "source_title": "Ley 8/2013 (Castilla-La Mancha), art. 13 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-la-mancha"
     },
     {
@@ -181,7 +180,7 @@
       "status": "verified",
       "source_title": "Ley 8/2013 (Castilla-La Mancha), art. 13 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-la-mancha"
     },
     {
@@ -208,7 +207,7 @@
       "status": "verified",
       "source_title": "Ley 8/2013 (Castilla-La Mancha), art. 13 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-la-mancha"
     },
     {

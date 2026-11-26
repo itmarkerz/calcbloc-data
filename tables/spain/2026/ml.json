@@ -51,7 +51,7 @@
       "source": {
         "title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-        "retrievedAt": "2026-10-25"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true,
       "basis": "General taxable base, per year (the regional half, added to the state scale)"
@@ -76,7 +76,7 @@
       "source": {
         "title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
         "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-        "retrievedAt": "2026-10-25"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -114,13 +114,45 @@
         "effectiveTo": null
       },
       "verified": true
+    },
+    {
+      "id": "sales-tax",
+      "title": "Production, services and import tax (IPSI), Melilla",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Lowest rate the city may set",
+          "value": 0.005,
+          "unit": "rate"
+        },
+        {
+          "label": "Highest rate the city may set",
+          "value": 0.1,
+          "unit": "rate"
+        },
+        {
+          "label": "Production and imports",
+          "value": "Must be taxed at the same rate",
+          "unit": "text"
+        }
+      ],
+      "source": {
+        "title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "1997-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "Melilla is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance."
     }
   ],
   "sources": [
     {
       "title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Reglamento del IRPF (RD 439/2007), arts. 80–87",
@@ -130,7 +162,7 @@
     {
       "title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
       "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tributación autonómica. Medidas 2026, capítulos I y II",
@@ -142,6 +174,13 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrievedAt": "2026-11-13",
       "effectiveTo": null
+    },
+    {
+      "title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "1997-01-01",
+      "effectiveTo": null
     }
   ],
   "requested_year": "2026",
@@ -149,6 +188,20 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 2,
+  "version_date": "2026-11-21",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-21"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "regional-irpf",
@@ -161,8 +214,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "",
       "from": 0,
       "to": 12450,
@@ -181,8 +240,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "",
       "from": 12450,
       "to": 20200,
@@ -201,8 +266,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "",
       "from": 20200,
       "to": 35200,
@@ -221,8 +292,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "",
       "from": 35200,
       "to": 60000,
@@ -241,8 +318,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "",
       "from": 60000,
       "to": null,
@@ -261,8 +344,14 @@
       "effective_to": "2026-12-31",
       "source_title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
       "source_url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "relief.credit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "Deduction from the tax on income earned there (art. 68.4)",
       "from": null,
       "to": null,
@@ -281,8 +370,14 @@
       "effective_to": "2026-12-31",
       "source_title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
       "source_url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "relief.credit",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "Withholding multiplied by",
       "from": null,
       "to": null,
@@ -303,6 +398,12 @@
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "property.transfer",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "Transfer tax on property: state rate",
       "from": null,
       "to": null,
@@ -323,6 +424,12 @@
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "property.transfer",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "Relief on the transfer tax for property in Melilla (share of the tax)",
       "from": null,
       "to": null,
@@ -343,6 +450,12 @@
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "property.transfer",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "Stamp duty on notarial deeds (AJD): state rate",
       "from": null,
       "to": null,
@@ -363,12 +476,96 @@
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 2,
+      "tax_type": "property.transfer",
+      "jurisdiction": "es-ml",
+      "level": "national",
       "label": "Relief on the AJD where the registry is in Melilla (share of the tax)",
       "from": null,
       "to": null,
       "rate": 0.5,
       "value": null,
       "unit": "rate"
+    },
+    {
+      "section_id": "sales-tax",
+      "section": "Production, services and import tax (IPSI), Melilla",
+      "group": "other",
+      "basis": "",
+      "note": "Melilla is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance.",
+      "tax_year": "2026",
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "source_title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "1997-01-01",
+      "table_version": 2,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "es-ml",
+      "level": "state",
+      "label": "Lowest rate the city may set",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "sales-tax",
+      "section": "Production, services and import tax (IPSI), Melilla",
+      "group": "other",
+      "basis": "",
+      "note": "Melilla is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance.",
+      "tax_year": "2026",
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "source_title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "1997-01-01",
+      "table_version": 2,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "es-ml",
+      "level": "state",
+      "label": "Highest rate the city may set",
+      "from": null,
+      "to": null,
+      "rate": 0.1,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "sales-tax",
+      "section": "Production, services and import tax (IPSI), Melilla",
+      "group": "other",
+      "basis": "",
+      "note": "Melilla is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance.",
+      "tax_year": "2026",
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "source_title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "1997-01-01",
+      "table_version": 2,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "es-ml",
+      "level": "state",
+      "label": "Production and imports",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Must be taxed at the same rate",
+      "unit": "text"
     }
   ],
   "pageUrl": "https://calcbloc.com/spain/tax-tables/2026/melilla",

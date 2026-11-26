@@ -31,7 +31,7 @@
       "source": {
         "title": "South Dakota Department of Revenue, Individuals — Taxes (Income Tax)",
         "url": "https://dor.sd.gov/individuals/taxes/",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -65,7 +65,7 @@
       "source": {
         "title": "South Dakota Department of Labor & Regulation, Reemployment Assistance for Businesses: 2026 Wage Base and Rate Information; New Employer Tax Rates",
         "url": "https://dlr.sd.gov/ra/businesses/default.aspx",
-        "retrievedAt": "2026-10-20"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true,
       "note": "South Dakota new employers pay 1.20% reemployment assistance tax plus a 0.55% investment fee (1.75%) in their first year on the first $15,000 (1.55% in years 2 and 3 with a positive balance; construction 6.00% + 0.55%)."
@@ -210,23 +210,281 @@
       },
       "verified": true,
       "note": "Taxes on the transfer of real estate. Each row has its own official source."
+    },
+    {
+      "id": "state-sales-tax",
+      "title": "South Dakota sales and use tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "State sales tax rate",
+          "value": 0.042,
+          "unit": "rate",
+          "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+          "source": {
+            "title": "Sales and Use Tax Guide (July 2026)",
+            "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.sales.state.rate.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        },
+        {
+          "label": "City sales tax: lowest rate",
+          "value": 0.01,
+          "unit": "rate",
+          "note": "Municipal sales and use tax: lowest rate.",
+          "source": {
+            "title": "Sales and Use Tax Guide (July 2026)",
+            "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.sales.city.floor.2026",
+            "taxType": "consumption.sales.city",
+            "jurisdiction": "us-sd",
+            "level": "municipal"
+          }
+        },
+        {
+          "label": "City sales tax: highest rate",
+          "value": 0.02,
+          "unit": "rate",
+          "note": "Municipal sales and use tax: highest rate. A municipal gross receipts tax applies on top to alcohol, eating establishments, lodging and admissions.",
+          "source": {
+            "title": "Sales and Use Tax Guide (July 2026)",
+            "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.sales.city.cap.2026",
+            "taxType": "consumption.sales.city",
+            "jurisdiction": "us-sd",
+            "level": "municipal"
+          }
+        },
+        {
+          "label": "Use tax rate",
+          "value": 0.042,
+          "unit": "rate",
+          "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The use tax rate is the same as the sales tax rate.",
+          "source": {
+            "title": "Sales and Use Tax Guide (July 2026)",
+            "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.sales.use.rate.2026",
+            "taxType": "consumption.sales.use",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Remote sellers: sales threshold",
+          "value": 100000,
+          "unit": "money",
+          "note": "Gross sales into South Dakota by a business without a physical presence, previous or current calendar year: must be licensed above this amount.",
+          "source": {
+            "title": "Sales and Use Tax Guide (July 2026)",
+            "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.business.registration_threshold.remote_sales.2026",
+            "taxType": "business.registration_threshold",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Sales and Use Tax Guide (July 2026)",
+        "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule."
+    },
+    {
+      "id": "excise",
+      "title": "South Dakota excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Cigarette tax (per pack of 20 cigarettes)",
+          "value": 1.53,
+          "unit": "money",
+          "note": "State cigarette tax. Other tobacco products: 35% of the wholesale purchase price.",
+          "source": {
+            "title": "Cigarette, Tobacco & Nicotine Products",
+            "url": "https://dor.sd.gov/businesses/taxes/cigarette-tobacco/",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.excise.tobacco.cigarettes.2026",
+            "taxType": "consumption.excise.tobacco",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of gasoline)",
+          "value": 0.28,
+          "unit": "money",
+          "note": "Motor fuel tax on gasoline. A tank inspection fee of 2 cents per gallon also applies.",
+          "source": {
+            "title": "Motor Fuel",
+            "url": "https://dor.sd.gov/businesses/taxes/motor-fuel/",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.excise.fuel.gasoline.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of undyed diesel fuel)",
+          "value": 0.28,
+          "unit": "money",
+          "note": "Motor fuel tax on undyed diesel.",
+          "source": {
+            "title": "Motor Fuel",
+            "url": "https://dor.sd.gov/businesses/taxes/motor-fuel/",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.excise.fuel.diesel.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Cigarette, Tobacco & Nicotine Products",
+        "url": "https://dor.sd.gov/businesses/taxes/cigarette-tobacco/",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State rates, in addition to the federal excise taxes (national page). Each row has its own official source."
+    },
+    {
+      "id": "tourist-tax",
+      "title": "South Dakota lodging tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Lodging tax rate",
+          "value": 0.015,
+          "unit": "rate",
+          "note": "Tourism tax on the gross receipts of lodging, campgrounds, vehicle and recreational equipment rentals, recreational services, spectator events and visitor attractions.",
+          "source": {
+            "title": "Tourism Tax",
+            "url": "https://dor.sd.gov/businesses/taxes/tourism-tax/",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.consumption.tourist.tourism_tax.2026",
+            "taxType": "consumption.tourist",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Tourism Tax",
+        "url": "https://dor.sd.gov/businesses/taxes/tourism-tax/",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State-level taxes on hotel and other short-term lodging; local lodging taxes are set by counties and cities. Each row has its own official source."
+    },
+    {
+      "id": "vehicle-taxes",
+      "title": "South Dakota vehicle taxes and registration fees",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Vehicle registration tax or fee rate",
+          "value": 0.04,
+          "unit": "rate",
+          "note": "Motor vehicle excise tax on the purchase price.",
+          "source": {
+            "title": "All Vehicles - Title, Fees & Registration",
+            "url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-sd.transport.vehicle_registration.excise.2026",
+            "taxType": "transport.vehicle_registration",
+            "jurisdiction": "us-sd",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "All Vehicles - Title, Fees & Registration",
+        "url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "Taxes and fees the state sets on buying or registering a vehicle. Each row has its own official source."
     }
   ],
   "sources": [
     {
       "title": "Individuals — Taxes (Income Tax)",
       "url": "https://dor.sd.gov/individuals/taxes/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Municipal Tax (sales, use and gross receipts taxes collected for cities)",
       "url": "https://dor.sd.gov/businesses/taxes/municipal-tax/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "South Dakota Department of Labor & Regulation, Reemployment Assistance for Businesses: 2026 Wage Base and Rate Information; New Employer Tax Rates",
       "url": "https://dlr.sd.gov/ra/businesses/default.aspx",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "South Dakota Department of Revenue: Business Taxes",
@@ -242,6 +500,34 @@
       "title": "South Dakota Codified Laws 43-4-21 (Imposition and amount of real estate transfer fee)",
       "url": "https://sdlegislature.gov/api/Statutes/43-4-21.html",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and Use Tax Guide (July 2026)",
+      "url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Cigarette, Tobacco & Nicotine Products",
+      "url": "https://dor.sd.gov/businesses/taxes/cigarette-tobacco/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Tourism Tax",
+      "url": "https://dor.sd.gov/businesses/taxes/tourism-tax/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "All Vehicles - Title, Fees & Registration",
+      "url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "requested_year": "2026",
@@ -249,6 +535,24 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 3,
+  "version_date": "2026-11-21",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-21"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "state-income-tax",
@@ -261,8 +565,14 @@
       "effective_to": "2026-12-31",
       "source_title": "South Dakota Department of Revenue, Individuals — Taxes (Income Tax)",
       "source_url": "https://dor.sd.gov/individuals/taxes/",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Type",
       "from": null,
       "to": null,
@@ -281,8 +591,14 @@
       "effective_to": "2026-12-31",
       "source_title": "South Dakota Department of Labor & Regulation, Reemployment Assistance for Businesses: 2026 Wage Base and Rate Information; New Employer Tax Rates",
       "source_url": "https://dlr.sd.gov/ra/businesses/default.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Taxable wage base (per employee, per year)",
       "from": null,
       "to": null,
@@ -301,8 +617,14 @@
       "effective_to": "2026-12-31",
       "source_title": "South Dakota Department of Labor & Regulation, Reemployment Assistance for Businesses: 2026 Wage Base and Rate Information; New Employer Tax Rates",
       "source_url": "https://dlr.sd.gov/ra/businesses/default.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "New employer rate",
       "from": null,
       "to": null,
@@ -321,8 +643,14 @@
       "effective_to": "2026-12-31",
       "source_title": "South Dakota Department of Labor & Regulation, Reemployment Assistance for Businesses: 2026 Wage Base and Rate Information; New Employer Tax Rates",
       "source_url": "https://dlr.sd.gov/ra/businesses/default.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Experience-rated range: lowest",
       "from": null,
       "to": null,
@@ -341,8 +669,14 @@
       "effective_to": "2026-12-31",
       "source_title": "South Dakota Department of Labor & Regulation, Reemployment Assistance for Businesses: 2026 Wage Base and Rate Information; New Employer Tax Rates",
       "source_url": "https://dlr.sd.gov/ra/businesses/default.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Experience-rated range: highest",
       "from": null,
       "to": null,
@@ -363,6 +697,12 @@
       "source_url": "https://dor.sd.gov/businesses/taxes/",
       "retrieved_at": "2026-11-13",
       "status": "not_applicable",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Corporate income tax",
       "from": null,
       "to": null,
@@ -383,6 +723,12 @@
       "source_url": "https://sdlegislature.gov/api/Statutes/10-43.html?all=true",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Bank franchise tax rate (net income up to $400 million)",
       "from": null,
       "to": null,
@@ -403,6 +749,12 @@
       "source_url": "https://sdlegislature.gov/api/Statutes/10-43.html?all=true",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Bank franchise tax rate on net income over $1.2 billion",
       "from": null,
       "to": null,
@@ -423,6 +775,12 @@
       "source_url": "https://sdlegislature.gov/api/Statutes/10-43.html?all=true",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Minimum bank franchise tax",
       "from": null,
       "to": null,
@@ -443,6 +801,12 @@
       "source_url": "https://dor.sd.gov/individuals/taxes/property-tax/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-sd",
+      "level": "municipal",
       "label": "Levied by",
       "from": null,
       "to": null,
@@ -463,6 +827,12 @@
       "source_url": "https://dor.sd.gov/individuals/taxes/property-tax/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-sd",
+      "level": "municipal",
       "label": "State oversight",
       "from": null,
       "to": null,
@@ -483,6 +853,12 @@
       "source_url": "https://dor.sd.gov/individuals/taxes/property-tax/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-sd",
+      "level": "municipal",
       "label": "Levy growth limit",
       "from": null,
       "to": null,
@@ -503,6 +879,12 @@
       "source_url": "https://sdlegislature.gov/api/Statutes/43-4-21.html",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Real estate transfer fee",
       "from": null,
       "to": null,
@@ -523,12 +905,278 @@
       "source_url": "https://sdlegislature.gov/api/Statutes/43-4-21.html",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-sd",
+      "level": "state",
       "label": "Who pays",
       "from": null,
       "to": null,
       "rate": null,
       "value": "Grantor (seller)",
       "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "South Dakota sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax Guide (July 2026)",
+      "source_url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.042,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "South Dakota sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Municipal sales and use tax: lowest rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax Guide (July 2026)",
+      "source_url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.city",
+      "jurisdiction": "us-sd",
+      "level": "municipal",
+      "label": "City sales tax: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.01,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "South Dakota sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Municipal sales and use tax: highest rate. A municipal gross receipts tax applies on top to alcohol, eating establishments, lodging and admissions.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax Guide (July 2026)",
+      "source_url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.city",
+      "jurisdiction": "us-sd",
+      "level": "municipal",
+      "label": "City sales tax: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "South Dakota sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The use tax rate is the same as the sales tax rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax Guide (July 2026)",
+      "source_url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.use",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.042,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "South Dakota sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Gross sales into South Dakota by a business without a physical presence, previous or current calendar year: must be licensed above this amount.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax Guide (July 2026)",
+      "source_url": "https://dor.sd.gov/media/avyep2sr/2026-7_sales-use-tax-guide.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "business.registration_threshold",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "South Dakota excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State cigarette tax. Other tobacco products: 35% of the wholesale purchase price.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Cigarette, Tobacco & Nicotine Products",
+      "source_url": "https://dor.sd.gov/businesses/taxes/cigarette-tobacco/",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.tobacco",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.53,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "South Dakota excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Motor fuel tax on gasoline. A tank inspection fee of 2 cents per gallon also applies.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Motor Fuel",
+      "source_url": "https://dor.sd.gov/businesses/taxes/motor-fuel/",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.28,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "South Dakota excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Motor fuel tax on undyed diesel.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Motor Fuel",
+      "source_url": "https://dor.sd.gov/businesses/taxes/motor-fuel/",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of undyed diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.28,
+      "unit": "money"
+    },
+    {
+      "section_id": "tourist-tax",
+      "section": "South Dakota lodging tax",
+      "group": "other",
+      "basis": "",
+      "note": "Tourism tax on the gross receipts of lodging, campgrounds, vehicle and recreational equipment rentals, recreational services, spectator events and visitor attractions.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Tourism Tax",
+      "source_url": "https://dor.sd.gov/businesses/taxes/tourism-tax/",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.tourist",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.015,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "vehicle-taxes",
+      "section": "South Dakota vehicle taxes and registration fees",
+      "group": "other",
+      "basis": "",
+      "note": "Motor vehicle excise tax on the purchase price.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "All Vehicles - Title, Fees & Registration",
+      "source_url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "transport.vehicle_registration",
+      "jurisdiction": "us-sd",
+      "level": "state",
+      "label": "Vehicle registration tax or fee rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate"
     }
   ],
   "pageUrl": "https://calcbloc.com/us/tax-tables/2026/south-dakota",

@@ -31,7 +31,7 @@
       "source": {
         "title": "State of Wyoming – About Wyoming",
         "url": "https://www.wyo.gov/about-wyoming",
-        "retrievedAt": "2026-10-20"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -154,28 +154,230 @@
       },
       "verified": true,
       "note": "Property tax is levied locally; these are the rules the state sets. Each row has its own official source."
+    },
+    {
+      "id": "state-sales-tax",
+      "title": "Wyoming sales and use tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "State sales tax rate",
+          "value": 0.04,
+          "unit": "rate",
+          "note": "Mandatory statewide sales and use tax rate.",
+          "source": {
+            "title": "Excise Tax FAQs",
+            "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.sales.state.rate.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Local sales taxes",
+          "value": "Local voter-approved pennies are added to the statewide 4%",
+          "unit": "text",
+          "source": {
+            "title": "Excise Tax FAQs",
+            "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.sales.local.text.2026",
+            "taxType": "consumption.sales.local",
+            "jurisdiction": "us-wy",
+            "level": "municipal"
+          }
+        },
+        {
+          "label": "Use tax rate",
+          "value": 0.04,
+          "unit": "rate",
+          "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Sales and use tax share the mandatory statewide 4% rate.",
+          "source": {
+            "title": "Excise Tax FAQs",
+            "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.sales.use.rate.2026",
+            "taxType": "consumption.sales.use",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Remote sellers: sales threshold",
+          "value": 100000,
+          "unit": "money",
+          "note": "Remote seller's gross revenue from sales delivered into Wyoming, current or immediately preceding calendar year: must remit above this amount. The separate 200-transaction test (W.S. 39-15-501(a)(ii)) was repealed from 1 July 2024.",
+          "source": {
+            "title": "HB0197, Enrolled Act No. 38 (2024 Budget Session): sales tax revisions",
+            "url": "https://wyoleg.gov/2024/Enroll/HB0197.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.business.registration_threshold.remote_sales.2026",
+            "taxType": "business.registration_threshold",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Excise Tax FAQs",
+        "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule."
+    },
+    {
+      "id": "excise",
+      "title": "Wyoming excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Cigarette tax (per pack of cigarettes)",
+          "value": 0.6,
+          "unit": "money",
+          "note": "State cigarette tax.",
+          "source": {
+            "title": "Wyoming Statutory Tax Structure: rates and collections",
+            "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.excise.tobacco.cigarettes.2026",
+            "taxType": "consumption.excise.tobacco",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of gasoline)",
+          "value": 0.24,
+          "unit": "money",
+          "note": "Gasoline tax.",
+          "source": {
+            "title": "Wyoming Statutory Tax Structure: rates and collections",
+            "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.excise.fuel.gasoline.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of special fuel (diesel))",
+          "value": 0.24,
+          "unit": "money",
+          "note": "Special fuels tax.",
+          "source": {
+            "title": "Wyoming Statutory Tax Structure: rates and collections",
+            "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.excise.fuel.special_fuel.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Wyoming Statutory Tax Structure: rates and collections",
+        "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State rates, in addition to the federal excise taxes (national page). Each row has its own official source."
+    },
+    {
+      "id": "tourist-tax",
+      "title": "Wyoming lodging tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Lodging tax rate",
+          "value": 0.05,
+          "unit": "rate",
+          "note": "Mandatory statewide lodging assessment. Local voter-approved lodging taxes may be added.",
+          "source": {
+            "title": "Excise Tax FAQs",
+            "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-wy.consumption.tourist.lodging.2026",
+            "taxType": "consumption.tourist",
+            "jurisdiction": "us-wy",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Excise Tax FAQs",
+        "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State-level taxes on hotel and other short-term lodging; local lodging taxes are set by counties and cities. Each row has its own official source."
     }
   ],
   "sources": [
     {
       "title": "State of Wyoming – About Wyoming",
       "url": "https://www.wyo.gov/about-wyoming",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Annual Report",
       "url": "https://revenue.wyo.gov/annual-reports",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Business Resources (\"NO personal state income tax\")",
       "url": "https://wyomingbusiness.org/why-wyoming/business-resources/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Excise Tax FAQs",
       "url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Wyoming Department of Workforce Services, Unemployment Taxable Wage Base",
@@ -191,6 +393,13 @@
       "title": "Wyoming Department of Revenue, Property Tax Division: Residential",
       "url": "https://wyo-prop-div.wyo.gov/residential",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Wyoming Statutory Tax Structure: rates and collections",
+      "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "requested_year": "2026",
@@ -198,6 +407,24 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 3,
+  "version_date": "2026-11-21",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-21"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "state-income-tax",
@@ -210,8 +437,14 @@
       "effective_to": "2026-12-31",
       "source_title": "State of Wyoming – About Wyoming",
       "source_url": "https://www.wyo.gov/about-wyoming",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-wy",
+      "level": "state",
       "label": "Type",
       "from": null,
       "to": null,
@@ -232,6 +465,12 @@
       "source_url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/",
       "retrieved_at": "2026-10-20",
       "status": "verified",
+      "checked_on": "2026-10-20",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-wy",
+      "level": "state",
       "label": "Taxable wage base (per employee, per year)",
       "from": null,
       "to": null,
@@ -252,6 +491,12 @@
       "source_url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/",
       "retrieved_at": "2026-10-20",
       "status": "verified",
+      "checked_on": "2026-10-20",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-wy",
+      "level": "state",
       "label": "New employer rate",
       "from": null,
       "to": null,
@@ -272,6 +517,12 @@
       "source_url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/",
       "retrieved_at": "2026-10-20",
       "status": "verified",
+      "checked_on": "2026-10-20",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-wy",
+      "level": "state",
       "label": "Experience-rated range: lowest",
       "from": null,
       "to": null,
@@ -292,6 +543,12 @@
       "source_url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/",
       "retrieved_at": "2026-10-20",
       "status": "verified",
+      "checked_on": "2026-10-20",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-wy",
+      "level": "state",
       "label": "Experience-rated range: highest",
       "from": null,
       "to": null,
@@ -312,6 +569,12 @@
       "source_url": "https://wyomingbusiness.org/?p=1222",
       "retrieved_at": "2026-11-13",
       "status": "not_applicable",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-wy",
+      "level": "state",
       "label": "Corporate income tax",
       "from": null,
       "to": null,
@@ -332,6 +595,12 @@
       "source_url": "https://wyo-prop-div.wyo.gov/residential",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-wy",
+      "level": "municipal",
       "label": "Levied by",
       "from": null,
       "to": null,
@@ -352,6 +621,12 @@
       "source_url": "https://wyo-prop-div.wyo.gov/residential",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-wy",
+      "level": "municipal",
       "label": "State oversight",
       "from": null,
       "to": null,
@@ -372,6 +647,12 @@
       "source_url": "https://wyo-prop-div.wyo.gov/residential",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-wy",
+      "level": "municipal",
       "label": "Residential assessment rate",
       "from": null,
       "to": null,
@@ -392,12 +673,226 @@
       "source_url": "https://wyoleg.gov/InterimCommittee/2025/03-2025111811-08201-Revenue-Propertytaxfiscalimpacts11-14Final.pdf",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-wy",
+      "level": "municipal",
       "label": "Residential relief in state law",
       "from": null,
       "to": null,
       "rate": null,
       "value": "25% overall residential exemption, 4% cap on increases in value, 50% long-term homeowner exemption",
       "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Wyoming sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Mandatory statewide sales and use tax rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Excise Tax FAQs",
+      "source_url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Wyoming sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Excise Tax FAQs",
+      "source_url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.local",
+      "jurisdiction": "us-wy",
+      "level": "municipal",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Local voter-approved pennies are added to the statewide 4%",
+      "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Wyoming sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Sales and use tax share the mandatory statewide 4% rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Excise Tax FAQs",
+      "source_url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.use",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Wyoming sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Remote seller's gross revenue from sales delivered into Wyoming, current or immediately preceding calendar year: must remit above this amount. The separate 200-transaction test (W.S. 39-15-501(a)(ii)) was repealed from 1 July 2024.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "HB0197, Enrolled Act No. 38 (2024 Budget Session): sales tax revisions",
+      "source_url": "https://wyoleg.gov/2024/Enroll/HB0197.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "business.registration_threshold",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Wyoming excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State cigarette tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Wyoming Statutory Tax Structure: rates and collections",
+      "source_url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.tobacco",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "Cigarette tax (per pack of cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.6,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Wyoming excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Gasoline tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Wyoming Statutory Tax Structure: rates and collections",
+      "source_url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.24,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Wyoming excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Special fuels tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Wyoming Statutory Tax Structure: rates and collections",
+      "source_url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of special fuel (diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.24,
+      "unit": "money"
+    },
+    {
+      "section_id": "tourist-tax",
+      "section": "Wyoming lodging tax",
+      "group": "other",
+      "basis": "",
+      "note": "Mandatory statewide lodging assessment. Local voter-approved lodging taxes may be added.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Excise Tax FAQs",
+      "source_url": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.tourist",
+      "jurisdiction": "us-wy",
+      "level": "state",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate"
     }
   ],
   "pageUrl": "https://calcbloc.com/us/tax-tables/2026/wyoming",

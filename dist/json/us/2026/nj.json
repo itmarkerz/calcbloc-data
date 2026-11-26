@@ -13,75 +13,75 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 45,
+  "last_verified": "2026-11-22",
+  "row_count": 63,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=nj",
   "sources": [
     {
       "title": "NJ-WT New Jersey Income Tax Withholding Instructions (September 2025)",
       "url": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New Jersey Withholding Rate Tables (Tables for Percentage Method of Withholding)",
       "url": "https://www.nj.gov/treasury/taxation/pdf/withholdingtables.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New Jersey Gross Income Tax Supplemental Withholding Tables (wage-bracket tables)",
       "url": "https://www.nj.gov/treasury/taxation/pdf/current/njwtsp.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form NJ-W4 Employee's Withholding Allowance Certificate (1-21)",
       "url": "https://www.nj.gov/treasury/taxation/pdf/current/njw4.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NJ Income Tax Rates (rate schedules 2020 and after)",
       "url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New Jersey Tax Rate Schedules (2020 and After)",
       "url": "https://www.nj.gov/treasury/taxation/pdf/current/njtaxratesch.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2025 NJ-1040 Resident Return Instructions",
       "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Exempt (Nontaxable) Income",
       "url": "https://www.nj.gov/treasury/taxation/njit12.shtml",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "M-6025 W-2 Sample Reporting Guidelines (2026)",
       "url": "https://www.nj.gov/treasury/taxation/pdf/other_forms/git-er/m6025-2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Division of Employer Accounts — Rate Information",
       "url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Division of Employer Accounts — Employer Taxes and Wage Reporting",
       "url": "https://www.nj.gov/labor/ea/help/employer_handbook/taxes_wages.shtml",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New benefit rates and wage bases for 2026 (press release, Dec. 29, 2025)",
       "url": "https://www.nj.gov/labor/lwdhome/press/2025/20251229_newbenefitrates2026.shtml",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Payroll Tax (City of Newark)",
       "url": "https://www.newarknj.gov/647/Payroll-Tax",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NJ Division of Taxation: 2025 CBT-100 General Instructions for New Jersey Corporation Business Tax Return",
@@ -97,6 +97,34 @@
       "title": "NJ Division of Taxation: Realty Transfer Fee (last updated 11/13/26)",
       "url": "https://www.nj.gov/treasury/taxation/realty.shtml",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Rates and Boundaries: Sales Tax",
+      "url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2018-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Inheritance and Estate Tax Rates",
+      "url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2018-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Tax Increase on Cigarette, Tobacco, and Vapor Products",
+      "url": "https://www.nj.gov/treasury/taxation/cigarettetax-increase.shtml",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2025-08-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Hotels, Motels, and Transient Accommodations",
+      "url": "https://www.nj.gov/treasury/taxation/occexempt.shtml",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -154,7 +182,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -181,7 +209,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -208,7 +236,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -235,7 +263,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -262,7 +290,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -289,7 +317,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -316,7 +344,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -343,7 +371,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -370,7 +398,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -397,7 +425,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -424,7 +452,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -451,7 +479,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -478,7 +506,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -505,7 +533,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -532,7 +560,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -559,7 +587,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -586,7 +614,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -613,7 +641,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -640,7 +668,7 @@
       "status": "verified",
       "source_title": "NJ Division of Taxation — NJ Income Tax Rates (page last updated 09/28/26) and its 'New Jersey Tax Rate Schedules — 2020 and After' (njtaxratesch.pdf, Tables A and B); 2025 NJ-1040 instructions, Exemptions (lines 6–12, pp. 6–7)",
       "source_url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -667,7 +695,7 @@
       "status": "verified",
       "source_title": "NJ-WT (September 2025), p. 11 — Withholding on Supplemental Wage Payments",
       "source_url": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -694,7 +722,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -721,7 +749,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -748,7 +776,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -775,7 +803,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -802,7 +830,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -829,7 +857,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -856,7 +884,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -883,7 +911,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -910,7 +938,7 @@
       "status": "verified",
       "source_title": "NJ Department of Labor & Workforce Development, Division of Employer Accounts — Rate Information (2026 worker rates, effective January 1 – December 31, 2026) and Employer Taxes and Wage Reporting (definition of wages)",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -937,7 +965,7 @@
       "status": "verified",
       "source_title": "New Jersey LWD Division of Employer Accounts, Rate Information",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -964,7 +992,7 @@
       "status": "verified",
       "source_title": "New Jersey LWD Division of Employer Accounts, Rate Information",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -991,7 +1019,7 @@
       "status": "verified",
       "source_title": "New Jersey LWD Division of Employer Accounts, Rate Information",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -1018,7 +1046,7 @@
       "status": "verified",
       "source_title": "New Jersey LWD Division of Employer Accounts, Rate Information",
       "source_url": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     },
     {
@@ -1343,6 +1371,492 @@
       "source_title": "NJ Division of Taxation: Realty Transfer Fee (last updated 11/13/26)",
       "source_url": "https://www.nj.gov/treasury/taxation/realty.shtml",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06625,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate. Certified sellers in Urban Enterprise Zones may charge half the rate on qualifying sales.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Rates and Boundaries: Sales Tax",
+      "source_url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: most food sold as grocery items (prepared food is taxable).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "New Jersey Sales Tax Guide, Tax Topic Bulletin S&U-4 (Rev. 07/22)",
+      "source_url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/su4.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: prescription drugs and labelled over-the-counter drugs.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "New Jersey Sales Tax Guide, Tax Topic Bulletin S&U-4 (Rev. 07/22)",
+      "source_url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/su4.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "Clothing",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: most clothing and footwear (fur clothing, accessories and sport or protective equipment are taxable).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "New Jersey Sales Tax Guide, Tax Topic Bulletin S&U-4 (Rev. 07/22)",
+      "source_url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/su4.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06625,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The use tax rate is the same as the sales tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "New Jersey Sales Tax Guide, Tax Topic Bulletin S&U-4 (Rev. 07/22)",
+      "source_url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/su4.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's gross revenue from sales delivered into New Jersey, current or prior calendar year: must register above this amount. Either test applies (since 1 November 2018).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Remote Sellers",
+      "source_url": "https://www.nj.gov/treasury/taxation/remotesellers.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Jersey sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "Remote seller's separate transactions delivered into New Jersey, current or prior calendar year. Counted in transactions. Either test applies (since 1 November 2018).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Remote Sellers",
+      "source_url": "https://www.nj.gov/treasury/taxation/remotesellers.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "No New Jersey estate tax on estates of decedents dying on or after 1 January 2018; the inheritance tax continues.",
+      "effective_from": "2018-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax rate (relationship to the deceased or donor is class a)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Class A: no tax is due.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax: exemption (relationship to the deceased or donor is class c)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 25000,
+      "unit": "money",
+      "basis": "",
+      "note": "First amount received with no tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax: lowest rate (relationship to the deceased or donor is class c)",
+      "from": null,
+      "to": null,
+      "rate": 0.11,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rate on the next $1,075,000. Then 13% on the next $300,000 and 14% on the next $300,000.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax: top rate (relationship to the deceased or donor is class c)",
+      "from": null,
+      "to": null,
+      "rate": 0.16,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rate on amounts over $1,700,000.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax: lowest rate (relationship to the deceased or donor is class d)",
+      "from": null,
+      "to": null,
+      "rate": 0.15,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rate on the first $700,000.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New Jersey estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax: top rate (relationship to the deceased or donor is class d)",
+      "from": null,
+      "to": null,
+      "rate": 0.16,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rate over $700,000.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance and Estate Tax Rates",
+      "source_url": "https://www.nj.gov/treasury/taxation/inheritance-estate/tax-rates.shtml",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New Jersey excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 3,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax. Tobacco products 30% of the wholesale price; liquid nicotine $0.30 per mL.",
+      "effective_from": "2025-08-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Increase on Cigarette, Tobacco, and Vapor Products",
+      "source_url": "https://www.nj.gov/treasury/taxation/cigarettetax-increase.shtml",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New Jersey excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.491,
+      "unit": "money",
+      "basis": "",
+      "note": "Total state tax on gasoline from 1 January 2026: petroleum products gross receipts tax (38.6 cents) plus motor fuels tax (10.5 cents).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Treasury Announces Gas Tax Rate Will Increase by 4.2 Cents",
+      "source_url": "https://www.nj.gov/treasury/news/2025/12012025.shtml",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New Jersey excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.561,
+      "unit": "money",
+      "basis": "",
+      "note": "Total state tax on diesel from 1 January 2026: petroleum products gross receipts tax (42.6 cents) plus motor fuels tax (13.5 cents).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Treasury Announces Gas Tax Rate Will Increase by 4.2 Cents",
+      "source_url": "https://www.nj.gov/treasury/news/2025/12012025.shtml",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nj",
+      "region_name": "New Jersey",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "New Jersey lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State occupancy fee on hotel and motel rooms and transient accommodations. 1% in Atlantic City, Elizabeth, Newark and Jersey City; 3.15% in the Wildwoods. Sales tax also applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Hotels, Motels, and Transient Accommodations",
+      "source_url": "https://www.nj.gov/treasury/taxation/occexempt.shtml",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-jersey"
     }
   ]

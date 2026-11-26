@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 24,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=vc",
@@ -39,11 +39,9 @@
       "retrievedAt": "2026-10-20"
     },
     {
-      "title": "Ley 13/1997, de 23 de diciembre, por la que se regula el tramo autonómico del IRPF y restantes tributos cedidos (Comunitat Valenciana), artículos 13 y 14 (BOE, texto consolidado, última actualización publicada el 10/08/2026)",
+      "title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrievedAt": "2026-11-13",
-      "effectiveFrom": "2026-06-01",
-      "effectiveTo": null
+      "retrievedAt": "2026-11-22"
     }
   ],
   "licence": "CC BY 4.0",
@@ -101,7 +99,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -128,7 +126,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -155,7 +153,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -182,7 +180,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -209,7 +207,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -236,7 +234,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -263,7 +261,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -290,7 +288,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -317,7 +315,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -344,7 +342,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -371,7 +369,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -398,7 +396,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -425,7 +423,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -452,7 +450,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -479,7 +477,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -506,7 +504,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -533,7 +531,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -560,7 +558,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {
@@ -587,7 +585,7 @@
       "status": "verified",
       "source_title": "Ley 13/1997 (Comunitat Valenciana), art. 2 as amended by art. 18 of Ley 5/2026 (BOE-A-2026-19331), and art. 2 bis",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/comunitat-valenciana"
     },
     {

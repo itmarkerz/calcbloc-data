@@ -15,7 +15,7 @@
   "under_review_sections": [
     "property-tax"
   ],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 20,
   "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/canada/2026?region=nl",
@@ -23,22 +23,22 @@
     {
       "title": "T4127 Payroll Deductions Formulas – 123rd Edition (July 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "T4127 Payroll Deductions Formulas – 122nd Edition (January 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Personal Income Tax (2026 brackets and Basic Personal Amount)",
       "url": "https://www.gov.nl.ca/fin/tax-programs-incentives/personal/personalincometax/",
-      "retrievedAt": "2026-10-17"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Government of Newfoundland and Labrador: Municipal and Community Affairs",
@@ -48,17 +48,17 @@
     {
       "title": "Services Charges Act, SNL 1998 c. S-13.2, s. 5 (amended to 2015 c10)",
       "url": "https://www.assembly.nl.ca/Legislation/sr/statutes/s13-2.htm",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "CRA: GST/HST rates by province",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Government of Newfoundland and Labrador, Department of Finance, Health and Post Secondary Education Tax (Payroll Tax)",
       "url": "https://www.gov.nl.ca/fin/tax-programs-incentives/business/education/",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     }
   ],
   "licence": "CC BY 4.0",
@@ -116,7 +116,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -143,7 +143,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -170,7 +170,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -197,7 +197,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -224,7 +224,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -251,7 +251,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -278,7 +278,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -305,7 +305,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -332,7 +332,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -359,7 +359,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (Newfoundland and Labrador), Chapter 5 Option 2 and Table 8.1",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -386,7 +386,7 @@
       "status": "verified",
       "source_title": "CRA: GST/HST rates by province",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -413,7 +413,7 @@
       "status": "verified",
       "source_title": "Government of Newfoundland and Labrador, Department of Finance, Health and Post Secondary Education Tax (Payroll Tax)",
       "source_url": "https://www.gov.nl.ca/fin/tax-programs-incentives/business/education/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -440,7 +440,7 @@
       "status": "verified",
       "source_title": "Government of Newfoundland and Labrador, Department of Finance, Health and Post Secondary Education Tax (Payroll Tax)",
       "source_url": "https://www.gov.nl.ca/fin/tax-programs-incentives/business/education/",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -467,7 +467,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -494,7 +494,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -521,7 +521,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -575,7 +575,7 @@
       "status": "verified",
       "source_title": "Services Charges Act, SNL 1998 c. S-13.2, s. 5 (amended to 2015 c10)",
       "source_url": "https://www.assembly.nl.ca/Legislation/sr/statutes/s13-2.htm",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -602,7 +602,7 @@
       "status": "verified",
       "source_title": "Services Charges Act, SNL 1998 c. S-13.2, s. 5 (amended to 2015 c10)",
       "source_url": "https://www.assembly.nl.ca/Legislation/sr/statutes/s13-2.htm",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     },
     {
@@ -629,7 +629,7 @@
       "status": "verified",
       "source_title": "Services Charges Act, SNL 1998 c. S-13.2, s. 5 (amended to 2015 c10)",
       "source_url": "https://www.assembly.nl.ca/Legislation/sr/statutes/s13-2.htm",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/newfoundland-and-labrador"
     }
   ]

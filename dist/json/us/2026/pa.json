@@ -13,75 +13,75 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 36,
+  "last_verified": "2026-11-22",
+  "row_count": 53,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=pa",
   "sources": [
     {
       "title": "Employer Withholding (Pennsylvania)",
       "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "REV-415 Employer Withholding Information Guide",
       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Personal Income Tax (rate)",
       "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "PA Personal Income Tax Guide — Gross Compensation (DSM-12, 08-2025)",
       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/papersonalincometaxguide/documents/pitguide_grosscompensation.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Letter Ruling PIT-06-005 — Health Savings Accounts; Withholding",
       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/letterrulings/pit/documents/pit-06-005.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "UC Tax — Yearly Tax Highlights",
       "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026)",
       "url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Local Withholding Tax FAQs",
       "url": "https://dced.pa.gov/local-government/local-income-tax-information/local-withholding-tax-faqs/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Local Tax Enabling Act (Act 511 of 1965), §501 definitions",
       "url": "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1965/0/0511..HTM",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax Rate History (Wage Tax)",
       "url": "https://www.phila.gov/departments/department-of-revenue/forms-documents/regulations-rulings/tax-rate-history/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Wage Tax (employers)",
       "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/business-taxes/business-taxes-by-type/wage-tax-employers/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "What types of income are not subject to the Wage Tax?",
       "url": "https://www.phila.gov/2020-06-15-what-types-of-income-are-not-subject-to-the-wage-tax/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Pennsylvania L&I Form UC-749 (Rev. 09-25), Contribution Rate Chart",
       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/employer/uc-tax-rates/uc-749%20rev%2009-25.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Pennsylvania Department of Revenue: Corporate Net Income Tax",
@@ -99,6 +99,34 @@
       "title": "Pennsylvania Department of Revenue: Realty Transfer Tax",
       "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/realty-transfer-tax",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales, Use and Hotel Occupancy Tax",
+      "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Inheritance Tax",
+      "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/inheritance-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Fuel Tax Rates",
+      "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates/motor-fuel-tax-rates",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Tax Rates",
+      "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -156,7 +184,7 @@
       "status": "verified",
       "source_title": "PA Department of Revenue — Personal Income Tax (rate statement)",
       "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -183,7 +211,7 @@
       "status": "verified",
       "source_title": "PA Department of Revenue — Personal Income Tax (rate statement)",
       "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -210,7 +238,7 @@
       "status": "verified",
       "source_title": "PA Department of Revenue — Personal Income Tax (rate statement)",
       "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -237,7 +265,7 @@
       "status": "verified",
       "source_title": "PA Department of Revenue — Personal Income Tax (rate statement)",
       "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -264,7 +292,7 @@
       "status": "verified",
       "source_title": "REV-415 (SU) 01-23 Employer Withholding Information Guide — Calculation of Withholding (p. 12)",
       "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -291,7 +319,7 @@
       "status": "verified",
       "source_title": "PA Department of Labor & Industry — UC Tax Yearly Tax Highlights (2026)",
       "source_url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -318,7 +346,7 @@
       "status": "verified",
       "source_title": "PA Department of Labor & Industry — UC Tax Yearly Tax Highlights (2026)",
       "source_url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -345,7 +373,7 @@
       "status": "verified",
       "source_title": "City of Philadelphia Department of Revenue — Tax Rate History (Wage Tax / Earnings Tax); Wage Tax (employers) page",
       "source_url": "https://www.phila.gov/departments/department-of-revenue/forms-documents/regulations-rulings/tax-rate-history/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -372,7 +400,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -399,7 +427,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -426,7 +454,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -453,7 +481,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -480,7 +508,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -507,7 +535,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -534,7 +562,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -561,7 +589,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -588,7 +616,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -615,7 +643,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -642,7 +670,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -669,7 +697,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -696,7 +724,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -723,7 +751,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -750,7 +778,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -777,7 +805,7 @@
       "status": "verified",
       "source_title": "PA DCED Municipal Statistics — EIT / PIT / LST Tax Register (Official Rates as of June 15, 2026), statewide report for reporting year 2026",
       "source_url": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn_Excel&type=O",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -804,7 +832,7 @@
       "status": "verified",
       "source_title": "Pennsylvania L&I Form UC-749 (Rev. 09-25), Contribution Rate Chart",
       "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/employer/uc-tax-rates/uc-749%20rev%2009-25.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -831,7 +859,7 @@
       "status": "verified",
       "source_title": "Pennsylvania L&I Form UC-749 (Rev. 09-25), Contribution Rate Chart",
       "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/employer/uc-tax-rates/uc-749%20rev%2009-25.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -858,7 +886,7 @@
       "status": "verified",
       "source_title": "Pennsylvania L&I Form UC-749 (Rev. 09-25), Contribution Rate Chart",
       "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/employer/uc-tax-rates/uc-749%20rev%2009-25.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -885,7 +913,7 @@
       "status": "verified",
       "source_title": "Pennsylvania L&I Form UC-749 (Rev. 09-25), Contribution Rate Chart",
       "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/employer/uc-tax-rates/uc-749%20rev%2009-25.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     },
     {
@@ -1102,6 +1130,465 @@
       "source_title": "Pennsylvania Department of Revenue: Realty Transfer Tax",
       "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/realty-transfer-tax",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "County sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Only two local sales taxes: 1% in Allegheny County and 2% in Philadelphia, added to the 6% state rate",
+      "unit": "text",
+      "basis": "",
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "County sales tax: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Highest local sales tax (Philadelphia; Allegheny County 1%).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: food that is not ready to eat; candy and gum are exempt too.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: pharmaceutical drugs.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "Clothing",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: most clothing.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "Digital products",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The sales and use tax applies to digital products.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales, Use and Hotel Occupancy Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Same as the sales tax rate, plus the Allegheny County (1%) and Philadelphia (2%) local use tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Use Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/use-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Pennsylvania sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Pennsylvania annual gross sales of a seller with economic presence: must register and collect above this amount. Act 13 of 2019, from 1 July 2019.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Online Retailers",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/online-retailers",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Pennsylvania estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax rate (relationship to the deceased or donor is spouse)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Also 0% on transfers to a parent from a child aged 21 or younger.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/inheritance-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Pennsylvania estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax rate (relationship to the deceased or donor is lineal heir)",
+      "from": null,
+      "to": null,
+      "rate": 0.045,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Direct descendants and lineal heirs.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/inheritance-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Pennsylvania estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax rate (relationship to the deceased or donor is sibling)",
+      "from": null,
+      "to": null,
+      "rate": 0.12,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxes the state levies on estates of decedents and on heirs, in addition to the federal estate tax (national page). Each row has its own official source.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/inheritance-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Pennsylvania estate and inheritance taxes",
+      "group": "other",
+      "label": "Inheritance tax rate (relationship to the deceased or donor is other heir)",
+      "from": null,
+      "to": null,
+      "rate": 0.15,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Other heirs, except charities, exempt institutions and government entities.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Inheritance Tax",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/inheritance-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Pennsylvania excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.576,
+      "unit": "money",
+      "basis": "",
+      "note": "Liquid fuels tax (motor gasoline and gasohol), calendar 2026.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Motor Fuel Tax Rates",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-rates/motor-fuel-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Pennsylvania excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.741,
+      "unit": "money",
+      "basis": "",
+      "note": "Fuels tax (undyed diesel and undyed kerosene), calendar 2026.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Motor Fuel Tax Rates",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-rates/motor-fuel-tax-rates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Pennsylvania excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes or little cigars)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 2.6,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax ($0.13 per stick).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Rates",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "pa",
+      "region_name": "Pennsylvania",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Pennsylvania lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State hotel occupancy tax (same rate as the sales and use tax).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Rates",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/pennsylvania"
     }
   ]

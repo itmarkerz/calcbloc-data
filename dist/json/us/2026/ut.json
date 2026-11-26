@@ -16,8 +16,8 @@
     "corporate-tax-under-review",
     "property-tax-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 14,
+  "last_verified": "2026-11-22",
+  "row_count": 18,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/utah",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ut",
   "sources": [
@@ -34,7 +34,7 @@
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Utah County Auditor: Tax Entities",
@@ -45,6 +45,20 @@
       "title": "Utah State Tax Commission: Property Tax Division",
       "url": "https://propertytax.utah.gov/",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Publication 25: Sales and Use Tax General Information",
+      "url": "https://tax.utah.gov/forms-pubs/pub-25/",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Tax Bulletins",
+      "url": "https://tax.utah.gov/tax-bulletins/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-06-30"
     }
   ],
   "licence": "CC BY 4.0",
@@ -237,7 +251,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
     },
     {
@@ -264,7 +278,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
     },
     {
@@ -291,7 +305,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
     },
     {
@@ -318,7 +332,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
     },
     {
@@ -454,6 +468,114 @@
       "source_title": "Utah State Tax Commission: Property Tax Division",
       "source_url": "https://propertytax.utah.gov/",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ut",
+      "region_name": "Utah",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Utah sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0485,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate. Under review: tax.utah.gov refuses automated access (HTTP 403) and the files.tax.utah.gov documents returned 404 to this environment on 2026-11-21; the wording was read only in a search-engine copy of the official documents. Awaiting a manual check.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Publication 25: Sales and Use Tax General Information",
+      "source_url": "https://tax.utah.gov/forms-pubs/pub-25/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ut",
+      "region_name": "Utah",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Utah sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0.0175,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Grocery food: state rate 1.75%, plus the 1.0% local option and 0.25% county option, 3% combined throughout Utah. Under review: tax.utah.gov refuses automated access (HTTP 403) and the files.tax.utah.gov documents returned 404 to this environment on 2026-11-21; the wording was read only in a search-engine copy of the official documents. Awaiting a manual check.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Sales and Use Tax Rates Effective January 1, 2026",
+      "source_url": "https://files.tax.utah.gov/tax/salestax/rate/26q1combined.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ut",
+      "region_name": "Utah",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Utah excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.379,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel tax on gasoline, January to June 2026. Under review: read only in a search copy of the official page, which refused automated access on 2026-11-22.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-06-30",
+      "status": "under_review",
+      "source_title": "Tax Bulletins",
+      "source_url": "https://tax.utah.gov/tax-bulletins/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ut",
+      "region_name": "Utah",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Utah excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.319,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel tax on gasoline, July to December 2026 (one-time reduction under H.B. 575). Under review: read only in a search copy of the official page, which refused automated access on 2026-11-22.",
+      "effective_from": "2026-07-01",
+      "effective_to": "2026-12-31",
+      "status": "under_review",
+      "source_title": "Tax Bulletins",
+      "source_url": "https://tax.utah.gov/tax-bulletins/",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/utah"
     }
   ]

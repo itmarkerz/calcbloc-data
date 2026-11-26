@@ -13,50 +13,50 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 32,
+  "last_verified": "2026-11-22",
+  "row_count": 38,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=de",
   "sources": [
     {
       "title": "Employer's Guide (Withholding Regulations and Employer's Duties)",
       "url": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Delaware Code Title 30, Chapter 11, Subchapter I (§ 1102 rates)",
       "url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Delaware Code Title 30, Chapter 11, Subchapter II (§§ 1108, 1110)",
       "url": "https://delcode.delaware.gov/title30/c011/sc02/index.html",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Employers & Third Party Administrators Guide to Delaware Paid Leave",
       "url": "https://laborfiles.delaware.gov/main/pfl/Employer_and_TPAs_Guide_to_DPL.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Delaware Paid Leave Overview FAQ",
       "url": "https://laborfiles.delaware.gov/main/pfl/PFML_Overview_FAQ.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Publication 15 (2026), Employer's Tax Guide — social security wage base",
       "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Delaware Code Title 19, Chapter 37 (Healthy Delaware Families Act), § 3705 Contributions",
       "url": "https://delcode.delaware.gov/title19/c037/index.html",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Withholding tax tables (weekly, bi-weekly, semi-monthly, monthly), effective January 1, 2025",
       "url": "https://revenuefiles.delaware.gov/docs/weekly16.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "City Wage & Net Profits Taxes",
@@ -76,7 +76,7 @@
     {
       "title": "Delaware Department of Labor, Division of Unemployment Insurance, Employer Services: Delaware Merit Rate Table",
       "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Delaware Division of Revenue: Corporate Income Tax",
@@ -93,6 +93,27 @@
       "url": "https://delcode.delaware.gov/title30/c054/sc01/index.html",
       "retrievedAt": "2026-11-13",
       "effectiveFrom": "2017-08-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Exemption Certificates",
+      "url": "https://revenue.delaware.gov/business-tax-forms/exemption-certificates/",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Cigarette and Tobacco Tax FAQs",
+      "url": "https://revenue.delaware.gov/frequently-asked-questions/cigarette-and-tobacco-tax-faqs/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2017-09-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Delaware Code Title 30, Chapter 61, Subchapter I: Lodging Tax Collection",
+      "url": "https://delcode.delaware.gov/title30/c061/sc01/index.html",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
       "effectiveTo": null
     }
   ],
@@ -151,7 +172,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -178,7 +199,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -205,7 +226,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -232,7 +253,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -259,7 +280,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -286,7 +307,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -313,7 +334,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -340,7 +361,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -367,7 +388,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -394,7 +415,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -421,7 +442,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -448,7 +469,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -475,7 +496,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -502,7 +523,7 @@
       "status": "verified",
       "source_title": "Delaware Code Title 30, Chapter 11 — § 1102(a)(14) rate schedule (taxable years beginning after December 31, 2013); § 1108 standard deduction; § 1110 personal credits",
       "source_url": "https://delcode.delaware.gov/title30/c011/sc01/index.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -529,7 +550,7 @@
       "status": "verified",
       "source_title": "Delaware Division of Revenue — Employer's Guide, Section 14: Supplemental Wage Payments Including Tips",
       "source_url": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -556,7 +577,7 @@
       "status": "verified",
       "source_title": "Delaware Department of Labor — Employers & Third Party Administrators Guide to Delaware Paid Leave (Contribution Rates & Calculations, pp. 35–37); Delaware Paid Leave Overview FAQ",
       "source_url": "https://laborfiles.delaware.gov/main/pfl/Employer_and_TPAs_Guide_to_DPL.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -583,7 +604,7 @@
       "status": "verified",
       "source_title": "Delaware Department of Labor — Employers & Third Party Administrators Guide to Delaware Paid Leave (Contribution Rates & Calculations, pp. 35–37); Delaware Paid Leave Overview FAQ",
       "source_url": "https://laborfiles.delaware.gov/main/pfl/Employer_and_TPAs_Guide_to_DPL.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -637,7 +658,7 @@
       "status": "verified",
       "source_title": "Delaware Department of Labor, Division of Unemployment Insurance, Employer Services: Delaware Merit Rate Table",
       "source_url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -664,7 +685,7 @@
       "status": "verified",
       "source_title": "Delaware Department of Labor, Division of Unemployment Insurance, Employer Services: Delaware Merit Rate Table",
       "source_url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -691,7 +712,7 @@
       "status": "verified",
       "source_title": "Delaware Department of Labor, Division of Unemployment Insurance, Employer Services: Delaware Merit Rate Table",
       "source_url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -718,7 +739,7 @@
       "status": "verified",
       "source_title": "Delaware Department of Labor, Division of Unemployment Insurance, Employer Services: Delaware Merit Rate Table",
       "source_url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     },
     {
@@ -989,6 +1010,168 @@
       "source_title": "Delaware Code Title 30, Chapter 54, Subchapter I: Realty Transfer Tax (§ 5402)",
       "source_url": "https://delcode.delaware.gov/title30/c054/sc01/index.html",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "de",
+      "region_name": "Delaware",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Delaware sales and use tax",
+      "group": "other",
+      "label": "State sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "No state sales tax. Delaware instead levies a gross receipts tax on the seller of goods or provider of services (not a tax on the buyer).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Exemption Certificates",
+      "source_url": "https://revenue.delaware.gov/business-tax-forms/exemption-certificates/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "de",
+      "region_name": "Delaware",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Delaware sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "Local sales taxes. No local sales taxes in Delaware.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Exemption Certificates",
+      "source_url": "https://revenue.delaware.gov/business-tax-forms/exemption-certificates/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "de",
+      "region_name": "Delaware",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Delaware excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 2.1,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax. Other tobacco products: 30% of the wholesale purchase price; moist snuff 92 cents per ounce.",
+      "effective_from": "2017-09-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cigarette and Tobacco Tax FAQs",
+      "source_url": "https://revenue.delaware.gov/frequently-asked-questions/cigarette-and-tobacco-tax-faqs/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "de",
+      "region_name": "Delaware",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Delaware excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.23,
+      "unit": "money",
+      "basis": "",
+      "note": "Gasoline tax.",
+      "effective_from": "1995-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Delaware Code Title 30, Chapter 51, Subchapter I: Gasoline",
+      "source_url": "https://delcode.delaware.gov/title30/c051/sc01/index.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "de",
+      "region_name": "Delaware",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Delaware excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of special fuel (diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.22,
+      "unit": "money",
+      "basis": "",
+      "note": "Special fuel tax.",
+      "effective_from": "1995-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Delaware Code Title 30, Chapter 51, Subchapter II: Special Fuel",
+      "source_url": "https://delcode.delaware.gov/title30/c051/sc02/index.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "de",
+      "region_name": "Delaware",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Delaware lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.08,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Lodging tax on the rent for occupancy of a room in a hotel, motel or tourist home.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Delaware Code Title 30, Chapter 61, Subchapter I: Lodging Tax Collection",
+      "source_url": "https://delcode.delaware.gov/title30/c061/sc01/index.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/delaware"
     }
   ]

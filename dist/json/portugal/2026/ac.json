@@ -15,15 +15,17 @@
   "under_review_sections": [
     "minimum-wage"
   ],
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-11-22",
   "row_count": 47,
   "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/portugal/2026?region=ac",
   "sources": [
     {
-      "title": "Ofício Circulado n.º 25045/2024 – IVA, taxas aplicáveis às Regiões Autónomas",
+      "title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2021-07-01",
+      "effectiveTo": null
     },
     {
       "title": "Portal das Finanças: Código do IRC (artigos 3.º, 14.º, 86.º-A, 86.º-B, 87.º, 87.º-A, 94.º)",
@@ -61,9 +63,11 @@
       "retrievedAt": "2026-11-14"
     },
     {
-      "title": "Ofício Circulado n.º 40129/2026 – IMT, tabelas práticas 2026",
+      "title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     },
     {
       "title": "Portal das Finanças: Código do IMT (artigos 9.º and 17.º); Tabela Geral do Imposto do Selo",
@@ -78,14 +82,14 @@
     {
       "title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": null
     },
     {
       "title": "AT Circular n.º 3/2026 – Retenção na fonte, Região Autónoma dos Açores, ano de 2026 (tables of Despacho n.º 1179/2026, DR n.º 23, II Série, 3 February 2026); Despacho n.º 12610-A/2026 (November 2026 adjustment)",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/circular-3-2026.pdf",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
@@ -99,7 +103,7 @@
     {
       "title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrievedAt": "2026-11-14",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2025-01-01",
       "effectiveTo": "2025-12-31"
     }
@@ -159,7 +163,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -186,7 +190,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -213,7 +217,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -240,7 +244,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -267,7 +271,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -294,7 +298,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -321,7 +325,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -348,7 +352,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -375,7 +379,7 @@
       "status": "verified",
       "source_title": "Derived: Código do IRS art. 68.º (Decreto-Lei n.º 212/2026) with the 30% Azores reduction (art. 4.º DLR n.º 2/99/A, quoted in AT binding ruling 25858)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -402,7 +406,7 @@
       "status": "verified",
       "source_title": "AT binding ruling (informação vinculativa) process 25858, despacho of 2024-05-20, quoting artigo 4.º do Decreto Legislativo Regional n.º 2/99/A as amended by DLR n.º 15-A/2021/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_25858.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -429,7 +433,7 @@
       "status": "verified",
       "source_title": "AT Circular n.º 3/2026 – Retenção na fonte, Região Autónoma dos Açores, ano de 2026 (tables of Despacho n.º 1179/2026, DR n.º 23, II Série, 3 February 2026); Despacho n.º 12610-A/2026 (November 2026 adjustment)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/circular-3-2026.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -456,7 +460,7 @@
       "status": "verified",
       "source_title": "AT Circular n.º 3/2026 – Retenção na fonte, Região Autónoma dos Açores, ano de 2026 (tables of Despacho n.º 1179/2026, DR n.º 23, II Série, 3 February 2026); Despacho n.º 12610-A/2026 (November 2026 adjustment)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/circular-3-2026.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -483,7 +487,7 @@
       "status": "verified",
       "source_title": "AT Circular n.º 3/2026 – Retenção na fonte, Região Autónoma dos Açores, ano de 2026 (tables of Despacho n.º 1179/2026, DR n.º 23, II Série, 3 February 2026); Despacho n.º 12610-A/2026 (November 2026 adjustment)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/circular-3-2026.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -564,7 +568,7 @@
       "status": "verified",
       "source_title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -591,7 +595,7 @@
       "status": "verified",
       "source_title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -618,7 +622,7 @@
       "status": "verified",
       "source_title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -645,7 +649,7 @@
       "status": "under_review",
       "source_title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -672,7 +676,7 @@
       "status": "under_review",
       "source_title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -699,7 +703,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -726,7 +730,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -753,7 +757,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -780,7 +784,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -807,7 +811,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -834,7 +838,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -861,7 +865,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -888,7 +892,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Código do IMT, artigo 17.º n.os 10 to 12 (aditados pelo Decreto-Lei n.º 97/2026, de 20 de maio); Ofício Circulado n.º 40131/2026, de 2026-09-04",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIMT/Pages/cimt17.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -915,7 +919,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Tabela Geral do Imposto do Selo, verba 1.1",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -942,7 +946,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -969,7 +973,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -996,7 +1000,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1023,7 +1027,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1050,7 +1054,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1077,7 +1081,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1104,7 +1108,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1131,7 +1135,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1158,7 +1162,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1185,7 +1189,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1212,7 +1216,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1239,7 +1243,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1266,7 +1270,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1293,7 +1297,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1320,7 +1324,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1347,7 +1351,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1374,7 +1378,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     },
     {
@@ -1401,7 +1405,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/azores"
     }
   ]

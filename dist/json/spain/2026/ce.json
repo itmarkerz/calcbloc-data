@@ -13,15 +13,15 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 11,
+  "last_verified": "2026-11-22",
+  "row_count": 14,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=ce",
   "sources": [
     {
       "title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Reglamento del IRPF (RD 439/2007), arts. 80–87",
@@ -31,7 +31,7 @@
     {
       "title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
       "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tributación autonómica. Medidas 2026, capítulos I y II",
@@ -42,6 +42,13 @@
       "title": "Real Decreto Legislativo 1/1993, texto refundido de la Ley del ITP y AJD, artículos 11, 31 y 57 bis (BOE, texto consolidado, última actualización publicada el 21/03/2026)",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrievedAt": "2026-11-13",
+      "effectiveTo": null
+    },
+    {
+      "title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "1997-01-01",
       "effectiveTo": null
     }
   ],
@@ -100,7 +107,7 @@
       "status": "verified",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -127,7 +134,7 @@
       "status": "verified",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -154,7 +161,7 @@
       "status": "verified",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -181,7 +188,7 @@
       "status": "verified",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -208,7 +215,7 @@
       "status": "verified",
       "source_title": "Ley 35/2006 del IRPF: disposición adicional 32ª and art. 65 (regional scale for residents of Ceuta and Melilla); art. 68.4 (60% deduction)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -235,7 +242,7 @@
       "status": "verified",
       "source_title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
       "source_url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -262,7 +269,7 @@
       "status": "verified",
       "source_title": "AEAT, Algoritmo de cálculo del tipo de retención 2026 (Tratamiento de Ceuta y Melilla; límites mínimos); Ley 35/2006 art. 68.4",
       "source_url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     },
     {
@@ -371,6 +378,87 @@
       "source_title": "Real Decreto Legislativo 1/1993, texto refundido de la Ley del ITP y AJD, artículos 11, 31 y 57 bis (BOE, texto consolidado, última actualización publicada el 21/03/2026)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ce",
+      "region_name": "Ceuta",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Production, services and import tax (IPSI), Ceuta",
+      "group": "other",
+      "label": "Lowest rate the city may set",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Ceuta is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance.",
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ce",
+      "region_name": "Ceuta",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Production, services and import tax (IPSI), Ceuta",
+      "group": "other",
+      "label": "Highest rate the city may set",
+      "from": null,
+      "to": null,
+      "rate": 0.1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Ceuta is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance.",
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ce",
+      "region_name": "Ceuta",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Production, services and import tax (IPSI), Ceuta",
+      "group": "other",
+      "label": "Production and imports",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Must be taxed at the same rate",
+      "unit": "text",
+      "basis": "",
+      "note": "Ceuta is outside the EU VAT area; IPSI is charged instead of VAT at the rates the city sets by ordinance.",
+      "effective_from": "1997-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 8/1991, por la que se aprueba el arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla, artículo 18 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7645",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/ceuta"
     }
   ]

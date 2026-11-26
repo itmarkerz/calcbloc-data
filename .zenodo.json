@@ -1,7 +1,7 @@
 {
-  "title": "CalcBloc Tax Tables: 2026 income tax and social security data for 41 countries",
+  "title": "CalcBloc Tax Tables: 2026 income tax and social security data for 133 countries",
   "upload_type": "dataset",
-  "description": "<p>Free, machine-readable income tax tables and social security contribution rates for 41 countries, compiled by CalcBloc (calcbloc.com) from official government sources. Each table covers one country and tax year (the 2026 and 2026-27 tax years) and lists the tax brackets, personal allowances and credits, employee and employer social security contributions with their ceilings, and other payroll figures. Regional tables cover states, provinces, cantons and other regions that set their own rates.</p><p>This version contains 246 tables (42 national, 204 regional) with 13,330 rows drawn from 1,686 official sources; the latest figure was verified on 2026-11-14. Every row states its official source URL, the date it was retrieved and a review status (verified, under_review or not_applicable). Rates are decimal fractions (0.2 = 20%); money is in the country's currency.</p><p>Countries: Australia, Austria, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, India, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Serbia, Singapore, Slovakia, Slovenia, Spain, Sweden, Switzerland, Türkiye, Ukraine, United Arab Emirates, United Kingdom and United States. Pending (not included until complete): Belgium.</p><p>Files: a combined long-format CSV and JSON of all rows, one CSV and one JSON file per table, a per-table summary with last-verified dates and source URLs, a data dictionary and a Frictionless Data Package descriptor (datapackage.json).</p><p>© 2026 itmarkerz technologies. Licence: CC BY 4.0. Credit: \"Data by CalcBloc (calcbloc.com/data)\". The canonical, most recent version of each table is its country page on calcbloc.com. The same tables are served by the CalcBloc API (<a href=\"https://calcbloc.com/developers?utm_source=calcbloc-data&amp;utm_medium=listing&amp;utm_campaign=itmarkerz-oss\">https://calcbloc.com/developers</a>), which works without a key for 50 requests a day per IP address; a free API key (<a href=\"https://calcbloc.com/developers/keys?utm_source=calcbloc-data&amp;utm_medium=listing&amp;utm_campaign=itmarkerz-oss\">https://calcbloc.com/developers/keys</a>) gives 5,000 a day. The tables are reference data, not tax advice.</p><p>CalcBloc is built and maintained by itmarkerz technologies (<a href=\"https://itmarkerz.co.in/?utm_source=calcbloc-data&amp;utm_medium=listing&amp;utm_campaign=itmarkerz-oss\">https://itmarkerz.co.in</a>), a web and mobile app development company in Kerala, India.</p>",
+  "description": "<p>Free, machine-readable income tax tables and social security contribution rates for 133 countries, compiled by CalcBloc (calcbloc.com) from official government sources. Each table covers one country and tax year (the 2026, 2026-27 and 2083-84 tax years) and lists the tax brackets, personal allowances and credits, employee and employer social security contributions with their ceilings, and other payroll figures. Regional tables cover states, provinces, cantons and other regions that set their own rates.</p><p>This version contains 338 tables (134 national, 204 regional) with 23,468 rows drawn from 3,693 official sources; the latest figure was verified on 2026-11-26. Every row states its official source URL, the date it was retrieved and a review status (verified, under_review or not_applicable). Rates are decimal fractions (0.2 = 20%); money is in the country's currency.</p><p>Countries: Albania, Algeria, Andorra, Argentina, Armenia, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belize, Bhutan, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei, Bulgaria, Cambodia, Cameroon, Canada, Chile, China, Colombia, Costa Rica, Côte d’Ivoire, Croatia, Cyprus, Czechia, Denmark, Dominican Republic, DR Congo, Ecuador, Egypt, El Salvador, Estonia, Ethiopia, Finland, France, Georgia, Germany, Ghana, Greece, Guatemala, Guyana, Haiti, Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Malta, Mauritius, Mexico, Moldova, Monaco, Montenegro, Morocco, Myanmar, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Pakistan, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Republic of the Congo, Romania, Russia, Rwanda, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Suriname, Sweden, Switzerland, Taiwan, Tajikistan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Türkiye, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam, Zambia and Zimbabwe. Pending (not included until complete): Belgium.</p><p>Files: a combined long-format CSV and JSON of all rows, one CSV and one JSON file per table, a per-table summary with last-verified dates and source URLs, a data dictionary and a Frictionless Data Package descriptor (datapackage.json).</p><p>© 2026 itmarkerz technologies. Licence: CC BY 4.0. Credit: \"Data by CalcBloc (calcbloc.com/data)\". The canonical, most recent version of each table is its country page on calcbloc.com. The same tables are served by the CalcBloc API (<a href=\"https://calcbloc.com/developers?utm_source=calcbloc-data&amp;utm_medium=listing&amp;utm_campaign=itmarkerz-oss\">https://calcbloc.com/developers</a>), which works without a key for 300 requests a day per IP address; a free API key (<a href=\"https://calcbloc.com/developers/keys?utm_source=calcbloc-data&amp;utm_medium=listing&amp;utm_campaign=itmarkerz-oss\">https://calcbloc.com/developers/keys</a>) gives 5,000 a day. The tables are reference data, not tax advice.</p><p>CalcBloc is built and maintained by itmarkerz technologies (<a href=\"https://itmarkerz.co.in/?utm_source=calcbloc-data&amp;utm_medium=listing&amp;utm_campaign=itmarkerz-oss\">https://itmarkerz.co.in</a>), a web and mobile app development company in Kerala, India.</p>",
   "creators": [
     {
       "name": "itmarkerz technologies"
@@ -9,7 +9,7 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "2026.11.14",
+  "version": "2026.11.26",
   "language": "eng",
   "keywords": [
     "income tax",
@@ -23,7 +23,7 @@
     "public finance",
     "open data"
   ],
-  "notes": "Please credit: Data by CalcBloc (calcbloc.com/data). The canonical, most recent version of each table is its country page on calcbloc.com. CalcBloc is a product of itmarkerz technologies (https://itmarkerz.co.in). Generated from https://github.com/itmarkerz/calcbloc-data (tables/manifest.json, 2026-11-14).",
+  "notes": "Please credit: Data by CalcBloc (calcbloc.com/data). The canonical, most recent version of each table is its country page on calcbloc.com. CalcBloc is a product of itmarkerz technologies (https://itmarkerz.co.in). Generated from https://github.com/itmarkerz/calcbloc-data (tables/manifest.json, 2026-11-26).",
   "related_identifiers": [
     {
       "identifier": "https://calcbloc.com/data",
@@ -41,6 +41,31 @@
       "resource_type": "dataset"
     },
     {
+      "identifier": "https://calcbloc.com/albania/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/algeria/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/andorra/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/argentina/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/armenia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/australia/tax-tables/2026-27",
       "relation": "isDocumentedBy",
       "resource_type": "other"
@@ -51,12 +76,107 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/azerbaijan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/bahamas/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/bahrain/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/bangladesh/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/barbados/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/belize/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/bhutan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/bolivia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/botswana/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/brazil/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/brunei/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/bulgaria/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/cambodia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/cameroon/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/canada/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/chile/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/china/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/colombia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/costa-rica/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/cote-divoire/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -81,7 +201,37 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/dominican-republic/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/dr-congo/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/ecuador/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/egypt/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/el-salvador/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/estonia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/ethiopia/tax-tables/2026-27",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -96,12 +246,47 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/georgia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/germany/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/ghana/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/greece/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/guatemala/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/guyana/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/haiti/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/honduras/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/hong-kong/tax-tables/2026-27",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -121,12 +306,62 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/indonesia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/ireland/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/israel/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/italy/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/jamaica/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/japan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/jordan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/kazakhstan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/kenya/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/kosovo/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/kuwait/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/kyrgyzstan/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -151,7 +386,77 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/macao/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/madagascar/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/malawi/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/malaysia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/maldives/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/malta/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/mauritius/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/mexico/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/moldova/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/monaco/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/montenegro/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/morocco/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/myanmar/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/namibia/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/nepal/tax-tables/2083-84",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -166,7 +471,47 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/nigeria/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/north-macedonia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/norway/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/oman/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/pakistan/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/panama/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/paraguay/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/peru/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/philippines/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -181,7 +526,42 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/qatar/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/congo/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/romania/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/russia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/rwanda/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/san-marino/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/saudi-arabia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/senegal/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -206,7 +586,27 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/south-africa/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/south-korea/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/spain/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/sri-lanka/tax-tables/2026-27",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/suriname/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -221,7 +621,42 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://calcbloc.com/taiwan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/tajikistan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/tanzania/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/thailand/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/trinidad-and-tobago/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/tunisia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://calcbloc.com/turkey/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/uganda/tax-tables/2026-27",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     },
@@ -247,6 +682,31 @@
     },
     {
       "identifier": "https://calcbloc.com/us/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/uruguay/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/uzbekistan/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/vietnam/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/zambia/tax-tables/2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://calcbloc.com/zimbabwe/tax-tables/2026",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     }

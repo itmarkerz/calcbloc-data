@@ -31,7 +31,7 @@
       "source": {
         "title": "Texas Constitution, Article 8, Sec. 24-a (Individual Income Tax Prohibited)",
         "url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm",
-        "retrievedAt": "2026-10-20"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -65,7 +65,7 @@
       "source": {
         "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
         "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true,
       "note": "New Texas employers pay 2.7% or their industry's average rate, whichever is higher."
@@ -213,43 +213,341 @@
       },
       "verified": true,
       "note": "Taxes on the transfer of real estate. Each row has its own official source."
+    },
+    {
+      "id": "state-sales-tax",
+      "title": "Texas sales and use tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "State sales tax rate",
+          "value": 0.0625,
+          "unit": "rate",
+          "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+          "source": {
+            "title": "Sales and Use Tax",
+            "url": "https://comptroller.texas.gov/taxes/sales/",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.sales.state.rate.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Local sales taxes: highest rate",
+          "value": 0.02,
+          "unit": "rate",
+          "note": "Combined local sales and use taxes of cities, counties, special purpose districts and transit authorities: maximum. Maximum combined state and local rate 8.25%.",
+          "source": {
+            "title": "Sales and Use Tax",
+            "url": "https://comptroller.texas.gov/taxes/sales/",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.sales.local.cap.2026",
+            "taxType": "consumption.sales.local",
+            "jurisdiction": "us-tx",
+            "level": "municipal"
+          }
+        },
+        {
+          "label": "Groceries (food for home consumption)",
+          "value": 0,
+          "unit": "rate",
+          "note": "Food products (flour, sugar, bread, milk, eggs, fruits, vegetables and similar groceries) are not taxable; prepared food is.",
+          "source": {
+            "title": "Grocery and Convenience Stores (Publication 96-280)",
+            "url": "https://comptroller.texas.gov/taxes/publications/96-280.php",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.sales.state.food.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Prescription drugs",
+          "value": 0,
+          "unit": "rate",
+          "note": "Drugs and medicines prescribed or dispensed by a physician are exempt, as are OTC drugs labelled with a Drug Facts panel.",
+          "source": {
+            "title": "Sales Tax Exemptions for Healthcare Items (Publication 94-155)",
+            "url": "https://comptroller.texas.gov/taxes/publications/94-155.php",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.sales.state.rxdrugs.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Use tax rate",
+          "value": 0.0625,
+          "unit": "rate",
+          "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). One 6.25% state sales and use tax; remote sellers may use the single local use tax rate (currently 1.75%) instead of destination local rates.",
+          "source": {
+            "title": "Sales and Use Tax",
+            "url": "https://comptroller.texas.gov/taxes/sales/",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.sales.use.rate.2026",
+            "taxType": "consumption.sales.use",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Remote sellers: sales threshold",
+          "value": 500000,
+          "unit": "money",
+          "note": "Remote seller's total Texas revenue in the preceding twelve calendar months: safe harbor below this amount (must obtain a permit and collect at or above it).",
+          "source": {
+            "title": "Remote Sellers",
+            "url": "https://comptroller.texas.gov/taxes/sales/remote-sellers.php",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.business.registration_threshold.remote_sales.2026",
+            "taxType": "business.registration_threshold",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Sales and Use Tax",
+        "url": "https://comptroller.texas.gov/taxes/sales/",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule."
+    },
+    {
+      "id": "excise",
+      "title": "Texas excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Cigarette tax (per pack of 20 cigarettes)",
+          "value": 1.41,
+          "unit": "money",
+          "note": "State cigarette tax.",
+          "source": {
+            "title": "Cigarette Tax",
+            "url": "https://comptroller.texas.gov/taxes/tobacco/cigarette.php",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.excise.tobacco.cigarettes.2026",
+            "taxType": "consumption.excise.tobacco",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of gasoline)",
+          "value": 0.2,
+          "unit": "money",
+          "note": "State gasoline tax.",
+          "source": {
+            "title": "Gasoline Tax",
+            "url": "https://comptroller.texas.gov/taxes/fuels/gasoline.php",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.excise.fuel.gasoline.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of diesel fuel)",
+          "value": 0.2,
+          "unit": "money",
+          "note": "State diesel fuel tax.",
+          "source": {
+            "title": "Diesel Fuel Tax",
+            "url": "https://comptroller.texas.gov/taxes/fuels/diesel.php",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.excise.fuel.diesel.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Cigarette Tax",
+        "url": "https://comptroller.texas.gov/taxes/tobacco/cigarette.php",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State rates, in addition to the federal excise taxes (national page). Each row has its own official source."
+    },
+    {
+      "id": "tourist-tax",
+      "title": "Texas lodging tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Lodging tax rate",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "State hotel occupancy tax on the cost of a room. Cities, counties and special districts may add local hotel taxes.",
+          "source": {
+            "title": "Hotel Occupancy Tax",
+            "url": "https://comptroller.texas.gov/taxes/hotel/",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.consumption.tourist.hotel_occupancy.2026",
+            "taxType": "consumption.tourist",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Hotel Occupancy Tax",
+        "url": "https://comptroller.texas.gov/taxes/hotel/",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State-level taxes on hotel and other short-term lodging; local lodging taxes are set by counties and cities. Each row has its own official source."
+    },
+    {
+      "id": "vehicle-taxes",
+      "title": "Texas vehicle taxes and registration fees",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Vehicle registration tax or fee rate",
+          "value": 0.0625,
+          "unit": "rate",
+          "note": "Motor vehicle sales tax on the sales price, minus any trade-in allowance. Texas residents bringing in a vehicle bought elsewhere pay 6.25% use tax, less tax paid to other states.",
+          "source": {
+            "title": "Motor Vehicle – Sales and Use Tax",
+            "url": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-tx.transport.vehicle_registration.sales_tax.2026",
+            "taxType": "transport.vehicle_registration",
+            "jurisdiction": "us-tx",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Motor Vehicle – Sales and Use Tax",
+        "url": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "Taxes and fees the state sets on buying or registering a vehicle. Each row has its own official source."
     }
   ],
   "sources": [
     {
-      "title": "Texas Constitution, Article 8, Section 29 (Texas Legislative Council)",
+      "title": "Texas Constitution, Article 8 (Taxation and Revenue), Sec. 24-a and 24-b",
       "url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Fiscal Notes: Texas is open for small business (2025)",
       "url": "https://comptroller.texas.gov/economy/fiscal-notes/industry/2025/small-biz-info/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Sales and Use Tax",
       "url": "https://comptroller.texas.gov/taxes/sales/",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
-      "title": "Texas Comptroller of Public Accounts: Property Tax Assistance",
+      "title": "Property Tax",
       "url": "https://comptroller.texas.gov/taxes/property-tax/",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Texas Labor Code, Chapter 207, Sec. 207.073 (Prohibited Deduction from Wages)",
       "url": "https://tcss.legis.texas.gov/resources/LA/htm/LA.207.htm",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Texas Comptroller of Public Accounts: Franchise Tax (Tax Rates, Thresholds and Deduction Limits, 2026 and 2027)",
       "url": "https://comptroller.texas.gov/taxes/franchise/",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Cigarette Tax",
+      "url": "https://comptroller.texas.gov/taxes/tobacco/cigarette.php",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Hotel Occupancy Tax",
+      "url": "https://comptroller.texas.gov/taxes/hotel/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Vehicle – Sales and Use Tax",
+      "url": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "requested_year": "2026",
@@ -257,6 +555,28 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 4,
+  "version_date": "2026-11-21",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 4,
+      "date": "2026-11-21"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "state-income-tax",
@@ -269,8 +589,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Texas Constitution, Article 8, Sec. 24-a (Individual Income Tax Prohibited)",
       "source_url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Type",
       "from": null,
       "to": null,
@@ -289,8 +615,14 @@
       "effective_to": "2026-12-31",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Taxable wage base (per employee, per year)",
       "from": null,
       "to": null,
@@ -309,8 +641,14 @@
       "effective_to": "2026-12-31",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "New employer rate",
       "from": null,
       "to": null,
@@ -329,8 +667,14 @@
       "effective_to": "2026-12-31",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Experience-rated range: lowest",
       "from": null,
       "to": null,
@@ -349,8 +693,14 @@
       "effective_to": "2026-12-31",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Experience-rated range: highest",
       "from": null,
       "to": null,
@@ -371,6 +721,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/franchise/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Franchise tax rate (most businesses)",
       "from": null,
       "to": null,
@@ -391,6 +747,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/franchise/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Franchise tax rate (retail or wholesale)",
       "from": null,
       "to": null,
@@ -411,6 +773,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/franchise/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Franchise tax no-tax-due threshold",
       "from": null,
       "to": null,
@@ -431,6 +799,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/franchise/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Franchise tax EZ computation rate",
       "from": null,
       "to": null,
@@ -451,6 +825,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/property-tax/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-tx",
+      "level": "municipal",
       "label": "Levied by",
       "from": null,
       "to": null,
@@ -471,6 +851,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/property-tax/",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-tx",
+      "level": "municipal",
       "label": "State oversight",
       "from": null,
       "to": null,
@@ -491,6 +877,12 @@
       "source_url": "https://comptroller.texas.gov/taxes/property-tax/exemptions/index.php",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-tx",
+      "level": "municipal",
       "label": "School district homestead exemption",
       "from": null,
       "to": null,
@@ -511,6 +903,12 @@
       "source_url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.23.htm",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-tx",
+      "level": "municipal",
       "label": "Homestead appraisal increase cap",
       "from": null,
       "to": null,
@@ -531,12 +929,304 @@
       "source_url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm",
       "retrieved_at": "2026-11-13",
       "status": "not_applicable",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 4,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-tx",
+      "level": "state",
       "label": "Real estate transfer tax",
       "from": null,
       "to": null,
       "rate": null,
       "value": "None: the Texas Constitution prohibits a transfer tax on conveying fee simple title to real property",
       "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Texas sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/sales/",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0625,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Texas sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Combined local sales and use taxes of cities, counties, special purpose districts and transit authorities: maximum. Maximum combined state and local rate 8.25%.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/sales/",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.sales.local",
+      "jurisdiction": "us-tx",
+      "level": "municipal",
+      "label": "Local sales taxes: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Texas sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Food products (flour, sugar, bread, milk, eggs, fruits, vegetables and similar groceries) are not taxable; prepared food is.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Grocery and Convenience Stores (Publication 96-280)",
+      "source_url": "https://comptroller.texas.gov/taxes/publications/96-280.php",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Texas sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Drugs and medicines prescribed or dispensed by a physician are exempt, as are OTC drugs labelled with a Drug Facts panel.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales Tax Exemptions for Healthcare Items (Publication 94-155)",
+      "source_url": "https://comptroller.texas.gov/taxes/publications/94-155.php",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Texas sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). One 6.25% state sales and use tax; remote sellers may use the single local use tax rate (currently 1.75%) instead of destination local rates.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales and Use Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/sales/",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.sales.use",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0625,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Texas sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Remote seller's total Texas revenue in the preceding twelve calendar months: safe harbor below this amount (must obtain a permit and collect at or above it).",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Remote Sellers",
+      "source_url": "https://comptroller.texas.gov/taxes/sales/remote-sellers.php",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "business.registration_threshold",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 500000,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Texas excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State cigarette tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Cigarette Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/tobacco/cigarette.php",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.excise.tobacco",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.41,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Texas excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State gasoline tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Gasoline Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/fuels/gasoline.php",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.2,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Texas excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State diesel fuel tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Diesel Fuel Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/fuels/diesel.php",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.2,
+      "unit": "money"
+    },
+    {
+      "section_id": "tourist-tax",
+      "section": "Texas lodging tax",
+      "group": "other",
+      "basis": "",
+      "note": "State hotel occupancy tax on the cost of a room. Cities, counties and special districts may add local hotel taxes.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Hotel Occupancy Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/hotel/",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "consumption.tourist",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "vehicle-taxes",
+      "section": "Texas vehicle taxes and registration fees",
+      "group": "other",
+      "basis": "",
+      "note": "Motor vehicle sales tax on the sales price, minus any trade-in allowance. Texas residents bringing in a vehicle bought elsewhere pay 6.25% use tax, less tax paid to other states.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Motor Vehicle – Sales and Use Tax",
+      "source_url": "https://comptroller.texas.gov/taxes/motor-vehicle/sales-use.php",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 4,
+      "tax_type": "transport.vehicle_registration",
+      "jurisdiction": "us-tx",
+      "level": "state",
+      "label": "Vehicle registration tax or fee rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0625,
+      "value": null,
+      "unit": "rate"
     }
   ],
   "pageUrl": "https://calcbloc.com/us/tax-tables/2026/texas",

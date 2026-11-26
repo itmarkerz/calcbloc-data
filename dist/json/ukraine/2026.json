@@ -10,7 +10,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-12",
+  "last_verified": "2026-11-22",
   "row_count": 164,
   "page_url": "https://calcbloc.com/ukraine/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/ukraine/2026",
@@ -36,9 +36,10 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Дія.City",
+      "title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "url": "https://city.diia.gov.ua/",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Visa information",
@@ -1365,7 +1366,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3012,7 +3013,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3039,7 +3040,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3066,7 +3067,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3093,7 +3094,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3120,7 +3121,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3147,7 +3148,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3174,7 +3175,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3201,7 +3202,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3228,7 +3229,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -3525,7 +3526,7 @@
       "status": "verified",
       "source_title": "Національний банк України: Постанова Правління № 3 від 02.01.2019 «Про затвердження Положення про транскордонне переміщення валютних цінностей» (PDF of the Regulation as published on bank.gov.ua)",
       "source_url": "https://bank.gov.ua/ua/legislation/Resolution_02012019_3",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -4335,7 +4336,7 @@
       "status": "verified",
       "source_title": "Міністерство цифрової трансформації: Дія.City (city.diia.gov.ua, home page: «Переваги для резидентів», «Умови вступу»); Податковий кодекс України, art. 167.2 and 170.14-1; Закон № 2464-VI, art. 8(14-1)",
       "source_url": "https://city.diia.gov.ua/",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -4362,7 +4363,7 @@
       "status": "not_applicable",
       "source_title": "Ministry of Foreign Affairs of Ukraine: Visa information (Consular affairs, Entry and stay of foreigners in Ukraine)",
       "source_url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {
@@ -4389,7 +4390,7 @@
       "status": "verified",
       "source_title": "Ministry of Foreign Affairs of Ukraine: Visa information (Consular affairs, Entry and stay of foreigners in Ukraine)",
       "source_url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/ukraine/tax-tables/2026"
     },
     {

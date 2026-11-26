@@ -49,7 +49,7 @@
       "source": {
         "title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
         "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-        "retrievedAt": "2026-10-25"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true,
       "basis": "Taxable income, per year"
@@ -74,7 +74,7 @@
       "source": {
         "title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
         "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-        "retrievedAt": "2026-10-25"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true
     },
@@ -112,7 +112,7 @@
       "source": {
         "title": "CRA: GST/HST rates by province",
         "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true
     },
@@ -141,7 +141,7 @@
       "source": {
         "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
         "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-        "retrievedAt": "2026-11-06"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true,
       "basis": "Taxable income allocated to the province or territory",
@@ -192,7 +192,7 @@
     {
       "title": "T4127 Payroll Deductions Formulas – 122nd Edition (January 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Payroll Tax Act, 1993 (Nunavut), consolidation",
@@ -202,7 +202,7 @@
     {
       "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Government of Nunavut legislation (not read)",
@@ -212,7 +212,7 @@
     {
       "title": "CRA: GST/HST rates by province",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     }
   ],
   "requested_year": "2026",
@@ -220,6 +220,16 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 1,
+  "version_date": "2026-11-16",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "provincial-income-tax",
@@ -232,8 +242,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "",
       "from": 0,
       "to": 55801,
@@ -252,8 +268,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "",
       "from": 55801,
       "to": 111602,
@@ -272,8 +294,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "",
       "from": 111602,
       "to": 181439,
@@ -292,8 +320,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "",
       "from": 181439,
       "to": null,
@@ -312,8 +346,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "relief.credit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Credit rate on personal amounts (lowest rate)",
       "from": null,
       "to": null,
@@ -332,8 +372,14 @@
       "effective_to": "2026-12-31",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "relief.credit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Basic personal amount",
       "from": null,
       "to": null,
@@ -354,6 +400,12 @@
       "source_url": "https://www.nunavutlegislation.ca/en/file-download/download/public/292",
       "retrieved_at": "2026-11-05",
       "status": "verified",
+      "checked_on": "2026-11-05",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "payroll.employee_levy",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Rate on remuneration",
       "from": null,
       "to": null,
@@ -372,8 +424,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: GST/HST rates by province",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "GST",
       "from": null,
       "to": null,
@@ -392,8 +450,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "business.cit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Lower rate (small business income up to the business limit)",
       "from": null,
       "to": null,
@@ -412,8 +476,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "business.cit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Higher (general) rate",
       "from": null,
       "to": null,
@@ -432,8 +502,14 @@
       "effective_to": "2026-12-31",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "business.cit",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Business limit",
       "from": null,
       "to": null,
@@ -454,6 +530,12 @@
       "source_url": "https://nunavutlegislation.ca/en/file-download/download/public/376",
       "retrieved_at": "2026-11-13",
       "status": "under_review",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "ca-nu",
+      "level": "municipal",
       "label": "Property tax (not confirmed)",
       "from": null,
       "to": null,
@@ -474,6 +556,12 @@
       "source_url": "https://nunavutlegislation.ca/en/file-download/download/public/376",
       "retrieved_at": "2026-11-13",
       "status": "under_review",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "ca-nu",
+      "level": "state",
       "label": "Land transfer charges (not confirmed)",
       "from": null,
       "to": null,

@@ -13,75 +13,75 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 25,
+  "last_verified": "2026-11-22",
+  "row_count": 32,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=sc",
   "sources": [
     {
       "title": "WH-1603F Formula for Computing South Carolina 2026 Withholding Tax (Rev. 11/4/25)",
       "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "WH-1603 2026 Withholding Tax Tables (Rev. 10/30/25)",
       "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 SC W-4 Employee's Withholding Allowance Certificate (Rev. 12/5/25)",
       "url": "https://dor.sc.gov/sites/dor/files/forms/SCW4_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "SC Information Letter #26-23: Tax Legislative Update for 2026",
       "url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Information about H. 4216",
       "url": "https://dor.sc.gov/news/information-about-h-4216",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Individual Income Tax",
       "url": "https://dor.sc.gov/iit",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "South Carolina Withholding tables updated for 2026 (Nov. 6, 2025)",
       "url": "https://dor.sc.gov/news/south-carolina-withholding-tables-updated-2026",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "WH-105 South Carolina Withholding Tax Information Guide",
       "url": "https://dor.sc.gov/forms-site/Forms/WH105.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Withholding",
       "url": "https://dor.sc.gov/withholding",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "SC Information Letter #26-20: Individual Income Tax Reform (Aug. 31, 2026)",
       "url": "https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2025-2026 Bill 4216 (Act No. 110), ratified text and status",
       "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4216.htm",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "South Carolina Code of Laws, Title 12, Chapter 8 (Withholding Tax), Section 12-8-520",
       "url": "https://www.scstatehouse.gov/code/t12c008.php",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "South Carolina Code of Laws, Title 12 Chapter 6, Section 12-6-530 (Corporate income tax)",
@@ -97,6 +97,20 @@
       "title": "South Carolina Code of Laws, Title 12 Chapter 24, Section 12-24-10 (Recording fee)",
       "url": "https://www.scstatehouse.gov/code/t12c024.php",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales Tax",
+      "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "South Carolina Cigarette and Tobacco Tax Manual",
+      "url": "https://dor.sc.gov/sites/dor/files/Documents/Policy%20Manuals/Cigarette-Tobacco-Tax-Manual.pdf",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -154,7 +168,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -181,7 +195,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -208,7 +222,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -235,7 +249,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -262,7 +276,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -289,7 +303,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -316,7 +330,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -343,7 +357,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -370,7 +384,7 @@
       "status": "verified",
       "source_title": "SCDOR SC Information Letter #26-23, Tax Legislative Update for 2026 (Oct. 1, 2026), House Bill 4216 (Act No. 110), Sections 1–3",
       "source_url": "https://dor.sc.gov/administrative-legislative-regulations-tax-legislation-update-2026",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -397,7 +411,7 @@
       "status": "verified",
       "source_title": "SCDOR WH-1603F (2026) and WH-105 South Carolina Withholding Tax Information Guide",
       "source_url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -424,7 +438,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -451,7 +465,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -478,7 +492,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -505,7 +519,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     },
     {
@@ -803,6 +817,195 @@
       "source_title": "South Carolina Code of Laws, Title 12 Chapter 24, Section 12-24-20 (Liability for fee)",
       "source_url": "https://www.scstatehouse.gov/code/t12c024.php",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "South Carolina sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Statewide sales and use tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "South Carolina sales and use tax",
+      "group": "other",
+      "label": "County sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Counties may impose local sales taxes with voter approval (each local option adds 1%)",
+      "unit": "text",
+      "basis": "",
+      "note": "The Department publishes the rate by municipality (ST-575).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "South Carolina sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Unprepared food (SNAP-eligible) is exempt from the state sales and use tax; local taxes may apply depending on the type of local tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "South Carolina Sales and Use Tax Manual, Chapter 13: Nexus (September 2025)",
+      "source_url": "https://dor.sc.gov/sites/dor/files/Documents/Policy%20Manuals/Chapter%2013%20-%20Nexus.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "South Carolina sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). One statewide sales and use tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "South Carolina sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's gross revenue from sales delivered into South Carolina, previous or current calendar year: economic nexus above this amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "South Carolina Sales and Use Tax Manual, Chapter 13: Nexus (September 2025)",
+      "source_url": "https://dor.sc.gov/sites/dor/files/Documents/Policy%20Manuals/Chapter%2013%20-%20Nexus.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "South Carolina excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.57,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax (excise of 3.5 mills plus surtax of $0.025 per cigarette).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "South Carolina Cigarette and Tobacco Tax Manual",
+      "source_url": "https://dor.sc.gov/sites/dor/files/Documents/Policy%20Manuals/Cigarette-Tobacco-Tax-Manual.pdf",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "sc",
+      "region_name": "South Carolina",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "South Carolina excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of motor fuel (gasoline and diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.28,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel user fee.",
+      "effective_from": "2022-07-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Motor Fuel",
+      "source_url": "https://dor.sc.gov/tax-index/motor-fuel",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/south-carolina"
     }
   ]

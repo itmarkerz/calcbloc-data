@@ -15,75 +15,75 @@
   "under_review_sections": [
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 41,
+  "last_verified": "2026-11-22",
+  "row_count": 51,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=or",
   "sources": [
     {
       "title": "Oregon Withholding Tax Formulas, 150-206-436 (Rev. 12-31-25), effective Jan. 1, 2026",
       "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Form OR-W-4 Instructions, 150-101-402-1 (Rev. 02-17-26)",
       "url": "https://www.oregon.gov/dor/forms/FormsPubs/form-or-w-4-instr_101-402-1_2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Publication OR-ESTIMATE, Oregon Estimated Income Tax Instructions",
       "url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Oregon Combined Payroll Tax Report Instructions",
       "url": "https://www.oregon.gov/dor/forms/FormsPubs/combined-payroll_211-155-2_2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Statewide Transit Tax",
       "url": "https://www.oregon.gov/dor/programs/businesses/pages/statewide-transit-tax.aspx",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "UI tax and Paid Leave Oregon contribution rates hold steady for 2026 (Nov. 18, 2025)",
       "url": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2025-11-18_Tax_Rate_2026_Press_Release.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Personal Income Tax Withholding Information for Employers/Payroll Providers",
       "url": "https://www.portland.gov/revenue/withholding",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Preschool For All Personal Income Tax: Withholding Requirements and Formula (2026)",
       "url": "https://multco.us/file/employer_handbook_pfa_2026/download",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Multnomah County Preschool For All Personal Income Tax",
       "url": "https://multco.us/info/multnomah-county-preschool-all-personal-income-tax",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Metro SHS Employer Handbook 2026",
       "url": "https://www.oregonmetro.gov/sites/default/files/2026-01/metro-employer-handbook-2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Supportive Housing Services taxes frequently asked questions",
       "url": "https://www.oregonmetro.gov/what-metro-does/housing-and-homelessness/supportive-housing-services/pay-my-shs-taxes/shs-taxes-faq",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Oregon DCBS: Workers' Benefit Fund assessment; ORS 656.506(2)-(3)",
       "url": "https://www.oregon.gov/dcbs/wbf/pages/index.aspx",
-      "retrievedAt": "2026-11-05"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Oregon Employment Department, Current Tax Rate (2026)",
       "url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Oregon Department of Revenue: Corporation tax filing requirements, minimum tax and tax rates",
@@ -101,6 +101,34 @@
       "title": "Oregon State Legislature: Oregon Constitution, Article IX, section 15",
       "url": "https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales Tax in Oregon",
+      "url": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-Tax.aspx",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Revenue stream: Oregon taxes and their paying parties",
+      "url": "https://www.oregon.gov/dor/Pages/revenue-stream.aspx",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Cigarette Tax and Licensing",
+      "url": "https://www.oregon.gov/dor/programs/businesses/pages/cigarette-overview.aspx",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Transient Lodging Tax",
+      "url": "https://www.oregon.gov/dor/programs/businesses/pages/lodging.aspx",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     }
   ],
   "licence": "CC BY 4.0",
@@ -158,7 +186,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -185,7 +213,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -212,7 +240,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -239,7 +267,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -266,7 +294,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -293,7 +321,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -320,7 +348,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -347,7 +375,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -374,7 +402,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -401,7 +429,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -428,7 +456,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -455,7 +483,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -482,7 +510,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -509,7 +537,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -536,7 +564,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -563,7 +591,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -590,7 +618,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -617,7 +645,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue, 2026 Publication OR-ESTIMATE (150-101-026, Rev. 10-07-25), Oregon Estimated Income Tax Instructions — rate charts for 2026",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -644,7 +672,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue Publication 150-206-436 (Rev. 12-31-25) — Alternative withholding method for supplemental wage payments",
       "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -671,7 +699,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue: Statewide Transit Tax",
       "source_url": "https://www.oregon.gov/dor/programs/businesses/pages/statewide-transit-tax.aspx",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -698,7 +726,7 @@
       "status": "verified",
       "source_title": "Oregon Department of Revenue: Statewide Transit Tax",
       "source_url": "https://www.oregon.gov/dor/programs/businesses/pages/statewide-transit-tax.aspx",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -725,7 +753,7 @@
       "status": "verified",
       "source_title": "Oregon Employment Department press release (Nov. 18, 2025): Unemployment Insurance tax and Paid Leave Oregon contribution rates hold steady for 2026",
       "source_url": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2025-11-18_Tax_Rate_2026_Press_Release.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -752,7 +780,7 @@
       "status": "verified",
       "source_title": "Oregon Employment Department press release (Nov. 18, 2025): Unemployment Insurance tax and Paid Leave Oregon contribution rates hold steady for 2026",
       "source_url": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2025-11-18_Tax_Rate_2026_Press_Release.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -779,7 +807,7 @@
       "status": "verified",
       "source_title": "Oregon DCBS: Workers' Benefit Fund assessment; ORS 656.506(2)-(3)",
       "source_url": "https://www.oregon.gov/dcbs/wbf/pages/index.aspx",
-      "retrieved_at": "2026-11-05",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -806,7 +834,7 @@
       "status": "verified",
       "source_title": "Multnomah County Preschool For All Personal Income Tax, Withholding Requirements and Formula (2026 employer handbook); Metro SHS Employer Handbook 2026",
       "source_url": "https://multco.us/file/employer_handbook_pfa_2026/download",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -833,7 +861,7 @@
       "status": "verified",
       "source_title": "Metro Supportive Housing Services Personal Income Tax, Employer Handbook 2026",
       "source_url": "https://www.oregonmetro.gov/sites/default/files/2026-01/metro-employer-handbook-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -860,7 +888,7 @@
       "status": "verified",
       "source_title": "Oregon Employment Department, Current Tax Rate (2026)",
       "source_url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -887,7 +915,7 @@
       "status": "verified",
       "source_title": "Oregon Employment Department, Current Tax Rate (2026)",
       "source_url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -914,7 +942,7 @@
       "status": "verified",
       "source_title": "Oregon Employment Department, Current Tax Rate (2026)",
       "source_url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -941,7 +969,7 @@
       "status": "verified",
       "source_title": "Oregon Employment Department, Current Tax Rate (2026)",
       "source_url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     },
     {
@@ -1239,6 +1267,276 @@
       "source_title": "Washington County, Oregon: Assessment & Taxation, Transfer tax exemption",
       "source_url": "https://washingtoncountyor.gov/at/recording/transfer-tax-exemption",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oregon sales and use tax",
+      "group": "other",
+      "label": "State sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "No general sales tax in Oregon. A vehicle use tax applies to new vehicles bought outside the state.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Sales Tax in Oregon",
+      "source_url": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-Tax.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oregon sales and use tax",
+      "group": "other",
+      "label": "Use tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "General use tax. No general use or transaction tax (only the vehicle use tax on new vehicles bought out of state).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Sales Tax in Oregon",
+      "source_url": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-Tax.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Oregon estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: exemption",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1000000,
+      "unit": "money",
+      "basis": "",
+      "note": "Estate transfer tax applies when the decedent's gross estate exceeds.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue stream: Oregon taxes and their paying parties",
+      "source_url": "https://www.oregon.gov/dor/Pages/revenue-stream.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Oregon estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.1,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Lowest rate of the ORS table.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue stream: Oregon taxes and their paying parties",
+      "source_url": "https://www.oregon.gov/dor/Pages/revenue-stream.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Oregon estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: top rate",
+      "from": null,
+      "to": null,
+      "rate": 0.16,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Highest rate of the ORS table.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Revenue stream: Oregon taxes and their paying parties",
+      "source_url": "https://www.oregon.gov/dor/Pages/revenue-stream.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Oregon excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 3.33,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cigarette Tax and Licensing",
+      "source_url": "https://www.oregon.gov/dor/programs/businesses/pages/cigarette-overview.aspx",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Oregon excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.4,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor vehicle fuel tax. The increase in the 2025 transportation bill did not take effect: it was rejected in Measure 120.",
+      "effective_from": "2024-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Current Fuel Tax Rates",
+      "source_url": "https://www.oregon.gov/odot/ftg/pages/current%20fuel%20tax%20rates.aspx",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Oregon excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of use fuel (diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.4,
+      "unit": "money",
+      "basis": "",
+      "note": "Use fuel tax.",
+      "effective_from": "2024-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Current Fuel Tax Rates",
+      "source_url": "https://www.oregon.gov/odot/ftg/pages/current%20fuel%20tax%20rates.aspx",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Oregon lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.015,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State transient lodging tax, stays ending on or before 31 December 2026.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Transient Lodging Tax",
+      "source_url": "https://www.oregon.gov/dor/programs/businesses/pages/lodging.aspx",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "or",
+      "region_name": "Oregon",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Oregon lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0275,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State transient lodging tax from 1 January 2027 (House Bill 4134).",
+      "effective_from": "2027-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Transient Lodging Tax",
+      "source_url": "https://www.oregon.gov/dor/programs/businesses/pages/lodging.aspx",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oregon"
     }
   ]

@@ -75,9 +75,12 @@ test("every row in tables/ has an official source_url, retrieved_at and a known 
       assert.ok(["verified", "under_review", "not_applicable"].includes(r.status), `${where}: status ${r.status}`);
       assert.ok(["rate", "money", "number", "text"].includes(r.unit), `${where}: unit ${r.unit}`);
       // A rate above 1 is allowed only for a multiple of another amount (a surcharge on a tax, a share of a benefit, a municipal multiplier such as the German Hebesatz),
+      // or an ad valorem excise or vehicle registration tax above the goods' value (Hong Kong's first registration tax 115% and 132%,
+      // Mexico's IEPS on cigarettes 200%), or a tax charged as a multiple of another (Japan's special corporate enterprise tax, 260%),
       // so a percentage written by mistake (15 for 0.15) is still caught.
       if (r.rate !== null) {
-        const multiple = /surcharge|share of|multiplier/i.test(r.label);
+        const multiple =
+          /surcharge|share of|multiplier|special corporate enterprise tax/i.test(r.label) || /^vehicle-tax$|registration|excise/i.test(r.section_id);
         assert.ok(r.rate >= 0 && r.rate <= (multiple ? 5 : 1), `${where}: rate ${r.rate} is not a decimal fraction`);
       }
       n++;

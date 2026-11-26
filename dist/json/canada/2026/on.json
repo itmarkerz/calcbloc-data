@@ -13,55 +13,60 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 63,
+  "last_verified": "2026-11-22",
+  "row_count": 65,
   "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/canada/2026?region=on",
   "sources": [
     {
       "title": "T4127 Payroll Deductions Formulas – 122nd Edition (January 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Health premium",
       "url": "https://www.ontario.ca/page/health-premium",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Ontario Regulation 400/98 (Education Act): Tax matters, tax rates for school purposes (consolidation period from January 1, 2026)",
       "url": "https://www.ontario.ca/laws/regulation/980400",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Ontario Ministry of Finance: Land Transfer Tax, Calculating land transfer tax (updated April 22, 2026)",
       "url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Ontario Ministry of Finance: Land Transfer Tax Refunds for First-Time Homebuyers; Non-Resident Speculation Tax (updated May 04, 2026); City of Toronto MNRST",
       "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "Government of Ontario: Estate Administration Tax (updated June 24, 2026)",
+      "url": "https://www.ontario.ca/page/estate-administration-tax",
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "CRA: GST/HST rates by province",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     }
   ],
   "licence": "CC BY 4.0",
@@ -119,7 +124,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -146,7 +151,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -173,7 +178,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -200,7 +205,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -227,7 +232,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -254,7 +259,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -281,7 +286,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (ON rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -308,7 +313,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V1) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -335,7 +340,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V1) and Table 8.2",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -362,7 +367,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -389,7 +394,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -416,7 +421,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -443,7 +448,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -470,7 +475,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -497,7 +502,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -524,7 +529,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -551,7 +556,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -578,7 +583,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -605,7 +610,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -632,7 +637,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -659,7 +664,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -686,7 +691,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -713,7 +718,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -740,7 +745,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factor V2, Ontario Health Premium)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -767,7 +772,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factors S and Y) and Table 8.2 (S2 = $300)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -794,7 +799,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Chapter 4 Step 5, Ontario (factors S and Y) and Table 8.2 (S2 = $300)",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -821,7 +826,7 @@
       "status": "verified",
       "source_title": "CRA: GST/HST rates by province",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -848,7 +853,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -875,7 +880,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -902,7 +907,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -929,7 +934,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -956,7 +961,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -983,7 +988,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1010,7 +1015,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1037,7 +1042,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1064,7 +1069,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1091,7 +1096,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1118,7 +1123,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance, Employer Health Tax (EHT): Rates, Exemption and Calculating EHT examples (updated September 18, 2026)",
       "source_url": "https://www.ontario.ca/document/employer-health-tax-eht",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1145,7 +1150,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1172,7 +1177,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1199,7 +1204,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1226,7 +1231,7 @@
       "status": "verified",
       "source_title": "Ontario Regulation 400/98 (Education Act): Tax matters, tax rates for school purposes (consolidation period from January 1, 2026)",
       "source_url": "https://www.ontario.ca/laws/regulation/980400",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1253,7 +1258,7 @@
       "status": "verified",
       "source_title": "Ontario Regulation 400/98 (Education Act): Tax matters, tax rates for school purposes (consolidation period from January 1, 2026)",
       "source_url": "https://www.ontario.ca/laws/regulation/980400",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1280,7 +1285,7 @@
       "status": "verified",
       "source_title": "Ontario Regulation 400/98 (Education Act): Tax matters, tax rates for school purposes (consolidation period from January 1, 2026)",
       "source_url": "https://www.ontario.ca/laws/regulation/980400",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1307,7 +1312,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax, Calculating land transfer tax (updated April 22, 2026)",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1334,7 +1339,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax, Calculating land transfer tax (updated April 22, 2026)",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1361,7 +1366,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax, Calculating land transfer tax (updated April 22, 2026)",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1388,7 +1393,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax, Calculating land transfer tax (updated April 22, 2026)",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1415,7 +1420,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax, Calculating land transfer tax (updated April 22, 2026)",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1442,7 +1447,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1469,7 +1474,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1496,7 +1501,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1523,7 +1528,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1550,7 +1555,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1577,7 +1582,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1604,7 +1609,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1631,7 +1636,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1658,7 +1663,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1685,7 +1690,7 @@
       "status": "verified",
       "source_title": "City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1712,7 +1717,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax Refunds for First-Time Homebuyers; Non-Resident Speculation Tax (updated May 04, 2026); City of Toronto MNRST",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1739,7 +1744,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Land Transfer Tax Refunds for First-Time Homebuyers; Non-Resident Speculation Tax (updated May 04, 2026); City of Toronto MNRST",
       "source_url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1766,7 +1771,7 @@
       "status": "verified",
       "source_title": "Ontario Ministry of Finance: Non-Resident Speculation Tax (updated May 04, 2026)",
       "source_url": "https://www.ontario.ca/document/non-resident-speculation-tax",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     },
     {
@@ -1793,7 +1798,61 @@
       "status": "verified",
       "source_title": "City of Toronto: MLTT and MNRST Rates and Fees",
       "source_url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "on",
+      "region_name": "Ontario",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "inheritance",
+      "section": "Ontario Estate Administration Tax (probate)",
+      "group": "other",
+      "label": "Estates valued at $50,000 or less",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "No tax (an Estate Information Return is still filed)",
+      "unit": "text",
+      "basis": "Value of the estate, rounded up to the nearest $1,000",
+      "note": "",
+      "effective_from": "2020-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Government of Ontario: Estate Administration Tax (updated June 24, 2026)",
+      "source_url": "https://www.ontario.ca/page/estate-administration-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
+    },
+    {
+      "country": "canada",
+      "country_name": "Canada",
+      "region_code": "on",
+      "region_name": "Ontario",
+      "currency": "CAD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "inheritance",
+      "section": "Ontario Estate Administration Tax (probate)",
+      "group": "other",
+      "label": "Estates valued over $50,000",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "$15 for every $1,000 (or part thereof) of the value of the estate",
+      "unit": "text",
+      "basis": "Value of the estate, rounded up to the nearest $1,000",
+      "note": "",
+      "effective_from": "2020-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Government of Ontario: Estate Administration Tax (updated June 24, 2026)",
+      "source_url": "https://www.ontario.ca/page/estate-administration-tax",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/ontario"
     }
   ]

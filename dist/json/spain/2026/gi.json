@@ -15,20 +15,20 @@
   "under_review_sections": [
     "property-transfer"
   ],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 64,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=gi",
   "sources": [
     {
-      "title": "Norma Foral 13/2013 del IRPF (Bizkaia), texto actualizado a 01/01/2026",
+      "title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
-      "title": "Decreto Foral 134/2025: porcentajes de retención 2026 (BOB nº 248)",
+      "title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Circular 1/2026 de la Dirección de Administración Tributaria sobre pagos a cuenta del IRPF",
@@ -41,9 +41,9 @@
       "retrievedAt": "2026-10-25"
     },
     {
-      "title": "Norma Foral 6/2025, Presupuestos Generales de Gipuzkoa 2026 (BOG 31-12-2025)",
+      "title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Norma Foral 2/2014, de 17 de enero, del Impuesto sobre Sociedades del Territorio Histórico de Gipuzkoa (texto vigente a 31/12/2018, Diputación Foral de Gipuzkoa)",
@@ -113,7 +113,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -140,7 +140,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -167,7 +167,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -194,7 +194,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -221,7 +221,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -248,7 +248,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -275,7 +275,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -302,7 +302,7 @@
       "status": "verified",
       "source_title": "Norma Foral 13/2013 (Bizkaia) IRPF, art. 75, consolidated text updated to 01/01/2026; same scale in Norma Foral 33/2013 (Álava) art. 75 and Norma Foral 6/2025 (Gipuzkoa, Presupuestos 2026)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -329,7 +329,7 @@
       "status": "verified",
       "source_title": "Bonificación del rendimiento del trabajo, art. 23: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 3/2014 (Gipuzkoa) as amended by NF 1/2025",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -356,7 +356,7 @@
       "status": "verified",
       "source_title": "Bonificación del rendimiento del trabajo, art. 23: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 3/2014 (Gipuzkoa) as amended by NF 1/2025",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -383,7 +383,7 @@
       "status": "verified",
       "source_title": "Bonificación del rendimiento del trabajo, art. 23: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 3/2014 (Gipuzkoa) as amended by NF 1/2025",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -410,7 +410,7 @@
       "status": "verified",
       "source_title": "Bonificación del rendimiento del trabajo, art. 23: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 3/2014 (Gipuzkoa) as amended by NF 1/2025",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -437,7 +437,7 @@
       "status": "verified",
       "source_title": "Minoración de cuota, art. 77: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 6/2025 (Gipuzkoa)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -464,7 +464,7 @@
       "status": "verified",
       "source_title": "Deducción por edad, art. 83: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 6/2025 (Gipuzkoa)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -491,7 +491,7 @@
       "status": "verified",
       "source_title": "Deducción por edad, art. 83: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 6/2025 (Gipuzkoa)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -518,7 +518,7 @@
       "status": "verified",
       "source_title": "Deducción por edad, art. 83: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 6/2025 (Gipuzkoa)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -545,7 +545,7 @@
       "status": "verified",
       "source_title": "Deducción por edad, art. 83: NF 13/2013 (Bizkaia), NF 33/2013 (Álava), NF 6/2025 (Gipuzkoa)",
       "source_url": "https://www.bizkaia.eus/documents/880307/15187815/ca_13_2013.pdf/ce52e403-4fca-9ef7-bf85-2505ba29f921?t=1706268015592",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -572,7 +572,7 @@
       "status": "verified",
       "source_title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "source_url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -599,7 +599,7 @@
       "status": "verified",
       "source_title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "source_url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -626,7 +626,7 @@
       "status": "verified",
       "source_title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "source_url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -653,7 +653,7 @@
       "status": "verified",
       "source_title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "source_url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -680,7 +680,7 @@
       "status": "verified",
       "source_title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "source_url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -707,7 +707,7 @@
       "status": "verified",
       "source_title": "Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83",
       "source_url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -734,7 +734,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -761,7 +761,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -788,7 +788,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -815,7 +815,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -842,7 +842,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -869,7 +869,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -896,7 +896,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -923,7 +923,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -950,7 +950,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -977,7 +977,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1004,7 +1004,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1031,7 +1031,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1058,7 +1058,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1085,7 +1085,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1112,7 +1112,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1139,7 +1139,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1166,7 +1166,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1193,7 +1193,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1220,7 +1220,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1247,7 +1247,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1274,7 +1274,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1301,7 +1301,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1328,7 +1328,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1355,7 +1355,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1382,7 +1382,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1409,7 +1409,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1436,7 +1436,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1463,7 +1463,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1490,7 +1490,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1517,7 +1517,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1544,7 +1544,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1571,7 +1571,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1598,7 +1598,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1625,7 +1625,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1652,7 +1652,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {
@@ -1679,7 +1679,7 @@
       "status": "verified",
       "source_title": "Decreto Foral 134/2025 (Bizkaia), BOB nº 248, 30-12-2025: Reglamento IRPF art. 88.1; same table in Álava DF 42/2025 (BOTHA nº 147) and Gipuzkoa DF 27/2025 (BOG nº 249) per the Basque Government's Circular 1/2026 (DAT)",
       "source_url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/30/I-1405_cas.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/gipuzkoa"
     },
     {

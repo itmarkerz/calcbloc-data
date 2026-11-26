@@ -13,22 +13,29 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-11",
-  "row_count": 39,
+  "last_verified": "2026-11-21",
+  "row_count": 50,
   "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/finland/2026?region=south-savo",
   "sources": [
     {
       "title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Tilastokeskus (Statistics Finland): Kuntien ja maakuntien 2026 välinen luokitusavain (classification key municipalities 2026 to regions 2026; modified 28 October 2025)",
       "url": "https://data.stat.fi/api/classifications/v2/correspondenceTables/kunta_1_20260101%23maakunta_1_20260101/maps?content=data&meta=max&lang=fi&format=json",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -88,7 +95,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -115,7 +122,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -142,7 +149,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -169,7 +176,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -196,7 +203,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -223,7 +230,7 @@
       "status": "verified",
       "source_title": "Verohallinto: Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -250,7 +257,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -277,7 +284,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -304,7 +311,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -331,7 +338,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -358,7 +365,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -385,7 +392,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -412,7 +419,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -439,7 +446,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -466,7 +473,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -493,7 +500,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -520,7 +527,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -547,7 +554,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -574,7 +581,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -601,7 +608,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -628,7 +635,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -655,7 +662,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -682,7 +689,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -709,7 +716,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -736,7 +743,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -763,7 +770,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -790,7 +797,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -817,7 +824,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -844,7 +851,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -871,7 +878,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -898,7 +905,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -925,7 +932,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -952,7 +959,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -979,7 +986,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -1006,7 +1013,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -1033,7 +1040,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -1060,7 +1067,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -1087,7 +1094,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     },
     {
@@ -1114,7 +1121,304 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Enonkoski (046)",
+      "from": null,
+      "to": null,
+      "rate": 0.007,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1.3%; unbuilt sites 2%; power plants not set; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Hirvensalmi (097)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1.15%; unbuilt sites 2.6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Juva (178)",
+      "from": null,
+      "to": null,
+      "rate": 0.0043,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1.03%; unbuilt sites 2%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Kangasniemi (213)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.37%; buildings 1%; other residential 1.1%; unbuilt sites 2%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Mikkeli / S:t Michel (491)",
+      "from": null,
+      "to": null,
+      "rate": 0.0062,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.37%; buildings 1.37%; other residential 1.5%; unbuilt sites 4%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Mäntyharju (507)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.3%; unbuilt sites 3%; power plants 3%; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Pieksämäki (593)",
+      "from": null,
+      "to": null,
+      "rate": 0.0058,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.37%; buildings 1.21%; other residential 1.21%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Puumala (623)",
+      "from": null,
+      "to": null,
+      "rate": 0.0048,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1.08%; unbuilt sites not set; power plants not set; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Rantasalmi (681)",
+      "from": null,
+      "to": null,
+      "rate": 0.0058,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.33%; buildings 1.13%; other residential 1.15%; unbuilt sites 2%; power plants 3%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Savonlinna / Nyslott (740)",
+      "from": null,
+      "to": null,
+      "rate": 0.0059,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.43%; buildings 1.43%; other residential 2%; unbuilt sites 2%; power plants 2.5%; non-profit 1.43%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "south-savo",
+      "region_name": "South Savo",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, South Savo 2026",
+      "group": "other",
+      "label": "Sulkava (768)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 1.05%; unbuilt sites not set; power plants not set; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/south-savo"
     }
   ]

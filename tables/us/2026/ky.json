@@ -31,7 +31,7 @@
       "source": {
         "title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
         "url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true,
       "basis": "State taxable income, per year"
@@ -66,7 +66,7 @@
       "source": {
         "title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
         "url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -85,7 +85,7 @@
       "source": {
         "title": "Kentucky Department of Revenue, 42A003 (3-26) Instructions for Employers, Taxable/Exempt Chart",
         "url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -114,7 +114,7 @@
           "source": {
             "title": "Lexington-Fayette Urban County Government, Division of Revenue, 'Occupational license fee: rates and current forms'",
             "url": "https://www.lexingtonky.gov/working/business-licensing-taxes/occupational-license-fee-rates-current-forms",
-            "retrievedAt": "2026-10-16"
+            "retrievedAt": "2026-11-22"
           }
         }
       ],
@@ -156,7 +156,7 @@
       "source": {
         "title": "Kentucky Office of Unemployment Insurance, Employer Guide 2026",
         "url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
-        "retrievedAt": "2026-10-20"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true,
       "note": "Kentucky's base new-employer rate from the U.S. Department of Labor's 2026 summary. State surcharges, if any, are not included."
@@ -307,23 +307,432 @@
       },
       "verified": true,
       "note": "Taxes on the transfer of real estate. Each row has its own official source."
+    },
+    {
+      "id": "state-sales-tax",
+      "title": "Kentucky sales and use tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "State sales tax rate",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+          "source": {
+            "title": "Sales & Use Tax",
+            "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.sales.state.rate.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Local sales taxes",
+          "value": "None",
+          "unit": "text",
+          "note": "Local sales taxes. No local sales or use taxes in Kentucky.",
+          "source": {
+            "title": "Sales & Use Tax",
+            "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "status": "not_applicable",
+          "fact": {
+            "id": "us-ky.consumption.sales.local.none.2026",
+            "taxType": "consumption.sales.local",
+            "jurisdiction": "us-ky",
+            "level": "municipal"
+          }
+        },
+        {
+          "label": "Groceries (food for home consumption)",
+          "value": 0,
+          "unit": "rate",
+          "note": "Exempt: food and food ingredients as defined in KRS 139.485; prepared food is taxable.",
+          "source": {
+            "title": "Kentucky Sales Tax Facts, December 2021",
+            "url": "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%202021%20-%20Dec.pdf",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.sales.state.food.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Use tax rate",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Use tax at 6% of the purchase price of tangible personal property and digital property stored, used or consumed in Kentucky.",
+          "source": {
+            "title": "Sales & Use Tax",
+            "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.sales.use.rate.2026",
+            "taxType": "consumption.sales.use",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Remote sellers: sales threshold",
+          "value": 100000,
+          "unit": "money",
+          "note": "Remote retailer's gross receipts from sales into Kentucky, previous or current calendar year: must register and collect at $100,000 or more.",
+          "source": {
+            "title": "Sales & Use Tax",
+            "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.business.registration_threshold.remote_sales.2026",
+            "taxType": "business.registration_threshold",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Remote sellers: transactions threshold",
+          "value": 200,
+          "unit": "number",
+          "note": "Remote retailer's sales into Kentucky, previous or current calendar year (a separate test until 31 July 2026). Counted in transactions. House Bill 757 (2026) removed the 200-transaction standard from 1 August 2026; the Department's letter names only that standard as removed.",
+          "source": {
+            "title": "Sales & Use Tax",
+            "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": "2026-07-31"
+          },
+          "fact": {
+            "id": "us-ky.business.registration_threshold.remote_transactions.2026",
+            "taxType": "business.registration_threshold",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Sales & Use Tax",
+        "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule."
+    },
+    {
+      "id": "estate-tax",
+      "title": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Inheritance tax: exemption (relationship to the deceased or donor is class b)",
+          "value": 1000,
+          "unit": "money",
+          "note": "Exemption per Class B beneficiary (nieces, nephews, in-laws, aunts, uncles, great-grandchildren).",
+          "source": {
+            "title": "Inheritance and Estate Tax",
+            "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.wealth.inheritance.class_b.exempt.2026",
+            "taxType": "wealth.inheritance",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Inheritance tax: lowest rate (relationship to the deceased or donor is class b)",
+          "value": 0.04,
+          "unit": "rate",
+          "note": "Lowest Class B rate.",
+          "source": {
+            "title": "Inheritance and Estate Tax",
+            "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.wealth.inheritance.class_b.floor.2026",
+            "taxType": "wealth.inheritance",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Inheritance tax: top rate (relationship to the deceased or donor is class b)",
+          "value": 0.16,
+          "unit": "rate",
+          "note": "Highest Class B rate.",
+          "source": {
+            "title": "Inheritance and Estate Tax",
+            "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.wealth.inheritance.class_b.cap.2026",
+            "taxType": "wealth.inheritance",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Inheritance tax: exemption (relationship to the deceased or donor is class c)",
+          "value": 500,
+          "unit": "money",
+          "note": "Exemption per Class C beneficiary (everyone not in Class A or B, e.g. cousins).",
+          "source": {
+            "title": "Inheritance and Estate Tax",
+            "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.wealth.inheritance.class_c.exempt.2026",
+            "taxType": "wealth.inheritance",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Inheritance tax: lowest rate (relationship to the deceased or donor is class c)",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "Lowest Class C rate.",
+          "source": {
+            "title": "Inheritance and Estate Tax",
+            "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.wealth.inheritance.class_c.floor.2026",
+            "taxType": "wealth.inheritance",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Inheritance tax: top rate (relationship to the deceased or donor is class c)",
+          "value": 0.16,
+          "unit": "rate",
+          "note": "Highest Class C rate.",
+          "source": {
+            "title": "Inheritance and Estate Tax",
+            "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.wealth.inheritance.class_c.cap.2026",
+            "taxType": "wealth.inheritance",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Inheritance and Estate Tax",
+        "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "Taxes the state levies on estates of decedents and on heirs, in addition to the federal estate tax (national page). Each row has its own official source."
+    },
+    {
+      "id": "excise",
+      "title": "Kentucky excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Cigarette tax (per pack of 20 cigarettes)",
+          "value": 1.1,
+          "unit": "money",
+          "note": "State cigarette tax. An enforcement and administration fee of $0.003 per pack also applies; closed vaping systems $1.50 per cartridge.",
+          "source": {
+            "title": "Tobacco and Vapor Products Tax",
+            "url": "https://revenue.ky.gov/Business/TobaccoAndVaporProductsTaxes/pages/default.aspx",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.excise.tobacco.cigarettes.2026",
+            "taxType": "consumption.excise.tobacco",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of gasoline)",
+          "value": 0.25,
+          "unit": "money",
+          "note": "Motor fuel tax on gasoline from 1 July 2026. A Petroleum Environmental Assurance Fee of 1.4 cents per gallon also applies.",
+          "source": {
+            "title": "Motor Fuels Tax",
+            "url": "https://revenue.ky.gov/Business/Motor-Fuels-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-07-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.excise.fuel.gasoline.2026-27",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of special fuels (diesel))",
+          "value": 0.22,
+          "unit": "money",
+          "note": "Motor fuel tax on special fuels from 1 July 2026.",
+          "source": {
+            "title": "Motor Fuels Tax",
+            "url": "https://revenue.ky.gov/Business/Motor-Fuels-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-07-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.excise.fuel.special_fuels.2026-27",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Tobacco and Vapor Products Tax",
+        "url": "https://revenue.ky.gov/Business/TobaccoAndVaporProductsTaxes/pages/default.aspx",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State rates, in addition to the federal excise taxes (national page). Each row has its own official source."
+    },
+    {
+      "id": "tourist-tax",
+      "title": "Kentucky lodging tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Lodging tax rate",
+          "value": 0.01,
+          "unit": "rate",
+          "note": "State transient room tax on the rent. In addition to sales tax and any local transient room tax.",
+          "source": {
+            "title": "Transient Room Tax",
+            "url": "https://revenue.ky.gov/Business/Transient-Room-Tax/Pages/default.aspx",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.consumption.tourist.transient_room.2026",
+            "taxType": "consumption.tourist",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Transient Room Tax",
+        "url": "https://revenue.ky.gov/Business/Transient-Room-Tax/Pages/default.aspx",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State-level taxes on hotel and other short-term lodging; local lodging taxes are set by counties and cities. Each row has its own official source."
+    },
+    {
+      "id": "vehicle-taxes",
+      "title": "Kentucky vehicle taxes and registration fees",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Vehicle registration tax or fee rate",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "Motor vehicle usage tax, collected when a vehicle is transferred.",
+          "source": {
+            "title": "Motor Vehicle Taxes",
+            "url": "https://revenue.ky.gov/Property/Motor-Vehicles/Pages/default.aspx",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-ky.transport.vehicle_registration.usage_tax.2026",
+            "taxType": "transport.vehicle_registration",
+            "jurisdiction": "us-ky",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Motor Vehicle Taxes",
+        "url": "https://revenue.ky.gov/Property/Motor-Vehicles/Pages/default.aspx",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "Taxes and fees the state sets on buying or registering a vehicle. Each row has its own official source."
     }
   ],
   "sources": [
     {
       "title": "42A003 (TCF)(10-2025) 2026 Kentucky Withholding Tax Formula",
       "url": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "42A003 (TCF)(12-2024) 2025 Kentucky Withholding Tax Formula",
       "url": "https://revenue.ky.gov/Forms/Withholding%20Computer%20Formula.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers",
       "url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupational License Tax Regulations (2026)",
@@ -333,17 +742,17 @@
     {
       "title": "Occupational license fee: rates and current forms",
       "url": "https://www.lexingtonky.gov/working/business-licensing-taxes/occupational-license-fee-rates-current-forms",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "KRS 67.750 Definitions for KRS 67.750 to 67.790",
       "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=48677",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Kentucky Office of Unemployment Insurance, Employer Guide 2026",
       "url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Kentucky Department of Revenue: Corporation Income and Limited Liability Entity Tax",
@@ -361,6 +770,41 @@
       "title": "Kentucky Legislature: KRS 142.050 Real estate transfer tax",
       "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43160",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales & Use Tax",
+      "url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Inheritance and Estate Tax",
+      "url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Tobacco and Vapor Products Tax",
+      "url": "https://revenue.ky.gov/Business/TobaccoAndVaporProductsTaxes/pages/default.aspx",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Transient Room Tax",
+      "url": "https://revenue.ky.gov/Business/Transient-Room-Tax/Pages/default.aspx",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Vehicle Taxes",
+      "url": "https://revenue.ky.gov/Property/Motor-Vehicles/Pages/default.aspx",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "requested_year": "2026",
@@ -368,6 +812,32 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 5,
+  "version_date": "2026-11-21",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 4,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 5,
+      "date": "2026-11-21"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "state-income-tax-all",
@@ -380,8 +850,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
       "source_url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "",
       "from": 0,
       "to": null,
@@ -400,8 +876,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
       "source_url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Type",
       "from": null,
       "to": null,
@@ -420,8 +902,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
       "source_url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Flat rate",
       "from": null,
       "to": null,
@@ -440,8 +928,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
       "source_url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Top rate",
       "from": null,
       "to": null,
@@ -460,8 +954,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Department of Revenue, 42A003 (3-26) Withholding Kentucky Income Tax — Instructions for Employers (revised March 2026), sec. III",
       "source_url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Standard deduction: All filing statuses",
       "from": null,
       "to": null,
@@ -480,8 +980,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Department of Revenue, 42A003 (3-26) Instructions for Employers, Taxable/Exempt Chart",
       "source_url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "withholding.supplemental",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Supplemental rate",
       "from": null,
       "to": null,
@@ -502,6 +1008,12 @@
       "source_url": "https://louisvilleky.gov/sites/default/files/2026-01/Louisville%20Metro%20Revenue%20Commission%20Regulations%20(2026).1.pdf",
       "retrieved_at": "2026-10-16",
       "status": "verified",
+      "checked_on": "2026-10-16",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.local",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
       "label": "Louisville Metro (Jefferson County) (city)",
       "from": null,
       "to": null,
@@ -520,8 +1032,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Lexington-Fayette Urban County Government, Division of Revenue, 'Occupational license fee: rates and current forms'",
       "source_url": "https://www.lexingtonky.gov/working/business-licensing-taxes/occupational-license-fee-rates-current-forms",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "income.local",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
       "label": "Lexington-Fayette (city)",
       "from": null,
       "to": null,
@@ -540,8 +1058,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Office of Unemployment Insurance, Employer Guide 2026",
       "source_url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Taxable wage base (per employee, per year)",
       "from": null,
       "to": null,
@@ -560,8 +1084,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Office of Unemployment Insurance, Employer Guide 2026",
       "source_url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "New employer rate",
       "from": null,
       "to": null,
@@ -580,8 +1110,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Office of Unemployment Insurance, Employer Guide 2026",
       "source_url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Experience-rated range: lowest",
       "from": null,
       "to": null,
@@ -600,8 +1136,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Kentucky Office of Unemployment Insurance, Employer Guide 2026",
       "source_url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Experience-rated range: highest",
       "from": null,
       "to": null,
@@ -622,6 +1164,12 @@
       "source_url": "https://revenue.ky.gov/Business/Corporation-Income-and-Limited-Liability-Entity-Tax/Pages/default.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "2018-01-01",
+      "table_version": 5,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Corporate income tax rate",
       "from": null,
       "to": null,
@@ -642,6 +1190,12 @@
       "source_url": "https://revenue.ky.gov/Business/Corporation-Income-and-Limited-Liability-Entity-Tax/Pages/default.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Limited liability entity tax (LLET) minimum",
       "from": null,
       "to": null,
@@ -662,6 +1216,12 @@
       "source_url": "https://revenue.ky.gov/Business/Corporation-Income-and-Limited-Liability-Entity-Tax/Pages/default.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Limited liability entity tax (LLET) rates",
       "from": null,
       "to": null,
@@ -682,6 +1242,12 @@
       "source_url": "https://revenue.ky.gov/Property/Pages/PropertyTaxRates.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
       "label": "Levied by",
       "from": null,
       "to": null,
@@ -702,6 +1268,12 @@
       "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=28271",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
       "label": "State oversight",
       "from": null,
       "to": null,
@@ -722,6 +1294,12 @@
       "source_url": "https://revenue.ky.gov/Property/Documents/2026%20Interest%20Tax%20Rate%20Table.pdf",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
       "label": "State real property tax rate (2026)",
       "from": null,
       "to": null,
@@ -742,6 +1320,12 @@
       "source_url": "https://revenue.ky.gov/Property/Residential-Farm-Commercial-Property/Pages/Homestead-Exemption.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
       "label": "Homestead exemption (age 65+ or totally disabled), 2025-2026",
       "from": null,
       "to": null,
@@ -762,6 +1346,12 @@
       "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43160",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Real estate transfer tax rate",
       "from": null,
       "to": null,
@@ -782,12 +1372,460 @@
       "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43160",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 5,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-ky",
+      "level": "state",
       "label": "Who pays the transfer tax",
       "from": null,
       "to": null,
       "rate": null,
       "value": "The grantor (seller)",
       "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Kentucky sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales & Use Tax",
+      "source_url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Kentucky sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Local sales taxes. No local sales or use taxes in Kentucky.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales & Use Tax",
+      "source_url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "not_applicable",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "consumption.sales.local",
+      "jurisdiction": "us-ky",
+      "level": "municipal",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Kentucky sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Exempt: food and food ingredients as defined in KRS 139.485; prepared food is taxable.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Kentucky Sales Tax Facts, December 2021",
+      "source_url": "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%202021%20-%20Dec.pdf",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Kentucky sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Use tax at 6% of the purchase price of tangible personal property and digital property stored, used or consumed in Kentucky.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales & Use Tax",
+      "source_url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "consumption.sales.use",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Kentucky sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Remote retailer's gross receipts from sales into Kentucky, previous or current calendar year: must register and collect at $100,000 or more.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Sales & Use Tax",
+      "source_url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "business.registration_threshold",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Kentucky sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Remote retailer's sales into Kentucky, previous or current calendar year (a separate test until 31 July 2026). Counted in transactions. House Bill 757 (2026) removed the 200-transaction standard from 1 August 2026; the Department's letter names only that standard as removed.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-07-31",
+      "source_title": "Sales & Use Tax",
+      "source_url": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "business.registration_threshold",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number"
+    },
+    {
+      "section_id": "estate-tax",
+      "section": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "basis": "",
+      "note": "Exemption per Class B beneficiary (nieces, nephews, in-laws, aunts, uncles, great-grandchildren).",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Inheritance and Estate Tax",
+      "source_url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "wealth.inheritance",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Inheritance tax: exemption (relationship to the deceased or donor is class b)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1000,
+      "unit": "money"
+    },
+    {
+      "section_id": "estate-tax",
+      "section": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "basis": "",
+      "note": "Lowest Class B rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Inheritance and Estate Tax",
+      "source_url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "wealth.inheritance",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Inheritance tax: lowest rate (relationship to the deceased or donor is class b)",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "estate-tax",
+      "section": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "basis": "",
+      "note": "Highest Class B rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Inheritance and Estate Tax",
+      "source_url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "wealth.inheritance",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Inheritance tax: top rate (relationship to the deceased or donor is class b)",
+      "from": null,
+      "to": null,
+      "rate": 0.16,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "estate-tax",
+      "section": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "basis": "",
+      "note": "Exemption per Class C beneficiary (everyone not in Class A or B, e.g. cousins).",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Inheritance and Estate Tax",
+      "source_url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "wealth.inheritance",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Inheritance tax: exemption (relationship to the deceased or donor is class c)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 500,
+      "unit": "money"
+    },
+    {
+      "section_id": "estate-tax",
+      "section": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "basis": "",
+      "note": "Lowest Class C rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Inheritance and Estate Tax",
+      "source_url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "wealth.inheritance",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Inheritance tax: lowest rate (relationship to the deceased or donor is class c)",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "estate-tax",
+      "section": "Kentucky estate and inheritance taxes",
+      "group": "other",
+      "basis": "",
+      "note": "Highest Class C rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Inheritance and Estate Tax",
+      "source_url": "https://revenue.ky.gov/Individual/Inheritance-Estate-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "wealth.inheritance",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Inheritance tax: top rate (relationship to the deceased or donor is class c)",
+      "from": null,
+      "to": null,
+      "rate": 0.16,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "excise",
+      "section": "Kentucky excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State cigarette tax. An enforcement and administration fee of $0.003 per pack also applies; closed vaping systems $1.50 per cartridge.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Tobacco and Vapor Products Tax",
+      "source_url": "https://revenue.ky.gov/Business/TobaccoAndVaporProductsTaxes/pages/default.aspx",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "consumption.excise.tobacco",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.1,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Kentucky excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Motor fuel tax on gasoline from 1 July 2026. A Petroleum Environmental Assurance Fee of 1.4 cents per gallon also applies.",
+      "tax_year": "2026",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_title": "Motor Fuels Tax",
+      "source_url": "https://revenue.ky.gov/Business/Motor-Fuels-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-07-01",
+      "table_version": 5,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.25,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Kentucky excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Motor fuel tax on special fuels from 1 July 2026.",
+      "tax_year": "2026",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "source_title": "Motor Fuels Tax",
+      "source_url": "https://revenue.ky.gov/Business/Motor-Fuels-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-07-01",
+      "table_version": 5,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of special fuels (diesel))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.22,
+      "unit": "money"
+    },
+    {
+      "section_id": "tourist-tax",
+      "section": "Kentucky lodging tax",
+      "group": "other",
+      "basis": "",
+      "note": "State transient room tax on the rent. In addition to sales tax and any local transient room tax.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Transient Room Tax",
+      "source_url": "https://revenue.ky.gov/Business/Transient-Room-Tax/Pages/default.aspx",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "consumption.tourist",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.01,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "vehicle-taxes",
+      "section": "Kentucky vehicle taxes and registration fees",
+      "group": "other",
+      "basis": "",
+      "note": "Motor vehicle usage tax, collected when a vehicle is transferred.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Motor Vehicle Taxes",
+      "source_url": "https://revenue.ky.gov/Property/Motor-Vehicles/Pages/default.aspx",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 5,
+      "tax_type": "transport.vehicle_registration",
+      "jurisdiction": "us-ky",
+      "level": "state",
+      "label": "Vehicle registration tax or fee rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
     }
   ],
   "pageUrl": "https://calcbloc.com/us/tax-tables/2026/kentucky",

@@ -16,8 +16,8 @@
     "corporate-tax-under-review",
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 12,
+  "last_verified": "2026-11-21",
+  "row_count": 13,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/new-hampshire",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=nh",
   "sources": [
@@ -55,6 +55,13 @@
       "title": "NH Department of Revenue Administration: Real Estate Transfer Tax",
       "url": "https://revenue.nh.gov/taxes-glance/real-estate-transfer-tax",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Does New Hampshire have a sales tax?",
+      "url": "https://www.revenue.nh.gov/faq/does-new-hampshire-have-sales-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -410,6 +417,33 @@
       "source_title": "NH Department of Revenue Administration: Real Estate Transfer Tax",
       "source_url": "https://revenue.nh.gov/taxes-glance/real-estate-transfer-tax",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-hampshire"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nh",
+      "region_name": "New Hampshire",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Hampshire sales and use tax",
+      "group": "other",
+      "label": "State sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "No general sales tax on goods (a separate 8.5% meals and rentals tax applies to restaurant meals, alcohol, rooms and motor vehicle rentals)",
+      "unit": "text",
+      "basis": "",
+      "note": "Under review: revenue.nh.gov refuses automated access from this environment (HTTP 403 on 2026-11-21); the wording was read only in a search-engine copy of the official page. Stored as text, not as a sourced \"none\", until the page is read.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Does New Hampshire have a sales tax?",
+      "source_url": "https://www.revenue.nh.gov/faq/does-new-hampshire-have-sales-tax",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-hampshire"
     }
   ]

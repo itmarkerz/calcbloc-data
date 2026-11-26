@@ -15,7 +15,7 @@
   "under_review_sections": [
     "navarra-withholding"
   ],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 42,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=nc",
@@ -48,7 +48,7 @@
     {
       "title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": null
     },
@@ -121,7 +121,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -148,7 +148,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -175,7 +175,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -202,7 +202,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -229,7 +229,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -256,7 +256,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -283,7 +283,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -310,7 +310,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -337,7 +337,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -364,7 +364,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -391,7 +391,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -418,7 +418,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -445,7 +445,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -472,7 +472,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -499,7 +499,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -526,7 +526,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -553,7 +553,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -580,7 +580,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -607,7 +607,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -634,7 +634,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -661,7 +661,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -688,7 +688,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -715,7 +715,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -742,7 +742,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -769,7 +769,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -796,7 +796,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -823,7 +823,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -850,7 +850,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -877,7 +877,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -904,7 +904,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -931,7 +931,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -958,7 +958,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -985,7 +985,7 @@
       "status": "verified",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -1012,7 +1012,7 @@
       "status": "under_review",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {
@@ -1039,7 +1039,7 @@
       "status": "under_review",
       "source_title": "Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62",
       "source_url": "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/navarra"
     },
     {

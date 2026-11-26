@@ -10,35 +10,44 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 212,
+  "last_verified": "2026-11-22",
+  "row_count": 217,
   "page_url": "https://calcbloc.com/turkey/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/turkey/2026",
   "sources": [
     {
-      "title": "193 sayılı Gelir Vergisi Kanunu (consolidated text)",
+      "title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     },
     {
-      "title": "Ücret Geliri Elde Edenler İçin Vergi Rehberi (February 2026)",
+      "title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2022-01-01",
+      "effectiveTo": null
     },
     {
-      "title": "488 sayılı Damga Vergisi Kanunu (consolidated text)",
+      "title": "Mevzuat Bilgi Sistemi: 488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo, IV. Makbuzlar ve diğer kâğıtlar, 1-b",
       "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=5",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
-      "title": "Menkul Sermaye İradı Elde Edenler İçin Vergi Rehberi (2026)",
+      "title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2024-12-22",
+      "effectiveTo": null
     },
     {
-      "title": "Veraset ve İntikal Vergisi Broşürü (September 2026)",
+      "title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     },
     {
       "title": "G.V.K. Geçici 67'nci Madde Uygulaması ile İlgili Olarak Gerçek Kişilere Yönelik Vergi Rehberi (February 2026)",
@@ -46,14 +55,18 @@
       "retrievedAt": "2026-11-13"
     },
     {
-      "title": "İşveren Prim Oranları",
+      "title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     },
     {
-      "title": "Prime Esas Kazanç Miktarları",
+      "title": "SGK: Prime Esas Kazanç Miktarları (14 January 2026); Law 5510 art. 82",
       "url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     },
     {
       "title": "Güncel Sigorta Primi Teşvik, Destek ve İndirimleri",
@@ -61,9 +74,11 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri",
+      "title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     },
     {
       "title": "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu (consolidated text)",
@@ -86,9 +101,10 @@
       "retrievedAt": "2026-11-13"
     },
     {
-      "title": "Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (February 2026)",
+      "title": "Gelir İdaresi Başkanlığı: Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (February 2026, publication no. 590), sections 6, 9 and 12",
       "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Serbest_Meslek_Kazanci.pdf",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Genç Girişimcilere Vergi Teşviki (March 2026)",
@@ -106,9 +122,11 @@
       "retrievedAt": "2026-11-13"
     },
     {
-      "title": "Güncel KDV Oranları: Mal ve Hizmetlere Uygulanacak Katma Değer Vergisi Oranlarının Tespitine İlişkin Karar (consolidated)",
+      "title": "GİB: Güncel KDV Oranları (rate decision 2007/13033, consolidated to Decision 9126 of 14 November 2024); KDV Kanunu madde 1 and 28",
       "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/kdv-oranlari.pdf",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2023-07-10",
+      "effectiveTo": null
     },
     {
       "title": "3065 sayılı Katma Değer Vergisi Kanunu (consolidated text)",
@@ -121,9 +139,10 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Posta ve Hızlı Kargo Muafiyeti (FAQ)",
+      "title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Yolcu Muafiyetleri (FAQ)",
@@ -146,14 +165,16 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "5520 sayılı Kurumlar Vergisi Kanunu (consolidated text)",
+      "title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
-      "title": "1319 sayılı Emlak Vergisi Kanunu (consolidated text)",
+      "title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 8 and 18",
       "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Değerli Konut Vergisi Rehberi (February 2026)",
@@ -201,6 +222,21 @@
       "retrievedAt": "2026-11-12",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2027-12-31"
+    },
+    {
+      "title": "Mevzuat Bilgi Sistemi: Belediye Gelirleri Kanunu (Law 2464 on municipal revenues), Part One 'Belediye Vergileri', consolidated text",
+      "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2464.pdf",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "Mevzuat Bilgi Sistemi: İş Kanunu (Labour Law 4857), article 30 'Engelli ve eski hükümlü çalıştırma zorunluluğu', consolidated text",
+      "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4857.pdf",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "Çalışma ve Sosyal Güvenlik Bakanlığı: 4857 sayılı İş Kanunu 2026 yılı idari para cezaları (administrative fines under the Labour Law in 2026), linked from 'İdari Para Cezaları' (announcement of 29 January 2026)",
+      "url": "https://www.csgb.gov.tr/Media/2hmjzbq2/4857-sayili-is-kanunu-2026-yili-idari-para-cezalari.pdf",
+      "retrievedAt": "2026-11-22"
     }
   ],
   "licence": "CC BY 4.0",
@@ -258,7 +294,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -285,7 +321,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -312,7 +348,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -339,7 +375,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -366,7 +402,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -393,7 +429,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -420,7 +456,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -447,7 +483,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -474,7 +510,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -501,7 +537,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -528,7 +564,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -555,7 +591,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -582,7 +618,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -609,7 +645,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -636,7 +672,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -663,7 +699,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -690,7 +726,7 @@
       "status": "verified",
       "source_title": "GİB: Ücret Geliri Rehberi (February 2026), 4.3; Gelir Vergisi Kanunu art. 23(1)(18); Damga Vergisi Kanunu table 2, IV-34",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Ucret_Geliri.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -717,7 +753,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo, IV. Makbuzlar ve diğer kâğıtlar, 1-b",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -744,7 +780,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo, IV. Makbuzlar ve diğer kâğıtlar, 1-b",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -771,7 +807,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo, IV. Makbuzlar ve diğer kâğıtlar, 1-b",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -798,7 +834,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -825,7 +861,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -852,7 +888,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -879,7 +915,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -933,7 +969,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 4632 sayılı Bireysel Emeklilik Tasarruf ve Yatırım Sistemi Kanunu, ek madde 2",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4632&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -960,7 +996,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -987,7 +1023,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1014,7 +1050,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1041,7 +1077,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1068,7 +1104,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1095,7 +1131,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Güncel Sigorta Primi Teşvik, Destek ve İndirimleri (4 August 2026); 5510 sayılı Kanun madde 81(ı) and geçici madde 108",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c52f99f0-da6c-4029-9b9a-a0d6f96a6a42/Guncel-Sigorta-Primi-Tesvik-Destek-ve-Indirimleri-2026-08-04-10-29-55",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1122,7 +1158,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Güncel Sigorta Primi Teşvik, Destek ve İndirimleri (4 August 2026); 5510 sayılı Kanun madde 81(ı) and geçici madde 108",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c52f99f0-da6c-4029-9b9a-a0d6f96a6a42/Guncel-Sigorta-Primi-Tesvik-Destek-ve-Indirimleri-2026-08-04-10-29-55",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1149,7 +1185,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Güncel Sigorta Primi Teşvik, Destek ve İndirimleri (4 August 2026); 5510 sayılı Kanun madde 81(ı) and geçici madde 108",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c52f99f0-da6c-4029-9b9a-a0d6f96a6a42/Guncel-Sigorta-Primi-Tesvik-Destek-ve-Indirimleri-2026-08-04-10-29-55",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1176,7 +1212,7 @@
       "status": "verified",
       "source_title": "SGK: Prime Esas Kazanç Miktarları (14 January 2026); Law 5510 art. 82",
       "source_url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1203,7 +1239,7 @@
       "status": "verified",
       "source_title": "SGK: Prime Esas Kazanç Miktarları (14 January 2026); Law 5510 art. 82",
       "source_url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1230,7 +1266,7 @@
       "status": "verified",
       "source_title": "SGK: Prime Esas Kazanç Miktarları (14 January 2026); Law 5510 art. 82",
       "source_url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1257,7 +1293,7 @@
       "status": "verified",
       "source_title": "SGK: Prime Esas Kazanç Miktarları (14 January 2026); Law 5510 art. 82",
       "source_url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1284,7 +1320,7 @@
       "status": "verified",
       "source_title": "SGK: Prime Esas Kazanç Miktarları (14 January 2026); Law 5510 art. 82",
       "source_url": "https://www.sgk.gov.tr/Content/Post/2e0c9e1a-2cfe-4456-af10-49d3de0c58ba/Prime-Esas-Kazanc-Miktarlari-2026-01-14-10-35-39",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1851,7 +1887,7 @@
       "status": "verified",
       "source_title": "GİB: Güncel KDV Oranları (rate decision 2007/13033, consolidated to Decision 9126 of 14 November 2024); KDV Kanunu madde 1 and 28",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/kdv-oranlari.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1878,7 +1914,7 @@
       "status": "verified",
       "source_title": "GİB: Güncel KDV Oranları (rate decision 2007/13033, consolidated to Decision 9126 of 14 November 2024); KDV Kanunu madde 1 and 28",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/kdv-oranlari.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1905,7 +1941,7 @@
       "status": "verified",
       "source_title": "GİB: Güncel KDV Oranları (rate decision 2007/13033, consolidated to Decision 9126 of 14 November 2024); KDV Kanunu madde 1 and 28",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/kdv-oranlari.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1932,7 +1968,7 @@
       "status": "verified",
       "source_title": "GİB: Güncel KDV Oranları (rate decision 2007/13033, consolidated to Decision 9126 of 14 November 2024); KDV Kanunu madde 1 and 28",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/kdv-oranlari.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -1986,7 +2022,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2013,7 +2049,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2040,7 +2076,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2067,7 +2103,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2094,7 +2130,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2121,7 +2157,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2148,7 +2184,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2175,7 +2211,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2202,7 +2238,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2229,7 +2265,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2256,7 +2292,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2283,7 +2319,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2310,7 +2346,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2337,7 +2373,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2364,7 +2400,7 @@
       "status": "verified",
       "source_title": "GİB: G.V.K. Geçici 67'nci Madde Vergi Rehberi (February 2026), section 16 'Mevduat faizleri'",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Gecici67.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2391,7 +2427,7 @@
       "status": "verified",
       "source_title": "GİB: G.V.K. Geçici 67'nci Madde Vergi Rehberi (February 2026), section 16 'Mevduat faizleri'",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Gecici67.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2418,7 +2454,7 @@
       "status": "verified",
       "source_title": "GİB: G.V.K. Geçici 67'nci Madde Vergi Rehberi (February 2026), section 16 'Mevduat faizleri'",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Gecici67.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2445,7 +2481,7 @@
       "status": "verified",
       "source_title": "GİB: G.V.K. Geçici 67'nci Madde Vergi Rehberi (February 2026), section 16 'Mevduat faizleri'",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Gecici67.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2472,7 +2508,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 21 (2026 amount from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2499,7 +2535,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, mükerrer madde 80 (değer artışı kazançları)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2526,7 +2562,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 8 and 18",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2553,7 +2589,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 8 and 18",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2580,7 +2616,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 8 and 18",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2607,7 +2643,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 8 and 18",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2634,7 +2670,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 42 and 44 (2026 amounts from Emlak Vergisi Kanunu Genel Tebliği Seri No: 88); GİB: Değerli Konut Vergisi Rehberi (February 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2661,7 +2697,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 42 and 44 (2026 amounts from Emlak Vergisi Kanunu Genel Tebliği Seri No: 88); GİB: Değerli Konut Vergisi Rehberi (February 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2688,7 +2724,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 42 and 44 (2026 amounts from Emlak Vergisi Kanunu Genel Tebliği Seri No: 88); GİB: Değerli Konut Vergisi Rehberi (February 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2715,7 +2751,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 42 and 44 (2026 amounts from Emlak Vergisi Kanunu Genel Tebliği Seri No: 88); GİB: Değerli Konut Vergisi Rehberi (February 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2742,7 +2778,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 492 sayılı Harçlar Kanunu, (4) sayılı tarife (tapu ve kadastro harçları), 20-a",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=492&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2769,7 +2805,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 492 sayılı Harçlar Kanunu, (4) sayılı tarife (tapu ve kadastro harçları), 20-a",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=492&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2796,7 +2832,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2823,7 +2859,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2850,7 +2886,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2877,7 +2913,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2904,7 +2940,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2931,7 +2967,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2958,7 +2994,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -2985,7 +3021,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3012,7 +3048,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3039,7 +3075,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3066,7 +3102,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3093,7 +3129,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3120,7 +3156,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3147,7 +3183,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3174,7 +3210,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3201,7 +3237,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: Gelir Vergisi Kanunu, mükerrer madde 20/D (Law 7582, 21 May 2026); GİB: Veraset ve İntikal Vergisi Broşürü (September 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3228,7 +3264,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3255,7 +3291,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3282,7 +3318,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3309,7 +3345,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3336,7 +3372,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3363,7 +3399,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3390,7 +3426,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (February 2026, publication no. 590), sections 6, 9 and 12",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Serbest_Meslek_Kazanci.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3417,7 +3453,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (February 2026, publication no. 590), sections 6, 9 and 12",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Serbest_Meslek_Kazanci.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3444,7 +3480,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (February 2026, publication no. 590), sections 6, 9 and 12",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Serbest_Meslek_Kazanci.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3471,7 +3507,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3498,7 +3534,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3525,7 +3561,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3552,7 +3588,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3579,7 +3615,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3606,7 +3642,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3633,7 +3669,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (February 2026, publication no. 590), sections 6, 9 and 12",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Serbest_Meslek_Kazanci.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3660,7 +3696,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3687,7 +3723,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3714,7 +3750,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3741,7 +3777,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3768,7 +3804,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Genç Girişimcilere Vergi Teşviki (March 2026, publication no. 599); 193 sayılı Gelir Vergisi Kanunu mükerrer madde 20",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_genc_girisimciler.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3795,7 +3831,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Genç Girişimcilere Vergi Teşviki (March 2026, publication no. 599); 193 sayılı Gelir Vergisi Kanunu mükerrer madde 20",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_genc_girisimciler.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3822,7 +3858,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Genç Girişimcilere Vergi Teşviki (March 2026, publication no. 599); 193 sayılı Gelir Vergisi Kanunu mükerrer madde 20",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_genc_girisimciler.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3876,7 +3912,7 @@
       "status": "verified",
       "source_title": "GoTürkiye (Türkiye Tourism Promotion and Development Agency, Ministry of Culture and Tourism): Application requirements for Digital Nomad Identification Certificate",
       "source_url": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3903,7 +3939,7 @@
       "status": "verified",
       "source_title": "GoTürkiye (Türkiye Tourism Promotion and Development Agency, Ministry of Culture and Tourism): Application requirements for Digital Nomad Identification Certificate",
       "source_url": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3930,7 +3966,7 @@
       "status": "verified",
       "source_title": "GoTürkiye (Türkiye Tourism Promotion and Development Agency, Ministry of Culture and Tourism): Application requirements for Digital Nomad Identification Certificate",
       "source_url": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3957,7 +3993,7 @@
       "status": "verified",
       "source_title": "GoTürkiye (Türkiye Tourism Promotion and Development Agency, Ministry of Culture and Tourism): Application requirements for Digital Nomad Identification Certificate",
       "source_url": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -3984,7 +4020,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu, madde 31 'Kısa dönem ikamet izni'",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6458&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4011,7 +4047,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 3–7 (tam ve dar mükellefiyet)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4038,7 +4074,7 @@
       "status": "verified",
       "source_title": "GoTürkiye (Türkiye Tourism Promotion and Development Agency, Ministry of Culture and Tourism): Application requirements for Digital Nomad Identification Certificate",
       "source_url": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4065,7 +4101,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: Gelir Vergisi Kanunu, mükerrer madde 20/D (Law 7582, 21 May 2026); GİB: Veraset ve İntikal Vergisi Broşürü (September 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4092,7 +4128,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: Gelir Vergisi Kanunu, mükerrer madde 20/D (Law 7582, 21 May 2026); GİB: Veraset ve İntikal Vergisi Broşürü (September 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4119,7 +4155,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: Gelir Vergisi Kanunu, mükerrer madde 20/D (Law 7582, 21 May 2026); GİB: Veraset ve İntikal Vergisi Broşürü (September 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4146,7 +4182,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 3–7 (tam ve dar mükellefiyet)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4173,7 +4209,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 3–7 (tam ve dar mükellefiyet)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4200,7 +4236,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4227,7 +4263,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Sosyal Güvenlik Sözleşmeleri (page dated 6 January 2026)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/8d2c0ec8-1558-48ef-8075-3ed3e860208b/Sosyal-Guvenlik-Sozlesmeleri-2026-01-06-03-31-26",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4254,7 +4290,7 @@
       "status": "not_applicable",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4281,7 +4317,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4308,7 +4344,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4335,7 +4371,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4362,7 +4398,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4389,7 +4425,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4416,7 +4452,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4443,7 +4479,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4470,7 +4506,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4524,7 +4560,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4551,7 +4587,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4578,7 +4614,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4605,7 +4641,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4632,7 +4668,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4659,7 +4695,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4686,7 +4722,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4713,7 +4749,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4740,7 +4776,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4767,7 +4803,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4794,7 +4830,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4821,7 +4857,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4848,7 +4884,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı, Gümrük Muhafaza: Sıkça Sorulan Sorular (page dated 22 March 2023)",
       "source_url": "https://ticaret.gov.tr/gumruk-muhafaza/sikca-sorulan-sorular",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4875,7 +4911,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı, Gümrük Muhafaza: Sıkça Sorulan Sorular (page dated 22 March 2023)",
       "source_url": "https://ticaret.gov.tr/gumruk-muhafaza/sikca-sorulan-sorular",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4902,7 +4938,61 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı, Gümrük İşlemleri, Mevzuat: Cumhurbaşkanlığı Kararı/BKK (İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli, Karar Sayısı: 10781)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/mevzuat/cumhurbaskanligi-karari-bkk",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
+    },
+    {
+      "country": "turkey",
+      "country_name": "Türkiye",
+      "region_code": "",
+      "region_name": "",
+      "currency": "TRY",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "employer-levies",
+      "section": "Employer levies: payment in lieu of employing disabled persons",
+      "group": "employer",
+      "label": "Quota for employers with 50 or more workers",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "3% disabled workers in private-sector workplaces; 4% disabled workers and 2% former convicts in public workplaces (counted on all workplaces in the same province)",
+      "unit": "text",
+      "basis": "",
+      "note": "An administrative fine, not a tax: it is due for each worker the employer is short of the quota, for each month.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Mevzuat Bilgi Sistemi: İş Kanunu (Labour Law 4857), article 30 'Engelli ve eski hükümlü çalıştırma zorunluluğu', consolidated text",
+      "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4857.pdf",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
+    },
+    {
+      "country": "turkey",
+      "country_name": "Türkiye",
+      "region_code": "",
+      "region_name": "",
+      "currency": "TRY",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "employer-levies",
+      "section": "Employer levies: payment in lieu of employing disabled persons",
+      "group": "employer",
+      "label": "Fine per disabled or former-convict worker not employed, per month (2026)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 37748,
+      "unit": "money",
+      "basis": "",
+      "note": "Labour Law art. 101; 2025: TRY 30,081",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Çalışma ve Sosyal Güvenlik Bakanlığı: 4857 sayılı İş Kanunu 2026 yılı idari para cezaları (administrative fines under the Labour Law in 2026), linked from 'İdari Para Cezaları' (announcement of 29 January 2026)",
+      "source_url": "https://www.csgb.gov.tr/Media/2hmjzbq2/4857-sayili-is-kanunu-2026-yili-idari-para-cezalari.pdf",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4929,7 +5019,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 103 (2026 amounts: Gelir Vergisi Genel Tebliği Seri No: 332); GİB: Ücret Geliri Rehberi (February 2026), 4.7",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4956,7 +5046,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo, IV. Makbuzlar ve diğer kâğıtlar, 1-b",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -4983,7 +5073,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo, IV. Makbuzlar ve diğer kâğıtlar, 1-b",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=488&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5010,7 +5100,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, mükerrer madde 80 (değer artışı kazançları)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5037,7 +5127,7 @@
       "status": "verified",
       "source_title": "GİB: Menkul Sermaye İradı Rehberi (2026); Kurumlar Vergisi Kanunu madde 30(3); Gelir Vergisi Kanunu mükerrer madde 20/B",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_menkulsermayeiradi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5064,7 +5154,7 @@
       "status": "verified",
       "source_title": "GİB: G.V.K. Geçici 67'nci Madde Vergi Rehberi (February 2026), section 16 'Mevduat faizleri'",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Gecici67.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5091,7 +5181,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 21 (2026 amount from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5118,7 +5208,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 3–7 (tam ve dar mükellefiyet)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5145,7 +5235,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: Gelir Vergisi Kanunu, mükerrer madde 20/D (Law 7582, 21 May 2026); GİB: Veraset ve İntikal Vergisi Broşürü (September 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5172,7 +5262,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5199,7 +5289,7 @@
       "status": "verified",
       "source_title": "SGK: İşveren Prim Oranları (13 January 2026); Law 5510 art. 81 (as amended by Law 7566); Law 4447 art. 49",
       "source_url": "https://www.sgk.gov.tr/Content/Post/c7812ea8-5087-413f-aeb5-d3c1d153e11a/Isveren-Prim-Oranlari-2026-01-13-04-52-38",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5226,7 +5316,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 4632 sayılı Bireysel Emeklilik Tasarruf ve Yatırım Sistemi Kanunu, ek madde 2",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4632&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5253,7 +5343,7 @@
       "status": "verified",
       "source_title": "Sosyal Güvenlik Kurumu: Bağımsız Çalışanların Prim Tahakkuk ve Tahsilat İşlemleri (11 May 2026); 5510 sayılı Kanun madde 81(g) and (j)",
       "source_url": "https://www.sgk.gov.tr/Content/Post/e85649be-3a38-484f-8a82-95109bc7ccde/Bagimsiz-Calisanlarin-Prim-Tahakkuk-ve-Tahsilat-Islemleri-2026-05-11-10-21-03",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5280,7 +5370,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5307,7 +5397,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 5520 sayılı Kurumlar Vergisi Kanunu, madde 32, 32/C, 30 and ek madde 6",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5334,7 +5424,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 193 sayılı Gelir Vergisi Kanunu, madde 47, 48 and mükerrer 20/A (2026 amounts from Gelir Vergisi Genel Tebliği Seri No: 332)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5361,7 +5451,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Genç Girişimcilere Vergi Teşviki (March 2026, publication no. 599); 193 sayılı Gelir Vergisi Kanunu mükerrer madde 20",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026_genc_girisimciler.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5388,7 +5478,7 @@
       "status": "verified",
       "source_title": "GİB: Güncel KDV Oranları (rate decision 2007/13033, consolidated to Decision 9126 of 14 November 2024); KDV Kanunu madde 1 and 28",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/yardim-kaynaklar/yararli-bilgiler/kdv-oranlari.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5415,7 +5505,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 4760 sayılı Özel Tüketim Vergisi Kanunu, madde 12 and lists (I)–(IV)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4760&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5442,7 +5532,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 7194 sayılı Dijital Hizmet Vergisi ile Bazı Kanunlarda ve 375 Sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanun, madde 5 (footnote: Presidential Decision no. 10767, Resmî Gazete 25 December 2025)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7194&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5469,7 +5559,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 6802 sayılı Gider Vergileri Kanunu, madde 34 (Konaklama vergisi), and madde 33 (banka ve sigorta muameleleri vergisi)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6802&MevzuatTur=1&MevzuatTertip=3",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5496,7 +5586,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 6802 sayılı Gider Vergileri Kanunu, madde 39 and footnotes 21–22",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6802&MevzuatTur=1&MevzuatTertip=3",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5523,7 +5613,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 6802 sayılı Gider Vergileri Kanunu, madde 34 (Konaklama vergisi), and madde 33 (banka ve sigorta muameleleri vergisi)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6802&MevzuatTur=1&MevzuatTertip=3",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5550,7 +5640,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 8 and 18",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5577,7 +5667,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 1319 sayılı Emlak Vergisi Kanunu, madde 42 and 44 (2026 amounts from Emlak Vergisi Kanunu Genel Tebliği Seri No: 88); GİB: Değerli Konut Vergisi Rehberi (February 2026)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1319&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5604,7 +5694,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 492 sayılı Harçlar Kanunu, (4) sayılı tarife (tapu ve kadastro harçları), 20-a",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=492&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5631,7 +5721,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Veraset ve İntikal Vergisi Broşürü (September 2026, publication no. 617)",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=PAGE/UNIVERSAL/2026/2026_VerasetveIntikal_Vergisi_Brosuru.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5658,7 +5748,7 @@
       "status": "verified",
       "source_title": "Gelir İdaresi Başkanlığı: Motorlu Taşıtlar Vergisi ve Trafik Para Cezası Rehberi (2026); 197 sayılı Motorlu Taşıtlar Vergisi Kanunu",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/beyannamerehberi/2026/2026MtvTpcRehberi.pdf",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5685,7 +5775,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5712,7 +5802,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5739,7 +5829,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5766,7 +5856,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5793,7 +5883,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5820,7 +5910,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5847,7 +5937,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 2464 sayılı Belediye Gelirleri Kanunu, madde 12–44 (municipal taxes) and 52–70 (municipal fees)",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2464&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5874,7 +5964,7 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Posta ve Hızlı Kargo Muafiyeti FAQ (5 March 2026); customs circular 2026/4",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/posta-ve-hizli-kargo-muafiyeti",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5901,7 +5991,7 @@
       "status": "verified",
       "source_title": "GİB: Yurt Dışına Çıkış Harcı (May 2026); Law 5597 art. 1",
       "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/onceki-dokumanlar/2026_Yurt_Disina_Cikis_Harci.pdf",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5928,7 +6018,7 @@
       "status": "verified",
       "source_title": "Mevzuat Bilgi Sistemi: 3093 sayılı Türkiye Radyo-Televizyon Kurumu Gelirleri Kanunu, madde 3 and 4",
       "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3093&MevzuatTur=1&MevzuatTertip=5",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     },
     {
@@ -5955,7 +6045,88 @@
       "status": "verified",
       "source_title": "Ticaret Bakanlığı: Yolcu Muafiyetleri FAQ (3 March 2026); Harçlar Kanunu tariff 8, VIII (2026 amount: Genel Tebliğ Seri No: 98)",
       "source_url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
+    },
+    {
+      "country": "turkey",
+      "country_name": "Türkiye",
+      "region_code": "",
+      "region_name": "",
+      "currency": "TRY",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Tax inventory: every tax, levy and charge",
+      "group": "other",
+      "label": "Regional or municipal income tax: none [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None: the municipal taxes of the Municipal Revenues Law are the advertising, entertainment, communication, electricity and gas consumption, fire insurance and environmental cleaning taxes (the municipal professional tax was repealed in 1987); with the municipal property tax, there is no local income tax. Paid by no one. Belediye Gelirleri Kanunu (Law 2464), Part One.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A3",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Mevzuat Bilgi Sistemi: Belediye Gelirleri Kanunu (Law 2464 on municipal revenues), Part One 'Belediye Vergileri', consolidated text",
+      "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2464.pdf",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
+    },
+    {
+      "country": "turkey",
+      "country_name": "Türkiye",
+      "region_code": "",
+      "region_name": "",
+      "currency": "TRY",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Tax inventory: every tax, levy and charge",
+      "group": "other",
+      "label": "Payment in lieu of employing disabled persons: administrative fine (engelli ve eski hükümlü çalıştırmama idari para cezası) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "TRY 37,748 in 2026 for each disabled or former-convict worker not employed, per month; quota for employers with 50 or more workers: 3% disabled (private sector), 4% disabled and 2% former convicts (public sector). Paid by employers with 50 or more workers below the quota. İş Kanunu (Law 4857) art. 30 and 101; Ministry of Labour and Social Security 2026 fine amounts.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item B2; detailed table: employer-levies",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Çalışma ve Sosyal Güvenlik Bakanlığı: 4857 sayılı İş Kanunu 2026 yılı idari para cezaları (administrative fines under the Labour Law in 2026), linked from 'İdari Para Cezaları' (announcement of 29 January 2026)",
+      "source_url": "https://www.csgb.gov.tr/Media/2hmjzbq2/4857-sayili-is-kanunu-2026-yili-idari-para-cezalari.pdf",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
+    },
+    {
+      "country": "turkey",
+      "country_name": "Türkiye",
+      "region_code": "",
+      "region_name": "",
+      "currency": "TRY",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Tax inventory: every tax, levy and charge",
+      "group": "other",
+      "label": "Contractor rules: withholding on fees paid to self-employed professionals (serbest meslek kazançlarında vergi tevkifatı) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "20% of the fee (17% for authors, artists, software developers and inventors under GVK art. 18), withheld by business payers and credited against the annual return; final for occasional professional income up to TRY 350,000 in 2026. Paid by self-employed professionals (withheld by the paying business). Gelir Vergisi Kanunu (Law 193) art. 94 (2).",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item B3b",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Gelir İdaresi Başkanlığı: Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi (Yayın No: 590, 2026 filing season), section 6 'Serbest meslek kazançlarında vergi tevkifatı'",
+      "source_url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/2026_Serbest_Meslek_Kazanci.pdf",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/turkey/tax-tables/2026"
     }
   ]

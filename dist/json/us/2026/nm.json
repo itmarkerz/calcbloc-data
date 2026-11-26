@@ -15,30 +15,30 @@
   "under_review_sections": [
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 32,
+  "last_verified": "2026-11-22",
+  "row_count": 37,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=nm",
   "sources": [
     {
       "title": "FYI-104 (Rev. 11/2025), New Mexico Withholding Tax — Effective January 1, 2026",
       "url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
-      "title": "New Mexico Taxation and Revenue Department: Workers' Compensation Fee",
+      "title": "Workers' Compensation Fee",
       "url": "https://www.tax.newmexico.gov/businesses/workers-compensation/",
-      "retrievedAt": "2026-10-23"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Frequently Asked Questions (quarterly assessment fee)",
       "url": "https://www.workerscomp.nm.gov/faqs/",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New Mexico Taxation and Revenue Department: 2025 CIT-1 Corporate Income and Franchise Tax Return instructions (TRD forms library file)",
@@ -54,6 +54,27 @@
       "title": "New Mexico Legislative Finance Committee: Fiscal impact report, SB 160 (2008)",
       "url": "https://www.nmlegis.gov/Sessions/08%20Regular/firs/SB0160.html",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Local Option Taxes",
+      "url": "https://www.tax.newmexico.gov/governments/municipal-county-governments/local-option-taxes/",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Other / All NM Taxes : Businesses",
+      "url": "https://www.tax.newmexico.gov/businesses/other-all-nm-taxes/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Vehicle Excise Tax",
+      "url": "https://www.tax.newmexico.gov/businesses/motor-vehicle-excise-tax/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -111,7 +132,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -138,7 +159,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -165,7 +186,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -192,7 +213,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -219,7 +240,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -246,7 +267,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -273,7 +294,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -300,7 +321,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -327,7 +348,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -354,7 +375,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -381,7 +402,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -408,7 +429,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -435,7 +456,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -462,7 +483,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -489,7 +510,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -516,7 +537,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -543,7 +564,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -570,7 +591,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -597,7 +618,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -624,7 +645,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -651,7 +672,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026",
       "source_url": "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -678,7 +699,7 @@
       "status": "verified",
       "source_title": "New Mexico Taxation and Revenue Department: Workers' Compensation Fee",
       "source_url": "https://www.tax.newmexico.gov/businesses/workers-compensation/",
-      "retrieved_at": "2026-10-23",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -705,7 +726,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -732,7 +753,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -759,7 +780,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -786,7 +807,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     },
     {
@@ -949,6 +970,141 @@
       "source_title": "New Mexico Legislative Finance Committee: Fiscal impact report, SB 160 (2008)",
       "source_url": "https://www.nmlegis.gov/Sessions/08%20Regular/firs/SB0160.html",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nm",
+      "region_name": "New Mexico",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Mexico sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04875,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Gross receipts tax (GRT): state rate (a tax on the business's gross receipts, usually passed on to the buyer).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Local Option Taxes",
+      "source_url": "https://www.tax.newmexico.gov/governments/municipal-county-governments/local-option-taxes/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nm",
+      "region_name": "New Mexico",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Mexico sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Counties and municipalities impose local option gross receipts taxes layered on the 4.875% state rate",
+      "unit": "text",
+      "basis": "",
+      "note": "The state collects the local option taxes with the state GRT; rate schedules change each 1 July.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Local Option Taxes",
+      "source_url": "https://www.tax.newmexico.gov/governments/municipal-county-governments/local-option-taxes/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nm",
+      "region_name": "New Mexico",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New Mexico sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Taxable gross receipts in New Mexico of a business with no physical presence, previous calendar year: subject to GRT from this amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Gross Receipts Tax Overview",
+      "source_url": "https://www.tax.newmexico.gov/businesses/gross-receipts-overview/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nm",
+      "region_name": "New Mexico",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New Mexico excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.17,
+      "unit": "money",
+      "basis": "",
+      "note": "Gasoline tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Other / All NM Taxes : Businesses",
+      "source_url": "https://www.tax.newmexico.gov/businesses/other-all-nm-taxes/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "nm",
+      "region_name": "New Mexico",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "vehicle-taxes",
+      "section": "New Mexico vehicle taxes and registration fees",
+      "group": "other",
+      "label": "Vehicle registration tax or fee rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Motor vehicle excise tax on the price paid for the vehicle less any trade-in credit.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Motor Vehicle Excise Tax",
+      "source_url": "https://www.tax.newmexico.gov/businesses/motor-vehicle-excise-tax/",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-mexico"
     }
   ]

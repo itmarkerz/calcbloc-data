@@ -62,7 +62,7 @@
       "source": {
         "title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
         "url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true,
       "basis": "Taxable income above the Personal Allowance, per year"
@@ -92,7 +92,7 @@
       "source": {
         "title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
         "url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-        "retrievedAt": "2026-10-16"
+        "retrievedAt": "2026-11-21"
       },
       "verified": true
     },
@@ -176,7 +176,7 @@
       "source": {
         "title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
         "url": "https://www.gov.scot/publications/council-tax-datasets/",
-        "retrievedAt": "2026-11-13",
+        "retrievedAt": "2026-11-22",
         "effectiveFrom": "2026-04-01",
         "effectiveTo": "2027-03-31"
       },
@@ -213,7 +213,7 @@
       "source": {
         "title": "mygov.scot (Scottish Government): How your rates are calculated (non-domestic rates, last updated 30 Mar 2026)",
         "url": "https://www.mygov.scot/non-domestic-rates-guidance/rates-calculations",
-        "retrievedAt": "2026-11-13",
+        "retrievedAt": "2026-11-22",
         "effectiveFrom": "2026-04-01",
         "effectiveTo": "2027-03-31"
       },
@@ -255,7 +255,7 @@
       "source": {
         "title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
         "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-        "retrievedAt": "2026-11-13",
+        "retrievedAt": "2026-11-22",
         "effectiveFrom": "2021-04-01",
         "effectiveTo": null
       },
@@ -287,7 +287,7 @@
       "source": {
         "title": "Revenue Scotland: Land and Buildings Transaction Tax: Non-residential property",
         "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/non-residential-property",
-        "retrievedAt": "2026-11-13",
+        "retrievedAt": "2026-11-22",
         "effectiveFrom": "2019-01-25",
         "effectiveTo": null
       },
@@ -317,7 +317,7 @@
           "source": {
             "title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
             "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-            "retrievedAt": "2026-11-13",
+            "retrievedAt": "2026-11-22",
             "effectiveFrom": "2024-12-05",
             "effectiveTo": null
           }
@@ -329,7 +329,7 @@
           "source": {
             "title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
             "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-            "retrievedAt": "2026-11-13",
+            "retrievedAt": "2026-11-22",
             "effectiveFrom": "2024-12-05",
             "effectiveTo": null
           }
@@ -341,7 +341,7 @@
           "source": {
             "title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
             "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-            "retrievedAt": "2026-11-13",
+            "retrievedAt": "2026-11-22",
             "effectiveFrom": "2024-12-05",
             "effectiveTo": null
           }
@@ -353,7 +353,7 @@
           "source": {
             "title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
             "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-            "retrievedAt": "2026-11-13",
+            "retrievedAt": "2026-11-22",
             "effectiveFrom": "2024-12-05",
             "effectiveTo": null
           }
@@ -370,7 +370,7 @@
           "source": {
             "title": "HMRC: Rates of Stamp Duty Land Tax for non-UK residents (last updated 1 April 2025)",
             "url": "https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents",
-            "retrievedAt": "2026-11-13",
+            "retrievedAt": "2026-11-22",
             "effectiveFrom": "2021-04-01",
             "effectiveTo": null
           }
@@ -379,7 +379,7 @@
       "source": {
         "title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
         "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-        "retrievedAt": "2026-11-13",
+        "retrievedAt": "2026-11-22",
         "effectiveFrom": "2021-04-01",
         "effectiveTo": null
       },
@@ -391,62 +391,62 @@
     {
       "title": "Rates and thresholds for employers 2026 to 2027",
       "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Income Tax rates and allowances for current and previous tax years",
       "url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Rates and allowances: National Insurance contributions",
       "url": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Income Tax in Scotland",
       "url": "https://www.gov.uk/scottish-income-tax",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Income Tax in Wales",
       "url": "https://www.gov.uk/welsh-income-tax",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Collection of student loans from 6 April 2026",
       "url": "https://www.gov.uk/government/publications/payroll-technical-specifications-student-loans/collection-of-student-loans-from-6-april-2026",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Corporation Tax rates and allowances",
       "url": "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "VAT rates",
       "url": "https://www.gov.uk/vat-rates",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Pay Apprenticeship Levy",
       "url": "https://www.gov.uk/guidance/pay-apprenticeship-levy",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Employment Allowance",
       "url": "https://www.gov.uk/claim-employment-allowance",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Earnings thresholds (automatic enrolment)",
       "url": "https://www.thepensionsregulator.gov.uk/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/declare-your-compliance/ongoing-duties-for-employers/earnings-thresholds",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Workplace pensions: What you, your employer and the government pay",
       "url": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "SI 2026/231: Extension of Veteran's Relief (regulation 6)",
@@ -456,7 +456,7 @@
     {
       "title": "Marginal Relief for Corporation Tax",
       "url": "https://www.gov.uk/guidance/corporation-tax-marginal-relief",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Multinational Top-up Tax and Domestic Top-up Tax manual (MTT01010, MTT01100, MTT01200)",
@@ -471,42 +471,42 @@
     {
       "title": "Budget 2026",
       "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "International Manual INTM262040: non-residents trading in the UK",
       "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual/intm262040",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Claiming Double Taxation Relief for companies and other concerns",
       "url": "https://www.gov.uk/guidance/double-taxation-relief-for-companies",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "National Insurance Manual NIM24001: Class 4 liability",
       "url": "https://www.gov.uk/hmrc-internal-manuals/national-insurance-manual/nim24001",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Understanding off-payroll working (IR35)",
       "url": "https://www.gov.uk/guidance/understanding-off-payroll-working-ir35",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Employment Status Manual ESM10006 and ESM10006A: client size",
       "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10006",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Check employment status for tax (CEST)",
       "url": "https://www.gov.uk/guidance/check-employment-status-for-tax",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "PAYE rules for labour supply chains that include umbrella companies from 6 April 2026",
       "url": "https://www.gov.uk/guidance/paye-rules-for-labour-supply-chains-that-include-umbrella-companies-from-6-april-2026",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "What you must do as a CIS contractor",
@@ -516,32 +516,32 @@
     {
       "title": "What you must do as a CIS subcontractor",
       "url": "https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Cash basis",
       "url": "https://www.gov.uk/simpler-income-tax-cash-basis/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax-free allowances on property and trading income",
       "url": "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Simplified expenses if you're self-employed",
       "url": "https://www.gov.uk/simpler-income-tax-simplified-expenses/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "VAT Flat Rate Scheme",
       "url": "https://www.gov.uk/vat-flat-rate-scheme/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax on foreign income: UK residence and tax",
       "url": "https://www.gov.uk/tax-foreign-income/residence",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "RDR3: Statutory Residence Test (SRT) notes",
@@ -551,12 +551,12 @@
     {
       "title": "Tax on your UK income if you live abroad",
       "url": "https://www.gov.uk/tax-uk-income-live-abroad/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New employee coming to work from abroad",
       "url": "https://www.gov.uk/guidance/new-employee-coming-to-work-from-abroad",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Council Tax levels set by local authorities in England 2026 to 2027",
@@ -566,77 +566,237 @@
     {
       "title": "How Council Tax works",
       "url": "https://www.gov.uk/council-tax/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "How rate bills are calculated",
       "url": "https://www.nidirect.gov.uk/articles/how-rate-bills-are-calculated",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Estimate your business rates",
       "url": "https://www.gov.uk/estimate-your-business-rates",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Stamp Duty Land Tax",
       "url": "https://www.gov.uk/stamp-duty-land-tax/print",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Stamp Duty Land Tax: buying an additional residential property",
       "url": "https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Rates of Stamp Duty Land Tax for non-UK residents",
       "url": "https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Stamp Duty Land Tax: corporate bodies",
       "url": "https://www.gov.uk/guidance/stamp-duty-land-tax-corporate-bodies",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Council tax datasets (Council Tax by band 2026-27)",
       "url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Non-domestic rates: how your rates are calculated",
       "url": "https://www.mygov.scot/non-domestic-rates-guidance/rates-calculations",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Land and Buildings Transaction Tax: residential property",
       "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Land and Buildings Transaction Tax: non-residential property",
       "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/non-residential-property",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "The Additional Dwelling Supplement (ADS)",
       "url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Council Tax levels: April 2026 to March 2027",
       "url": "https://www.gov.wales/council-tax-levels-april-2026-march-2027-html",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Business rates in Wales",
       "url": "https://businesswales.gov.wales/business-rates-wales",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Land Transaction Tax rates and bands",
       "url": "https://www.gov.wales/land-transaction-tax-rates-and-bands",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "GOV.UK: Capital Gains Tax rates",
+      "url": "https://www.gov.uk/capital-gains-tax/rates",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Capital Gains Tax allowances",
+      "url": "https://www.gov.uk/capital-gains-tax/allowances",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC internal manual SAIM9010: Deduction of tax: introduction",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/savings-and-investment-manual/saim9010",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC internal manual SAIM9120: Deduction of tax: annual payments",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/savings-and-investment-manual/saim9120",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Renting out your property: Paying tax and National Insurance",
+      "url": "https://www.gov.uk/renting-out-a-property/paying-tax",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Paying tax on rent on behalf of landlords who are abroad (Non-resident Landlord Scheme)",
+      "url": "https://www.gov.uk/guidance/paying-tax-on-rent-to-landlords-abroad",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Tax when you get a pension: What's tax-free",
+      "url": "https://www.gov.uk/tax-on-pension/tax-free",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Alcohol Duty rates (last updated 1 February 2026)",
+      "url": "https://www.gov.uk/guidance/alcohol-duty-rates",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Tobacco Products Duty rates (updated 26 November 2025)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-tobacco-duty/excise-duty-tobacco-duty-rates",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Excise duty hydrocarbon oils rates (updated 29 October 2026)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-hydrocarbon-oils/excise-duty-hydrocarbon-oils-rates",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Check if your drink is liable for the Soft Drinks Industry Levy",
+      "url": "https://www.gov.uk/guidance/check-if-your-drink-is-liable-for-the-soft-drinks-industry-levy",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Insurance Premium Tax: guide for insurers (last updated 6 March 2019)",
+      "url": "https://www.gov.uk/guidance/insurance-premium-tax",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Tax when you buy shares",
+      "url": "https://www.gov.uk/tax-buy-shares",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HM Treasury and HMRC policy paper: Digital Services Tax (published 11 March 2020)",
+      "url": "https://www.gov.uk/government/publications/introduction-of-the-digital-services-tax/digital-services-tax",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "HMRC: Climate Change Levy rates (last updated 17 November 2026)",
+      "url": "https://www.gov.uk/guidance/climate-change-levy-rates",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "HMRC: Plastic Packaging Tax: steps to take (last updated 12 February 2026)",
+      "url": "https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Landfill Tax rates (updated 28 October 2026)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-landfill-tax/landfill-tax-rates-from-1-april-2013",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Rates and allowances — Aggregates Levy",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-aggregates-levy/rates-and-allowances-aggregates-levy",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: How Inheritance Tax works: thresholds, rules and allowances",
+      "url": "https://www.gov.uk/inheritance-tax",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Inheritance Tax thresholds and interest rates (updated 6 November 2026)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates/inheritance-tax-thresholds-and-interest-rates",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: How Inheritance Tax works: Passing on a home",
+      "url": "https://www.gov.uk/inheritance-tax/passing-on-home",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: How Inheritance Tax works: Rules on giving gifts",
+      "url": "https://www.gov.uk/inheritance-tax/gifts",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Agricultural Relief for Inheritance Tax (last updated 6 April 2026)",
+      "url": "https://www.gov.uk/guidance/agricultural-relief-on-inheritance-tax",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Vehicle tax rates: Cars registered on or after 1 April 2017",
+      "url": "https://www.gov.uk/vehicle-tax-rate-tables",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "City of Edinburgh Council: About the Edinburgh Visitor Levy",
+      "url": "https://www.edinburgh.gov.uk/business/visitor-levy-edinburgh",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Rates for Air Passenger Duty (last updated 1 April 2026)",
+      "url": "https://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "GOV.UK: Tax and customs for goods sent from abroad: Tax and duty",
+      "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Bringing goods into the UK for personal use: Arriving in Great Britain",
+      "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Take cash in and out of the UK",
+      "url": "https://www.gov.uk/bringing-cash-into-uk",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: Trade Tariff: look up commodity codes, duty and VAT rates",
+      "url": "https://www.gov.uk/trade-tariff",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "GOV.UK: TV Licence",
+      "url": "https://www.gov.uk/tv-licence",
+      "retrievedAt": "2026-11-21"
+    },
+    {
+      "title": "HMRC: Check if you can claim the 4-year foreign income and gains regime (published 6 April 2025)",
+      "url": "https://www.gov.uk/guidance/check-if-you-can-claim-the-4-year-foreign-income-and-gains-regime",
+      "retrievedAt": "2026-11-21"
     }
   ],
   "requested_year": "2026-27",
@@ -645,6 +805,16 @@
     "2026-27",
     "2025-26"
   ],
+  "table_version": 1,
+  "version_date": "2026-11-16",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "income-tax-scotland",
@@ -657,8 +827,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Starter rate",
       "from": 0,
       "to": 3967,
@@ -677,8 +853,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Basic rate",
       "from": 3967,
       "to": 16956,
@@ -697,8 +879,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Intermediate rate",
       "from": 16956,
       "to": 31092,
@@ -717,8 +905,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Higher rate",
       "from": 31092,
       "to": 62430,
@@ -737,8 +931,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Advanced rate",
       "from": 62430,
       "to": 125140,
@@ -757,8 +957,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "income.pit",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Top rate",
       "from": 125140,
       "to": null,
@@ -777,8 +983,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "relief.allowance",
+      "jurisdiction": "gb",
+      "level": "national",
       "label": "Personal Allowance",
       "from": null,
       "to": null,
@@ -797,8 +1009,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "relief.allowance",
+      "jurisdiction": "gb",
+      "level": "national",
       "label": "Income limit for the Personal Allowance",
       "from": null,
       "to": null,
@@ -817,8 +1035,14 @@
       "effective_to": "2027-04-05",
       "source_title": "HMRC: Income Tax rates and allowances for current and previous tax years (updated 6 April 2026)",
       "source_url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "",
+      "table_version": 1,
+      "tax_type": "relief.allowance",
+      "jurisdiction": "gb",
+      "level": "national",
       "label": "Allowance taper above the income limit (per £1 of income)",
       "from": null,
       "to": null,
@@ -837,8 +1061,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band A (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -857,8 +1087,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band B (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -877,8 +1113,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band C (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -897,8 +1139,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band D (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -917,8 +1165,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band E (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -937,8 +1191,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band F (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -957,8 +1217,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band G (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -977,8 +1243,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Band H (property value on 1 April 1991)",
       "from": null,
       "to": null,
@@ -997,8 +1269,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Average Band D Council Tax in Scotland, 2026-27 (excluding water and sewerage charges)",
       "from": null,
       "to": null,
@@ -1017,8 +1295,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Lowest Band D, 2026-27 (South Lanarkshire)",
       "from": null,
       "to": null,
@@ -1037,8 +1321,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Highest Band D, 2026-27 (Midlothian)",
       "from": null,
       "to": null,
@@ -1057,8 +1347,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Councils that each set their own Council Tax rates",
       "from": null,
       "to": null,
@@ -1077,8 +1373,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Water and waste charges",
       "from": null,
       "to": null,
@@ -1097,8 +1399,14 @@
       "effective_to": "2027-03-31",
       "source_title": "Scottish Government: Council tax datasets, 'Council Tax by band 2026-27' (CTAS 2026 workbook; page last updated 27 October 2026)",
       "source_url": "https://www.gov.scot/publications/council-tax-datasets/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "municipal",
       "label": "Official council-by-council list",
       "from": null,
       "to": null,
@@ -1117,8 +1425,14 @@
       "effective_to": "2027-03-31",
       "source_title": "mygov.scot (Scottish Government): How your rates are calculated (non-domestic rates, last updated 30 Mar 2026)",
       "source_url": "https://www.mygov.scot/non-domestic-rates-guidance/rates-calculations",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Basic property rate: rateable value up to £51,000 (pence per £1)",
       "from": null,
       "to": null,
@@ -1137,8 +1451,14 @@
       "effective_to": "2027-03-31",
       "source_title": "mygov.scot (Scottish Government): How your rates are calculated (non-domestic rates, last updated 30 Mar 2026)",
       "source_url": "https://www.mygov.scot/non-domestic-rates-guidance/rates-calculations",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Intermediate property rate: rateable value £51,001 to £100,000 (pence per £1)",
       "from": null,
       "to": null,
@@ -1157,8 +1477,14 @@
       "effective_to": "2027-03-31",
       "source_title": "mygov.scot (Scottish Government): How your rates are calculated (non-domestic rates, last updated 30 Mar 2026)",
       "source_url": "https://www.mygov.scot/non-domestic-rates-guidance/rates-calculations",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Higher property rate: rateable value over £100,000 (pence per £1)",
       "from": null,
       "to": null,
@@ -1177,8 +1503,14 @@
       "effective_to": "2027-03-31",
       "source_title": "mygov.scot (Scottish Government): How your rates are calculated (non-domestic rates, last updated 30 Mar 2026)",
       "source_url": "https://www.mygov.scot/non-domestic-rates-guidance/rates-calculations",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-04-01",
+      "table_version": 1,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Who sets and collects them",
       "from": null,
       "to": null,
@@ -1197,8 +1529,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 0,
       "to": 145000,
@@ -1217,8 +1555,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 145000,
       "to": 250000,
@@ -1237,8 +1581,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 250000,
       "to": 325000,
@@ -1257,8 +1607,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 325000,
       "to": 750000,
@@ -1277,8 +1633,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 750000,
       "to": null,
@@ -1297,8 +1659,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Non-residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/non-residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2019-01-25",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 0,
       "to": 150000,
@@ -1317,8 +1685,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Non-residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/non-residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2019-01-25",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 150000,
       "to": 250000,
@@ -1337,8 +1711,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Non-residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/non-residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2019-01-25",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "",
       "from": 250000,
       "to": null,
@@ -1357,8 +1737,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "First-time buyer relief: nil rate band raised to",
       "from": null,
       "to": null,
@@ -1377,8 +1763,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "First-time buyer relief: maximum saving",
       "from": null,
       "to": null,
@@ -1397,8 +1789,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2024-12-05",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Additional Dwelling Supplement (ADS): share of the whole purchase price",
       "from": null,
       "to": null,
@@ -1417,8 +1815,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2024-12-05",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "ADS: when it applies",
       "from": null,
       "to": null,
@@ -1437,8 +1841,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2024-12-05",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "ADS: companies pay it on each dwelling bought for at least",
       "from": null,
       "to": null,
@@ -1457,8 +1867,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: The Additional Dwelling Supplement (ADS)",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2024-12-05",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "ADS: months allowed to sell the previous main residence (purchases from 1 April 2024)",
       "from": null,
       "to": null,
@@ -1477,8 +1893,14 @@
       "effective_to": null,
       "source_title": "Revenue Scotland: Land and Buildings Transaction Tax: Residential property",
       "source_url": "https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "LBTT return needed for residential purchases from",
       "from": null,
       "to": null,
@@ -1497,8 +1919,14 @@
       "effective_to": null,
       "source_title": "HMRC: Rates of Stamp Duty Land Tax for non-UK residents (last updated 1 April 2025)",
       "source_url": "https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2021-04-01",
+      "table_version": 1,
+      "tax_type": "property.transfer",
+      "jurisdiction": "gb-sct",
+      "level": "state",
       "label": "Non-UK resident surcharge",
       "from": null,
       "to": null,

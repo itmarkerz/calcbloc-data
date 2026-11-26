@@ -13,55 +13,55 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 36,
+  "last_verified": "2026-11-22",
+  "row_count": 46,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/maine",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=me",
   "sources": [
     {
       "title": "Withholding Tables for Individual Income Tax (Revised August 2026)",
       "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr_August2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Withholding Tables for Individual Income Tax (Revised December 2025, superseded August 2026)",
       "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Maine Tax Alert, Volume 36, Issue 10 (August 2026)",
       "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ta_august2026_vol36_iss10.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Individual Income Tax Rates (revised May 20, 2026)",
       "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form W-4ME (2026) Employee's Withholding Allowance Certificate",
       "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_form_w-4me_fillable.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Paid Family and Medical Leave FAQs for Employers (July 2026)",
       "url": "https://www.maine.gov/paidleave/docs/2026/employers/faq/employerFAQenglish.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "What Employers Need to Know: Premiums & Counting Employees",
       "url": "https://www.maine.gov/paidleave/docs/2026/employers/WhatEmployersNeedtoKnowPremiumsandCountingEmployees.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Publication 15 (2026), Employer's Tax Guide — social security wage base",
       "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Maine Department of Labor, 2026 Unemployment Insurance Tax Rates (rate array)",
       "url": "https://www.maine.gov/unemployment/docs/2026/employers/uitaxrates2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Maine Revised Statutes, Title 36, §5200: Imposition and rate of tax",
@@ -79,6 +79,27 @@
       "title": "Maine Revenue Services: Real Estate Transfer Tax",
       "url": "https://www.maine.gov/revenue/taxes/property-tax/transfer-tax",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and Use Tax Rates & Due Dates",
+      "url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Estate Tax (706ME)",
+      "url": "https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Quit Tobacco Services Preparing for January 5 Tobacco Tax Change",
+      "url": "https://www.maine.gov/dhhs/blog/quit-tobacco-services-preparing-january-5-tobacco-tax-change-2026-01-05",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-05",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -136,7 +157,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -163,7 +184,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -190,7 +211,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -217,7 +238,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -244,7 +265,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -271,7 +292,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -298,7 +319,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -325,7 +346,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -352,7 +373,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -379,7 +400,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -406,7 +427,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -433,7 +454,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -460,7 +481,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -487,7 +508,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -514,7 +535,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -541,7 +562,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -568,7 +589,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -595,7 +616,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -622,7 +643,7 @@
       "status": "verified",
       "source_title": "Maine Revenue Services — State of Maine 2026 Individual Income Tax Rates (revised May 20, 2026); Maine Tax Alert Vol. 36, Issue 10 (August 2026)",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -649,7 +670,7 @@
       "status": "verified",
       "source_title": "Maine Withholding Tables for Individual Income Tax (Revised August 2026), item 4 — Computing the Amount of Maine Taxes to Withhold",
       "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr_August2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -676,7 +697,7 @@
       "status": "verified",
       "source_title": "Maine Department of Labor — Paid Family and Medical Leave FAQs for Employers (July 2026); What Employers Need to Know: Premiums & Counting Employees",
       "source_url": "https://www.maine.gov/paidleave/docs/2026/employers/faq/employerFAQenglish.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -703,7 +724,7 @@
       "status": "verified",
       "source_title": "Maine Department of Labor — Paid Family and Medical Leave FAQs for Employers (July 2026); What Employers Need to Know: Premiums & Counting Employees",
       "source_url": "https://www.maine.gov/paidleave/docs/2026/employers/faq/employerFAQenglish.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -730,7 +751,7 @@
       "status": "verified",
       "source_title": "Maine Department of Labor, 2026 Unemployment Insurance Tax Rates (rate array)",
       "source_url": "https://www.maine.gov/unemployment/docs/2026/employers/uitaxrates2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -757,7 +778,7 @@
       "status": "verified",
       "source_title": "Maine Department of Labor, 2026 Unemployment Insurance Tax Rates (rate array)",
       "source_url": "https://www.maine.gov/unemployment/docs/2026/employers/uitaxrates2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -784,7 +805,7 @@
       "status": "verified",
       "source_title": "Maine Department of Labor, 2026 Unemployment Insurance Tax Rates (rate array)",
       "source_url": "https://www.maine.gov/unemployment/docs/2026/employers/uitaxrates2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -811,7 +832,7 @@
       "status": "verified",
       "source_title": "Maine Department of Labor, 2026 Unemployment Insurance Tax Rates (rate array)",
       "source_url": "https://www.maine.gov/unemployment/docs/2026/employers/uitaxrates2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     },
     {
@@ -1082,6 +1103,276 @@
       "source_title": "Maine Revenue Services: Real Estate Transfer Tax",
       "source_url": "https://www.maine.gov/revenue/taxes/property-tax/transfer-tax",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maine sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.055,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate. Other rates apply to prepared food, lodging, short-term auto rental and cannabis.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Rates & Due Dates",
+      "source_url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maine sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: grocery staples for human consumption.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Business Guide to Sales, Use and Service Provider Tax (revised December 22, 2025)",
+      "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/Business%20Guide%20for%20December%202025%20FINAL.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maine sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Exempt: prescription medicines for humans (not medical cannabis).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Business Guide to Sales, Use and Service Provider Tax (revised December 22, 2025)",
+      "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/Business%20Guide%20for%20December%202025%20FINAL.pdf",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maine sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.055,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The use tax rate is the same as the sales tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Rates & Due Dates",
+      "source_url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Maine sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's gross revenue from sales delivered into Maine, previous or current calendar year: must register above this amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax FAQ",
+      "source_url": "https://www11.maine.gov/revenue/faq/sales-use-service-provider-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Maine estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: exemption",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 7160000,
+      "unit": "money",
+      "basis": "",
+      "note": "Annual exclusion amount for estates of decedents dying in 2026.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate Tax (706ME)",
+      "source_url": "https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Maine estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.08,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rate on the first $3,000,000 above the exclusion.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate Tax (706ME)",
+      "source_url": "https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Maine estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: top rate",
+      "from": null,
+      "to": null,
+      "rate": 0.12,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Rate above $13,160,000. 10% between $10,160,000 and $13,160,000.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate Tax (706ME)",
+      "source_url": "https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Maine excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 3.5,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax from January 2026. Under review: read only in a search copy of the official page, which refused automated access on 2026-11-22. Previously $2.00 per pack.",
+      "effective_from": "2026-01-05",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Quit Tobacco Services Preparing for January 5 Tobacco Tax Change",
+      "source_url": "https://www.maine.gov/dhhs/blog/quit-tobacco-services-preparing-january-5-tobacco-tax-change-2026-01-05",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "me",
+      "region_name": "Maine",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Maine lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.09,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Sales tax rate on rentals of lodging (general rate 5.5%).",
+      "effective_from": "2019-10-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Rates & Due Dates",
+      "source_url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/maine"
     }
   ]

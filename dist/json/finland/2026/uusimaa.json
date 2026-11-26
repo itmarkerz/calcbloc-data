@@ -13,22 +13,29 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-11",
-  "row_count": 84,
+  "last_verified": "2026-11-21",
+  "row_count": 110,
   "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/finland/2026?region=uusimaa",
   "sources": [
     {
       "title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Tilastokeskus (Statistics Finland): Kuntien ja maakuntien 2026 välinen luokitusavain (classification key municipalities 2026 to regions 2026; modified 28 October 2025)",
       "url": "https://data.stat.fi/api/classifications/v2/correspondenceTables/kunta_1_20260101%23maakunta_1_20260101/maps?content=data&meta=max&lang=fi&format=json",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -88,7 +95,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -115,7 +122,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -142,7 +149,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -169,7 +176,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -196,7 +203,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -223,7 +230,7 @@
       "status": "verified",
       "source_title": "Verohallinto: Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -250,7 +257,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -277,7 +284,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -304,7 +311,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -331,7 +338,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -358,7 +365,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -385,7 +392,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -412,7 +419,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -439,7 +446,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -466,7 +473,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -493,7 +500,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -520,7 +527,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -547,7 +554,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -574,7 +581,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -601,7 +608,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -628,7 +635,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -655,7 +662,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -682,7 +689,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -709,7 +716,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -736,7 +743,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -763,7 +770,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -790,7 +797,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -817,7 +824,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -844,7 +851,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -871,7 +878,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -898,7 +905,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -925,7 +932,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -952,7 +959,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -979,7 +986,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1006,7 +1013,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1033,7 +1040,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1060,7 +1067,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1087,7 +1094,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1114,7 +1121,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1141,7 +1148,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1168,7 +1175,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1195,7 +1202,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1222,7 +1229,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1249,7 +1256,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1276,7 +1283,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1303,7 +1310,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1330,7 +1337,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1357,7 +1364,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1384,7 +1391,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1411,7 +1418,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1438,7 +1445,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1465,7 +1472,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1492,7 +1499,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1519,7 +1526,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1546,7 +1553,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1573,7 +1580,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1600,7 +1607,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1627,7 +1634,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1654,7 +1661,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1681,7 +1688,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1708,7 +1715,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1735,7 +1742,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1762,7 +1769,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1789,7 +1796,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1816,7 +1823,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1843,7 +1850,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1870,7 +1877,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1897,7 +1904,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1924,7 +1931,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1951,7 +1958,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -1978,7 +1985,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2005,7 +2012,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2032,7 +2039,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2059,7 +2066,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2086,7 +2093,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2113,7 +2120,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2140,7 +2147,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2167,7 +2174,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2194,7 +2201,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2221,7 +2228,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2248,7 +2255,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2275,7 +2282,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2302,7 +2309,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     },
     {
@@ -2329,7 +2336,709 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Askola (018)",
+      "from": null,
+      "to": null,
+      "rate": 0.007,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.5%; unbuilt sites 5%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Espoo / Esbo (049)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.15%; unbuilt sites 4.43%; power plants not set; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Hanko / Hangö (078)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.6%; unbuilt sites 3%; power plants 2.3%; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Helsinki / Helsingfors (091)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 0.93%; unbuilt sites 4.3%; power plants 3.1%; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Vantaa / Vanda (092)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.28%; other residential 1.25%; unbuilt sites 6%; power plants 3.1%; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Hyvinkää / Hyvinge (106)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.35%; buildings 1.35%; other residential 1.05%; unbuilt sites 4.35%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Inkoo / Ingå (149)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.4%; buildings 1.3%; other residential 1.9%; unbuilt sites 4%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Järvenpää / Träskända (186)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.45%; buildings 1.45%; other residential 1.15%; unbuilt sites 6%; power plants not set; non-profit 0.5%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Karkkila / Högfors (224)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.25%; unbuilt sites 4%; power plants 1.5%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Kauniainen / Grankulla (235)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 0.93%; unbuilt sites 4.3%; power plants not set; non-profit 0.93%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Kerava / Kervo (245)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.45%; buildings 1.45%; other residential 0.93%; unbuilt sites 6%; power plants not set; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Kirkkonummi / Kyrkslätt (257)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 1.4%; unbuilt sites 5.43%; power plants 2%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Lapinjärvi / Lappträsk (407)",
+      "from": null,
+      "to": null,
+      "rate": 0.0057,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.2%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Loviisa / Lovisa (434)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1.2%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Lohja / Lojo (444)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.03%; other residential 1.05%; unbuilt sites 4.5%; power plants 3.1%; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Myrskylä / Mörskom (504)",
+      "from": null,
+      "to": null,
+      "rate": 0.0074,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.3%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Mäntsälä (505)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.4%; buildings 1.4%; other residential 1.3%; unbuilt sites 4.4%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Nurmijärvi (543)",
+      "from": null,
+      "to": null,
+      "rate": 0.0048,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.18%; other residential 1.18%; unbuilt sites 6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Pornainen / Borgnäs (611)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1%; unbuilt sites 4.3%; power plants 1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Pukkila (616)",
+      "from": null,
+      "to": null,
+      "rate": 0.0074,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.3%; unbuilt sites 4%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Porvoo / Borgå (638)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.3%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Raasepori / Raseborg (710)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.35%; buildings 1.35%; other residential 1.8%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Sipoo / Sibbo (753)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1.1%; unbuilt sites 6%; power plants not set; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Siuntio / Sjundeå (755)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.2%; other residential 1.2%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Tuusula / Tusby (858)",
+      "from": null,
+      "to": null,
+      "rate": 0.0048,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.15%; other residential 1.35%; unbuilt sites 6%; power plants not set; non-profit 0.65%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "uusimaa",
+      "region_name": "Uusimaa",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Uusimaa 2026",
+      "group": "other",
+      "label": "Vihti / Vichtis (927)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1%; unbuilt sites 4.3%; power plants 2.5%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/uusimaa"
     }
   ]

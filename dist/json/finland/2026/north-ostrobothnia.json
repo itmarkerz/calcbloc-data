@@ -13,22 +13,29 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-11",
-  "row_count": 96,
+  "last_verified": "2026-11-21",
+  "row_count": 126,
   "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/finland/2026?region=north-ostrobothnia",
   "sources": [
     {
       "title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Tilastokeskus (Statistics Finland): Kuntien ja maakuntien 2026 välinen luokitusavain (classification key municipalities 2026 to regions 2026; modified 28 October 2025)",
       "url": "https://data.stat.fi/api/classifications/v2/correspondenceTables/kunta_1_20260101%23maakunta_1_20260101/maps?content=data&meta=max&lang=fi&format=json",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -88,7 +95,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -115,7 +122,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -142,7 +149,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -169,7 +176,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -196,7 +203,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -223,7 +230,7 @@
       "status": "verified",
       "source_title": "Verohallinto: Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -250,7 +257,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -277,7 +284,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -304,7 +311,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -331,7 +338,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -358,7 +365,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -385,7 +392,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -412,7 +419,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -439,7 +446,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -466,7 +473,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -493,7 +500,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -520,7 +527,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -547,7 +554,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -574,7 +581,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -601,7 +608,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -628,7 +635,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -655,7 +662,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -682,7 +689,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -709,7 +716,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -736,7 +743,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -763,7 +770,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -790,7 +797,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -817,7 +824,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -844,7 +851,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -871,7 +878,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -898,7 +905,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -925,7 +932,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -952,7 +959,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -979,7 +986,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1006,7 +1013,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1033,7 +1040,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1060,7 +1067,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1087,7 +1094,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1114,7 +1121,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1141,7 +1148,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1168,7 +1175,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1195,7 +1202,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1222,7 +1229,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1249,7 +1256,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1276,7 +1283,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1303,7 +1310,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1330,7 +1337,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1357,7 +1364,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1384,7 +1391,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1411,7 +1418,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1438,7 +1445,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1465,7 +1472,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1492,7 +1499,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1519,7 +1526,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1546,7 +1553,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1573,7 +1580,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1600,7 +1607,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1627,7 +1634,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1654,7 +1661,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1681,7 +1688,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1708,7 +1715,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1735,7 +1742,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1762,7 +1769,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1789,7 +1796,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1816,7 +1823,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1843,7 +1850,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1870,7 +1877,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1897,7 +1904,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1924,7 +1931,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1951,7 +1958,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -1978,7 +1985,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2005,7 +2012,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2032,7 +2039,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2059,7 +2066,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2086,7 +2093,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2113,7 +2120,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2140,7 +2147,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2167,7 +2174,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2194,7 +2201,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2221,7 +2228,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2248,7 +2255,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2275,7 +2282,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2302,7 +2309,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2329,7 +2336,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2356,7 +2363,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2383,7 +2390,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2410,7 +2417,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2437,7 +2444,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2464,7 +2471,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2491,7 +2498,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2518,7 +2525,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2545,7 +2552,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2572,7 +2579,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2599,7 +2606,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2626,7 +2633,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     },
     {
@@ -2653,7 +2660,817 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Alavieska (009)",
+      "from": null,
+      "to": null,
+      "rate": 0.0055,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.1%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Haapajärvi (069)",
+      "from": null,
+      "to": null,
+      "rate": 0.0075,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.35%; buildings 1.35%; other residential 1.35%; unbuilt sites 5%; power plants 3.1%; non-profit 0.3%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Haapavesi (071)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.05%; other residential 1.3%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Hailuoto / Karlö (072)",
+      "from": null,
+      "to": null,
+      "rate": 0.0051,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1.51%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Ii / Ijo (139)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.2%; unbuilt sites 6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Kalajoki (208)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.1%; unbuilt sites not set; power plants 3.1%; non-profit not set",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Kempele (244)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.1%; unbuilt sites 3%; power plants 1.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Kuusamo (305)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.3%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Kärsämäki (317)",
+      "from": null,
+      "to": null,
+      "rate": 0.0075,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.03%; other residential 1.5%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Liminka / Limingo (425)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.1%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Lumijoki (436)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1.15%; unbuilt sites 6%; power plants 3%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Merijärvi (483)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.2%; other residential 1.53%; unbuilt sites not set; power plants 3.1%; non-profit 0.25%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Muhos (494)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1%; unbuilt sites 5%; power plants 3.1%; non-profit 1%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Nivala (535)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1%; unbuilt sites 5.5%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Oulainen (563)",
+      "from": null,
+      "to": null,
+      "rate": 0.0075,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.35%; buildings 1.3%; other residential 1.2%; unbuilt sites 5%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Oulu / Uleåborg (564)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.15%; other residential 0.93%; unbuilt sites not set; power plants 3.1%; non-profit 0.16%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Pudasjärvi (615)",
+      "from": null,
+      "to": null,
+      "rate": 0.0051,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.2%; unbuilt sites 3.5%; power plants 3.1%; non-profit 0.4%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Pyhäjoki (625)",
+      "from": null,
+      "to": null,
+      "rate": 0.0041,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.15%; other residential 1.3%; unbuilt sites 6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Pyhäjärvi (626)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.4%; unbuilt sites 6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Pyhäntä (630)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.05%; other residential 1.2%; unbuilt sites 2%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Raahe / Brahestad (678)",
+      "from": null,
+      "to": null,
+      "rate": 0.0075,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.5%; buildings 1.4%; other residential 1.4%; unbuilt sites 4%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Reisjärvi (691)",
+      "from": null,
+      "to": null,
+      "rate": 0.007,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.5%; unbuilt sites 5%; power plants 3.1%; non-profit 0.5%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Sievi (746)",
+      "from": null,
+      "to": null,
+      "rate": 0.007,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 1.3%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Siikajoki (748)",
+      "from": null,
+      "to": null,
+      "rate": 0.0046,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1%; other residential 1.1%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Vaala (785)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.1%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Siikalatva (791)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1.25%; unbuilt sites 6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Taivalkoski (832)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.03%; other residential 1.03%; unbuilt sites 2%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Tyrnävä (859)",
+      "from": null,
+      "to": null,
+      "rate": 0.0054,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.12%; other residential 1.12%; unbuilt sites 4%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Utajärvi (889)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.25%; unbuilt sites 6%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "north-ostrobothnia",
+      "region_name": "North Ostrobothnia",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, North Ostrobothnia 2026",
+      "group": "other",
+      "label": "Ylivieska (977)",
+      "from": null,
+      "to": null,
+      "rate": 0.007,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.15%; unbuilt sites 3%; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/north-ostrobothnia"
     }
   ]

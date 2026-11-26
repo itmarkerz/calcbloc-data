@@ -13,22 +13,29 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-11",
-  "row_count": 36,
+  "last_verified": "2026-11-21",
+  "row_count": 46,
   "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/finland/2026?region=paijat-hame",
   "sources": [
     {
       "title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Tilastokeskus (Statistics Finland): Kuntien ja maakuntien 2026 välinen luokitusavain (classification key municipalities 2026 to regions 2026; modified 28 October 2025)",
       "url": "https://data.stat.fi/api/classifications/v2/correspondenceTables/kunta_1_20260101%23maakunta_1_20260101/maps?content=data&meta=max&lang=fi&format=json",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -88,7 +95,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -115,7 +122,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -142,7 +149,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -169,7 +176,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -196,7 +203,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -223,7 +230,7 @@
       "status": "verified",
       "source_title": "Verohallinto: Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -250,7 +257,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -277,7 +284,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -304,7 +311,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -331,7 +338,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -358,7 +365,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -385,7 +392,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -412,7 +419,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -439,7 +446,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -466,7 +473,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -493,7 +500,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -520,7 +527,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -547,7 +554,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -574,7 +581,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -601,7 +608,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -628,7 +635,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -655,7 +662,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -682,7 +689,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -709,7 +716,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -736,7 +743,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -763,7 +770,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -790,7 +797,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -817,7 +824,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -844,7 +851,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -871,7 +878,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -898,7 +905,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -925,7 +932,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -952,7 +959,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -979,7 +986,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -1006,7 +1013,7 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     },
     {
@@ -1033,7 +1040,277 @@
       "status": "verified",
       "source_title": "Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)",
       "source_url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Asikkala (016)",
+      "from": null,
+      "to": null,
+      "rate": 0.0045,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 1.25%; unbuilt sites 3%; power plants 3.1%; non-profit 0.75%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Hartola / Gustav Adolfs   (081)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.3%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Hollola (098)",
+      "from": null,
+      "to": null,
+      "rate": 0.0055,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.15%; other residential 1.1%; unbuilt sites 3%; power plants not set; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Heinola (111)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.3%; unbuilt sites 3%; power plants 3%; non-profit 0.6%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Iitti / Itis (142)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.3%; other residential 1.25%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Kärkölä (316)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.35%; buildings 1.35%; other residential 1.2%; unbuilt sites 4.35%; power plants 0.93%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Lahti / Lahtis (398)",
+      "from": null,
+      "to": null,
+      "rate": 0.0062,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.38%; buildings 1.45%; other residential 1.95%; unbuilt sites 6%; power plants 3.1%; non-profit 0.6%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Orimattila (560)",
+      "from": null,
+      "to": null,
+      "rate": 0.0055,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 1.1%; other residential 1.1%; unbuilt sites 3%; power plants 2.5%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Padasjoki (576)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.93%; other residential 1.2%; unbuilt sites not set; power plants 3%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
+    },
+    {
+      "country": "finland",
+      "country_name": "Finland",
+      "region_code": "paijat-hame",
+      "region_name": "Päijät-Häme",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "property-tax-rates",
+      "section": "Real estate tax rates by municipality, Päijät-Häme 2026",
+      "group": "other",
+      "label": "Sysmä (781)",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "Taxable value of the land and buildings; the rate shown is for permanently used homes",
+      "note": "Ground 1.3%; buildings 0.95%; other residential 1%; unbuilt sites not set; power plants 3.1%; non-profit 0%",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Verohallinto: Kiinteistöveroprosentit 2026 (workbook, updated 31 March 2026)",
+      "source_url": "https://www.vero.fi/globalassets/henkiloasiakkaat/kiinteistovero/kiinteistoveroprosentit-2026_-paivitetty-31.3.2026.xlsx",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/finland/tax-tables/2026/paijat-hame"
     }
   ]

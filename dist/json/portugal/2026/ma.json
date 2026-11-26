@@ -13,15 +13,17 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-14",
+  "last_verified": "2026-11-22",
   "row_count": 41,
   "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/portugal/2026?region=ma",
   "sources": [
     {
-      "title": "Ofício Circulado n.º 25045/2024 – IVA, taxas aplicáveis às Regiões Autónomas",
+      "title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2024-10-01",
+      "effectiveTo": null
     },
     {
       "title": "Portal das Finanças: Código do IRC (artigos 3.º, 14.º, 86.º-A, 86.º-B, 87.º, 87.º-A, 94.º)",
@@ -59,9 +61,11 @@
       "retrievedAt": "2026-11-14"
     },
     {
-      "title": "Ofício Circulado n.º 40129/2026 – IMT, tabelas práticas 2026",
+      "title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     },
     {
       "title": "Portal das Finanças: Código do IMT (artigos 9.º and 17.º); Tabela Geral do Imposto do Selo",
@@ -69,28 +73,30 @@
       "retrievedAt": "2026-11-14"
     },
     {
-      "title": "Decreto Legislativo Regional n.º 8/2025/M – Orçamento da Região Autónoma da Madeira para 2026",
+      "title": "Governo Regional da Madeira: Decreto Legislativo Regional n.º 8/2025/M, de 30 de dezembro (Orçamento da Região Autónoma da Madeira para 2026; DR 1.ª série n.º 250), artigo 19.º amending artigo 2.º do DLR n.º 2/2001/M",
       "url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Decreto%20Legislativo%20Regional%20n.%C2%BA%208_2025_M%2C%20de%2030%20de%20dezembro.pdf",
-      "retrievedAt": "2026-11-14"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     },
     {
       "title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": null
     },
     {
       "title": "JORAM, II Série, n.º 13, 4.º Suplemento, 20 January 2026: Despacho n.º 19/2026 da Secretaria Regional das Finanças (tabelas de retenção na fonte, Região Autónoma da Madeira, 2026)",
       "url": "https://at.madeira.gov.pt/ficheiros/IISerie-013-2026-01-20Supl4.pdf",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Governo Regional da Madeira: Decreto Legislativo Regional n.º 1/2026/M, de 3 de fevereiro (DR n.º 23, 1.ª série): valor da retribuição mínima mensal garantida na Região Autónoma da Madeira",
       "url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/DLR_1_2026_M.pdf",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": null
     }
@@ -150,7 +156,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -177,7 +183,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -204,7 +210,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -231,7 +237,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -258,7 +264,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -285,7 +291,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -312,7 +318,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -339,7 +345,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -366,7 +372,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo Regional n.º 17/2026/M, de 5 de novembro (DR n.º 215/2026, Série I): taxas do IRS aplicáveis aos residentes na Região Autónoma da Madeira (AT legislation sheet)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/decreto-legislativo-regional-17-2026-m.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -393,7 +399,7 @@
       "status": "verified",
       "source_title": "JORAM, II Série, n.º 13, 4.º Suplemento, 20 January 2026: Despacho n.º 19/2026 da Secretaria Regional das Finanças (tabelas de retenção na fonte, Região Autónoma da Madeira, 2026)",
       "source_url": "https://at.madeira.gov.pt/ficheiros/IISerie-013-2026-01-20Supl4.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -420,7 +426,7 @@
       "status": "verified",
       "source_title": "JORAM, II Série, n.º 13, 4.º Suplemento, 20 January 2026: Despacho n.º 19/2026 da Secretaria Regional das Finanças (tabelas de retenção na fonte, Região Autónoma da Madeira, 2026)",
       "source_url": "https://at.madeira.gov.pt/ficheiros/IISerie-013-2026-01-20Supl4.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -447,7 +453,7 @@
       "status": "verified",
       "source_title": "Governo Regional da Madeira: Decreto Legislativo Regional n.º 1/2026/M, de 3 de fevereiro (DR n.º 23, 1.ª série): valor da retribuição mínima mensal garantida na Região Autónoma da Madeira",
       "source_url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/DLR_1_2026_M.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -501,7 +507,7 @@
       "status": "verified",
       "source_title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -528,7 +534,7 @@
       "status": "verified",
       "source_title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -555,7 +561,7 @@
       "status": "verified",
       "source_title": "AT, Direção de Serviços do IVA: Ofício Circulado n.º 25045, de 6 de dezembro de 2024 – IVA, taxas aplicáveis às Regiões Autónomas",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25045_2024.pdf",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -582,7 +588,7 @@
       "status": "verified",
       "source_title": "Governo Regional da Madeira: Decreto Legislativo Regional n.º 8/2025/M, de 30 de dezembro (Orçamento da Região Autónoma da Madeira para 2026; DR 1.ª série n.º 250), artigo 19.º amending artigo 2.º do DLR n.º 2/2001/M",
       "source_url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Decreto%20Legislativo%20Regional%20n.%C2%BA%208_2025_M%2C%20de%2030%20de%20dezembro.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -609,7 +615,7 @@
       "status": "verified",
       "source_title": "Governo Regional da Madeira: Decreto Legislativo Regional n.º 8/2025/M, de 30 de dezembro (Orçamento da Região Autónoma da Madeira para 2026; DR 1.ª série n.º 250), artigo 19.º amending artigo 2.º do DLR n.º 2/2001/M",
       "source_url": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Decreto%20Legislativo%20Regional%20n.%C2%BA%208_2025_M%2C%20de%2030%20de%20dezembro.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -636,7 +642,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -663,7 +669,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -690,7 +696,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -717,7 +723,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Código do IMT, artigo 17.º n.os 10 to 12 (aditados pelo Decreto-Lei n.º 97/2026, de 20 de maio); Ofício Circulado n.º 40131/2026, de 2026-09-04",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIMT/Pages/cimt17.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -744,7 +750,7 @@
       "status": "verified",
       "source_title": "Portal das Finanças (AT): Tabela Geral do Imposto do Selo, verba 1.1",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -771,7 +777,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -798,7 +804,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -825,7 +831,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -852,7 +858,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -879,7 +885,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -906,7 +912,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -933,7 +939,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -960,7 +966,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -987,7 +993,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1014,7 +1020,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1041,7 +1047,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1068,7 +1074,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1095,7 +1101,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1122,7 +1128,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1149,7 +1155,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1176,7 +1182,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1203,7 +1209,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     },
     {
@@ -1230,7 +1236,7 @@
       "status": "verified",
       "source_title": "AT: Ofício Circulado n.º 40129/2026, de 2026-01-06 – IMT, tabelas práticas em vigor a partir de 01 de janeiro de 2026, Tables IV to VI (Regiões Autónomas dos Açores e da Madeira, Lei n.º 21/90, de 4 de agosto)",
       "source_url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_40129_2026.pdf",
-      "retrieved_at": "2026-11-14",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/portugal/tax-tables/2026/madeira"
     }
   ]

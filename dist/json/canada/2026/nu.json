@@ -16,7 +16,7 @@
     "property-tax",
     "property-transfer"
   ],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-21",
   "row_count": 13,
   "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/canada/2026?region=nu",
@@ -24,7 +24,7 @@
     {
       "title": "T4127 Payroll Deductions Formulas – 122nd Edition (January 1, 2026)",
       "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrievedAt": "2026-10-25"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Payroll Tax Act, 1993 (Nunavut), consolidation",
@@ -34,7 +34,7 @@
     {
       "title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrievedAt": "2026-11-06"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Government of Nunavut legislation (not read)",
@@ -44,7 +44,7 @@
     {
       "title": "CRA: GST/HST rates by province",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-21"
     }
   ],
   "licence": "CC BY 4.0",
@@ -102,7 +102,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -129,7 +129,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -156,7 +156,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -183,7 +183,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -210,7 +210,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -237,7 +237,7 @@
       "status": "verified",
       "source_title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA), Table 8.1 (NU rates V, thresholds A, constants KP), Table 8.2 (basic amount) and Chapter 4 Step 4",
       "source_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -291,7 +291,7 @@
       "status": "verified",
       "source_title": "CRA: GST/HST rates by province",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -318,7 +318,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -345,7 +345,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {
@@ -372,7 +372,7 @@
       "status": "verified",
       "source_title": "CRA: Corporation tax rates, Provincial and territorial tax rates (except Quebec and Alberta) (page details 2026-10-21)",
       "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
-      "retrieved_at": "2026-11-06",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/canada/tax-tables/2026/nunavut"
     },
     {

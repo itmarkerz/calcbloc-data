@@ -31,7 +31,7 @@
       "source": {
         "title": "Florida Department of Revenue, GT-800025 Tax Information for New Residents (R. 08/25, current edition), page 3",
         "url": "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf",
-        "retrievedAt": "2026-10-20"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true
     },
@@ -65,7 +65,7 @@
       "source": {
         "title": "Florida Department of Revenue, Reemployment Tax Rate Information",
         "url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx",
-        "retrievedAt": "2026-10-20"
+        "retrievedAt": "2026-11-22"
       },
       "verified": true,
       "note": "New Florida employers pay 2.7% for their first 10 quarters."
@@ -226,33 +226,238 @@
       },
       "verified": true,
       "note": "Taxes on the transfer of real estate. Each row has its own official source."
+    },
+    {
+      "id": "state-sales-tax",
+      "title": "Florida sales and use tax",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "State sales tax rate",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+          "source": {
+            "title": "Florida Sales and Use Tax",
+            "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.consumption.sales.state.rate.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        },
+        {
+          "label": "County sales tax",
+          "value": "Many counties levy a discretionary sales surtax on most transactions subject to sales or use tax, at the rate of the county of delivery",
+          "unit": "text",
+          "note": "The Department publishes the county rates each year (Form DR-15DSS, Discretionary Sales Surtax Information).",
+          "source": {
+            "title": "Florida Sales and Use Tax",
+            "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.consumption.sales.county.text.2026",
+            "taxType": "consumption.sales.county",
+            "jurisdiction": "us-fl",
+            "level": "county"
+          }
+        },
+        {
+          "label": "Groceries (food for home consumption)",
+          "value": 0,
+          "unit": "rate",
+          "note": "Exempt: food products for human consumption (prepared meals and some other items are taxable under s. 212.08(1)).",
+          "source": {
+            "title": "Florida Statutes section 212.08: specified exemptions",
+            "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.consumption.sales.state.food.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Prescription drugs",
+          "value": 0,
+          "unit": "rate",
+          "note": "Exempt: medicine dispensed under an individual prescription by an authorised prescriber; common household remedies are also exempt under the same paragraph.",
+          "source": {
+            "title": "Florida Statutes section 212.08: specified exemptions",
+            "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.consumption.sales.state.rxdrugs.2026",
+            "taxType": "consumption.sales.state",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Use tax rate",
+          "value": 0.06,
+          "unit": "rate",
+          "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Use tax is due at the sales tax rate when sales tax was not paid at purchase; the county surtax also applies.",
+          "source": {
+            "title": "Florida Sales and Use Tax",
+            "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.consumption.sales.use.rate.2026",
+            "taxType": "consumption.sales.use",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Remote sellers: sales threshold",
+          "value": 100000,
+          "unit": "money",
+          "note": "Out-of-state business's total sales into Florida in the prior calendar year (any number of transactions): must register above this amount.",
+          "source": {
+            "title": "Florida Sales and Use Tax",
+            "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+            "retrievedAt": "2026-11-21",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.business.registration_threshold.remote_sales.2026",
+            "taxType": "business.registration_threshold",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Florida Sales and Use Tax",
+        "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+        "retrievedAt": "2026-11-21",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule."
+    },
+    {
+      "id": "excise",
+      "title": "Florida excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Cigarette tax (per pack of 20 cigarettes)",
+          "value": 1.339,
+          "unit": "money",
+          "note": "Cigarette tax of 33.9 cents per pack (s. 210.02) plus the surcharge of 5 cents per cigarette (s. 210.011).",
+          "source": {
+            "title": "Florida Statutes section 210.02: Cigarette tax imposed",
+            "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.02.html",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "us-fl.consumption.excise.tobacco.cigarettes.2026",
+            "taxType": "consumption.excise.tobacco",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of motor fuel (gasoline))",
+          "value": 0.22,
+          "unit": "money",
+          "note": "State tax on motor fuel, calendar 2026. County ninth-cent, local option and SCETS taxes (SCETS 9.9 cents) and a 0.125-cent inspection fee are added.",
+          "source": {
+            "title": "TIP 25B05-05: Fuel Tax Rates Adjusted Beginning January 1, 2026",
+            "url": "https://floridarevenue.com/taxes/tips/Documents/TIP_25B05-05.pdf",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": "2026-12-31"
+          },
+          "fact": {
+            "id": "us-fl.consumption.excise.fuel.gasoline.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        },
+        {
+          "label": "Motor fuel tax (per gallon of diesel fuel)",
+          "value": 0.22,
+          "unit": "money",
+          "note": "State tax on diesel fuel, calendar 2026. With the statewide county taxes (16.9 cents), the total on diesel is 38.9 cents per gallon.",
+          "source": {
+            "title": "TIP 25B05-05: Fuel Tax Rates Adjusted Beginning January 1, 2026",
+            "url": "https://floridarevenue.com/taxes/tips/Documents/TIP_25B05-05.pdf",
+            "retrievedAt": "2026-11-22",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": "2026-12-31"
+          },
+          "fact": {
+            "id": "us-fl.consumption.excise.fuel.diesel.2026",
+            "taxType": "consumption.excise.fuel",
+            "jurisdiction": "us-fl",
+            "level": "state"
+          }
+        }
+      ],
+      "source": {
+        "title": "Florida Statutes section 210.02: Cigarette tax imposed",
+        "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.02.html",
+        "retrievedAt": "2026-11-22",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true,
+      "note": "State rates, in addition to the federal excise taxes (national page). Each row has its own official source."
     }
   ],
   "sources": [
     {
       "title": "GT-800025 Tax Information for New Residents",
       "url": "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Florida Constitution, Article VII, Section 5 (Estate, inheritance and income taxes)",
       "url": "https://www.flsenate.gov/Laws/Constitution",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Florida Reemployment Tax",
       "url": "https://floridarevenue.com/taxes/taxesfees/Pages/reemployment.aspx",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax Information Publication 25A01-04: Sales Tax on Commercial Rentals Repealed Effective October 1, 2025",
       "url": "https://floridarevenue.com/taxes/tips/Documents/TIP_25A01-04.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Florida Department of Revenue, Reemployment Tax Rate Information",
       "url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Florida Department of Revenue: Corporate Income Tax",
@@ -270,6 +475,20 @@
       "title": "Florida Department of Revenue: Documentary Stamp Tax",
       "url": "https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Florida Sales and Use Tax",
+      "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Florida Statutes section 210.02: Cigarette tax imposed",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.02.html",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "requested_year": "2026",
@@ -277,6 +496,24 @@
   "years_available": [
     "2026"
   ],
+  "table_version": 3,
+  "version_date": "2026-11-21",
+  "versions_available": [
+    {
+      "version": 1,
+      "date": "2026-11-16"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-21"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-21"
+    }
+  ],
+  "dataset_version": "2026.11.26",
+  "is_current_version": true,
   "rows": [
     {
       "section_id": "state-income-tax",
@@ -289,8 +526,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Florida Department of Revenue, GT-800025 Tax Information for New Residents (R. 08/25, current edition), page 3",
       "source_url": "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "income.pit",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Type",
       "from": null,
       "to": null,
@@ -309,8 +552,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Florida Department of Revenue, Reemployment Tax Rate Information",
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Taxable wage base (per employee, per year)",
       "from": null,
       "to": null,
@@ -329,8 +578,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Florida Department of Revenue, Reemployment Tax Rate Information",
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "New employer rate",
       "from": null,
       "to": null,
@@ -349,8 +604,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Florida Department of Revenue, Reemployment Tax Rate Information",
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Experience-rated range: lowest",
       "from": null,
       "to": null,
@@ -369,8 +630,14 @@
       "effective_to": "2026-12-31",
       "source_title": "Florida Department of Revenue, Reemployment Tax Rate Information",
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "payroll.ss.unemployment",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Experience-rated range: highest",
       "from": null,
       "to": null,
@@ -391,6 +658,12 @@
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/corporate.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "2022-01-01",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Corporate income tax rate",
       "from": null,
       "to": null,
@@ -411,6 +684,12 @@
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/corporate.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "business.cit",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Exemption from Florida net income",
       "from": null,
       "to": null,
@@ -431,6 +710,12 @@
       "source_url": "https://floridarevenue.com/property/Pages/Taxpayers.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-fl",
+      "level": "municipal",
       "label": "Levied by",
       "from": null,
       "to": null,
@@ -451,6 +736,12 @@
       "source_url": "https://floridarevenue.com/property/Pages/Home.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-fl",
+      "level": "municipal",
       "label": "State oversight",
       "from": null,
       "to": null,
@@ -471,6 +762,12 @@
       "source_url": "https://floridarevenue.com/property/Pages/Taxpayers_Exemptions.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-fl",
+      "level": "municipal",
       "label": "Homestead exemption (maximum)",
       "from": null,
       "to": null,
@@ -491,6 +788,12 @@
       "source_url": "https://floridarevenue.com/property/Pages/Taxpayers.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.recurrent",
+      "jurisdiction": "us-fl",
+      "level": "municipal",
       "label": "Annual assessment increase cap",
       "from": null,
       "to": null,
@@ -511,6 +814,12 @@
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Documentary stamp tax on deeds",
       "from": null,
       "to": null,
@@ -531,6 +840,12 @@
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Documentary stamp tax rate on deeds",
       "from": null,
       "to": null,
@@ -551,6 +866,12 @@
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Miami-Dade County deed rate and additional tax",
       "from": null,
       "to": null,
@@ -571,12 +892,252 @@
       "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx",
       "retrieved_at": "2026-11-13",
       "status": "verified",
+      "checked_on": "2026-11-13",
+      "stated_effective_from": "",
+      "table_version": 3,
+      "tax_type": "property.transfer",
+      "jurisdiction": "us-fl",
+      "level": "state",
       "label": "Documentary stamp tax on notes and mortgages",
       "from": null,
       "to": null,
       "rate": null,
       "value": "$0.35 per $100 of the obligation",
       "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Florida sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Sales and Use Tax",
+      "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Florida sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "The Department publishes the county rates each year (Form DR-15DSS, Discretionary Sales Surtax Information).",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Sales and Use Tax",
+      "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.county",
+      "jurisdiction": "us-fl",
+      "level": "county",
+      "label": "County sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Many counties levy a discretionary sales surtax on most transactions subject to sales or use tax, at the rate of the county of delivery",
+      "unit": "text"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Florida sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Exempt: food products for human consumption (prepared meals and some other items are taxable under s. 212.08(1)).",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Statutes section 212.08: specified exemptions",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Florida sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Exempt: medicine dispensed under an individual prescription by an authorised prescriber; common household remedies are also exempt under the same paragraph.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Statutes section 212.08: specified exemptions",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.state",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Florida sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Use tax is due at the sales tax rate when sales tax was not paid at purchase; the county surtax also applies.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Sales and Use Tax",
+      "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.sales.use",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.06,
+      "value": null,
+      "unit": "rate"
+    },
+    {
+      "section_id": "state-sales-tax",
+      "section": "Florida sales and use tax",
+      "group": "other",
+      "basis": "",
+      "note": "Out-of-state business's total sales into Florida in the prior calendar year (any number of transactions): must register above this amount.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Sales and Use Tax",
+      "source_url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+      "retrieved_at": "2026-11-21",
+      "status": "verified",
+      "checked_on": "2026-11-21",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "business.registration_threshold",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Florida excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "Cigarette tax of 33.9 cents per pack (s. 210.02) plus the surcharge of 5 cents per cigarette (s. 210.011).",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Florida Statutes section 210.02: Cigarette tax imposed",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.02.html",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.tobacco",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.339,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Florida excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State tax on motor fuel, calendar 2026. County ninth-cent, local option and SCETS taxes (SCETS 9.9 cents) and a 0.125-cent inspection fee are added.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "source_title": "TIP 25B05-05: Fuel Tax Rates Adjusted Beginning January 1, 2026",
+      "source_url": "https://floridarevenue.com/taxes/tips/Documents/TIP_25B05-05.pdf",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of motor fuel (gasoline))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.22,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Florida excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "basis": "",
+      "note": "State tax on diesel fuel, calendar 2026. With the statewide county taxes (16.9 cents), the total on diesel is 38.9 cents per gallon.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "source_title": "TIP 25B05-05: Fuel Tax Rates Adjusted Beginning January 1, 2026",
+      "source_url": "https://floridarevenue.com/taxes/tips/Documents/TIP_25B05-05.pdf",
+      "retrieved_at": "2026-11-22",
+      "status": "verified",
+      "checked_on": "2026-11-22",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 3,
+      "tax_type": "consumption.excise.fuel",
+      "jurisdiction": "us-fl",
+      "level": "state",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.22,
+      "unit": "money"
     }
   ],
   "pageUrl": "https://calcbloc.com/us/tax-tables/2026/florida",

@@ -13,8 +13,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 25,
+  "last_verified": "2026-11-22",
+  "row_count": 31,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=ib",
   "sources": [
@@ -39,9 +39,15 @@
       "retrievedAt": "2026-10-20"
     },
     {
-      "title": "Decreto Legislativo 1/2014, de 6 de junio, texto refundido de las disposiciones legales de la Comunidad Autónoma de las Illes Balears en materia de tributos cedidos por el Estado, artículos 10 y 15 (BOE, texto consolidado, última actualización publicada el 13/06/2026)",
+      "title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrievedAt": "2026-11-13",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2023-01-01",
       "effectiveTo": null
     }
   ],
@@ -100,7 +106,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -127,7 +133,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -154,7 +160,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -181,7 +187,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -208,7 +214,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -235,7 +241,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -262,7 +268,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -289,7 +295,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -316,7 +322,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -343,7 +349,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -370,7 +376,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -397,7 +403,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -424,7 +430,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -451,7 +457,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -478,7 +484,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -505,7 +511,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -532,7 +538,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), art. 1 (scale) and art. 2 (minimums), as amended by Ley 12/2023 and Ley 11/2023",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     },
     {
@@ -749,6 +755,168 @@
       "source_title": "Decreto Legislativo 1/2014 (Illes Balears), artículos 10.c, 10.d y 15 (BOE, texto consolidado)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ib",
+      "region_name": "Illes Balears",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tax on tourist stays (Balearic Islands)",
+      "group": "other",
+      "label": "5-star, grand luxury and 4-star superior hotels; 4-key tourist apartments",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 4,
+      "unit": "money",
+      "basis": "Per person and day of stay",
+      "note": "",
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ib",
+      "region_name": "Illes Balears",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tax on tourist stays (Balearic Islands)",
+      "group": "other",
+      "label": "4-star and 3-star superior hotels; 3-key superior apartments",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 3,
+      "unit": "money",
+      "basis": "Per person and day of stay",
+      "note": "",
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ib",
+      "region_name": "Illes Balears",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tax on tourist stays (Balearic Islands)",
+      "group": "other",
+      "label": "1- to 3-star hotels, holiday rental homes, rural hotels, other tourist accommodation, cruise ships",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 2,
+      "unit": "money",
+      "basis": "Per person and day of stay",
+      "note": "",
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ib",
+      "region_name": "Illes Balears",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tax on tourist stays (Balearic Islands)",
+      "group": "other",
+      "label": "Hostels, guesthouses, campsites, youth hostels and refuges",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1,
+      "unit": "money",
+      "basis": "Per person and day of stay",
+      "note": "",
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ib",
+      "region_name": "Illes Balears",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tax on tourist stays (Balearic Islands)",
+      "group": "other",
+      "label": "Low season (1 November to 30 April): rebate",
+      "from": null,
+      "to": null,
+      "rate": 0.75,
+      "value": null,
+      "unit": "rate",
+      "basis": "Per person and day of stay",
+      "note": "",
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "ib",
+      "region_name": "Illes Balears",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Tax on tourist stays (Balearic Islands)",
+      "group": "other",
+      "label": "Ninth and later days in the same establishment: rebate",
+      "from": null,
+      "to": null,
+      "rate": 0.5,
+      "value": null,
+      "unit": "rate",
+      "basis": "Per person and day of stay",
+      "note": "",
+      "effective_from": "2023-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/illes-balears"
     }
   ]

@@ -13,20 +13,20 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-09",
-  "row_count": 57,
+  "last_verified": "2026-11-21",
+  "row_count": 76,
   "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/denmark/2026?region=midtjylland",
   "sources": [
     {
       "title": "Skatte- og Vækstministeriet: Kommuneskatteprocenter siden 1977 (regneark 1977-2027)",
       "url": "https://svmn.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatteprocenter-siden-1977",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -86,7 +86,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -113,7 +113,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -140,7 +140,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -167,7 +167,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -194,7 +194,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -221,7 +221,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -248,7 +248,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -275,7 +275,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -302,7 +302,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -329,7 +329,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -356,7 +356,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -383,7 +383,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -410,7 +410,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -437,7 +437,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -464,7 +464,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -491,7 +491,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -518,7 +518,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -545,7 +545,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -572,7 +572,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -599,7 +599,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -626,7 +626,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -653,7 +653,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -680,7 +680,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -707,7 +707,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -734,7 +734,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -761,7 +761,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -788,7 +788,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -815,7 +815,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -842,7 +842,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -869,7 +869,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -896,7 +896,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -923,7 +923,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -950,7 +950,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -977,7 +977,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1004,7 +1004,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1031,7 +1031,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1058,7 +1058,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1085,7 +1085,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1112,7 +1112,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1139,7 +1139,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1166,7 +1166,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1193,7 +1193,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1220,7 +1220,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1247,7 +1247,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1274,7 +1274,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1301,7 +1301,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1328,7 +1328,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1355,7 +1355,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1382,7 +1382,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1409,7 +1409,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1436,7 +1436,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1463,7 +1463,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1490,7 +1490,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1517,7 +1517,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1544,7 +1544,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1571,7 +1571,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     },
     {
@@ -1598,7 +1598,520 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Favrskov (municipality 710)",
+      "from": null,
+      "to": null,
+      "rate": 0.0106,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Hedensted (municipality 766)",
+      "from": null,
+      "to": null,
+      "rate": 0.0079,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Herning (municipality 657)",
+      "from": null,
+      "to": null,
+      "rate": 0.0099,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Holstebro (municipality 661)",
+      "from": null,
+      "to": null,
+      "rate": 0.0115,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Horsens (municipality 615)",
+      "from": null,
+      "to": null,
+      "rate": 0.0087,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Ikast-Brande (municipality 756)",
+      "from": null,
+      "to": null,
+      "rate": 0.0091,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Lemvig (municipality 665)",
+      "from": null,
+      "to": null,
+      "rate": 0.0154,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Norddjurs (municipality 707)",
+      "from": null,
+      "to": null,
+      "rate": 0.0168,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Odder (municipality 727)",
+      "from": null,
+      "to": null,
+      "rate": 0.0144,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Randers (municipality 730)",
+      "from": null,
+      "to": null,
+      "rate": 0.0139,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Ringkøbing-Skjern (municipality 760)",
+      "from": null,
+      "to": null,
+      "rate": 0.0164,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Samsø (municipality 741)",
+      "from": null,
+      "to": null,
+      "rate": 0.0105,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Silkeborg (municipality 740)",
+      "from": null,
+      "to": null,
+      "rate": 0.011,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Skanderborg (municipality 746)",
+      "from": null,
+      "to": null,
+      "rate": 0.0086,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Skive (municipality 779)",
+      "from": null,
+      "to": null,
+      "rate": 0.0116,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Struer (municipality 671)",
+      "from": null,
+      "to": null,
+      "rate": 0.0155,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Syddjurs (municipality 706)",
+      "from": null,
+      "to": null,
+      "rate": 0.0142,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Viborg (municipality 791)",
+      "from": null,
+      "to": null,
+      "rate": 0.0115,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "midtjylland",
+      "region_name": "Region Midtjylland",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Midtjylland",
+      "group": "other",
+      "label": "Aarhus (municipality 751)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/midtjylland"
     }
   ]

@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-11",
+  "last_verified": "2026-11-22",
   "row_count": 72,
   "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/croatia/2026?region=krapina-zagorje",
@@ -21,27 +21,27 @@
     {
       "title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2025. godinu (stanje 1. ožujka 2025.)",
       "url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202025.%20godinu%20(stanje%201.%20o%C5%BEujka%202025.).xlsx",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2025-03-01",
       "effectiveTo": "2025-12-31"
     },
     {
       "title": "Ministarstvo demografije i mladih: Popis jedinica lokalne samouprave s podacima o broju stanovnika ... prema Popisu stanovništva 2021. godine (PDF, 13 pages)",
       "url": "https://demografijaimladi.gov.hr/UserDocsImages//Direktorij%202/Slike%20od%2013.2024/Dokumenti//Popis%20jedinica%20lokalne%20samouprave.pdf",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-22",
       "effectiveTo": null
     },
     {
       "title": "Porezna uprava: Posebne olakšice (Vukovar i I. skupina područja JLS)",
       "url": "https://porezna-uprava.gov.hr/hr/posebne-olaksice/4669",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-11-22",
       "effectiveTo": null
     }
   ],
@@ -100,7 +100,7 @@
       "status": "verified",
       "source_title": "Ministarstvo demografije i mladih: Popis jedinica lokalne samouprave s podacima o broju stanovnika ... prema Popisu stanovništva 2021. godine (PDF, 13 pages)",
       "source_url": "https://demografijaimladi.gov.hr/UserDocsImages//Direktorij%202/Slike%20od%2013.2024/Dokumenti//Popis%20jedinica%20lokalne%20samouprave.pdf",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -127,7 +127,7 @@
       "status": "verified",
       "source_title": "Ministarstvo demografije i mladih: Popis jedinica lokalne samouprave s podacima o broju stanovnika ... prema Popisu stanovništva 2021. godine (PDF, 13 pages)",
       "source_url": "https://demografijaimladi.gov.hr/UserDocsImages//Direktorij%202/Slike%20od%2013.2024/Dokumenti//Popis%20jedinica%20lokalne%20samouprave.pdf",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -154,7 +154,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -181,7 +181,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -208,7 +208,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -235,7 +235,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -262,7 +262,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -289,7 +289,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -316,7 +316,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -343,7 +343,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -370,7 +370,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -397,7 +397,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -424,7 +424,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -451,7 +451,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -478,7 +478,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -505,7 +505,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -532,7 +532,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -559,7 +559,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -586,7 +586,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -613,7 +613,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -640,7 +640,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -667,7 +667,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -694,7 +694,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -721,7 +721,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -748,7 +748,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -775,7 +775,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -802,7 +802,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -829,7 +829,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -856,7 +856,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -883,7 +883,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -910,7 +910,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -937,7 +937,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -964,7 +964,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -991,7 +991,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1018,7 +1018,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1045,7 +1045,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1072,7 +1072,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1099,7 +1099,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1126,7 +1126,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1153,7 +1153,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1180,7 +1180,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1207,7 +1207,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1234,7 +1234,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1261,7 +1261,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1288,7 +1288,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1315,7 +1315,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1342,7 +1342,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1369,7 +1369,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1396,7 +1396,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1423,7 +1423,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1450,7 +1450,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1504,7 +1504,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1531,7 +1531,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1558,7 +1558,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1585,7 +1585,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1612,7 +1612,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1639,7 +1639,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1666,7 +1666,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1693,7 +1693,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1720,7 +1720,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1747,7 +1747,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1774,7 +1774,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1801,7 +1801,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1828,7 +1828,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1855,7 +1855,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1882,7 +1882,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1909,7 +1909,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1936,7 +1936,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1963,7 +1963,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -1990,7 +1990,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     },
     {
@@ -2017,7 +2017,7 @@
       "status": "verified",
       "source_title": "Porezna uprava: Tablica poreznih stopa godišnjeg poreza na dohodak za 2026. godinu (xlsx, linked from 'Porezne stope godišnjeg poreza na dohodak'; source: decisions of local units published in Narodne novine, state on 1 January 2026)",
       "source_url": "https://porezna-uprava.gov.hr/UserDocsImages/Portal_porezne_konkurentnosti/Odluke_JLS/Porezne%20stope%20godi%C5%A1njeg%20poreza%20na%20dohodak/Tablica%20poreznih%20stopa%20godi%C5%A1njeg%20poreza%20na%20dohodak%20za%202026%20godinu.xlsx",
-      "retrieved_at": "2026-11-11",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje"
     }
   ]

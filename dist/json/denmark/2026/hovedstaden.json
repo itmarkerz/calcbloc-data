@@ -13,20 +13,20 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-09",
-  "row_count": 87,
+  "last_verified": "2026-11-21",
+  "row_count": 116,
   "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/denmark/2026?region=hovedstaden",
   "sources": [
     {
       "title": "Skatte- og Vækstministeriet: Kommuneskatteprocenter siden 1977 (regneark 1977-2027)",
       "url": "https://svmn.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatteprocenter-siden-1977",
-      "retrievedAt": "2026-11-09"
+      "retrievedAt": "2026-11-21"
     },
     {
       "title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -86,7 +86,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -113,7 +113,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -140,7 +140,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -167,7 +167,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -194,7 +194,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -221,7 +221,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -248,7 +248,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -275,7 +275,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -302,7 +302,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -329,7 +329,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -356,7 +356,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -383,7 +383,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -410,7 +410,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -437,7 +437,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -464,7 +464,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -491,7 +491,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -518,7 +518,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -545,7 +545,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -572,7 +572,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -599,7 +599,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -626,7 +626,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -653,7 +653,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -680,7 +680,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -707,7 +707,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -734,7 +734,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -761,7 +761,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -788,7 +788,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -815,7 +815,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -842,7 +842,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -869,7 +869,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -896,7 +896,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -923,7 +923,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -950,7 +950,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -977,7 +977,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1004,7 +1004,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1031,7 +1031,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1058,7 +1058,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1085,7 +1085,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1112,7 +1112,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1139,7 +1139,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1166,7 +1166,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1193,7 +1193,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1220,7 +1220,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1247,7 +1247,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1274,7 +1274,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1301,7 +1301,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1328,7 +1328,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1355,7 +1355,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1382,7 +1382,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1409,7 +1409,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1436,7 +1436,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1463,7 +1463,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1490,7 +1490,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1517,7 +1517,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1544,7 +1544,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1571,7 +1571,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1598,7 +1598,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1625,7 +1625,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1652,7 +1652,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1679,7 +1679,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1706,7 +1706,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1733,7 +1733,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1760,7 +1760,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1787,7 +1787,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1814,7 +1814,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1841,7 +1841,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1868,7 +1868,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1895,7 +1895,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1922,7 +1922,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1949,7 +1949,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -1976,7 +1976,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2003,7 +2003,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2030,7 +2030,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2057,7 +2057,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2084,7 +2084,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2111,7 +2111,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2138,7 +2138,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2165,7 +2165,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2192,7 +2192,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2219,7 +2219,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2246,7 +2246,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2273,7 +2273,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2300,7 +2300,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2327,7 +2327,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2354,7 +2354,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2381,7 +2381,7 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     },
     {
@@ -2408,7 +2408,790 @@
       "status": "verified",
       "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)",
       "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Albertslund (municipality 165)",
+      "from": null,
+      "to": null,
+      "rate": 0.0091,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Allerød (municipality 201)",
+      "from": null,
+      "to": null,
+      "rate": 0.008,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Ballerup (municipality 151)",
+      "from": null,
+      "to": null,
+      "rate": 0.0083,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Bornholm (municipality 400)",
+      "from": null,
+      "to": null,
+      "rate": 0.0107,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Brøndby (municipality 153)",
+      "from": null,
+      "to": null,
+      "rate": 0.0049,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Dragør (municipality 155)",
+      "from": null,
+      "to": null,
+      "rate": 0.0081,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Egedal (municipality 240)",
+      "from": null,
+      "to": null,
+      "rate": 0.0088,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Fredensborg (municipality 210)",
+      "from": null,
+      "to": null,
+      "rate": 0.0083,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Frederiksberg (municipality 147)",
+      "from": null,
+      "to": null,
+      "rate": 0.0031,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Frederikssund (municipality 250)",
+      "from": null,
+      "to": null,
+      "rate": 0.012,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Furesø (municipality 190)",
+      "from": null,
+      "to": null,
+      "rate": 0.007,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Gentofte (municipality 157)",
+      "from": null,
+      "to": null,
+      "rate": 0.0051,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Gladsaxe (municipality 159)",
+      "from": null,
+      "to": null,
+      "rate": 0.0059,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Glostrup (municipality 161)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Gribskov (municipality 270)",
+      "from": null,
+      "to": null,
+      "rate": 0.0111,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Halsnæs (municipality 260)",
+      "from": null,
+      "to": null,
+      "rate": 0.0109,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Helsingør (municipality 217)",
+      "from": null,
+      "to": null,
+      "rate": 0.0095,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Herlev (municipality 163)",
+      "from": null,
+      "to": null,
+      "rate": 0.0054,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Hillerød (municipality 219)",
+      "from": null,
+      "to": null,
+      "rate": 0.0066,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Hvidovre (municipality 167)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Høje-Taastrup (municipality 169)",
+      "from": null,
+      "to": null,
+      "rate": 0.0063,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Hørsholm (municipality 223)",
+      "from": null,
+      "to": null,
+      "rate": 0.0085,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Ishøj (municipality 183)",
+      "from": null,
+      "to": null,
+      "rate": 0.0065,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "København (municipality 101)",
+      "from": null,
+      "to": null,
+      "rate": 0.0051,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Lyngby-Taarbæk (municipality 173)",
+      "from": null,
+      "to": null,
+      "rate": 0.0067,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Rudersdal (municipality 230)",
+      "from": null,
+      "to": null,
+      "rate": 0.0094,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Rødovre (municipality 175)",
+      "from": null,
+      "to": null,
+      "rate": 0.0078,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Tårnby (municipality 185)",
+      "from": null,
+      "to": null,
+      "rate": 0.006,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
+    },
+    {
+      "country": "denmark",
+      "country_name": "Denmark",
+      "region_code": "hovedstaden",
+      "region_name": "Region Hovedstaden",
+      "currency": "DKK",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "land-tax",
+      "section": "Land tax (grundskyld) 2026: every municipality in Region Hovedstaden",
+      "group": "other",
+      "label": "Vallensbæk (municipality 187)",
+      "from": null,
+      "to": null,
+      "rate": 0.0086,
+      "value": null,
+      "unit": "rate",
+      "basis": "80% of the land value (grundværdi), per year",
+      "note": "Each municipality sets its rate up to the legal maximum of 30 per mille; property value tax and the other property rules are on the national page.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977')",
+      "source_url": "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/denmark/tax-tables/2026/hovedstaden"
     }
   ]

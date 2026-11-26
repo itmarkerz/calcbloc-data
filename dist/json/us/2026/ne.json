@@ -13,35 +13,35 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 28,
+  "last_verified": "2026-11-22",
+  "row_count": 36,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ne",
   "sources": [
     {
       "title": "2026 Nebraska Income Tax Withholding Percentage Method Tables (Circular EN)",
       "url": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2025/2026_percent.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Circular EN Instructions",
       "url": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2025/2026_instruct.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Nebraska Withholding Allowance Certificate, Form W-4N",
       "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/w4n.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Nebraska Tax Rate Chronologies, Table 1 (Rev. 2-2026)",
       "url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Nebraska Individual Estimated Income Tax Payment Vouchers, Form 1040N-ES (Rev. 11-2025)",
       "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/f_1040N-ES.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Nebraska Department of Labor, 2026 Guide to Understanding Your Unemployment Insurance Tax Rate",
@@ -65,6 +65,27 @@
       "url": "https://revenue.nebraska.gov/PAD/documentary-stamp-tax/documentary-stamp-tax-rate-history",
       "retrievedAt": "2026-11-13",
       "effectiveFrom": "2026-07-18",
+      "effectiveTo": null
+    },
+    {
+      "title": "Nebraska Sales and Use Tax",
+      "url": "https://revenue.nebraska.gov/businesses/nebraska-sales-and-use-tax",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Fuel Tax Rates",
+      "url": "https://revenue.nebraska.gov/motor-fuels/fuel-tax-rates",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Nebraska and County Lodging Tax",
+      "url": "https://revenue.nebraska.gov/government/nebraska-and-county-lodging-tax",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
       "effectiveTo": null
     }
   ],
@@ -123,7 +144,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -150,7 +171,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -177,7 +198,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -204,7 +225,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -231,7 +252,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -258,7 +279,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -285,7 +306,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -312,7 +333,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -339,7 +360,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -366,7 +387,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -393,7 +414,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -420,7 +441,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -447,7 +468,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -474,7 +495,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -501,7 +522,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -528,7 +549,7 @@
       "status": "verified",
       "source_title": "Nebraska Department of Revenue, Nebraska Tax Rate Chronologies, Table 1 — Income Tax and Sales Tax Rates (Rev. 2-2026)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -555,7 +576,7 @@
       "status": "verified",
       "source_title": "2026 Circular EN Instructions — Bonuses, Supplemental Wages, and Taxable Awards (p.10)",
       "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2025/2026_instruct.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     },
     {
@@ -853,6 +874,222 @@
       "source_title": "Nebraska Department of Revenue: Documentary Stamp Tax",
       "source_url": "https://revenue.nebraska.gov/PAD/documentary-stamp-tax",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Nebraska sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.055,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Nebraska Sales and Use Tax",
+      "source_url": "https://revenue.nebraska.gov/businesses/nebraska-sales-and-use-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Nebraska sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Lowest local sales and use tax rate a city or county may adopt.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Nebraska Sales and Use Tax FAQs",
+      "source_url": "https://revenue.nebraska.gov/about/frequently-asked-questions/nebraska-sales-and-use-tax-faqs",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Nebraska sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Highest local sales and use tax rate a city or county may adopt (0.5%, 1%, 1.5%, 1.75% or 2%).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Nebraska Sales and Use Tax FAQs",
+      "source_url": "https://revenue.nebraska.gov/about/frequently-asked-questions/nebraska-sales-and-use-tax-faqs",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Nebraska sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.055,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). One state sales and use tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Nebraska Sales and Use Tax",
+      "source_url": "https://revenue.nebraska.gov/businesses/nebraska-sales-and-use-tax",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Nebraska sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's retail sales in Nebraska, previous or current calendar year: must obtain a permit and collect above this amount. Either test applies (LB 284, from 1 April 2019).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Notice for Remote Sellers and Marketplace Facilitators",
+      "source_url": "https://revenue.nebraska.gov/businesses/sales-and-use-tax/notice-remote-sellers-and-marketplace-facilitators",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Nebraska sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "Remote seller's separate Nebraska retail sales transactions, prior or current calendar year. Counted in transactions. Either test applies (LB 284, from 1 April 2019).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Notice for Remote Sellers and Marketplace Facilitators",
+      "source_url": "https://revenue.nebraska.gov/businesses/sales-and-use-tax/notice-remote-sellers-and-marketplace-facilitators",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Nebraska excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline and undyed diesel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.318,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuels tax, calendar 2026. Set for each half year; 31.8 cents for both January–June and July–December 2026.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Fuel Tax Rates",
+      "source_url": "https://revenue.nebraska.gov/motor-fuels/fuel-tax-rates",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ne",
+      "region_name": "Nebraska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Nebraska lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.01,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Nebraska lodging tax. In addition to the county lodging tax.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Nebraska and County Lodging Tax",
+      "source_url": "https://revenue.nebraska.gov/government/nebraska-and-county-lodging-tax",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/nebraska"
     }
   ]

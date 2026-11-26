@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 10,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-y-leon",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=cl",
@@ -39,10 +39,9 @@
       "retrievedAt": "2026-10-20"
     },
     {
-      "title": "Decreto Legislativo 1/2013, de 12 de septiembre, texto refundido de las disposiciones legales de la Comunidad de Castilla y León en materia de tributos propios y cedidos, artículos 24 y 25 (BOE, texto consolidado, última actualización publicada el 14/05/2024)",
+      "title": "Decreto Legislativo 1/2013 (Castilla y León), art. 1, as amended by Ley 2/2022",
       "url": "https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254",
-      "retrievedAt": "2026-11-13",
-      "effectiveTo": null
+      "retrievedAt": "2026-11-22"
     }
   ],
   "licence": "CC BY 4.0",
@@ -100,7 +99,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2013 (Castilla y León), art. 1, as amended by Ley 2/2022",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-y-leon"
     },
     {
@@ -127,7 +126,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2013 (Castilla y León), art. 1, as amended by Ley 2/2022",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-y-leon"
     },
     {
@@ -154,7 +153,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2013 (Castilla y León), art. 1, as amended by Ley 2/2022",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-y-leon"
     },
     {
@@ -181,7 +180,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2013 (Castilla y León), art. 1, as amended by Ley 2/2022",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-y-leon"
     },
     {
@@ -208,7 +207,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2013 (Castilla y León), art. 1, as amended by Ley 2/2022",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOCL-h-2013-90254",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/castilla-y-leon"
     },
     {

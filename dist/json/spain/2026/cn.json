@@ -13,8 +13,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 19,
+  "last_verified": "2026-11-22",
+  "row_count": 26,
   "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/spain/2026?region=cn",
   "sources": [
@@ -39,9 +39,14 @@
       "retrievedAt": "2026-10-20"
     },
     {
-      "title": "Decreto Legislativo 1/2009, de 21 de abril, texto refundido de las disposiciones legales vigentes dictadas por la Comunidad Autónoma de Canarias en materia de tributos cedidos, artículos 31 y 36 (BOE, texto consolidado, última actualización publicada el 29/12/2025)",
+      "title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrievedAt": "2026-11-13",
+      "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrievedAt": "2026-11-21",
       "effectiveTo": null
     }
   ],
@@ -100,7 +105,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -127,7 +132,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -154,7 +159,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -181,7 +186,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -208,7 +213,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -235,7 +240,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -262,7 +267,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -289,7 +294,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -316,7 +321,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -343,7 +348,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -370,7 +375,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -397,7 +402,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -424,7 +429,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -451,7 +456,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -478,7 +483,7 @@
       "status": "verified",
       "source_title": "Decreto Legislativo 1/2009 (Canarias), art. 18 bis (scale) and art. 18 quater (minimums), as amended by Ley 9/2025 DF 11ª",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
-      "retrieved_at": "2026-10-25",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     },
     {
@@ -587,6 +592,195 @@
       "source_title": "Decreto Legislativo 1/2009, de 21 de abril, texto refundido de las disposiciones legales vigentes dictadas por la Comunidad Autónoma de Canarias en materia de tributos cedidos, artículos 31 y 36 (BOE, texto consolidado, última actualización publicada el 29/12/2025)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOC-j-2009-90008",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "General rate",
+      "from": null,
+      "to": null,
+      "rate": 0.07,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "Zero rate",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "Super-reduced rate",
+      "from": null,
+      "to": null,
+      "rate": 0.03,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "Reduced rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "Increased rate",
+      "from": null,
+      "to": null,
+      "rate": 0.095,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "Increased rate (second band)",
+      "from": null,
+      "to": null,
+      "rate": 0.15,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
+    },
+    {
+      "country": "spain",
+      "country_name": "Spain",
+      "region_code": "cn",
+      "region_name": "Canarias",
+      "currency": "EUR",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "sales-tax",
+      "section": "Canary Islands General Indirect Tax (IGIC)",
+      "group": "other",
+      "label": "Special rate: tobacco products other than cigars and cigarillos",
+      "from": null,
+      "to": null,
+      "rate": 0.2,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "The Canary Islands are outside the EU VAT area; IGIC is charged instead of VAT on supplies and imports.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)",
+      "source_url": "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/spain/tax-tables/2026/canarias"
     }
   ]

@@ -13,60 +13,60 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 36,
+  "last_verified": "2026-11-22",
+  "row_count": 47,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=al",
   "sources": [
     {
       "title": "Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026)",
       "url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form A-4 Employee's Withholding Tax Exemption Certificate (Rev. 4/2025)",
       "url": "https://www.revenue.alabama.gov/wp-content/uploads/2025/04/A4_0425.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "How to Become a Vendor for the Magic City Classic (occupational tax example)",
       "url": "https://www.birminghamal.gov/government/city-departments/parks-recreation/legion-field/magic-city-classic-2025/how-become-vendor-magic-city-classic",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax and License Division",
       "url": "https://www.birminghamal.gov/government/city-departments/finance/tax-license-division",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupational License Fee",
       "url": "https://auburnalabama.org/revenue/tax-information/occupational-license-fee",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupation License",
       "url": "https://www.opelika-al.gov/338/Occupation-License",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Occupation License Fee quarterly return form (rate reduced to 1% as of April 1, 2025)",
       "url": "https://www.opelika-al.gov/DocumentCenter/View/290",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Business registration form (occupation tax note)",
       "url": "http://www.cityofgadsden.com/DocumentCenter/View/752",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "City Council minutes, February 28, 2023 (resolution on the 2% Occupational License Fee)",
       "url": "http://cityofgadsden.com/AgendaCenter/ViewFile/Minutes/_02282023-1071",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Alabama Department of Revenue FAQ: What is the corporate income tax rate?",
@@ -84,6 +84,27 @@
       "title": "Alabama Department of Revenue: Recordation Tax",
       "url": "https://www.revenue.alabama.gov/tax-types/recordation-tax/",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales Tax",
+      "url": "https://www.revenue.alabama.gov/tax-types/sales-tax/",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Tobacco Tax Rates",
+      "url": "https://www.revenue.alabama.gov/business-license/tobacco-tax-rates/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Lodgings Tax",
+      "url": "https://www.revenue.alabama.gov/tax-types/lodgings-tax/",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -141,7 +162,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -168,7 +189,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -195,7 +216,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -222,7 +243,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -249,7 +270,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -276,7 +297,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -303,7 +324,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -330,7 +351,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -357,7 +378,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -384,7 +405,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -411,7 +432,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -438,7 +459,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -465,7 +486,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -492,7 +513,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -519,7 +540,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions for Employers and Withholding Agents (revised January 2026), Formula for Computing Alabama Withholding Tax, p.7",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -546,7 +567,7 @@
       "status": "verified",
       "source_title": "Alabama Department of Revenue, Withholding Tax Tables and Instructions (rev. January 2026), Computing Alabama Withholding Tax, p.3",
       "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -573,7 +594,7 @@
       "status": "verified",
       "source_title": "City of Birmingham, 'How to Become a Vendor for the Magic City Classic' — occupational tax calculation example (Tax & License Division)",
       "source_url": "https://www.birminghamal.gov/government/city-departments/parks-recreation/legion-field/magic-city-classic-2025/how-become-vendor-magic-city-classic",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -600,7 +621,7 @@
       "status": "verified",
       "source_title": "City of Auburn Revenue Office, Occupational License Fee",
       "source_url": "https://auburnalabama.org/revenue/tax-information/occupational-license-fee",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -627,7 +648,7 @@
       "status": "verified",
       "source_title": "City of Opelika Revenue Department, Occupation License",
       "source_url": "https://www.opelika-al.gov/338/Occupation-License",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -654,7 +675,7 @@
       "status": "verified",
       "source_title": "City of Gadsden business registration form (Revenue Department), footnote on occupation tax",
       "source_url": "http://www.cityofgadsden.com/DocumentCenter/View/752",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -681,7 +702,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -708,7 +729,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -735,7 +756,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -762,7 +783,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     },
     {
@@ -1087,6 +1108,303 @@
       "source_title": "Alabama Department of Revenue: Recordation Tax",
       "source_url": "https://www.revenue.alabama.gov/tax-types/recordation-tax/",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alabama sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/sales-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alabama sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.001,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Lowest local sales tax rate levied by a county or municipality. Counties and municipalities levy local sales taxes; some are collected by ALDOR, some by third-party administrators and some are self-administered.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/sales-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alabama sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Highest local sales tax rate levied by a county or municipality (one local levy, not combined).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/sales-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alabama sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Food as defined in 7 U.S.C. § 2011 (SNAP-eligible food). The rate was 3% from 1 September 2023 to 31 August 2025.",
+      "effective_from": "2025-09-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/sales-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alabama sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Food 2%. Counties and municipalities may levy local use taxes of 0.1% to 5%.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Use Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/use-tax/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alabama sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 250000,
+      "unit": "money",
+      "basis": "",
+      "note": "Remote seller's retail sales delivered into Alabama in the previous calendar year: must collect above this amount. Eligible remote sellers may instead collect the flat 8% Simplified Sellers Use Tax (SSUT), which replaces state and local sales and use tax on the sale.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Simplified Sellers Use Tax FAQs",
+      "source_url": "https://www.revenue.alabama.gov/faq-categories/simplified-sellers-use-tax-faqs/",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Alabama excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.675,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax (33.75 mills per cigarette). Heated tobacco products: 34 cents per pack of 20; vapor products: 10 cents per mL. Counties and cities add their own taxes.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tobacco Tax Rates",
+      "source_url": "https://www.revenue.alabama.gov/business-license/tobacco-tax-rates/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Alabama excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.3,
+      "unit": "money",
+      "basis": "",
+      "note": "State gasoline excise tax. Some counties and cities levy additional gasoline taxes; an inspection fee also applies.",
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Motor Fuels Tax Rates",
+      "source_url": "https://www.revenue.alabama.gov/business-license/motor-fuels-tax-rates/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Alabama excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.31,
+      "unit": "money",
+      "basis": "",
+      "note": "State diesel fuel excise tax.",
+      "effective_from": "2025-07-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Motor Fuels Tax Rates",
+      "source_url": "https://www.revenue.alabama.gov/business-license/motor-fuels-tax-rates/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Alabama lodging tax",
+      "group": "other",
+      "label": "Lodging tax: lowest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State lodgings tax in all counties other than the 16 north Alabama counties.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Lodgings Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/lodgings-tax/",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "al",
+      "region_name": "Alabama",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Alabama lodging tax",
+      "group": "other",
+      "label": "Lodging tax: top rate",
+      "from": null,
+      "to": null,
+      "rate": 0.05,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State lodgings tax in Blount, DeKalb, Lauderdale, Marion, Cherokee, Etowah, Lawrence, Marshall, Colbert, Franklin, Limestone, Morgan, Cullman, Jackson, Madison and Winston counties.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Lodgings Tax",
+      "source_url": "https://www.revenue.alabama.gov/tax-types/lodgings-tax/",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alabama"
     }
   ]

@@ -16,45 +16,45 @@
     "property-tax-under-review",
     "property-transfer-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 53,
+  "last_verified": "2026-11-22",
+  "row_count": 68,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ct",
   "sources": [
     {
       "title": "TPG-211, 2026 Withholding Calculation Rules (Rev. 12/25)",
       "url": "https://portal.ct.gov/-/media/drs/forms/2025/wth/tpg-211_1225.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "IP 2026(1), Connecticut Employer's Tax Guide, Circular CT (includes Form CT-W4, Rev. 12/25)",
       "url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-1.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "IP 2026(7), Is My Connecticut Withholding Correct?",
       "url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "CT Paid Leave — Contributions",
       "url": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "CT Paid Leave — Remit Contributions",
       "url": "https://www.ctpaidleave.org/remit-contributions",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Publication 15 (2026), Employer's Tax Guide — social security wage base",
       "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Connecticut Department of Revenue Services: Corporation Business Tax Information",
@@ -80,6 +80,34 @@
       "title": "Connecticut DRS: SN 2011(3), 2011 Legislative Changes Affecting the Real Estate Conveyance Tax",
       "url": "https://portal.ct.gov/drs/publications/special-notices/2011/sn-2011-3",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and Use Tax Information",
+      "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Estate and Gift Tax Information",
+      "url": "https://portal.ct.gov/drs/individuals/individual-income-tax-portal/estate-and-gift-taxes/tax-information",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Cigarette Tax Information",
+      "url": "https://portal.ct.gov/drs/taxes/cigarette-tax/tax-information",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2017-12-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Room Occupancy Tax Information",
+      "url": "https://portal.ct.gov/drs/taxes/room-occupancy/tax-information",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -137,7 +165,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -164,7 +192,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -191,7 +219,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -218,7 +246,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -245,7 +273,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -272,7 +300,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -299,7 +327,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -326,7 +354,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -353,7 +381,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -380,7 +408,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -407,7 +435,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -434,7 +462,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -461,7 +489,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -488,7 +516,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -515,7 +543,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -542,7 +570,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -569,7 +597,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -596,7 +624,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -623,7 +651,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -650,7 +678,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -677,7 +705,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -704,7 +732,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -731,7 +759,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -758,7 +786,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -785,7 +813,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -812,7 +840,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -839,7 +867,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -866,7 +894,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -893,7 +921,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -920,7 +948,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -947,7 +975,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -974,7 +1002,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1001,7 +1029,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1028,7 +1056,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(7), Is My Connecticut Withholding Correct? (effective January 1 – December 31, 2026) — 2026 Tax Calculation Schedule and Tables A–E",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1055,7 +1083,7 @@
       "status": "verified",
       "source_title": "CT DRS Informational Publication 2026(1), Connecticut Employer's Tax Guide, Circular CT — Supplemental Compensation (p. 12)",
       "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-1.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1082,7 +1110,7 @@
       "status": "verified",
       "source_title": "Connecticut Paid Leave Authority — Contributions (2026) and Remit Contributions",
       "source_url": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1109,7 +1137,7 @@
       "status": "verified",
       "source_title": "Connecticut Paid Leave Authority — Contributions (2026) and Remit Contributions",
       "source_url": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1136,7 +1164,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1163,7 +1191,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1190,7 +1218,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1217,7 +1245,7 @@
       "status": "verified",
       "source_title": "U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective July 2026",
       "source_url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     },
     {
@@ -1542,6 +1570,411 @@
       "source_title": "Connecticut DRS: SN 2011(3), 2011 Legislative Changes Affecting the Real Estate Conveyance Tax",
       "source_url": "https://portal.ct.gov/drs/publications/special-notices/2011/sn-2011-3",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0635,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Information",
+      "source_url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "Local sales taxes. No local sales taxes in Connecticut.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Sales and Use Tax Information",
+      "source_url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "Clothing (price per item more than $1,000)",
+      "from": null,
+      "to": null,
+      "rate": 0.0775,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Clothing and footwear (and handbags, luggage, umbrellas, wallets and watches) priced over $1,000 per item are taxed at 7.75%; other clothing at 6.35%.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Information",
+      "source_url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "Digital products",
+      "from": null,
+      "to": null,
+      "rate": 0.0635,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Digital goods are taxed at the general 6.35% rate (Special Notice 2019(8)); canned software accessed electronically for business use is taxed at 1%.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Information",
+      "source_url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0635,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Use tax rates are identical to the sales tax rates.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax Information",
+      "source_url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Out-of-state seller's gross receipts from retail sales into Connecticut in the 12 months ending 30 September before the period: must register at this amount AND 200 or more retail sales. Both tests must be met: at least $100,000 of gross receipts and 200 or more retail sales.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Registering Your Business with DRS",
+      "source_url": "https://portal.ct.gov/drs/businesses/new-business-resource-center/registering-with-drs",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Connecticut sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "Out-of-state seller's retail sales into Connecticut in the 12 months ending 30 September before the period (with at least $100,000 of gross receipts). Counted in transactions. Both tests must be met: at least $100,000 of gross receipts and 200 or more retail sales.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Registering Your Business with DRS",
+      "source_url": "https://portal.ct.gov/drs/businesses/new-business-resource-center/registering-with-drs",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Connecticut estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: exemption",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 15000000,
+      "unit": "money",
+      "basis": "",
+      "note": "Connecticut taxable estate exempt up to (decedents dying in 2026).",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate and Gift Tax Information",
+      "source_url": "https://portal.ct.gov/drs/individuals/individual-income-tax-portal/estate-and-gift-taxes/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Connecticut estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.12,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Of the Connecticut taxable estate above the federal basic exclusion amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate and Gift Tax Information",
+      "source_url": "https://portal.ct.gov/drs/individuals/individual-income-tax-portal/estate-and-gift-taxes/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Connecticut estate and inheritance taxes",
+      "group": "other",
+      "label": "Gift tax: exemption",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 15000000,
+      "unit": "money",
+      "basis": "",
+      "note": "Aggregate Connecticut taxable gifts made since 1 January 2005 exempt up to.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate and Gift Tax Information",
+      "source_url": "https://portal.ct.gov/drs/individuals/individual-income-tax-portal/estate-and-gift-taxes/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "Connecticut estate and inheritance taxes",
+      "group": "other",
+      "label": "Gift tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.12,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Of aggregate taxable gifts above the federal basic exclusion amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate and Gift Tax Information",
+      "source_url": "https://portal.ct.gov/drs/individuals/individual-income-tax-portal/estate-and-gift-taxes/tax-information",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Connecticut excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 4.35,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette tax (21.75 cents per cigarette).",
+      "effective_from": "2017-12-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cigarette Tax Information",
+      "source_url": "https://portal.ct.gov/drs/taxes/cigarette-tax/tax-information",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Connecticut excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline and gasohol)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.25,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor vehicle fuels tax on gasoline.",
+      "effective_from": "2023-05-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "TSSB 2023-2: Frequently Asked Questions Concerning IFTA Filing Requirements for the Periods January of 2023 Through May of 2023",
+      "source_url": "https://portal.ct.gov/-/media/drs/publications/tssb/2023/tssb-2023-2.pdf",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Connecticut excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.499,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor vehicle fuels tax on diesel, July 2026 to June 2027.",
+      "effective_from": "2026-07-01",
+      "effective_to": "2027-06-30",
+      "status": "verified",
+      "source_title": "AN 2026(2): Motor Vehicle Fuels Tax Rate on Diesel Fuel Effective July 1, 2026",
+      "source_url": "https://portal.ct.gov/-/media/drs/publications/pubsan/2026/an-2026-2.pdf",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ct",
+      "region_name": "Connecticut",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tourist-tax",
+      "section": "Connecticut lodging tax",
+      "group": "other",
+      "label": "Lodging tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.15,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Room occupancy tax on hotels, motels, lodging houses and short-term home rentals. Bed and breakfast establishments: 11%.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Room Occupancy Tax Information",
+      "source_url": "https://portal.ct.gov/drs/taxes/room-occupancy/tax-information",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/connecticut"
     }
   ]

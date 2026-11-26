@@ -13,45 +13,45 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 33,
+  "last_verified": "2026-11-22",
+  "row_count": 38,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ok",
   "sources": [
     {
       "title": "Packet OW-2 (Revised 11-2025), 2026 Oklahoma Income Tax Withholding Tables",
       "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Enrolled House Bill 2764 (2025), income tax rates for tax year 2026",
       "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "OAC 710:90, Withholding (2026 rules)",
       "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2026/Chapter90-Withholding-2026.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form OK-W-4 (Revised 3-2021), Employee's State Withholding Allowance Certificate",
       "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/general/OK-W-4.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2025 Form 511 Resident Income Tax Return Packet (standard deductions)",
       "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-Pkt.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Form OW-8-ES, Oklahoma Individual Estimated Tax worksheet",
       "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/OW-8-ES.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Oklahoma Employment Security Commission, Employer Important Numbers 2026",
       "url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Oklahoma Tax Commission: Other Taxes (Corporate Income Tax)",
@@ -67,6 +67,13 @@
       "title": "Oklahoma Tax Commission: Documentary Stamp Tax Quick Reference Guide (2021), quoting 68 O.S. 3201",
       "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/ad-valorem/2021AdValoremDocumentaryStampsQuickReferenceGuide.pdf",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and Use Tax",
+      "url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -124,7 +131,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -151,7 +158,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -178,7 +185,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -205,7 +212,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -232,7 +239,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -259,7 +266,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -286,7 +293,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -313,7 +320,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -340,7 +347,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -367,7 +374,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -394,7 +401,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -421,7 +428,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -448,7 +455,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -475,7 +482,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -502,7 +509,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -529,7 +536,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -556,7 +563,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -583,7 +590,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -610,7 +617,7 @@
       "status": "verified",
       "source_title": "Oklahoma Legislature, Enrolled House Bill 2764 (2025), amending 68 O.S. Section 2355 (individual income tax rates for tax year 2026)",
       "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -637,7 +644,7 @@
       "status": "verified",
       "source_title": "Oklahoma Administrative Code 710:90-1-6, Supplemental wages (OTC rules, 2026 edition)",
       "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2026/Chapter90-Withholding-2026.pdf",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -664,7 +671,7 @@
       "status": "verified",
       "source_title": "Oklahoma Employment Security Commission, Employer Important Numbers 2026",
       "source_url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -691,7 +698,7 @@
       "status": "verified",
       "source_title": "Oklahoma Employment Security Commission, Employer Important Numbers 2026",
       "source_url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -718,7 +725,7 @@
       "status": "verified",
       "source_title": "Oklahoma Employment Security Commission, Employer Important Numbers 2026",
       "source_url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -745,7 +752,7 @@
       "status": "verified",
       "source_title": "Oklahoma Employment Security Commission, Employer Important Numbers 2026",
       "source_url": "https://oklahoma.gov/content/dam/ok/en/oesc/images/misc/Employer-Improtant-Numbers-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     },
     {
@@ -989,6 +996,141 @@
       "source_title": "Oklahoma Tax Commission: Form DS-1, Monthly County Return of Documentary Stamp Sales (revised 11-2021)",
       "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/ad-valorem/current/DS-1.pdf",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ok",
+      "region_name": "Oklahoma",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oklahoma sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.045,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax",
+      "source_url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ok",
+      "region_name": "Oklahoma",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oklahoma sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Counties and municipalities levy sales taxes on top of the 4.5% state rate",
+      "unit": "text",
+      "basis": "",
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use Tax",
+      "source_url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ok",
+      "region_name": "Oklahoma",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oklahoma sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Food and food ingredients are exempt from state sales and use tax from 29 August 2024 (HB 1955); local taxes still apply. Prepared food, alcohol and dietary supplements stay at 4.5%.",
+      "effective_from": "2024-08-29",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "State Sales Tax on Food and Food Ingredients",
+      "source_url": "https://oklahoma.gov/tax/businesses/state-sales-tax-on-food-and-food-ingredients.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ok",
+      "region_name": "Oklahoma",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oklahoma sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.045,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The full state sales and use tax rate is 4.5%.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "State Sales Tax on Food and Food Ingredients",
+      "source_url": "https://oklahoma.gov/tax/businesses/state-sales-tax-on-food-and-food-ingredients.html",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ok",
+      "region_name": "Oklahoma",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Oklahoma sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Seller's aggregate taxable sales within or delivered into Oklahoma, preceding or current calendar year: must register and collect from this amount.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Letter Ruling LR-25-005",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/letter-rulings/2026/LR-25-005.pdf",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/oklahoma"
     }
   ]

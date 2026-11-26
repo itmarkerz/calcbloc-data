@@ -15,40 +15,40 @@
   "under_review_sections": [
     "property-tax-under-review"
   ],
-  "last_verified": "2026-11-13",
-  "row_count": 22,
+  "last_verified": "2026-11-22",
+  "row_count": 25,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ak",
   "sources": [
     {
       "title": "Personal Income Tax",
       "url": "https://tax.alaska.gov/programs/programs/index.aspx?10001",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Withholding Tax",
       "url": "https://tax.alaska.gov/programs/programs/index.aspx?10003",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Unemployment Insurance Tax Rates",
       "url": "https://labor.alaska.gov/estax/2026-experience-rates.html",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Employment Security Tax FAQ",
       "url": "https://www.labor.alaska.gov/estax/faq/w1.htm",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Unemployment Insurance Tax Employer Handbook",
       "url": "https://labor.alaska.gov/estax/documents/taxbook.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Alaska Department of Labor and Workforce Development, 2026 Industry Rates",
       "url": "https://labor.alaska.gov/estax/2026-industry-rates.html",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Alaska Department of Revenue: 2025 Alaska Corporation Net Income Tax Return Instructions (Form 6000i, Rev 1/1/26), Tax Rate Table",
@@ -66,6 +66,20 @@
       "title": "Alaska Department of Revenue, Tax Division: Oil and Gas Property Tax, Description of Credits",
       "url": "https://tax.alaska.gov/programs/programs/reports/Credits.aspx?60018",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Alaska Sales Tax Information (Office of the State Assessor, revised 06/11/2025)",
+      "url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation.aspx",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Fuel Tax",
+      "url": "https://tax.alaska.gov/programs/programs/index.aspx?60210",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -123,7 +137,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Revenue, Tax Division: Personal Income Tax",
       "source_url": "https://tax.alaska.gov/programs/programs/index.aspx?10001",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -150,7 +164,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development: 2026 Unemployment Insurance Tax Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-experience-rates.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -177,7 +191,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development: 2026 Unemployment Insurance Tax Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-experience-rates.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -204,7 +218,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development: 2026 Unemployment Insurance Tax Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-experience-rates.html",
-      "retrieved_at": "2026-10-16",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -231,7 +245,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development, 2026 Industry Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-industry-rates.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -258,7 +272,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development, 2026 Industry Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-industry-rates.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -285,7 +299,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development, 2026 Industry Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-industry-rates.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -312,7 +326,7 @@
       "status": "verified",
       "source_title": "Alaska Department of Labor and Workforce Development, 2026 Industry Rates",
       "source_url": "https://labor.alaska.gov/estax/2026-industry-rates.html",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     },
     {
@@ -691,6 +705,87 @@
       "source_title": "Alaska DCCED: Office of the State Assessor",
       "source_url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ak",
+      "region_name": "Alaska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alaska sales and use tax",
+      "group": "other",
+      "label": "State sales tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "No state sales tax. Cities and boroughs may levy their own sales taxes.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Alaska Sales Tax Information (Office of the State Assessor, revised 06/11/2025)",
+      "source_url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ak",
+      "region_name": "Alaska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Alaska sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Cities and boroughs may levy sales taxes, and several do; each municipality sets its rate and what is taxable",
+      "unit": "text",
+      "basis": "",
+      "note": "The Office of the State Assessor lists the municipalities and their taxes each year in Alaska Taxable.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Alaska Sales Tax Information (Office of the State Assessor, revised 06/11/2025)",
+      "source_url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation.aspx",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ak",
+      "region_name": "Alaska",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Alaska excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of motor fuel for highway use)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.08,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel tax, highway use. A motor fuel surcharge of $0.0095 a gallon also applies. Marine use $0.05, aviation gasoline $0.047, jet fuel $0.032 per gallon.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Motor Fuel Tax",
+      "source_url": "https://tax.alaska.gov/programs/programs/index.aspx?60210",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/alaska"
     }
   ]

@@ -2,12 +2,12 @@
 
 # public-apis listing
 
-Entry for [public-apis/public-apis](https://github.com/public-apis/public-apis), section **Finance**. Format and rules from the repository's CONTRIBUTING.md (checked 2026-11-11): columns API, Description, Auth, HTTPS, CORS and an optional "Call this API" (Postman) column left empty; description at most 100 characters (this one: 91); alphabetical order within the section; one link per pull request.
+Entry for [public-apis/public-apis](https://github.com/public-apis/public-apis), section **Finance**. Format and rules from the repository's CONTRIBUTING.md (checked 2026-11-11): columns API, Description, Auth, HTTPS, CORS and an optional "Call this API" (Postman) column left empty; description at most 100 characters (this one: 92); alphabetical order within the section; one link per pull request.
 
 ## Row
 
 ```markdown
-| [CalcBloc](https://calcbloc.com/developers?utm_source=calcbloc-data&utm_medium=listing&utm_campaign=itmarkerz-oss) | Official income tax brackets and social security rates for 41 countries, plus take-home pay | `apiKey` | Yes | Yes | |
+| [CalcBloc](https://calcbloc.com/developers?utm_source=calcbloc-data&utm_medium=listing&utm_campaign=itmarkerz-oss) | Official income tax brackets and social security rates for 133 countries, plus take-home pay | `apiKey` | Yes | Yes | |
 ```
 
 Place it in `README.md` under `### Finance`, in alphabetical order (as of 2026-11-11: after **BriefTape**, before **CardBinCheck**).
@@ -18,7 +18,7 @@ Place it in `README.md` under `### Finance`, in alphabetical order (as of 2026-1
 
 ## Why these values
 
-- **Auth `apiKey`:** the API takes a free key in the `X-API-Key` header (OpenAPI `security: ApiKeyHeader`), which allows 5,000 requests a day and 60 a minute. Every endpoint also works without a key, at 50 requests a day and 5 a minute per IP address; when that allowance runs out the API answers 429 `rate_limited` and the CalcBloc integrations ask for a free key. The list has no value for an optional key, so `apiKey` stays.
+- **Auth `apiKey`:** the API takes a free key in the `X-API-Key` header (OpenAPI `security: ApiKeyHeader`), which allows 5,000 requests a day and 60 a minute. Every endpoint also works without a key, at 300 requests a day and 20 a minute per IP address; when that allowance runs out the API answers 429 `rate_limited` and the CalcBloc integrations ask for a free key. The list has no value for an optional key, so `apiKey` stays.
 - **HTTPS `Yes`:** served only over HTTPS at https://calcbloc.com/api/v1.
 - **CORS `Yes`:** every response, including errors and the OPTIONS preflight, sends `Access-Control-Allow-Origin: *` with `GET, OPTIONS` and the `X-API-Key` header allowed (calcbloc site code: `src/lib/api/response.ts`, `baseHeaders()`; confirmed on a live response 2026-11-11).
 - **Link:** https://calcbloc.com/developers (the API documentation page).

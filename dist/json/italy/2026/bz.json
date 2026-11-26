@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 17,
   "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/italy/2026?region=bz",
@@ -31,24 +31,24 @@
     {
       "title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Autonomous Province of Bolzano (publication 2501 of 12.10.2026)",
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2501&reg=03&anno=2026",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Normattiva: Legge 27 dicembre 2019, n. 160, art. 1, comma 739 (text in force on 14 November 2026)",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160!vig=2026-11-14",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, BOLZANO (A952), all years",
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A952&anno=9999",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2025-01-01",
       "effectiveTo": "2025-12-31"
     }
@@ -108,7 +108,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -135,7 +135,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -162,7 +162,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -189,7 +189,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -216,7 +216,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -243,7 +243,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, PROVINCIA AUTONOMA DI BOLZANO (published 2026-01-29)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=03&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -270,7 +270,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, BOLZANO (A952), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A952&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -297,7 +297,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, BOLZANO (A952), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A952&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -324,7 +324,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, BOLZANO (A952), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A952&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -351,7 +351,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Autonomous Province of Bolzano (publication 2501 of 12.10.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2501&reg=03&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -378,7 +378,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Autonomous Province of Bolzano (publication 2501 of 12.10.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2501&reg=03&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -405,7 +405,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, Disciplina del tributo (aliquote 2026); D.Lgs. 446/1997 art. 16; L. 199/2025 art. 1(74); D.L. 21/2026 art. 3",
       "source_url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/IRAP/disciplina-del-tributo/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -432,7 +432,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Autonomous Province of Bolzano (publication 2501 of 12.10.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2501&reg=03&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -459,7 +459,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Autonomous Province of Bolzano (publication 2501 of 12.10.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2501&reg=03&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -486,7 +486,7 @@
       "status": "verified",
       "source_title": "Normattiva: Legge 27 dicembre 2019, n. 160, art. 1, comma 739 (text in force on 14 November 2026)",
       "source_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160!vig=2026-11-14",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -513,7 +513,7 @@
       "status": "verified",
       "source_title": "Normattiva: Legge 27 dicembre 2019, n. 160, art. 1, comma 739 (text in force on 14 November 2026)",
       "source_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160!vig=2026-11-14",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     },
     {
@@ -540,7 +540,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IMU, Regolamenti e aliquote: ricerca",
       "source_url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/bolzano"
     }
   ]

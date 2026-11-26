@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-09",
+  "last_verified": "2026-11-21",
   "row_count": 32,
   "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/sweden/2026?region=ab",
@@ -21,21 +21,21 @@
     {
       "title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "SCB (Statistics Sweden): Statistikdatabasen table OE0101 BegrochKyrkoavg2000, Begravningsavgift samt kyrkoavgift till Svenska kyrkan, i procent av beskattningsbar förvärvsinkomst efter region (updated 15 December 2025)",
       "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0101/BegrochKyrkoavg2000/",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "Skatteverket: Belopp och procent – inkomstår 2026 (Begravningsavgift; Kyrkoavgift)",
       "url": "https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.4.1522bf3f19aea8075ba21.html",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-21",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     }
@@ -95,7 +95,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -122,7 +122,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -149,7 +149,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -176,7 +176,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -203,7 +203,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Statistikdatabasen table OE0101 BegrochKyrkoavg2000, Begravningsavgift samt kyrkoavgift till Svenska kyrkan, i procent av beskattningsbar förvärvsinkomst efter region (updated 15 December 2025)",
       "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0101/BegrochKyrkoavg2000/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -230,7 +230,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Statistikdatabasen table OE0101 BegrochKyrkoavg2000, Begravningsavgift samt kyrkoavgift till Svenska kyrkan, i procent av beskattningsbar förvärvsinkomst efter region (updated 15 December 2025)",
       "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0101/BegrochKyrkoavg2000/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -257,7 +257,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -284,7 +284,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -311,7 +311,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -338,7 +338,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -365,7 +365,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -392,7 +392,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -419,7 +419,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -446,7 +446,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -473,7 +473,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -500,7 +500,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -527,7 +527,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -554,7 +554,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -581,7 +581,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -608,7 +608,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -635,7 +635,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -662,7 +662,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -689,7 +689,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -716,7 +716,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -743,7 +743,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -770,7 +770,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -797,7 +797,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -824,7 +824,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -851,7 +851,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -878,7 +878,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -905,7 +905,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     },
     {
@@ -932,7 +932,7 @@
       "status": "verified",
       "source_title": "SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)",
       "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-21",
       "page_url": "https://calcbloc.com/sweden/tax-tables/2026/stockholm"
     }
   ]

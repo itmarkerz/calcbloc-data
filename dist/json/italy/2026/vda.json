@@ -13,7 +13,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
+  "last_verified": "2026-11-22",
   "row_count": 13,
   "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/italy/2026?region=vda",
@@ -31,19 +31,19 @@
     {
       "title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Aosta Valley (publication 2401 of 05.06.2026)",
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2401&reg=20&anno=2026",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, REGIONE VALLE D'AOSTA (published 2026-01-19)",
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=20&anno=2026",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2026-01-01",
       "effectiveTo": "2026-12-31"
     },
     {
       "title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, AOSTA (A326), all years",
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A326&anno=9999",
-      "retrievedAt": "2026-11-09",
+      "retrievedAt": "2026-11-22",
       "effectiveFrom": "2025-01-01",
       "effectiveTo": "2025-12-31"
     }
@@ -103,7 +103,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, REGIONE VALLE D'AOSTA (published 2026-01-19)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=20&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -130,7 +130,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, REGIONE VALLE D'AOSTA (published 2026-01-19)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=20&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -157,7 +157,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, REGIONE VALLE D'AOSTA (published 2026-01-19)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=20&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -184,7 +184,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale regionale all'IRPEF, aliquote applicabili 2026, REGIONE VALLE D'AOSTA (published 2026-01-19)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=20&anno=2026",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -211,7 +211,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, AOSTA (A326), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A326&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -238,7 +238,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, AOSTA (A326), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A326&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -265,7 +265,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, AOSTA (A326), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A326&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -292,7 +292,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: Addizionale comunale all'IRPEF, AOSTA (A326), all years",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?cc=A326&anno=9999",
-      "retrieved_at": "2026-11-09",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -319,7 +319,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Aosta Valley (publication 2401 of 05.06.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2401&reg=20&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -346,7 +346,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Aosta Valley (publication 2401 of 05.06.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2401&reg=20&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -373,7 +373,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, Disciplina del tributo (aliquote 2026); D.Lgs. 446/1997 art. 16; L. 199/2025 art. 1(74); D.L. 21/2026 art. 3",
       "source_url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/IRAP/disciplina-del-tributo/",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -400,7 +400,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Aosta Valley (publication 2401 of 05.06.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2401&reg=20&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     },
     {
@@ -427,7 +427,7 @@
       "status": "verified",
       "source_title": "MEF Dipartimento delle Finanze: IRAP, aliquote applicabili 2026, Aosta Valley (publication 2401 of 05.06.2026)",
       "source_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/aliquoteirap/dettaglio_irap.php?id=2401&reg=20&anno=2026",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/italy/tax-tables/2026/aosta-valley"
     }
   ]

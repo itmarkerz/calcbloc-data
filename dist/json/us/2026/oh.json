@@ -13,40 +13,40 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 58,
+  "last_verified": "2026-11-22",
+  "row_count": 66,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=oh",
   "sources": [
     {
       "title": "Employer Withholding Taxes - Percentage Method (Effective August 1, 2026)",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026%20Withholding%20Tables/WHT_PercentageMethod_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Employer Withholding Taxes: Optional Computer Formula (Effective August 1, 2026, Rev. 07/26)",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026%20Withholding%20Tables/WHT_OptionalComputerFormula_2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Withholding Tables (Effective August 1, 2026): Weekly, Biweekly, Semi-Monthly and Monthly Payroll Period",
       "url": "https://tax.ohio.gov/business/employer-withholding",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Employer Withholding Taxes - Percentage Method (Effective October 1, 2025), used for paychecks before August 1, 2026",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2025%20Withholding%20Tables/WHT_PercentageMethod_2025.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form IT 4 (Rev. 01/24), Employee's Withholding Exemption Certificate and instructions",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/employer_withholding/generic/wth-it4-combined.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "2026 Ohio Employer and School District Withholding Tax Filing Guidelines (Rev. 11/25)",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2025-2026%20NYP%20Updates/2026_OH_Employer_School_District_Withholding_Tax_Filing_Guidelines.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Ohio Revised Code 5747.02, Tax rates (effective September 30, 2025)",
@@ -71,12 +71,12 @@
     {
       "title": "2025 Ohio IT 1040 / IT 10 Instructions (exemption amounts, p.17)",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/ohio_individual/individual/2025/it1040-booklet.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "General Income Tax Information",
@@ -86,22 +86,22 @@
     {
       "title": "2026 Withholding Form (municipal rate list)",
       "url": "https://www.ccaohio.gov/sites/default/files/2025-12/2026%20Withholding%20Form.pdf",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Pay Taxes and Income Tax FAQ",
       "url": "https://toledo.oh.gov/pay-taxes/faq",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Tax Information & Forms",
       "url": "https://www.daytonohio.gov/262/Tax-Information-Forms",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Ohio ODJFS, 2026 Contribution Rate Details",
       "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2026RateDetails.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Ohio Department of Taxation: Corporation Franchise Tax (publication)",
@@ -112,6 +112,20 @@
       "title": "Ohio Department of Taxation: Fiscal Year 2025 Annual Report, Property Tax - Real Property",
       "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/communications/publications/annual_reports/2025annualreport.pdf",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and Use",
+      "url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Motor Fuel Tax",
+      "url": "https://tax.ohio.gov/business/motor-fuel-tax",
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -412,7 +426,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -439,7 +453,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -466,7 +480,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -493,7 +507,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -520,7 +534,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -547,7 +561,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -574,7 +588,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -601,7 +615,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -628,7 +642,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -655,7 +669,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -682,7 +696,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -709,7 +723,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -736,7 +750,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -763,7 +777,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -790,7 +804,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -817,7 +831,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -844,7 +858,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -871,7 +885,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -898,7 +912,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -925,7 +939,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -952,7 +966,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -979,7 +993,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1006,7 +1020,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1033,7 +1047,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1060,7 +1074,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1087,7 +1101,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1114,7 +1128,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1141,7 +1155,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1168,7 +1182,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1195,7 +1209,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1222,7 +1236,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1249,7 +1263,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1276,7 +1290,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1303,7 +1317,7 @@
       "status": "verified",
       "source_title": "Ohio Department of Taxation, The Finder: Ohio Municipal Income Tax Rates (OHMuniRateTable.csv)",
       "source_url": "https://thefinder.tax.ohio.gov/?tab=fileDownloads",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1330,7 +1344,7 @@
       "status": "verified",
       "source_title": "Ohio ODJFS, 2026 Contribution Rate Details",
       "source_url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2026RateDetails.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1357,7 +1371,7 @@
       "status": "verified",
       "source_title": "Ohio ODJFS, 2026 Contribution Rate Details",
       "source_url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2026RateDetails.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1384,7 +1398,7 @@
       "status": "verified",
       "source_title": "Ohio ODJFS, 2026 Contribution Rate Details",
       "source_url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2026RateDetails.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1411,7 +1425,7 @@
       "status": "verified",
       "source_title": "Ohio ODJFS, 2026 Contribution Rate Details",
       "source_url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2026RateDetails.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     },
     {
@@ -1709,6 +1723,222 @@
       "source_title": "Ohio Department of Taxation: Fiscal Year 2025 Annual Report, Real Property Conveyance Fees",
       "source_url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/communications/publications/annual_reports/2025annualreport.pdf",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Ohio sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0575,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Retail sales of tangible personal property and taxable services: general state rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use",
+      "source_url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Ohio sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes: highest rate",
+      "from": null,
+      "to": null,
+      "rate": 0.03,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "County and regional transit authority sales taxes together (in multiples of 0.05%): maximum.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use",
+      "source_url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Ohio sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Combined state, county and transit rate cannot exceed 8.75%",
+      "unit": "text",
+      "basis": "",
+      "note": "State figures from the state's tax department or statutes; each row has its own source. Local rates by county, city and district are published by the state (not listed here). Categories not listed follow the state's general rule.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use",
+      "source_url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Ohio sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0575,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). Use tax applies where sales tax was due but not collected, at the same rates.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use",
+      "source_url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Ohio sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money",
+      "basis": "",
+      "note": "Out-of-state seller's sales to Ohio customers, current or previous year: needs a seller's use tax licence above this amount. Either test applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use",
+      "source_url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "Ohio sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 200,
+      "unit": "number",
+      "basis": "",
+      "note": "Out-of-state seller's separate sales to Ohio customers, current or previous year. Counted in transactions. Either test applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and Use",
+      "source_url": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Ohio excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of gasoline)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.385,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel tax on gasoline (standard rate). Under review: read only in a search copy of the official page, which refused automated access on 2026-11-22. A motor fuel tax holiday ($0.0001 per gallon) applies from 4 October 2026 to 2 January 2027.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Motor Fuel Tax",
+      "source_url": "https://tax.ohio.gov/business/motor-fuel-tax",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "oh",
+      "region_name": "Ohio",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "Ohio excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of diesel fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.47,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel tax on diesel (standard rate). Under review: read only in a search copy of the official page, which refused automated access on 2026-11-22. A motor fuel tax holiday ($0.0001 per gallon) applies from 4 October 2026 to 2 January 2027.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "under_review",
+      "source_title": "Motor Fuel Tax",
+      "source_url": "https://tax.ohio.gov/business/motor-fuel-tax",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/ohio"
     }
   ]

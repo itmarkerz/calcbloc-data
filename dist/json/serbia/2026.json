@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 188,
+  "last_verified": "2026-11-22",
+  "row_count": 193,
   "page_url": "https://calcbloc.com/serbia/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/serbia/2026",
   "sources": [
@@ -36,9 +36,11 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "PIO Fund: Основице за уплату доприноса (2026)",
+      "title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
     },
     {
       "title": "Poreska uprava: Закон о доприносима за обавезно социјално осигурање (consolidated text to 80/26, PDF of 18 September 2026)",
@@ -76,9 +78,10 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Poreska uprava: Опште о ПДВ-у",
+      "title": "Poreska uprava: Опште о ПДВ-у; Закон о порезу на додату вредност arts. 23 and 33 (PURS consolidated text to 80/26)",
       "url": "https://www.purs.gov.rs/fizicka-lica/pdv/opste-o-pdvu.html",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Poreska uprava: Закон о порезу на додату вредност (consolidated text to 80/26)",
@@ -106,9 +109,10 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Uprava carina: Пошиљке, questions and answers (2026-05-14)",
+      "title": "Uprava carina: Пошиљке, questions and answers (last updated 2026-05-14); Уредба о царинским повластицама",
       "url": "https://www.carina.rs/putnici/pitanja-i-odgovori/postanske-posiljke.html",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Uprava carina: customs decrees (Уредба о царинским повластицама, consolidated)",
@@ -171,9 +175,11 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Poreska uprava: Усклађени динарски износи акциза (from 15 February 2026)",
+      "title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrievedAt": "2026-11-12"
+      "retrievedAt": "2026-11-22",
+      "effectiveFrom": "2026-02-15",
+      "effectiveTo": null
     },
     {
       "title": "Paragraf (portal to the official text): Zakon o akcizama",
@@ -241,9 +247,10 @@
       "retrievedAt": "2026-11-12"
     },
     {
-      "title": "Government of Serbia: Tax system",
+      "title": "Government of the Republic of Serbia: Tax system (srbija.gov.rs, Business > Taxes)",
       "url": "https://www.srbija.gov.rs/tekst/en/130076/tax-system-.php",
-      "retrievedAt": "2026-11-13"
+      "retrievedAt": "2026-11-22",
+      "effectiveTo": null
     },
     {
       "title": "Government of the Republic of Serbia: Government adopts Decision on regular increase in minimum wage (11 September 2025); Government adopts 2026 budget revision bill (20 August 2026, decision for 2027)",
@@ -585,7 +592,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Рок за подношење пријаве и плаћање годишњег пореза на доходак грађана истиче 15. маја (5 May 2026)",
       "source_url": "https://www.purs.gov.rs/odnosi-s-javnoscu/novosti/4608558/rok-za-podnosenje-prijave-i-placanje-godisnjeg-poreza-na-dohodak-gradjana-istice-15-maja.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -612,7 +619,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Рок за подношење пријаве и плаћање годишњег пореза на доходак грађана истиче 15. маја (5 May 2026)",
       "source_url": "https://www.purs.gov.rs/odnosi-s-javnoscu/novosti/4608558/rok-za-podnosenje-prijave-i-placanje-godisnjeg-poreza-na-dohodak-gradjana-istice-15-maja.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -909,7 +916,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -936,7 +943,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -963,7 +970,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -990,7 +997,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -1017,7 +1024,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -1098,7 +1105,7 @@
       "status": "not_applicable",
       "source_title": "Government of the Republic of Serbia: Tax system (srbija.gov.rs, Business > Taxes)",
       "source_url": "https://www.srbija.gov.rs/tekst/en/130076/tax-system-.php",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2664,7 +2671,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Опште о ПДВ-у; Закон о порезу на додату вредност arts. 23 and 33 (PURS consolidated text to 80/26)",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pdv/opste-o-pdvu.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2691,7 +2698,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Опште о ПДВ-у; Закон о порезу на додату вредност arts. 23 and 33 (PURS consolidated text to 80/26)",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pdv/opste-o-pdvu.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2718,7 +2725,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Опште о ПДВ-у; Закон о порезу на додату вредност arts. 23 and 33 (PURS consolidated text to 80/26)",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pdv/opste-o-pdvu.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2745,7 +2752,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2772,7 +2779,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2799,7 +2806,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2826,7 +2833,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2853,7 +2860,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2880,7 +2887,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2907,7 +2914,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2934,7 +2941,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2961,7 +2968,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -2988,7 +2995,34 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
+    },
+    {
+      "country": "serbia",
+      "country_name": "Serbia",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RSD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise-environment",
+      "section": "Excise, insurance-premium and greenhouse-gas taxes: headline rates",
+      "group": "other",
+      "label": "Excise: cigarettes, minimum per pack from August 2026 (Government decision of 6 August 2026, replacing the March amount)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 246.89,
+      "unit": "money",
+      "basis": "",
+      "note": "Temporary fuel-excise cuts later in 2026 are not stored.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ministry of Finance: Одлука о износима минималних акциза за дуванске прерађевине (Government, 05 број 43-7818/2026, 6 August 2026)",
+      "source_url": "https://www.mfin.gov.rs/upload/media/hHa5Ig_6a82d7ff84b28.docx",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3015,7 +3049,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3042,7 +3076,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3123,7 +3157,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3609,7 +3643,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3636,7 +3670,7 @@
       "status": "verified",
       "source_title": "PIO Fund (Republički fond za penzijsko i invalidsko osiguranje): Основице за уплату доприноса, 2026 bases (Sl. glasnik RS 112/25)",
       "source_url": "https://www.pio.rs/sr/osnovice-za-uplatu-doprinosa",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3771,7 +3805,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски неопорезиви износи (Government, 22 January 2026, from 1 February 2026); ZPDG arts. 85–86",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/8089/uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3798,7 +3832,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски неопорезиви износи (Government, 22 January 2026, from 1 February 2026); ZPDG arts. 85–86",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/8089/uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3825,7 +3859,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски неопорезиви износи (Government, 22 January 2026, from 1 February 2026); ZPDG arts. 85–86",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/8089/uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3852,7 +3886,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски неопорезиви износи (Government, 22 January 2026, from 1 February 2026); ZPDG arts. 85–86",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/8089/uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3879,7 +3913,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски неопорезиви износи (Government, 22 January 2026, from 1 February 2026); ZPDG arts. 85–86",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/8089/uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3906,7 +3940,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Пошиљке, questions and answers (last updated 2026-05-14); Уредба о царинским повластицама",
       "source_url": "https://www.carina.rs/putnici/pitanja-i-odgovori/postanske-posiljke.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3933,7 +3967,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Пошиљке, questions and answers (last updated 2026-05-14); Уредба о царинским повластицама",
       "source_url": "https://www.carina.rs/putnici/pitanja-i-odgovori/postanske-posiljke.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -3960,7 +3994,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Пошиљке, questions and answers (last updated 2026-05-14); Уредба о царинским повластицама",
       "source_url": "https://www.carina.rs/putnici/pitanja-i-odgovori/postanske-posiljke.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4041,7 +4075,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Услуге на које се плаћају таксе (last updated 2026-07-01); Царински закон art. 38",
       "source_url": "https://www.carina.rs/servisi/taksirani_servisi/taksirani_servisi_usluge_na_koje_se_placaju_takse.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4068,7 +4102,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Услуге на које се плаћају таксе (last updated 2026-07-01); Царински закон art. 38",
       "source_url": "https://www.carina.rs/servisi/taksirani_servisi/taksirani_servisi_usluge_na_koje_se_placaju_takse.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4095,7 +4129,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Услуге на које се плаћају таксе (last updated 2026-07-01); Царински закон art. 38",
       "source_url": "https://www.carina.rs/servisi/taksirani_servisi/taksirani_servisi_usluge_na_koje_se_placaju_takse.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4122,7 +4156,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Путнички промет (last updated 2026-01-27); Уредба о царинским повластицама art. 3",
       "source_url": "https://www.carina.rs/putnici/korisne-informacije/korisne_informacije_putnicki_promet.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4149,7 +4183,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Путнички промет (last updated 2026-01-27); Уредба о царинским повластицама art. 3",
       "source_url": "https://www.carina.rs/putnici/korisne-informacije/korisne_informacije_putnicki_promet.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4176,7 +4210,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Путнички промет (last updated 2026-01-27); Уредба о царинским повластицама art. 3",
       "source_url": "https://www.carina.rs/putnici/korisne-informacije/korisne_informacije_putnicki_promet.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4203,7 +4237,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Путнички промет (last updated 2026-01-27); Уредба о царинским повластицама art. 3",
       "source_url": "https://www.carina.rs/putnici/korisne-informacije/korisne_informacije_putnicki_promet.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4230,7 +4264,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Путнички промет (last updated 2026-01-27); Уредба о царинским повластицама art. 3",
       "source_url": "https://www.carina.rs/putnici/korisne-informacije/korisne_informacije_putnicki_promet.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4257,7 +4291,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Путнички промет (last updated 2026-01-27); Уредба о царинским повластицама art. 3",
       "source_url": "https://www.carina.rs/putnici/korisne-informacije/korisne_informacije_putnicki_promet.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4284,7 +4318,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Пријава преноса средстава преко границе, опште одредбе (last updated 2026-03-18); Закон о спречавању прања новца и финансирања тероризма art. 86",
       "source_url": "https://www.carina.rs/putnici/prijava-prenosa-sredstava-preko-granice/prijava_prenosa_sredstava_opste_odredbe.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4311,7 +4345,7 @@
       "status": "verified",
       "source_title": "Uprava carina: TARIC (ITMS) (last updated 2026-11-03)",
       "source_url": "https://www.carina.rs/privreda/tarifski-poslovi/taris.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4419,7 +4453,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Опште о ПДВ-у; Закон о порезу на додату вредност arts. 23 and 33 (PURS consolidated text to 80/26)",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pdv/opste-o-pdvu.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4446,7 +4480,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски износи акциза (Government, 6 February 2026, from 15 February 2026); Zakon o akcizama",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/9831/uskladjeni-dinarski-iznosi-akciza.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4608,7 +4642,7 @@
       "status": "verified",
       "source_title": "Uprava carina: Пошиљке, questions and answers (last updated 2026-05-14); Уредба о царинским повластицама",
       "source_url": "https://www.carina.rs/putnici/pitanja-i-odgovori/postanske-posiljke.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4662,7 +4696,7 @@
       "status": "verified",
       "source_title": "RTS (public media service): Taksa za javni medijski servis i uslovi oslobađanja; Zakon o javnim medijskim servisima arts. 37 to 41",
       "source_url": "https://www.rts.rs/lat/rts/javni-servis/taksa/2159586/taksa-za-javni-medijski-servis-i-uslovi-oslobadjanja.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4851,7 +4885,7 @@
       "status": "not_applicable",
       "source_title": "Government of the Republic of Serbia: Tax system (srbija.gov.rs, Business > Taxes)",
       "source_url": "https://www.srbija.gov.rs/tekst/en/130076/tax-system-.php",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4905,7 +4939,7 @@
       "status": "not_applicable",
       "source_title": "Government of the Republic of Serbia: Tax system (srbija.gov.rs, Business > Taxes)",
       "source_url": "https://www.srbija.gov.rs/tekst/en/130076/tax-system-.php",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4932,7 +4966,7 @@
       "status": "not_applicable",
       "source_title": "Government of the Republic of Serbia: Tax system (srbija.gov.rs, Business > Taxes)",
       "source_url": "https://www.srbija.gov.rs/tekst/en/130076/tax-system-.php",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -4986,7 +5020,115 @@
       "status": "not_applicable",
       "source_title": "Government of the Republic of Serbia: Tax system (srbija.gov.rs, Business > Taxes)",
       "source_url": "https://www.srbija.gov.rs/tekst/en/130076/tax-system-.php",
-      "retrieved_at": "2026-11-13",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
+    },
+    {
+      "country": "serbia",
+      "country_name": "Serbia",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RSD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Complete list of taxes and charges",
+      "group": "other",
+      "label": "Withholding tax on dividends, interest and other capital income of individuals (porez na prihode od kapitala) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "15% of capital income (interest, dividends and shares in profit, investment-fund income), withheld by the payer; see the withholding section for royalties and payments to non-resident companies. Paid by resident and non-resident individuals (withheld by the payer). Zakon o porezu na dohodak građana arts. 61 and 64.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A6; detailed table: withholding",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Poreska uprava: Закон о порезу на доходак грађана, consolidated to Sl. glasnik RS 80/26 (PDF of 18 September 2026 linked from the page), arts. 8, 9б, 16, 40, 61, 64, 85 and 86",
+      "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/zakoni/9941/zakon-o-porezu-na-dohodak-gradjana.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
+    },
+    {
+      "country": "serbia",
+      "country_name": "Serbia",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RSD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Complete list of taxes and charges",
+      "group": "other",
+      "label": "Non-resident tax on employment income (porez na zarade nerezidenata) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "10% salary tax on pay for work done in Serbia, as for residents; exempt for stays of up to 90 days in 12 months when paid by a non-resident principal without activity in Serbia. Paid by non-resident employees (withheld by the employer). Zakon o porezu na dohodak građana arts. 8, 9b and 16.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item A8; detailed table: withholding",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Poreska uprava: Закон о порезу на доходак грађана, consolidated to Sl. glasnik RS 80/26 (PDF of 18 September 2026 linked from the page), arts. 8, 9б, 16, 40, 61, 64, 85 and 86",
+      "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/zakoni/9941/zakon-o-porezu-na-dohodak-gradjana.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
+    },
+    {
+      "country": "serbia",
+      "country_name": "Serbia",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RSD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Complete list of taxes and charges",
+      "group": "other",
+      "label": "Contractor rules: independence test for entrepreneurs (test samostalnosti) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Pay to an entrepreneur (also a flat-rate one) working for the same principal or its related party is taxed as other income at 20% when at least five of nine criteria are met (e.g. at least 70% of income from one principal in 12 months, 130 or more working days for it, working time or tools set by it). Paid by the principal (as payer of other income), for entrepreneurs who fail the test. Zakon o porezu na dohodak građana arts. 85 (1) 17 and 86.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item B3b",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Poreska uprava: Закон о порезу на доходак грађана, consolidated to Sl. glasnik RS 80/26 (PDF of 18 September 2026 linked from the page), arts. 8, 9б, 16, 40, 61, 64, 85 and 86",
+      "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/zakoni/9941/zakon-o-porezu-na-dohodak-gradjana.html",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
+    },
+    {
+      "country": "serbia",
+      "country_name": "Serbia",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RSD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "tax-inventory",
+      "section": "Complete list of taxes and charges",
+      "group": "other",
+      "label": "Flat-rate taxation of entrepreneurs (paušalno oporezivanje) [national]",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Income tax on a flat-rate (paušalno utvrđen) income instead of actual profit; not available above RSD 6,000,000 turnover, to VAT-registered entrepreneurs or in advertising, wholesale and retail trade, hotels and restaurants, financial and real-estate activities; see the self-employed section. Paid by registered entrepreneurs who apply for it. Zakon o porezu na dohodak građana art. 40.",
+      "unit": "text",
+      "basis": "",
+      "note": "Checklist item C3; detailed table: self-employed",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Poreska uprava: Закон о порезу на доходак грађана, consolidated to Sl. glasnik RS 80/26 (PDF of 18 September 2026 linked from the page), arts. 8, 9б, 16, 40, 61, 64, 85 and 86",
+      "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/zakoni/9941/zakon-o-porezu-na-dohodak-gradjana.html",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -5067,7 +5209,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Усклађени динарски неопорезиви износи (Government, 22 January 2026, from 1 February 2026); ZPDG arts. 85–86",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pregled-propisa/uputstva/8089/uskladjeni-dinarski-neoporezivi-iznosi-poreza-na-dohodak-gradjana.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -5094,7 +5236,7 @@
       "status": "verified",
       "source_title": "Poreska uprava: Опште о ПДВ-у; Закон о порезу на додату вредност arts. 23 and 33 (PURS consolidated text to 80/26)",
       "source_url": "https://www.purs.gov.rs/fizicka-lica/pdv/opste-o-pdvu.html",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -5121,7 +5263,7 @@
       "status": "not_applicable",
       "source_title": "Government of Serbia, Welcome to Serbia (foreigners' portal): Потребна вам је дозвола за привремени боравак (last updated 12.11.2026); Zakon o strancima art. 40",
       "source_url": "https://welcometoserbia.gov.rs/%D0%BF%D1%80%D0%B8%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B1%D0%BE%D1%80%D0%B0%D0%B2%D0%B0%D0%BA",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -5148,7 +5290,7 @@
       "status": "verified",
       "source_title": "Government of Serbia, Welcome to Serbia (foreigners' portal): Потребна вам је дозвола за привремени боравак (last updated 12.11.2026); Zakon o strancima art. 40",
       "source_url": "https://welcometoserbia.gov.rs/%D0%BF%D1%80%D0%B8%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B1%D0%BE%D1%80%D0%B0%D0%B2%D0%B0%D0%BA",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -5175,7 +5317,7 @@
       "status": "verified",
       "source_title": "Government of Serbia, Welcome to Serbia (foreigners' portal): Потребна вам је дозвола за привремени боравак (last updated 12.11.2026); Zakon o strancima art. 40",
       "source_url": "https://welcometoserbia.gov.rs/%D0%BF%D1%80%D0%B8%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B1%D0%BE%D1%80%D0%B0%D0%B2%D0%B0%D0%BA",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     },
     {
@@ -5364,7 +5506,7 @@
       "status": "verified",
       "source_title": "PIO Fund: Међународни уговори",
       "source_url": "https://www.pio.rs/sr/medunarodni-ugovori",
-      "retrieved_at": "2026-11-12",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/serbia/tax-tables/2026"
     }
   ]

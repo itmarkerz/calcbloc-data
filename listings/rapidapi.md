@@ -10,13 +10,13 @@ CalcBloc Tax Tables and Take-Home Pay
 
 ## Short description
 
-Official income tax brackets and social security rates for 41 countries, plus net pay and employer cost.
+Official income tax brackets and social security rates for 133 countries, plus net pay and employer cost.
 
 ## Long description
 
 The CalcBloc API returns **official tax tables** and **payroll calculations** from the same data and engines as calcbloc.com.
 
-- **Tax tables** for 41 countries (2026 and 2026-27 tax years): income tax brackets, personal allowances and credits, employee and employer social security contribution rates with their ceilings, and other payroll figures, with regional tables for states, provinces and cantons. Every row includes its official source URL, retrieval date and review status. JSON or CSV.
+- **Tax tables** for 133 countries (2026, 2026-27 and 2083-84 tax years): income tax brackets, personal allowances and credits, employee and employer social security contribution rates with their ceilings, and other payroll figures, with regional tables for states, provinces and cantons. Every row includes its official source URL, retrieval date and review status. JSON or CSV.
 - **Take-home pay** (`/net-salary`): net pay from a gross salary, with income tax, social security and the main country-specific options.
 - **Employer cost** (`/employer-cost`): the total cost of employing someone, with employer contributions and payroll taxes.
 - **Compare** (`/compare`): the same salary in two countries.
@@ -42,7 +42,7 @@ Finance (secondary tags: Data, Tax, Payroll)
 | GET | `/employer-cost?country=&salary=` | Total cost of employing someone | Optional |
 | GET | `/compare?a=&b=&salary=` | The same salary in two countries | Optional |
 
-Authentication: `X-API-Key` header (keys in the URL are refused). Used directly, every endpoint works without a key for 50 requests a day and 5 a minute per IP address; a free key from calcbloc.com allows 5,000 a day and 60 a minute. When the allowance without a key runs out the API answers 429 `rate_limited` with `Retry-After`. The calculation endpoints cover fewer countries than the tax tables; `/countries` lists them.
+Authentication: `X-API-Key` header (keys in the URL are refused). Used directly, every endpoint works without a key for 300 requests a day and 20 a minute per IP address; a free key from calcbloc.com allows 5,000 a day and 60 a minute. When the allowance without a key runs out the API answers 429 `rate_limited` with `Retry-After`. The calculation endpoints cover fewer countries than the tax tables; `/countries` lists them.
 
 ## OpenAPI
 

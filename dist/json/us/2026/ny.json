@@ -13,65 +13,65 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-13",
-  "row_count": 62,
+  "last_verified": "2026-11-22",
+  "row_count": 75,
   "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/us/2026?region=ny",
   "sources": [
     {
       "title": "NYS-50-T-NYS (1/26) New York State Withholding Tax Tables and Methods",
       "url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NYS-50-T-NYC (1/26) New York City Withholding Tax Tables and Methods",
       "url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nyc.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NYS-50-T-Y (1/26) Yonkers Withholding Tax Tables and Methods",
       "url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_y.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NYS-50 Employer's Guide to Unemployment Insurance, Wage Reporting, and Withholding Tax (Revised December 2025)",
       "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Form IT-2104 (2026) Employee's Withholding Allowance Certificate and instructions IT-2104-I",
       "url": "https://www.tax.ny.gov/forms/current-forms/it/it2104i.htm",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New York Tax Law §601 — Imposition of tax (rate schedules)",
       "url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New York Tax Law §614 — New York standard deduction",
       "url": "https://www.nysenate.gov/legislation/laws/TAX/614",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New York Tax Law §616 — New York exemptions",
       "url": "https://www.nysenate.gov/legislation/laws/TAX/616",
-      "retrievedAt": "2026-10-16"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Standard deductions (New York)",
       "url": "https://www.tax.ny.gov/pit/file/standard_deductions.htm",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "Employee Notice of Paid Family Leave Payroll Deduction for 2026",
       "url": "https://www.wcb.ny.gov/content/main/forms/PFLDocs/pfl-pay-deduction-notice-2026.pdf",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NYS Paid Family Leave Updates for 2026 (press release)",
       "url": "https://www.wcb.ny.gov/content/main/PressRe/paid-family-leave-2026.jsp",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New York Paid Family Leave Updates for 2026",
@@ -81,12 +81,12 @@
     {
       "title": "Disability Benefits and Paid Family Leave Insurance (employers)",
       "url": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "New York State Department of Labor, Unemployment Insurance Rate Information",
       "url": "https://dol.ny.gov/unemployment-insurance-rate-information",
-      "retrievedAt": "2026-10-20"
+      "retrievedAt": "2026-11-22"
     },
     {
       "title": "NY Department of Taxation and Finance: Article 9-A definitions and rates (updated October 21, 2025; tax years beginning in 2025)",
@@ -102,6 +102,27 @@
       "title": "NY Department of Taxation and Finance: Real estate transfer tax (updated June 1, 2026)",
       "url": "https://www.tax.ny.gov/bus/transfer/rptidx.htm",
       "retrievedAt": "2026-11-13"
+    },
+    {
+      "title": "Sales and use tax rates",
+      "url": "https://www.tax.ny.gov/bus/st/rates.htm",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
+    },
+    {
+      "title": "Estate tax",
+      "url": "https://www.tax.ny.gov/pit/estate/etidx.htm",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31"
+    },
+    {
+      "title": "Cigarette and tobacco products tax",
+      "url": "https://www.tax.ny.gov/bus/cig/cigidx.htm",
+      "retrievedAt": "2026-11-21",
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null
     }
   ],
   "licence": "CC BY 4.0",
@@ -159,7 +180,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -186,7 +207,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -213,7 +234,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -240,7 +261,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -267,7 +288,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -294,7 +315,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -321,7 +342,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -348,7 +369,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -375,7 +396,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -402,7 +423,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -429,7 +450,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -456,7 +477,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -483,7 +504,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -510,7 +531,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -537,7 +558,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -564,7 +585,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -591,7 +612,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -618,7 +639,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -645,7 +666,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -672,7 +693,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -699,7 +720,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -726,7 +747,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -753,7 +774,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -780,7 +801,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -807,7 +828,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -834,7 +855,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -861,7 +882,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -888,7 +909,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -915,7 +936,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -942,7 +963,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -969,7 +990,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -996,7 +1017,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1023,7 +1044,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1050,7 +1071,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1077,7 +1098,7 @@
       "status": "verified",
       "source_title": "New York Tax Law §601 (resident tax rate schedules, taxable years beginning in 2026: subsections (a)(1)(vii), (b)(1)(vii), (c)(1)(vii)); Tax Law §614 standard deduction; Tax Law §616 dependent exemption",
       "source_url": "https://www.nysenate.gov/legislation/laws/TAX/601",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1104,7 +1125,7 @@
       "status": "verified",
       "source_title": "NYS-50-T-NYS (1/26), p. 3 — Supplemental wage payment withholding rates, effective January 1, 2026",
       "source_url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1131,7 +1152,7 @@
       "status": "verified",
       "source_title": "NYS-50-T-NYS (1/26), p. 3 — Supplemental wage payment withholding rates, effective January 1, 2026",
       "source_url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1158,7 +1179,7 @@
       "status": "verified",
       "source_title": "NYS-50-T-NYS (1/26), p. 3 — Supplemental wage payment withholding rates, effective January 1, 2026",
       "source_url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1185,7 +1206,7 @@
       "status": "verified",
       "source_title": "NYS Workers' Compensation Board — Disability Benefits and Paid Family Leave Insurance (employers)",
       "source_url": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1212,7 +1233,7 @@
       "status": "verified",
       "source_title": "NYS Workers' Compensation Board — Disability Benefits and Paid Family Leave Insurance (employers)",
       "source_url": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1239,7 +1260,7 @@
       "status": "verified",
       "source_title": "NYS Workers' Compensation Board — Disability Benefits and Paid Family Leave Insurance (employers)",
       "source_url": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1266,7 +1287,7 @@
       "status": "verified",
       "source_title": "NYS Workers' Compensation Board — Employee Notice of Paid Family Leave Payroll Deduction for 2026 (PFL-PayDeduction-notice-2026)",
       "source_url": "https://www.wcb.ny.gov/content/main/forms/PFLDocs/pfl-pay-deduction-notice-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1293,7 +1314,7 @@
       "status": "verified",
       "source_title": "NYS Workers' Compensation Board — Employee Notice of Paid Family Leave Payroll Deduction for 2026 (PFL-PayDeduction-notice-2026)",
       "source_url": "https://www.wcb.ny.gov/content/main/forms/PFLDocs/pfl-pay-deduction-notice-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1320,7 +1341,7 @@
       "status": "verified",
       "source_title": "NYS Workers' Compensation Board — Employee Notice of Paid Family Leave Payroll Deduction for 2026 (PFL-PayDeduction-notice-2026)",
       "source_url": "https://www.wcb.ny.gov/content/main/forms/PFLDocs/pfl-pay-deduction-notice-2026.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1347,7 +1368,7 @@
       "status": "verified",
       "source_title": "NYS-50-T-NYC (1/26), New York City Withholding Tax Tables and Methods, effective January 1, 2026 (Method II, pp. 24–27)",
       "source_url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nyc.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1374,7 +1395,7 @@
       "status": "verified",
       "source_title": "NYS-50-T-Y (1/26), Yonkers Withholding Tax Tables and Methods, effective January 1, 2026 (Method II, pp. 14–19; Method III, p. 22)",
       "source_url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_y.pdf",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1401,7 +1422,7 @@
       "status": "verified",
       "source_title": "New York State Department of Labor, Unemployment Insurance Rate Information",
       "source_url": "https://dol.ny.gov/unemployment-insurance-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1428,7 +1449,7 @@
       "status": "verified",
       "source_title": "New York State Department of Labor, Unemployment Insurance Rate Information",
       "source_url": "https://dol.ny.gov/unemployment-insurance-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1455,7 +1476,7 @@
       "status": "verified",
       "source_title": "New York State Department of Labor, Unemployment Insurance Rate Information",
       "source_url": "https://dol.ny.gov/unemployment-insurance-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1482,7 +1503,7 @@
       "status": "verified",
       "source_title": "New York State Department of Labor, Unemployment Insurance Rate Information",
       "source_url": "https://dol.ny.gov/unemployment-insurance-rate-information",
-      "retrieved_at": "2026-10-20",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     },
     {
@@ -1807,6 +1828,357 @@
       "source_title": "NY Department of Taxation and Finance: Real estate transfer tax (updated June 1, 2026)",
       "source_url": "https://www.tax.ny.gov/bus/transfer/rptidx.htm",
       "retrieved_at": "2026-11-13",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "State sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "State sales and use tax rate.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and use tax rates",
+      "source_url": "https://www.tax.ny.gov/bus/st/rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Local sales taxes",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "Counties, cities and school districts impose local sales taxes on top of the 4% state rate",
+      "unit": "text",
+      "basis": "",
+      "note": "The combined rate varies by county and by city.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and use tax rates",
+      "source_url": "https://www.tax.ny.gov/bus/st/rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Special-district sales tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.00375,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Metropolitan Commuter Transportation District (MCTD) additional rate on taxable sales within the district.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and use tax rates",
+      "source_url": "https://www.tax.ny.gov/bus/st/rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Groceries (food for home consumption)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Food and food products sold by food stores are generally exempt; heated or ready-to-eat food, sandwiches, candy, soft drinks and similar items are taxable.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Bulletin ST-283: Food and Food Products Sold by Food Stores and Similar Establishments",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/food_sold_by_food_stores.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Prescription drugs",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Prescription and nonprescription drugs and medicines for human use are exempt.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Bulletin: Drugstores and Pharmacies",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/drugstores.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Clothing (price per item less than $110)",
+      "from": null,
+      "to": null,
+      "rate": 0,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Clothing and footwear under $110 per item or pair is exempt from the 4% state tax; local taxes apply unless the county or city elects the exemption (and the MCTD tax only where elected).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Tax Bulletin ST-153: Exemption from Sales and Use Taxes on Clothing and Footwear",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/clothing_and_footwear.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Use tax rate",
+      "from": null,
+      "to": null,
+      "rate": 0.04,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "Taxable purchases on which no sales tax was paid (storage, use or consumption in the state). The state rate is the sales and use tax rate; local use taxes apply on top.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Sales and use tax rates",
+      "source_url": "https://www.tax.ny.gov/bus/st/rates.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: sales threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 500000,
+      "unit": "money",
+      "basis": "",
+      "note": "Sales of tangible personal property delivered into New York in the immediately preceding four sales tax quarters: must register above this amount AND more than 100 sales. Both tests must be met.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Registration requirement for businesses with no physical presence in New York State",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/publications/sales/nexus.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "state-sales-tax",
+      "section": "New York sales and use tax",
+      "group": "other",
+      "label": "Remote sellers: transactions threshold",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100,
+      "unit": "number",
+      "basis": "",
+      "note": "Sales of tangible personal property delivered into New York in the immediately preceding four sales tax quarters: more than this number (together with more than $500,000). Counted in transactions. Both tests must be met.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Registration requirement for businesses with no physical presence in New York State",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/publications/sales/nexus.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "estate-tax",
+      "section": "New York estate and inheritance taxes",
+      "group": "other",
+      "label": "Estate tax: exemption",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 7350000,
+      "unit": "money",
+      "basis": "",
+      "note": "Basic exclusion amount for dates of death in 2026. Rates come from the tax table on Form ET-706 for the date of death.",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "verified",
+      "source_title": "Estate tax",
+      "source_url": "https://www.tax.ny.gov/pit/estate/etidx.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New York excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Cigarette tax (per pack of 20 cigarettes)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 5.35,
+      "unit": "money",
+      "basis": "",
+      "note": "State cigarette excise tax. New York City adds a local excise tax of $1.50 per pack.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Cigarette and tobacco products tax",
+      "source_url": "https://www.tax.ny.gov/bus/cig/cigidx.htm",
+      "retrieved_at": "2026-11-21",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New York excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of motor fuel (gasoline))",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.08,
+      "unit": "money",
+      "basis": "",
+      "note": "Motor fuel excise tax. The petroleum business tax adds 15.8 cents per gallon in 2026 (16.5 cents in 2025), and a 0.05-cent testing fee applies; sales tax also applies.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Publication 908, Fuel Tax Rates",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/publications/pub-908.htm",
+      "retrieved_at": "2026-11-22",
+      "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
+    },
+    {
+      "country": "us",
+      "country_name": "United States",
+      "region_code": "ny",
+      "region_name": "New York",
+      "currency": "USD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "excise",
+      "section": "New York excise taxes on cigarettes and motor fuel",
+      "group": "other",
+      "label": "Motor fuel tax (per gallon of highway diesel motor fuel)",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.08,
+      "unit": "money",
+      "basis": "",
+      "note": "Highway diesel motor fuel excise tax. The petroleum business tax adds 14.05 cents per gallon in 2026 (14.75 cents in 2025).",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Publication 908, Fuel Tax Rates",
+      "source_url": "https://www.tax.ny.gov/pubs_and_bulls/publications/pub-908.htm",
+      "retrieved_at": "2026-11-22",
       "page_url": "https://calcbloc.com/us/tax-tables/2026/new-york"
     }
   ]

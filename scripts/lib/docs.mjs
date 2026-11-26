@@ -40,7 +40,9 @@ export function context(loaded, stats, config) {
   const ghUrl = `https://github.com/${repo}`;
   const blob = (p) => `${ghUrl}/blob/main/${p}`;
   const raw = (p) => `https://raw.githubusercontent.com/${repo}/main/${p}`;
-  const yearStarts = [...new Set(stats.currentYears.map((y) => y.slice(0, 4)))].sort();
+  // Headline years are Gregorian; a calendar far ahead (Nepal's Bikram Sambat 2083-84) is listed in yearList only.
+  const allStarts = [...new Set(stats.currentYears.map((y) => y.slice(0, 4)))].sort();
+  const yearStarts = allStarts.filter((y) => Number(y) - Number(allStarts[0]) < 10);
   const headlineYear = yearStarts.length === 1 ? yearStarts[0] : `${yearStarts[0]}–${yearStarts.at(-1)}`;
   const yearList = stats.currentYears.length === 1 ? stats.currentYears[0] : `${stats.currentYears.slice(0, -1).join(", ")} and ${stats.currentYears.at(-1)}`;
   const title = `CalcBloc Tax Tables: ${headlineYear} income tax and social security data for ${stats.countries} countries`;
@@ -222,7 +224,7 @@ const table = await res.json();
 console.log(table.country_name, table.tax_year, table.last_verified, table.rows.length, "rows");
 \`\`\`
 
-**Call the API** for the same tables without downloading anything. It works without a key for 50 requests a day per IP address, on every endpoint; when that runs out, add a [free API key](${rd("/developers/keys")}) for 5,000 a day, sent in the \`X-API-Key\` header:
+**Call the API** for the same tables without downloading anything. It works without a key for 300 requests a day per IP address, on every endpoint; when that runs out, add a [free API key](${rd("/developers/keys")}) for 5,000 a day, sent in the \`X-API-Key\` header:
 
 \`\`\`sh
 curl ${SITE}/api/v1/tax-tables/${ex.country}/${ex.current_year}
@@ -231,7 +233,7 @@ ${reg ? `curl "${SITE}/api/v1/tax-tables/${reg.country}/${reg.current_year}?regi
 
 The API also calculates take-home pay and employer cost. Documentation: [calcbloc.com/developers](${rd("/developers")}) · OpenAPI 3.1 description: [calcbloc.com/api/openapi.json](${SITE}/api/openapi.json).
 
-**Use it from code** with the CalcBloc packages, built from the same tables. Their offline tables need no key and no network; their API clients work without a key for 50 requests a day and, when that runs out, ask for a free API key (5,000 a day), set in code or in \`CALCBLOC_API_KEY\`:
+**Use it from code** with the CalcBloc packages, built from the same tables. Their offline tables need no key and no network; their API clients work without a key for 300 requests a day and, when that runs out, ask for a free API key (5,000 a day), set in code or in \`CALCBLOC_API_KEY\`:
 
 ${packageLine(ctx, "python")}
 ${packageLine(ctx, "node")}
@@ -436,7 +438,7 @@ function zenodoParagraphs(ctx, link) {
     `This version contains ${fmt(ctx.tables)} tables (${fmt(ctx.nationalTables)} national, ${fmt(ctx.regionalTables)} regional) with ${fmt(ctx.rows)} rows drawn from ${fmt(ctx.sources)} official sources; the latest figure was verified on ${ctx.lastVerified}. Every row states its official source URL, the date it was retrieved and a review status (verified, under_review or not_applicable). Rates are decimal fractions (0.2 = 20%); money is in the country's currency.`,
     `Countries: ${listJoin(ctx.countryNames)}.${ctx.pending.length ? ` Pending (not included until complete): ${listJoin(ctx.pending.map((p) => p.name))}.` : ""}`,
     `Files: a combined long-format CSV and JSON of all rows, one CSV and one JSON file per table, a per-table summary with last-verified dates and source URLs, a data dictionary and a Frictionless Data Package descriptor (datapackage.json).`,
-    `© ${ctx.generatedAt.slice(0, 4)} ${PUBLISHER.name}. Licence: CC BY 4.0. Credit: "${CREDIT}". ${CANONICAL_NOTE} The same tables are served by the CalcBloc API (${link(utm(`${SITE}/developers`, "listing"), `${SITE}/developers`)}), which works without a key for 50 requests a day per IP address; a free API key (${link(utm(`${SITE}/developers/keys`, "listing"), `${SITE}/developers/keys`)}) gives 5,000 a day. The tables are reference data, not tax advice.`,
+    `© ${ctx.generatedAt.slice(0, 4)} ${PUBLISHER.name}. Licence: CC BY 4.0. Credit: "${CREDIT}". ${CANONICAL_NOTE} The same tables are served by the CalcBloc API (${link(utm(`${SITE}/developers`, "listing"), `${SITE}/developers`)}), which works without a key for 300 requests a day per IP address; a free API key (${link(utm(`${SITE}/developers/keys`, "listing"), `${SITE}/developers/keys`)}) gives 5,000 a day. The tables are reference data, not tax advice.`,
     `CalcBloc is built and maintained by ${PUBLISHER.name} (${link(utm(PUBLISHER.url, "listing"), PUBLISHER.url)}), ${PUBLISHER_DESCRIPTION}.`,
   ];
 }
@@ -578,7 +580,7 @@ ${STATUS_VALUES.map(([v, d]) => `- \`${v}\`: ${d}`).join("\n")}
 
 © ${ctx.generatedAt.slice(0, 4)} ${PUBLISHER.name}, licensed under [CC BY 4.0](${LICENCE.url}). Please credit **"${CREDIT}"** with a link to [${SITE}/data](${utm(`${SITE}/data`, "listing")}) or to the table's country page (the \`page_url\` column). ${CANONICAL_NOTE} The figures are reference data, not tax advice; check the official source before relying on them.
 
-The same tables are available from the free CalcBloc API: [${SITE}/developers](${utm(`${SITE}/developers`, "listing")}). It works without a key for 50 requests a day (5 a minute) per IP address; a [free API key](${utm(`${SITE}/developers/keys`, "listing")}) gives 5,000 a day, sent in the \`X-API-Key\` header.
+The same tables are available from the free CalcBloc API: [${SITE}/developers](${utm(`${SITE}/developers`, "listing")}). It works without a key for 300 requests a day (20 a minute) per IP address; a [free API key](${utm(`${SITE}/developers/keys`, "listing")}) gives 5,000 a day, sent in the \`X-API-Key\` header.
 
 Version ${ctx.version}. Updated from the calcbloc.com code base with every data update; see ${ctx.ghUrl} for the change history.
 
@@ -623,7 +625,7 @@ Place it in \`README.md\` under \`### Finance\`, in alphabetical order (as of 20
 
 ## Why these values
 
-- **Auth \`apiKey\`:** the API takes a free key in the \`X-API-Key\` header (OpenAPI \`security: ApiKeyHeader\`), which allows 5,000 requests a day and 60 a minute. Every endpoint also works without a key, at 50 requests a day and 5 a minute per IP address; when that allowance runs out the API answers 429 \`rate_limited\` and the CalcBloc integrations ask for a free key. The list has no value for an optional key, so \`apiKey\` stays.
+- **Auth \`apiKey\`:** the API takes a free key in the \`X-API-Key\` header (OpenAPI \`security: ApiKeyHeader\`), which allows 5,000 requests a day and 60 a minute. Every endpoint also works without a key, at 300 requests a day and 20 a minute per IP address; when that allowance runs out the API answers 429 \`rate_limited\` and the CalcBloc integrations ask for a free key. The list has no value for an optional key, so \`apiKey\` stays.
 - **HTTPS \`Yes\`:** served only over HTTPS at ${SITE}/api/v1.
 - **CORS \`Yes\`:** every response, including errors and the OPTIONS preflight, sends \`Access-Control-Allow-Origin: *\` with \`GET, OPTIONS\` and the \`X-API-Key\` header allowed (calcbloc site code: \`src/lib/api/response.ts\`, \`baseHeaders()\`; confirmed on a live response 2026-11-11).
 - **Link:** ${SITE}/developers (the API documentation page).
@@ -675,7 +677,7 @@ Finance (secondary tags: Data, Tax, Payroll)
 | GET | \`/employer-cost?country=&salary=\` | Total cost of employing someone | Optional |
 | GET | \`/compare?a=&b=&salary=\` | The same salary in two countries | Optional |
 
-Authentication: \`X-API-Key\` header (keys in the URL are refused). Used directly, every endpoint works without a key for 50 requests a day and 5 a minute per IP address; a free key from calcbloc.com allows 5,000 a day and 60 a minute. When the allowance without a key runs out the API answers 429 \`rate_limited\` with \`Retry-After\`. The calculation endpoints cover fewer countries than the tax tables; \`/countries\` lists them.
+Authentication: \`X-API-Key\` header (keys in the URL are refused). Used directly, every endpoint works without a key for 300 requests a day and 20 a minute per IP address; a free key from calcbloc.com allows 5,000 a day and 60 a minute. When the allowance without a key runs out the API answers 429 \`rate_limited\` with \`Retry-After\`. The calculation endpoints cover fewer countries than the tax tables; \`/countries\` lists them.
 
 ## OpenAPI
 
