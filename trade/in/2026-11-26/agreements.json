@@ -1,0 +1,25 @@
+{
+ "destination": "in",
+ "version": "2026-11-26",
+ "agreements": [],
+ "schemes": [],
+ "sources": [
+  {
+   "id": "src-87106991974f",
+   "url": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy",
+   "title": "CBIC: Tariff (as on 30.06.2025) (published 07-10-2025)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "retrievedAt": "2026-11-22",
+   "checkedAt": "2026-11-22"
+  },
+  {
+   "id": "src-ca6e65b269a3",
+   "url": "https://taxinformation.cbic.gov.in/content/pdf/tax_repository/customs/notifications/notfns-2025/cs-tarr2025/cst-45-2025.pdf",
+   "title": "CBIC tax information portal: Notification No. 45/2025-Customs (Seeks to supersede 31 customs exemption notifications and prescribes effective rates of customs duty, IGST and compensation cess for goods imported into India.)",
+   "publisher": "Central Board of Indirect Taxes and Customs, Department of Revenue, Ministry of Finance",
+   "documentDate": "2025-10-24",
+   "retrievedAt": "2026-11-26",
+   "checkedAt": "2026-11-26"
+  }
+ ]
+}

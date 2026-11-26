@@ -1,0 +1,810 @@
+{
+ "schema": "calcbloc-trade-manifest/1",
+ "destination": "in",
+ "nomenclature": "in-cth",
+ "version": "2025-06-30",
+ "asOf": "2025-06-30",
+ "retrievedAt": "2026-11-22",
+ "source": {
+  "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Department of Revenue, Ministry of Finance, Government of India",
+  "title": "Tariff (as on 30.06.2025): First Schedule to the Customs Tariff Act, 1975 (import tariff), standard and preferential-area rates of basic customs duty as printed, chapter by chapter. Not included: effective rates under exemption notifications, Social Welfare Surcharge, AIDC, IGST, compensation cess, FTA notifications. Chapter file vintages: ch10 ason30.06.2025; PDF created 2025-10-07; ch11 ason30.06.2024; PDF created 2024-01-16; ch12 ason30.06.2024; PDF created 2024-01-16; ch13 ason30.06.2024; PDF created 2024-01-16; ch14 ason30.06.2024; PDF created 2024-01-16; ch15 ason30.06.2024; PDF created 2024-08-05; ch16 ason30.06.2024; PDF created 2024-01-16; ch17 ason30.06.2024; PDF created 2024-01-16; ch18 ason30.06.2024; PDF created 2024-01-16; ch19 ason30.06.2024; PDF created 2024-01-16; ch20 ason30.06.2024; PDF created 2024-01-16; ch21 ason30.06.2024; PDF created 2024-01-16; ch22 ason30.06.2024; PDF created 2024-01-16; ch23 ason30.06.2025; PDF created 2025-10-06; ch24 ason30.06.2024; PDF created 2024-01-16; ch25 ason30.06.2024; PDF created 2024-01-16; ch26 ason30.06.2024; PDF created 2024-01-16; ch27 ason30.06.2024; PDF created 2024-08-05; ch28 ason30.06.2024; PDF created 2024-01-16; ch29 ason30.06.2024; PDF created 2024-08-05; ch30 ason30.06.2025; PDF created 2025-10-06; ch31 ason30.06.2024; PDF created 2024-01-16; ch32 ason30.06.2024; PDF created 2024-01-16; ch33 ason30.06.2024; PDF created 2024-01-16; ch34 ason30.06.2024; PDF created 2024-01-16; ch35 ason30.06.2024; PDF created 2024-01-16; ch36 ason30.06.2024; PDF created 2024-01-16; ch37 ason30.06.2024; PDF created 2024-01-16; ch38 ason30.06.2024; PDF created 2024-01-16; ch39 ason30.06.2024; PDF created 2024-01-16; ch40 ason30.06.2024; PDF created 2024-01-16; ch41 ason30.06.2024; PDF created 2024-01-16; ch42 ason30.06.2024; PDF created 2024-01-16; ch43 ason30.06.2024; PDF created 2024-01-16; ch44 ason30.06.2024; PDF created 2024-08-05; ch45 ason30.06.2024; PDF created 2024-01-16; ch46 ason30.06.2024; PDF created 2024-08-05; ch47 ason30.06.2024; PDF created 2024-01-16; ch48 ason30.06.2024; PDF created 2024-08-05; ch49 ason30.06.2024; PDF created 2024-01-16; ch50 ason30.06.2024; PDF created 2024-08-05; ch51 ason30.06.2024; PDF created 2024-01-16; ch52 ason30.06.2024; PDF created 2024-08-05; ch53 ason30.06.2024; PDF created 2024-01-16; ch54 ason30.06.2024; PDF created 2025-12-01; ch55 ason30.06.2024; PDF created 2024-01-16; ch56 ason30.06.2024; PDF created 2024-01-16; ch57 ason30.06.2024; PDF created 2024-08-05; ch58 ason30.06.2024; PDF created 2024-08-05; ch59 ason30.06.2024; PDF created 2024-01-16; ch60 ason30.06.2024; PDF created 2024-01-16; ch61 ason30.06.2024; PDF created 2024-01-16; ch62 ason30.06.2024; PDF created 2024-08-05; ch63 ason30.06.2024; PDF created 2024-01-16; ch64 ason30.06.2024; PDF created 2024-01-16; ch65 ason30.06.2024; PDF created 2024-08-05; ch66 ason30.06.2024; PDF created 2024-01-16; ch67 ason30.06.2024; PDF created 2024-01-16; ch68 ason30.06.2024; PDF created 2024-01-16; ch69 ason30.06.2024; PDF created 2024-01-16; ch70 ason30.06.2024; PDF created 2024-08-05; ch71 ason30.06.2025; PDF created 2025-10-06; ch72 ason30.06.2024; PDF created 2024-08-05; ch73 ason30.06.2024; PDF created 2024-01-16; ch74 ason30.06.2025; PDF created 2025-10-06; ch75 ason30.06.2024; PDF created 2024-01-16; ch76 ason30.06.2024; PDF created 2024-08-05; ch77 ason30.06.2024; PDF created 2024-01-16; ch78 ason30.06.2024; PDF created 2024-01-16; ch79 ason30.06.2024; PDF created 2024-01-16; ch80 ason30.06.2024; PDF created 2024-04-16; ch81 ason30.06.2024; PDF created 2024-01-16; ch82 ason30.06.2024; PDF created 2024-01-16; ch83 ason30.06.2024; PDF created 2024-01-16; ch84 ason30.06.2024; PDF created 2024-08-05; ch85 ason30.06.2024; PDF created 2024-01-16; ch86 ason30.06.2024; PDF created 2024-01-16; ch87 ason30.06.2024; PDF created 2024-01-16; ch88 ason30.06.2025; PDF created 2025-10-06; ch89 ason30.06.2024; PDF created 2024-01-16; ch90 ason30.06.2024; PDF created 2024-08-05; ch91 ason30.06.2024; PDF created 2024-01-16; ch92 ason30.06.2024; PDF created 2024-01-16; ch93 ason30.06.2024; PDF created 2024-01-16; ch94 ason30.06.2024; PDF created 2024-08-05; ch95 ason30.06.2024; PDF created 2024-08-05; ch96 ason30.06.2024; PDF created 2024-01-16; ch97 ason30.06.2024; PDF created 2024-08-05; ch98 ason30.06.2024; PDF created 2024-04-16; ch01 ason30.06.2024; PDF created 2024-01-16; ch02 ason30.06.2024; PDF created 2024-01-16; ch03 ason30.06.2024; PDF created 2024-01-16; ch04 ason30.06.2024; PDF created 2024-08-05; ch05 ason30.06.2024; PDF created 2024-01-16; ch06 ason30.06.2024; PDF created 2024-01-16; ch07 ason30.06.2025; PDF created 2025-10-06; ch08 ason30.06.2024; PDF created 2024-01-16; ch09 ason30.06.2024; PDF created 2024-08-05",
+  "url": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy",
+  "api": "https://www.cbic.gov.in/api/getContent/Tariff-Customs",
+  "licence": "Official compilation of the First Schedule to the Customs Tariff Act, 1975 published by CBIC (Government of India). No reuse licence is stated on cbic.gov.in; reproduced as public law with the source acknowledged, pending the owner's check of CBIC's terms. The Act as amended and the Gazette notifications are authoritative."
+ },
+ "counts": {
+  "commodity_codes": 12242,
+  "chapters": 96,
+  "measures": 12959,
+  "third_country_measures": 12242,
+  "preferential_measures": 717,
+  "agreements": 0,
+  "duties_as_text": 251,
+  "rates_not_read": 40,
+  "lines_not_read": 84
+ },
+ "files": [
+  {
+   "path": "tariff-ch01.ndjson.gz",
+   "kind": "tariff",
+   "rows": 44,
+   "bytes": 1605,
+   "sha256": "89ffcdbb8d5e26d90bc7ef59ab828c386748f97cbbea7a0c7aa8e186b424e024",
+   "chapter": "01"
+  },
+  {
+   "path": "tariff-ch02.ndjson.gz",
+   "kind": "tariff",
+   "rows": 69,
+   "bytes": 2119,
+   "sha256": "5c30fbfeb9ef5ce242c6167f043ead2c9d7bb67138953457b04051e7b875e9ad",
+   "chapter": "02"
+  },
+  {
+   "path": "tariff-ch03.ndjson.gz",
+   "kind": "tariff",
+   "rows": 303,
+   "bytes": 9250,
+   "sha256": "4b890fcd85d13f5c3e8f4d8999594716e5dc456e0ac3258abcd3614d7805e911",
+   "chapter": "03"
+  },
+  {
+   "path": "tariff-ch05.ndjson.gz",
+   "kind": "tariff",
+   "rows": 69,
+   "bytes": 2881,
+   "sha256": "ff452014d21005cf2b658e9226e4f906c4677d05408b273480880a7c95fda30d",
+   "chapter": "05"
+  },
+  {
+   "path": "tariff-ch06.ndjson.gz",
+   "kind": "tariff",
+   "rows": 24,
+   "bytes": 1348,
+   "sha256": "d5b05440784aec056969796780e86c3c705fdde8974800a306fe86397a9dc1a6",
+   "chapter": "06"
+  },
+  {
+   "path": "tariff-ch07.ndjson.gz",
+   "kind": "tariff",
+   "rows": 104,
+   "bytes": 4461,
+   "sha256": "ba1215f03ce2f594f99cf0b098d4341356e0178e76a4231a3b42a68e0a8e40b2",
+   "chapter": "07"
+  },
+  {
+   "path": "tariff-ch08.ndjson.gz",
+   "kind": "tariff",
+   "rows": 114,
+   "bytes": 4035,
+   "sha256": "1fbb846321faee87875f3cea268b567c55cf902e654960f13890e3be77eeab4e",
+   "chapter": "08"
+  },
+  {
+   "path": "tariff-ch09.ndjson.gz",
+   "kind": "tariff",
+   "rows": 142,
+   "bytes": 4859,
+   "sha256": "fc83e953ac6b5262975cf10c1dcd434b7b60dd82284fe2c77185fa480acdc7a3",
+   "chapter": "09"
+  },
+  {
+   "path": "tariff-ch10.ndjson.gz",
+   "kind": "tariff",
+   "rows": 55,
+   "bytes": 1878,
+   "sha256": "e5484186f20b336a4221fdad6bdffa2ef352f94c5cdec1341a0b0b7a8188851a",
+   "chapter": "10"
+  },
+  {
+   "path": "tariff-ch11.ndjson.gz",
+   "kind": "tariff",
+   "rows": 39,
+   "bytes": 1652,
+   "sha256": "0afc3d49214ec6e58f8d91ab54f38201a15b46697ed51c2a24043f5978cd9022",
+   "chapter": "11"
+  },
+  {
+   "path": "tariff-ch12.ndjson.gz",
+   "kind": "tariff",
+   "rows": 117,
+   "bytes": 4155,
+   "sha256": "b4144d12974f3fc25aa44db9cd1558e67cb1fcbe0dce0d74a83e637c75ade07a",
+   "chapter": "12"
+  },
+  {
+   "path": "tariff-ch13.ndjson.gz",
+   "kind": "tariff",
+   "rows": 50,
+   "bytes": 1839,
+   "sha256": "c8eb11e81928480e541eeddcfd2579e92612133da2da1d719e2dd158a80022c2",
+   "chapter": "13"
+  },
+  {
+   "path": "tariff-ch14.ndjson.gz",
+   "kind": "tariff",
+   "rows": 14,
+   "bytes": 941,
+   "sha256": "b9cfd588ea90a48c4869241a3b01e22e1f91c2beef42c5194844ba342d0b4fc3",
+   "chapter": "14"
+  },
+  {
+   "path": "tariff-ch15.ndjson.gz",
+   "kind": "tariff",
+   "rows": 126,
+   "bytes": 6280,
+   "sha256": "ea231baae4e31f5f7b115d7ba1d39d4bed28381ccf662e60310eb69360d7e6b9",
+   "chapter": "15"
+  },
+  {
+   "path": "tariff-ch16.ndjson.gz",
+   "kind": "tariff",
+   "rows": 47,
+   "bytes": 1665,
+   "sha256": "04ff2696ccec54f3e8546ca021e521b48d71c36395f47242309bfcc8c7432e73",
+   "chapter": "16"
+  },
+  {
+   "path": "tariff-ch17.ndjson.gz",
+   "kind": "tariff",
+   "rows": 41,
+   "bytes": 1680,
+   "sha256": "40c060de48aebbcf4f400329536cdd7c2d8de8a8e95fd76a30ec00c19ac15cf1",
+   "chapter": "17"
+  },
+  {
+   "path": "tariff-ch18.ndjson.gz",
+   "kind": "tariff",
+   "rows": 15,
+   "bytes": 1024,
+   "sha256": "cb474d84f94cbf3d6a16fac5a7b085fe55fe450659674555d469d1af3b4b0c90",
+   "chapter": "18"
+  },
+  {
+   "path": "tariff-ch19.ndjson.gz",
+   "kind": "tariff",
+   "rows": 34,
+   "bytes": 2030,
+   "sha256": "bfb42afd29a82d792171bb896419809de54c9ebafc893cbbd9d9ce57b67f682b",
+   "chapter": "19"
+  },
+  {
+   "path": "tariff-ch20.ndjson.gz",
+   "kind": "tariff",
+   "rows": 72,
+   "bytes": 2367,
+   "sha256": "665fa5e69029db81653d2d021d901069a8d81ea928c57ac698a79cc8f2def137",
+   "chapter": "20"
+  },
+  {
+   "path": "tariff-ch21.ndjson.gz",
+   "kind": "tariff",
+   "rows": 42,
+   "bytes": 2066,
+   "sha256": "eebcd79538f172bad9b91de4a160ba492dd5a676875ec161f3732b199fab5c0a",
+   "chapter": "21"
+  },
+  {
+   "path": "tariff-ch22.ndjson.gz",
+   "kind": "tariff",
+   "rows": 64,
+   "bytes": 2350,
+   "sha256": "3b50edf218ea4480cec45f48626deadf16c620d48669d96ecae9be3ec69152de",
+   "chapter": "22"
+  },
+  {
+   "path": "tariff-ch23.ndjson.gz",
+   "kind": "tariff",
+   "rows": 66,
+   "bytes": 2484,
+   "sha256": "13b77467b8abb15fd32398ad5748a54341841311d0441b5e7ced575c28355f78",
+   "chapter": "23"
+  },
+  {
+   "path": "tariff-ch24.ndjson.gz",
+   "kind": "tariff",
+   "rows": 51,
+   "bytes": 1909,
+   "sha256": "c1097b164cdab63036cb5294b4ff5efb83bda959fca7547d78c37f944c83f7ce",
+   "chapter": "24"
+  },
+  {
+   "path": "tariff-ch25.ndjson.gz",
+   "kind": "tariff",
+   "rows": 173,
+   "bytes": 6587,
+   "sha256": "ae18eec98803d3621ab40dd1f518129c7f986c5cc9cfb11ce75b1c1a4a528d6b",
+   "chapter": "25"
+  },
+  {
+   "path": "tariff-ch26.ndjson.gz",
+   "kind": "tariff",
+   "rows": 75,
+   "bytes": 2735,
+   "sha256": "0c39d373e06ca981a6d514bff99c1bae6b9524db0cab7459cbae58b31bf2ce1f",
+   "chapter": "26"
+  },
+  {
+   "path": "tariff-ch27.ndjson.gz",
+   "kind": "tariff",
+   "rows": 115,
+   "bytes": 5083,
+   "sha256": "f89c9d7c75cc1903c9b5b46ec0135e342a92ab805bdb7585c32ec4015cceb546",
+   "chapter": "27"
+  },
+  {
+   "path": "tariff-ch28.ndjson.gz",
+   "kind": "tariff",
+   "rows": 332,
+   "bytes": 10091,
+   "sha256": "3231050e54fcd2bd9f7e27df7efedc5e63d1c1e17a6196d614b588874703dbea",
+   "chapter": "28"
+  },
+  {
+   "path": "tariff-ch29.ndjson.gz",
+   "kind": "tariff",
+   "rows": 949,
+   "bytes": 25608,
+   "sha256": "8e9dac3ff7e0f37299c05d4c791b1da815fa5cc30942d00dc0c9240f1839a522",
+   "chapter": "29"
+  },
+  {
+   "path": "tariff-ch30.ndjson.gz",
+   "kind": "tariff",
+   "rows": 226,
+   "bytes": 8700,
+   "sha256": "63e0c9cb2c0f017cf78974428289f5b45034d14aa49256c32131465fb393a32d",
+   "chapter": "30"
+  },
+  {
+   "path": "tariff-ch31.ndjson.gz",
+   "kind": "tariff",
+   "rows": 31,
+   "bytes": 1801,
+   "sha256": "93b54d5fd61e6d86a0e8e23af503bff99136fac6e86959ae853ee616a006f37e",
+   "chapter": "31"
+  },
+  {
+   "path": "tariff-ch32.ndjson.gz",
+   "kind": "tariff",
+   "rows": 338,
+   "bytes": 8308,
+   "sha256": "a1602e429bae0d84365003c2f28a5523ba43f8cf9ab0876d422590c171fdf38f",
+   "chapter": "32"
+  },
+  {
+   "path": "tariff-ch33.ndjson.gz",
+   "kind": "tariff",
+   "rows": 124,
+   "bytes": 4019,
+   "sha256": "2b8c9d56fa36b8df415fc91ffb35ca97b85a4ed58d59562698579464887dbd80",
+   "chapter": "33"
+  },
+  {
+   "path": "tariff-ch34.ndjson.gz",
+   "kind": "tariff",
+   "rows": 57,
+   "bytes": 3166,
+   "sha256": "91fb079a016471500e283b5f996ef4c71c8e8440068772928e6da5b1cedcca6f",
+   "chapter": "34"
+  },
+  {
+   "path": "tariff-ch35.ndjson.gz",
+   "kind": "tariff",
+   "rows": 38,
+   "bytes": 2078,
+   "sha256": "6914aa797a601a7b62cdfd46ca49fe21e2ef2c2354eb579f637e6090ad4464b4",
+   "chapter": "35"
+  },
+  {
+   "path": "tariff-ch36.ndjson.gz",
+   "kind": "tariff",
+   "rows": 22,
+   "bytes": 1287,
+   "sha256": "bbfdb744167c2ae7bb5d9084e16c8677b5cdcadaf57ec0a3341144ce0999fc69",
+   "chapter": "36"
+  },
+  {
+   "path": "tariff-ch37.ndjson.gz",
+   "kind": "tariff",
+   "rows": 100,
+   "bytes": 3118,
+   "sha256": "453e123cbe654986d66c4753a5517d839571f04cfd28543827f6a171f0483660",
+   "chapter": "37"
+  },
+  {
+   "path": "tariff-ch38.ndjson.gz",
+   "kind": "tariff",
+   "rows": 189,
+   "bytes": 9589,
+   "sha256": "9f2a3ab817eee0f05b2ad086657c53cb9dd2f7730424b3adbf510e182a9a810c",
+   "chapter": "38"
+  },
+  {
+   "path": "tariff-ch39.ndjson.gz",
+   "kind": "tariff",
+   "rows": 428,
+   "bytes": 10027,
+   "sha256": "c1fd04649ba9e549ec0807445f66bf8f264ce8336777e3f5d6e5474d4f36475c",
+   "chapter": "39"
+  },
+  {
+   "path": "tariff-ch40.ndjson.gz",
+   "kind": "tariff",
+   "rows": 168,
+   "bytes": 6075,
+   "sha256": "8d0ca850a9d589591e4f2fd547d7612ce5e8a515d6a63792848421d1de7489fe",
+   "chapter": "40"
+  },
+  {
+   "path": "tariff-ch41.ndjson.gz",
+   "kind": "tariff",
+   "rows": 50,
+   "bytes": 2093,
+   "sha256": "9cef826088141c19e1d86ddfa9fdf66f99d8bc693c3edcfa161b33df339ed1ac",
+   "chapter": "41"
+  },
+  {
+   "path": "tariff-ch42.ndjson.gz",
+   "kind": "tariff",
+   "rows": 62,
+   "bytes": 2716,
+   "sha256": "e3f80b8e854bcd03d5cfc0981573aff72c3f4bf46a6ce4e166f13e20df18cf2c",
+   "chapter": "42"
+  },
+  {
+   "path": "tariff-ch43.ndjson.gz",
+   "kind": "tariff",
+   "rows": 22,
+   "bytes": 1520,
+   "sha256": "042f5ee0986e1954b6479211f83601445dd93a2abdf7aa3a90bdc1866a9d1685",
+   "chapter": "43"
+  },
+  {
+   "path": "tariff-ch44.ndjson.gz",
+   "kind": "tariff",
+   "rows": 258,
+   "bytes": 7441,
+   "sha256": "4f13490c2ad5b0fe46f85dee9fc5ac6f03fd8fe73ea58c5751fb42cc2aebb5a8",
+   "chapter": "44"
+  },
+  {
+   "path": "tariff-ch45.ndjson.gz",
+   "kind": "tariff",
+   "rows": 10,
+   "bytes": 859,
+   "sha256": "c91d2a3e4444e0e78edf28c8b5337688662b4b2b8c5bf61995007c7c72253531",
+   "chapter": "45"
+  },
+  {
+   "path": "tariff-ch46.ndjson.gz",
+   "kind": "tariff",
+   "rows": 13,
+   "bytes": 884,
+   "sha256": "d5e972b05c57a1efaae1b515cc8f434db9e99b8eb7cf04cb3f233c719e17c89c",
+   "chapter": "46"
+  },
+  {
+   "path": "tariff-ch47.ndjson.gz",
+   "kind": "tariff",
+   "rows": 21,
+   "bytes": 1264,
+   "sha256": "11568ad5d6f99f838d16e0e591786e7e1956c4438bbb2a17a9e6d11461973ce6",
+   "chapter": "47"
+  },
+  {
+   "path": "tariff-ch48.ndjson.gz",
+   "kind": "tariff",
+   "rows": 216,
+   "bytes": 8041,
+   "sha256": "916a3d7c0b084d95814899e6e2010bb31b42a153ef892cea8d1000a7944a595c",
+   "chapter": "48"
+  },
+  {
+   "path": "tariff-ch49.ndjson.gz",
+   "kind": "tariff",
+   "rows": 34,
+   "bytes": 2029,
+   "sha256": "244c7840c4ee00c870fb8501609184c4a8b13bf5287694e92ab63fb0fbebc66a",
+   "chapter": "49"
+  },
+  {
+   "path": "tariff-ch50.ndjson.gz",
+   "kind": "tariff",
+   "rows": 29,
+   "bytes": 1245,
+   "sha256": "a2ef417555a8be474fd6dca046737e51c63a892b5214d025bdd13477d220515a",
+   "chapter": "50"
+  },
+  {
+   "path": "tariff-ch51.ndjson.gz",
+   "kind": "tariff",
+   "rows": 105,
+   "bytes": 2892,
+   "sha256": "0a751748e4b00c6e4a5eb62699568b73d21d9b818250666c21cd01d8b3d0747c",
+   "chapter": "51"
+  },
+  {
+   "path": "tariff-ch52.ndjson.gz",
+   "kind": "tariff",
+   "rows": 430,
+   "bytes": 9432,
+   "sha256": "e1dd023f948f2c6fb9b0f2e96aa1a18aeba92a6211a11de4262a2708f7de0acd",
+   "chapter": "52"
+  },
+  {
+   "path": "tariff-ch53.ndjson.gz",
+   "kind": "tariff",
+   "rows": 64,
+   "bytes": 2160,
+   "sha256": "0cbfa355a613557ba7057c4504a17925a51a3a59efc351363f4a852d251eab83",
+   "chapter": "53"
+  },
+  {
+   "path": "tariff-ch54.ndjson.gz",
+   "kind": "tariff",
+   "rows": 246,
+   "bytes": 6505,
+   "sha256": "72f91aa270e155e889905160c3b420e7bb244dbd135fe34113068360cca5bf4e",
+   "chapter": "54"
+  },
+  {
+   "path": "tariff-ch55.ndjson.gz",
+   "kind": "tariff",
+   "rows": 216,
+   "bytes": 5638,
+   "sha256": "97ea4117295a8a8931cafb522c4d14a956f8150a5b3ed1172323ca49116a13dc",
+   "chapter": "55"
+  },
+  {
+   "path": "tariff-ch56.ndjson.gz",
+   "kind": "tariff",
+   "rows": 55,
+   "bytes": 2415,
+   "sha256": "7da44cf85b97037fe942d287837d83bc101712cbe15f5d7f588cb80089bc0fc9",
+   "chapter": "56"
+  },
+  {
+   "path": "tariff-ch57.ndjson.gz",
+   "kind": "tariff",
+   "rows": 85,
+   "bytes": 2605,
+   "sha256": "a3231e8fa9e2833799ce79374f160dc3c6b040d06cca393bbbbad0a7962d381e",
+   "chapter": "57"
+  },
+  {
+   "path": "tariff-ch58.ndjson.gz",
+   "kind": "tariff",
+   "rows": 85,
+   "bytes": 3789,
+   "sha256": "bc0f0fe1cef61e5855430fe6028c7126f5f18d32687177b0cb2d70a35d961371",
+   "chapter": "58"
+  },
+  {
+   "path": "tariff-ch59.ndjson.gz",
+   "kind": "tariff",
+   "rows": 72,
+   "bytes": 3183,
+   "sha256": "884e280f3080468421352bc37cf09b4ab50c8f58402a3d0a0320b56c16e626fa",
+   "chapter": "59"
+  },
+  {
+   "path": "tariff-ch60.ndjson.gz",
+   "kind": "tariff",
+   "rows": 48,
+   "bytes": 1584,
+   "sha256": "9afb45a19ea34675ddadf62093fa930154d9cd75e82b5673784f6d5d69206f17",
+   "chapter": "60"
+  },
+  {
+   "path": "tariff-ch61.ndjson.gz",
+   "kind": "tariff",
+   "rows": 191,
+   "bytes": 4929,
+   "sha256": "81bc3804c6446666b42bcc5502769410f43a62e55f0b389b5c8c360f9a3b5399",
+   "chapter": "61"
+  },
+  {
+   "path": "tariff-ch62.ndjson.gz",
+   "kind": "tariff",
+   "rows": 257,
+   "bytes": 7317,
+   "sha256": "f05369a57a068080de7e3fcc83a69ead37648458d6bc45594ee57e2714900df3",
+   "chapter": "62"
+  },
+  {
+   "path": "tariff-ch63.ndjson.gz",
+   "kind": "tariff",
+   "rows": 116,
+   "bytes": 3630,
+   "sha256": "0baa060e035788673e75b12e64b0d2dca4a62d6f2b9b2efc658f1a8f04a27594",
+   "chapter": "63"
+  },
+  {
+   "path": "tariff-ch64.ndjson.gz",
+   "kind": "tariff",
+   "rows": 69,
+   "bytes": 2127,
+   "sha256": "6b5c3fc21c20b5c3654823a0c51eb62e6adc0b7b1d14d719407850a806b6e5bc",
+   "chapter": "64"
+  },
+  {
+   "path": "tariff-ch65.ndjson.gz",
+   "kind": "tariff",
+   "rows": 14,
+   "bytes": 1084,
+   "sha256": "49b7c54a1d6f2258221cabc81341e4c34c95202553b946cc302fadc1cc0d2f64",
+   "chapter": "65"
+  },
+  {
+   "path": "tariff-ch66.ndjson.gz",
+   "kind": "tariff",
+   "rows": 7,
+   "bytes": 720,
+   "sha256": "7be367d1548ade07291de3154032a510830ba2340fff4cb3371df59bfda94c02",
+   "chapter": "66"
+  },
+  {
+   "path": "tariff-ch67.ndjson.gz",
+   "kind": "tariff",
+   "rows": 15,
+   "bytes": 1204,
+   "sha256": "7971c983c3ac9dc348b25a868d5cc98fd6d2d1914193abbb08c4ab78b36d4fcd",
+   "chapter": "67"
+  },
+  {
+   "path": "tariff-ch68.ndjson.gz",
+   "kind": "tariff",
+   "rows": 83,
+   "bytes": 4121,
+   "sha256": "c5a94f57c251e47a1637d19d60a0e78334e1d8c66e72c3313c413aeef7069ed6",
+   "chapter": "68"
+  },
+  {
+   "path": "tariff-ch69.ndjson.gz",
+   "kind": "tariff",
+   "rows": 62,
+   "bytes": 2778,
+   "sha256": "c42532257fcbb826f977cb5eb1b373dfaa9a3159fedca680606c64dcdd8818e4",
+   "chapter": "69"
+  },
+  {
+   "path": "tariff-ch70.ndjson.gz",
+   "kind": "tariff",
+   "rows": 110,
+   "bytes": 4513,
+   "sha256": "6a5b1e5ed4db77b343e4e52c62b0804f4025ca8ad7c4a8d48eac967b0905de88",
+   "chapter": "70"
+  },
+  {
+   "path": "tariff-ch71.ndjson.gz",
+   "kind": "tariff",
+   "rows": 137,
+   "bytes": 5048,
+   "sha256": "0c516f7f33ea198c9716e2e19edd39d23ad1c2f165f441ff8b2cea23fc2e5db4",
+   "chapter": "71"
+  },
+  {
+   "path": "tariff-ch72.ndjson.gz",
+   "kind": "tariff",
+   "rows": 528,
+   "bytes": 12116,
+   "sha256": "db6df47174fde8921542b0ecd9655bee9bc03fe8919abfbbdff99e5419becb35",
+   "chapter": "72"
+  },
+  {
+   "path": "tariff-ch73.ndjson.gz",
+   "kind": "tariff",
+   "rows": 262,
+   "bytes": 9443,
+   "sha256": "b8ac03c9bdf96c1aee798b9e839eb31ce3686a7cf78cac795d4daaa2fe2bfbfe",
+   "chapter": "73"
+  },
+  {
+   "path": "tariff-ch74.ndjson.gz",
+   "kind": "tariff",
+   "rows": 96,
+   "bytes": 5150,
+   "sha256": "c1bddb55a8bc60ea9f06c331e3e8b7c28515823067ff40cd80a1889f8ef9b181",
+   "chapter": "74"
+  },
+  {
+   "path": "tariff-ch75.ndjson.gz",
+   "kind": "tariff",
+   "rows": 27,
+   "bytes": 1654,
+   "sha256": "83878cf5365b0ad55d3a17687ff015893704bc66c9389e70a2eeebfcdbab752c",
+   "chapter": "75"
+  },
+  {
+   "path": "tariff-ch76.ndjson.gz",
+   "kind": "tariff",
+   "rows": 96,
+   "bytes": 4399,
+   "sha256": "f6c1da7909ed5c60a1b96f093b28b9702fbae48cbb28871e437b6011771d7877",
+   "chapter": "76"
+  },
+  {
+   "path": "tariff-ch78.ndjson.gz",
+   "kind": "tariff",
+   "rows": 16,
+   "bytes": 1238,
+   "sha256": "704890251c04158fe963231da05b9340ee6b9562f0f993bff3bb6f3786482df7",
+   "chapter": "78"
+  },
+  {
+   "path": "tariff-ch79.ndjson.gz",
+   "kind": "tariff",
+   "rows": 21,
+   "bytes": 1283,
+   "sha256": "cbe2f363e69b008b327fe7a6bd2da52477766e2db79f62ad1f85f00282d13892",
+   "chapter": "79"
+  },
+  {
+   "path": "tariff-ch80.ndjson.gz",
+   "kind": "tariff",
+   "rows": 11,
+   "bytes": 964,
+   "sha256": "061dbfefaac32e6cefdebaef00332d7e1561e72a3b85af929b3ed95a0d03a2fc",
+   "chapter": "80"
+  },
+  {
+   "path": "tariff-ch81.ndjson.gz",
+   "kind": "tariff",
+   "rows": 82,
+   "bytes": 2539,
+   "sha256": "0de6784dfa15f0589b64602cdebfe34162f8c53460f135f6ae8bd883d6f9ba87",
+   "chapter": "81"
+  },
+  {
+   "path": "tariff-ch82.ndjson.gz",
+   "kind": "tariff",
+   "rows": 97,
+   "bytes": 4523,
+   "sha256": "88f67a6815f2d0f8935c4ebbd35cb11f3ccdb7ae84f50006299587e8530914e0",
+   "chapter": "82"
+  },
+  {
+   "path": "tariff-ch83.ndjson.gz",
+   "kind": "tariff",
+   "rows": 62,
+   "bytes": 3221,
+   "sha256": "751d148be9cf03b356d059f594bb9c9ea9942951734addff934de0aa5d7f90a5",
+   "chapter": "83"
+  },
+  {
+   "path": "tariff-ch84.ndjson.gz",
+   "kind": "tariff",
+   "rows": 1080,
+   "bytes": 36884,
+   "sha256": "8f0ae2e0dac3b5044d1265924d098b0aaf4fbb2b6a3b21185f1ec645c966c450",
+   "chapter": "84"
+  },
+  {
+   "path": "tariff-ch85.ndjson.gz",
+   "kind": "tariff",
+   "rows": 638,
+   "bytes": 21408,
+   "sha256": "cbedee10a0c7af0aa6c06c14f71d2526559dceb3df39a8ba4b5f0511d0eb6a2b",
+   "chapter": "85"
+  },
+  {
+   "path": "tariff-ch86.ndjson.gz",
+   "kind": "tariff",
+   "rows": 41,
+   "bytes": 2234,
+   "sha256": "2838dfffa8ced8d0a7c071eb28bdbf309683cdccfa4b455fa918628d2d24d6c5",
+   "chapter": "86"
+  },
+  {
+   "path": "tariff-ch87.ndjson.gz",
+   "kind": "tariff",
+   "rows": 231,
+   "bytes": 5755,
+   "sha256": "1760884ebd6baa356f04e3f7366f1f430d227e0303e012c3802ef98b50f40018",
+   "chapter": "87"
+  },
+  {
+   "path": "tariff-ch88.ndjson.gz",
+   "kind": "tariff",
+   "rows": 31,
+   "bytes": 1614,
+   "sha256": "f5db0c75e94031f0b0714ee648f24bcbc46242cfd790286566c2040788943b48",
+   "chapter": "88"
+  },
+  {
+   "path": "tariff-ch89.ndjson.gz",
+   "kind": "tariff",
+   "rows": 31,
+   "bytes": 1779,
+   "sha256": "b9569913cb10ffc2e0d853622f681b0b965305309abaa74494798533ed7e222f",
+   "chapter": "89"
+  },
+  {
+   "path": "tariff-ch90.ndjson.gz",
+   "kind": "tariff",
+   "rows": 262,
+   "bytes": 10188,
+   "sha256": "78b6ca2d676709494afad027f5b750f94f6181e69cfd224cf3a7ac6cd22f9c7a",
+   "chapter": "90"
+  },
+  {
+   "path": "tariff-ch91.ndjson.gz",
+   "kind": "tariff",
+   "rows": 64,
+   "bytes": 2283,
+   "sha256": "f4677fb2112f4e779a681c04b270e40555c10548f02e73bf7f385e41771b5f99",
+   "chapter": "91"
+  },
+  {
+   "path": "tariff-ch92.ndjson.gz",
+   "kind": "tariff",
+   "rows": 19,
+   "bytes": 1320,
+   "sha256": "0e40cfe06a5235c9a344783984ac3f7497231c7e83801a7b651c04fe59e12e73",
+   "chapter": "92"
+  },
+  {
+   "path": "tariff-ch93.ndjson.gz",
+   "kind": "tariff",
+   "rows": 20,
+   "bytes": 1445,
+   "sha256": "e89d4d71847cfa5c6d0035b0aec09299125898cd916c5ed914df0af81c8b37a1",
+   "chapter": "93"
+  },
+  {
+   "path": "tariff-ch94.ndjson.gz",
+   "kind": "tariff",
+   "rows": 74,
+   "bytes": 2661,
+   "sha256": "ca52ac3cc65791a3742ab1cadad76dc8a3ae073322f0a6cf010b9ab2ead6ddac",
+   "chapter": "94"
+  },
+  {
+   "path": "tariff-ch95.ndjson.gz",
+   "kind": "tariff",
+   "rows": 63,
+   "bytes": 2898,
+   "sha256": "d0a877e9c1307e80dc800fa785f0881c6348efb2e97d7015562c78941e5dd4c4",
+   "chapter": "95"
+  },
+  {
+   "path": "tariff-ch96.ndjson.gz",
+   "kind": "tariff",
+   "rows": 101,
+   "bytes": 4875,
+   "sha256": "d7a69d0ea0c2fc761ef5362a97d97d6144acda21f393afe8cea5e2620dc3a035",
+   "chapter": "96"
+  },
+  {
+   "path": "tariff-ch97.ndjson.gz",
+   "kind": "tariff",
+   "rows": 25,
+   "bytes": 1532,
+   "sha256": "a891a7f99c3e1e7a2cea34fdac6d638645b59ab5af909f0702e66041b1b0184d",
+   "chapter": "97"
+  },
+  {
+   "path": "tariff-ch98.ndjson.gz",
+   "kind": "tariff",
+   "rows": 15,
+   "bytes": 2200,
+   "sha256": "f5e697fea32d1866a30e13d7ad58db1abf68b1b562a461d2cf8f3df89ed8563e",
+   "chapter": "98"
+  },
+  {
+   "path": "reference.json",
+   "kind": "reference",
+   "rows": 276,
+   "bytes": 18520,
+   "sha256": "77abc8eb3894c87f85f10d9173a7e814b29a9de835cf75c2d9ec7b09325321d4"
+  },
+  {
+   "path": "agreements.json",
+   "kind": "agreements",
+   "rows": 0,
+   "bytes": 451,
+   "sha256": "220fc114637f38ccd6d8adee481af11f5342e7eb4332b53d3dfa4289a88ec5ea"
+  }
+ ]
+}
