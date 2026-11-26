@@ -17,8 +17,8 @@ const sets = existsSync(ROOT)
       .filter((d) => existsSync(join(d, "manifest.json")))
   : [];
 // Official publishers: the UK government (gov.uk), the EU institutions (europa.eu: TARIC, CIRCABC, EUR-Lex, TEDB) and
-// the Government of India (gov.in, nic.in).
-const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(gov\.uk|europa\.eu|gov\.in|nic\.in)\//;
+// the Government of India (gov.in, nic.in) and the US Government (usitc.gov, federalregister.gov, ecfr.gov: .gov).
+const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(gov\.uk|europa\.eu|gov\.in|nic\.in|usitc\.gov|federalregister\.gov|ecfr\.gov)\//;
 
 test("every trade folder has a manifest", () => {
   assert.ok(sets.length >= 1, "no trade/<tariff>/<date>/manifest.json found");
@@ -40,14 +40,16 @@ for (const dir of sets) {
       assert.equal(rows.length, f.rows, `${f.path} rows`);
       codes += rows.length;
       for (const r of rows) {
-        // 10-digit commodity codes (UK, EU TARIC) or 8-digit tariff items (India).
+        // 10-digit commodity codes (UK, EU TARIC, US statistical numbers) or 8-digit tariff items (India, US subheadings
+        // and chapter 99 headings).
         assert.match(r.code, /^\d{8}(\d{2})?$/);
         assert.equal(r.code.slice(0, 2), f.chapter, `${r.code} in ${f.path}`);
         assert.match(r.source, OFFICIAL, `${r.code} source`);
         assert.match(r.page, OFFICIAL, `${r.code} page`);
       }
     }
-    assert.equal(codes, manifest.counts.commodity_codes);
+    // US: chapter 99 headings are rows too, counted apart from commodity codes.
+    assert.equal(codes, manifest.counts.commodity_codes + (manifest.counts.chapter_99_headings ?? 0));
   });
   test(`${dir}: agreements cite known, official sources`, () => {
     const a = JSON.parse(readFileSync(join(dir, "agreements.json"), "utf8"));

@@ -31,6 +31,26 @@ file on CIRCABC) and `page` (the public tariff page for the code).
   (`counts.rates_not_read`); nothing is estimated. The manifest records the vintage of each chapter file (CBIC reuses
   chapter files from earlier compilations where a chapter did not change).
 
+### US (HTSUS) specifics
+
+- One row per declarable line of chapters 1 to 98: the 10-digit statistical reporting number (or the 8-digit subheading
+  where none exists), with the rates of its 8-digit rate line. `GEN` is the General (column 1) rate for all countries
+  except the column 2 countries of General Note 3(b) (Belarus, Cuba, North Korea, the Russian Federation), `CL2` the
+  column 2 rate for those, and one preference measure per program symbol of the Special column: `SPI` programs are
+  applied with proof of origin (FTAs, USMCA, CAFTA-DR, CBERA, CBTPA, AGOA until 31 December 2026), `SPC` are shown but
+  depend on conditions (B, C, K, L, E*, P+, S+), `SPX` are not in effect (GSP, which Congress has not renewed; the
+  Nepal program, terminated on 1 January 2026). Program countries are checked against the General Notes text at build.
+- Section 301 duties on products of China (`301`) are linked only where U.S. notes 20 and 31 to subchapter III of
+  chapter 99 enumerate the subheading or statistical number (Lists 1, 2, 3 and 4A; the four-year review headings
+  9903.91.01 to 9903.91.11 with their dates). Exclusions (9903.88.69, 9903.88.70) are a condition, not applied.
+- Not linked to goods lines: Section 232 and other chapter 99 duties whose notes define the goods by description,
+  content or origin. Chapter 99 headings are rows of `tariff-ch99` with the heading's wording; headings 9903.01 and
+  9903.02 carry a note quoting Executive Order 14389 (91 FR 9437), which ended the IEEPA duties, and 9903.03.01 to
+  9903.03.11 the HTS compiler's note that the Section 122 surcharge expired at the close of July 23, 2026. Subchapter II
+  (9902) is left out: its effective period ended on 31 December 2020.
+- `footnotes` keeps the line's HTS footnotes; rates other than the plain forms (Free, %, ¢ or $ per unit, sums of
+  those) stay text.
+
 ### EU (TARIC) specifics
 
 - One row per code declarable on the reference date, with the measures attached to the code and to every ancestor
@@ -51,10 +71,12 @@ file on CIRCABC) and `page` (the public tariff page for the code).
 |---|---|---|---|
 | `uk/2026-11-22` | United Kingdom (gb) | [UK Trade Tariff](https://www.trade-tariff.service.gov.uk/) API, HM Revenue & Customs and the Department for Business and Trade | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 | `eu/2026-11-01` | European Union (eu): the common customs tariff of the 27 member states | [TARIC](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en) monthly database extractions (reference date 2026-11-01) published by the European Commission, Directorate-General for Taxation and Customs Union, on CIRCABC (interest group "TARIC and Quota data and information"); quota volumes from the weekly report on tariff quota imports; legal act titles from the Publications Office (EUR-Lex) | © European Union. Reuse authorised provided the source is acknowledged ([Commission Decision 2011/833/EU](https://eur-lex.europa.eu/eli/dec/2011/833/oj); Commission content under [CC BY 4.0](https://commission.europa.eu/legal-notice_en)). TARIC is not legally binding: the Official Journal of the European Union is |
+| `us/2026-11-10` | United States (us): the Harmonized Tariff Schedule of the United States, 2026 HTS Revision 23 (in effect from 2026-11-10) | The U.S. International Trade Commission's [HTS](https://hts.usitc.gov/) REST export (one JSON file per chapter), with the General Notes and the chapter 99 PDF of the release (program symbols and countries; U.S. notes 20 and 31) | Works of the U.S. Government are not subject to copyright in the United States (17 U.S.C. 105). U.S. Customs and Border Protection makes the final determination of classification and duty |
 | `in/2025-06-30` | India (in): the First Schedule to the Customs Tariff Act, 1975 (import tariff), basic customs duty only | The Central Board of Indirect Taxes and Customs' compiled [Customs Tariff "Tariff (as on 30.06.2025)"](https://www.cbic.gov.in/entities/cbic-content-mst/MTcyNDYy), one PDF per chapter, read chapter by chapter: standard and preferential-area rates as printed. Not included: effective rates under exemption notifications, the Social Welfare Surcharge, AIDC, IGST, compensation cess and FTA notifications. Chapter 4's file on cbic.gov.in is an index of exemptions, not the chapter, so chapter 4 is missing | Public law (an Act of Parliament) in an official CBIC compilation; no reuse licence is stated on cbic.gov.in (the owner checks CBIC's terms). The Act as amended and the Gazette notifications are authoritative |
 
 Contains public sector information licensed under the Open Government Licence v3.0 (UK) and data from the European
-Commission's TARIC database (© European Union, reused under Commission Decision 2011/833/EU, source acknowledged). The compilation is offered under
+Commission's TARIC database (© European Union, reused under Commission Decision 2011/833/EU, source acknowledged), and the Harmonized
+Tariff Schedule of the United States published by the USITC (a work of the U.S. Government). The compilation is offered under
 CC BY 4.0 like the rest of this repository, subject to the source's own terms. Figures are as the tariff stated them on
 the folder's date; they are not a customs ruling.
 
