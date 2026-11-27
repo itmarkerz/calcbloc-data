@@ -1,6 +1,6 @@
 # Data dictionary: CalcBloc Tax Tables
 
-Version 2026.11.26 · 133 countries · 338 tables · 23,468 rows · CC BY 4.0 · Data by CalcBloc (calcbloc.com/data)
+Version 2026.11.27 · 217 countries · 422 tables · 27,052 rows · CC BY 4.0 · Data by CalcBloc (calcbloc.com/data)
 
 This file describes the columns of every CSV and JSON file in `dist/`. It is generated from the same column list as `datapackage.json`.
 
