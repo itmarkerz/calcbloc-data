@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-26",
-  "row_count": 34,
+  "last_verified": "2026-12-26",
+  "row_count": 35,
   "page_url": "https://calcbloc.com/uzbekistan/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/uzbekistan/2026",
   "sources": [
@@ -19,6 +19,11 @@
       "title": "Ўзбекистон Республикасининг Солиқ кодекси (Tax Code of the Republic of Uzbekistan), current text with the amendments of Law ЎРҚ-1108 of 25 December 2025",
       "url": "https://lex.uz/docs/4674902",
       "retrievedAt": "2026-11-26"
+    },
+    {
+      "title": "ПҚ-4086-сон 26.12.2018 (Presidential Resolution on the main macroeconomic indicators and budget parameters)",
+      "url": "https://lex.uz/docs/4131684",
+      "retrievedAt": "2026-12-26"
     }
   ],
   "licence": "CC BY 4.0",
@@ -401,6 +406,33 @@
       "source_title": "Ўзбекистон Республикасининг Солиқ кодекси (Tax Code of the Republic of Uzbekistan), current text with the amendments of Law ЎРҚ-1108 of 25 December 2025",
       "source_url": "https://lex.uz/docs/4674902",
       "retrieved_at": "2026-11-26",
+      "page_url": "https://calcbloc.com/uzbekistan/tax-tables/2026"
+    },
+    {
+      "country": "uzbekistan",
+      "country_name": "Uzbekistan",
+      "region_code": "",
+      "region_name": "",
+      "currency": "UZS",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "occupational-pension",
+      "section": "Mandatory occupational pension",
+      "group": "employer",
+      "label": "Contribution to the personal funded pension account (INPS)",
+      "from": null,
+      "to": null,
+      "rate": 0.001,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "income subject to personal income tax; the contribution is taken off the income tax (Tax Code, article 385), so it does not change take-home pay.",
+      "effective_from": "2019-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "ПҚ-4086-сон 26.12.2018 (Presidential Resolution on the main macroeconomic indicators and budget parameters)",
+      "source_url": "https://lex.uz/docs/4131684",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/uzbekistan/tax-tables/2026"
     },
     {

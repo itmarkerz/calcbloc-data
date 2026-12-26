@@ -10,7 +10,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-25",
   "row_count": 268,
   "page_url": "https://calcbloc.com/croatia/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/croatia/2026",
@@ -230,7 +230,7 @@
     {
       "title": "Carinska uprava: Visine i način obračuna trošarina: Energenti i električna energija",
       "url": "https://carina.gov.hr/pristup-informacijama/propisi-i-sporazumi/trosarinsko-postupanje/visine-i-nacin-obracuna-trosarina-posebnih-poreza/energenti-i-elektricna-energija-3632/3632",
-      "retrievedAt": "2026-11-22"
+      "retrievedAt": "2026-12-25"
     },
     {
       "title": "Carinska uprava: Visine i način obračuna trošarina / posebnih poreza: Kava i bezalkoholna pića",
@@ -6066,13 +6066,13 @@
       "value": 457.31,
       "unit": "money",
       "basis": "",
-      "note": "set by government regulation (NN 132/26); changes every few weeks",
+      "note": "regulation NN 148/26, as listed on 25 December 2026; changes every few weeks",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "Carinska uprava: Visine i način obračuna trošarina: Energenti i električna energija",
       "source_url": "https://carina.gov.hr/pristup-informacijama/propisi-i-sporazumi/trosarinsko-postupanje/visine-i-nacin-obracuna-trosarina-posebnih-poreza/energenti-i-elektricna-energija-3632/3632",
-      "retrieved_at": "2026-11-22",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026"
     },
     {
@@ -6090,16 +6090,16 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": 290,
+      "value": 360,
       "unit": "money",
       "basis": "",
-      "note": "regulation NN 129/26",
+      "note": "regulation NN 148/26, as listed on 25 December 2026; changes every few weeks",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
       "source_title": "Carinska uprava: Visine i način obračuna trošarina: Energenti i električna energija",
       "source_url": "https://carina.gov.hr/pristup-informacijama/propisi-i-sporazumi/trosarinsko-postupanje/visine-i-nacin-obracuna-trosarina-posebnih-poreza/energenti-i-elektricna-energija-3632/3632",
-      "retrieved_at": "2026-11-22",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/croatia/tax-tables/2026"
     },
     {
@@ -7251,7 +7251,7 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": "Beer €5.31 per % vol per hl; spirits €796.34 per hl of pure alcohol; cigarettes €59.10 per 1,000 + 34% of the retail price (minimum €130.60); unleaded petrol €457.31 and diesel €290.00 per 1,000 litres; soft drinks from €2.65 per hl; roasted coffee €0.80 per kg. Paid by producers and importers (passed on to consumers). Zakon o trošarinama; Zakon o posebnom porezu na kavu i bezalkoholna pića.",
+      "value": "Beer €5.31 per % vol per hl; spirits €796.34 per hl of pure alcohol; cigarettes €59.10 per 1,000 + 34% of the retail price (minimum €130.60); unleaded petrol €457.31 and diesel €360.00 per 1,000 litres (December 2026); soft drinks from €2.65 per hl; roasted coffee €0.80 per kg. Paid by producers and importers (passed on to consumers). Zakon o trošarinama; Zakon o posebnom porezu na kavu i bezalkoholna pića.",
       "unit": "text",
       "basis": "",
       "note": "Checklist item D3; detailed table: excise-environment",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27",
-  "dataset_version": "2026.11.27",
+  "generatedAt": "2026-12-26",
+  "dataset_version": "2026.12.25",
   "source": "https://calcbloc.com/data",
   "licence": "CC BY 4.0",
   "credit": "Data by CalcBloc (calcbloc.com/data)",
@@ -12,7 +12,8 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -323,11 +324,12 @@
         "us/2026/wa.json",
         "us/2026/wv.json",
         "us/2026/wi.json",
-        "us/2026/wy.json"
+        "us/2026/wy.json",
+        "us/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/us/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/us/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "http://www.cityofgadsden.com/DocumentCenter/View/752",
         "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.02.html",
@@ -498,6 +500,7 @@
         "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
         "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6369",
         "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XIII%20A",
+        "https://legis.la.gov/Legis/Law.aspx?d=101815",
         "https://legis.la.gov/Legis/ViewDocument.aspx?d=1117928",
         "https://legis.la.gov/legis/LawPrint.aspx?d=765125",
         "https://legislature.maine.gov/statutes/36/title36sec5200.html",
@@ -569,7 +572,6 @@
         "https://portal.ct.gov/opm/knowledge-base/articles/general-services/what-is-opms-role-in-property-taxes-and-refunds",
         "https://propertytax.utah.gov/",
         "https://realfile.tax.newmexico.gov/FYI-104%202026.pdf",
-        "https://remotesellers.louisiana.gov/Announcement",
         "https://revenue.delaware.gov/RTT/FHB_credit.shtml",
         "https://revenue.delaware.gov/business-tax-forms/corporate-income-tax/",
         "https://revenue.delaware.gov/business-tax-forms/exemption-certificates/",
@@ -782,10 +784,13 @@
         "https://www.ecfr.gov/current/title-31/section-1010.340",
         "https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other",
         "https://www.federalregister.gov/documents/2026/07/31/2026-15530/customs-user-fees-to-be-adjusted-for-inflation-in-fiscal-year-2027",
+        "https://www.fhfa.gov/document/d/cll/fhfa-cll-addendum-cy2027.pdf",
+        "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
         "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
         "https://www.ftb.ca.gov/file/business/tax-rates.html",
         "https://www.ftb.ca.gov/file/business/types/corporations/index.html",
         "https://www.glendale.co.us/355/Occupational-Privilege-Tax",
+        "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
         "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap34.htm",
         "https://www.grandrapidsmi.gov/departments/fiscal-services/income-tax/employers-and-withholders/income-tax-guide-for-withholders/",
         "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
@@ -809,13 +814,17 @@
         "https://www.irs.gov/individuals/international-taxpayers/foreign-housing-exclusion-or-deduction",
         "https://www.irs.gov/individuals/international-taxpayers/nra-withholding",
         "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+        "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
         "https://www.irs.gov/newsroom/qualified-business-income-deduction",
         "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf",
         "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+        "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
         "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
         "https://www.irs.gov/pub/irs-pdf/f2290.pdf",
         "https://www.irs.gov/pub/irs-pdf/f6197.pdf",
         "https://www.irs.gov/pub/irs-pdf/f720.pdf",
+        "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
         "https://www.irs.gov/pub/irs-pdf/i1099mec.pdf",
         "https://www.irs.gov/pub/irs-pdf/i1120.pdf",
         "https://www.irs.gov/pub/irs-pdf/i1120f.pdf",
@@ -1360,7 +1369,8 @@
       "currency": "CAD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -1443,15 +1453,17 @@
         "canada/2026/sk.json",
         "canada/2026/nt.json",
         "canada/2026/nu.json",
-        "canada/2026/yt.json"
+        "canada/2026/yt.json",
+        "canada/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/canada/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/canada/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://alberta.ca/system/files/sartr-land-titles-and-surveys-common-documents-fee-schedule.pdf",
         "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
         "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-2.pdf",
+        "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2027.pdf",
         "https://gov.mb.ca/finance/other/landtransfertax.html",
         "https://laws-lois.justice.gc.ca/eng/Const/page-3.html",
         "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-114.html",
@@ -1470,6 +1482,7 @@
         "https://novascotia.ca/sns/access/land/deed-transfer-property-tax.asp",
         "https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf",
         "https://nunavutlegislation.ca/en/file-download/download/public/376",
+        "https://web2.gov.mb.ca/laws/statutes/ccsm/h024.php",
         "https://www.alberta.ca/about-tax-levy-rates-prescribed-interest-rates",
         "https://www.alberta.ca/education-property-tax",
         "https://www.assembly.nl.ca/Legislation/sr/statutes/s13-2.htm",
@@ -1478,6 +1491,7 @@
         "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/74_88",
         "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
         "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf",
+        "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
         "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf",
         "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html",
         "https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/greenhouse-gas-annual-report-2024.html",
@@ -1486,16 +1500,20 @@
         "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ltn2/subject-vehicles-under-select-luxury-items-tax-act.html",
         "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
         "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
         "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4144/income-tax-guide-electing-under-section-216.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/what-when-someone-died/deemed-disposition-property.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25400-capital-gains-deduction.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/rendering-services-canada/tax-treatment-non-residents-who-perform-services-canada.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
         "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-duty/rates.html",
@@ -1511,6 +1529,7 @@
         "https://www.gov.mb.ca/finance/personal/pcredits.html",
         "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/001he.pdf",
         "https://www.gov.mb.ca/finance/taxation/taxes/retail.html",
+        "https://www.gov.nl.ca/budget/2026/what-you-need-to-know/a-plan-for-lower-taxes/",
         "https://www.gov.nl.ca/fin/tax-programs-incentives/business/education/",
         "https://www.gov.nl.ca/mca/",
         "https://www.isc.ca/LandTitles/Pages/LandTitlesFees.aspx",
@@ -1523,8 +1542,10 @@
         "https://www.ontario.ca/document/non-resident-speculation-tax",
         "https://www.ontario.ca/laws/regulation/980400",
         "https://www.ontario.ca/page/estate-administration-tax",
+        "https://www.ontario.ca/page/ontario-dividend-tax-credit",
         "https://www.princeedwardisland.ca/en/topic/real-property-transfer-tax",
         "https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf",
+        "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/revenu-maximal-assurable",
         "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/taux-cotisations",
         "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
         "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures",
@@ -1540,6 +1561,7 @@
         "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
         "https://www2.gnb.ca/content/gnb/en/departments/finance/taxes/real_property.html",
         "https://www2.gov.bc.ca/gov/content/taxes/employer-health-tax/employer-health-tax-overview",
+        "https://www2.gov.bc.ca/gov/content/taxes/employer-health-tax/employer-health-tax-overview/eht-charitable-nonprofit",
         "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst",
         "https://yukon.ca/en/find-out-land-titles-fees"
       ],
@@ -1552,21 +1574,26 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "ireland/2026.json"
+        "ireland/2026.json",
+        "ireland/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/ireland/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/ireland/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://assets.gov.ie/static/documents/cb168977/PRSI_C20260116_Contribution_Rates_and_User_Guide_-_SW_14_-_English_Version_-_January_2026_.pdf-web.pdf",
+        "https://assets.gov.ie/static/documents/e245c4dc/MyFutureFund_Employer_Handbook.pdf",
         "https://assets.gov.ie/static/documents/motor-tax-rates-01-january-2021.pdf",
         "https://revisedacts.lawreform.ie/eli/2012/act/52/revised/en/html",
         "https://www.gov.ie/en/department-of-culture-communications-and-sport/services/buy-a-television-licence/",
         "https://www.gov.ie/en/department-of-social-protection/publications/auto-enrolment-retirement-savings-system-for-employers/",
+        "https://www.irishstatutebook.ie/eli/2024/act/24/enacted/en/print",
+        "https://www.irishstatutebook.ie/eli/2026/si/533/made/en/print",
         "https://www.revenue.ie/en/additional-incomes/dirt/what-dirt-rate-is-applicable.aspx",
         "https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/basis-of-charge.aspx",
         "https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/index.aspx",
@@ -1598,6 +1625,7 @@
         "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/special-assignee-relief-programme/how-do-you-calculate-how-much-relief-is-due.aspx",
         "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/special-assignee-relief-programme/what-are-the-conditions-to-qualify.aspx",
         "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-a-room-relief/index.aspx",
+        "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/how-much-claim.aspx",
         "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
         "https://www.revenue.ie/en/property/local-property-tax/lpt-liability/who-liable-lpt.aspx",
         "https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx",
@@ -1618,7 +1646,8 @@
         "https://www.revenue.ie/en/vat/accounting-for-vat/accounting-for-vat-on-moneys-received/who-can-opt-moneys-received-basis.aspx",
         "https://www.revenue.ie/en/vat/vat-rates/search-vat-rates/current-vat-rates.aspx",
         "https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/persons-required-register-goods-services-abroad.aspx",
-        "https://www.revenue.ie/en/vrt/calculating-vrt/applying-tax.aspx"
+        "https://www.revenue.ie/en/vrt/calculating-vrt/applying-tax.aspx",
+        "https://www.workplacerelations.ie/en/what_you_should_know/hours-and-wages/national-minimum-wage/"
       ],
       "rowCount": 240,
       "underReviewRows": 3
@@ -1695,7 +1724,7 @@
         "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
         "https://zotax.nic.in/files/tax_schedules/Final%20Profession%20Tax%20Slab%202024.pdf"
       ],
-      "rowCount": 397,
+      "rowCount": 398,
       "underReviewRows": 24
     },
     {
@@ -1704,15 +1733,17 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "germany/2026.json"
+        "germany/2026.json",
+        "germany/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/germany/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/germany/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://bravors.brandenburg.de/gesetze/mdf_2015",
         "https://buerger.sachsen-anhalt.de/detail?pstId=9392869",
@@ -1732,7 +1763,9 @@
         "https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler-/faq-steuern/artikel.9062.php",
         "https://www.bmf-steuerrechner.de/bl/bl2026/eingabeformbl2026.xhtml",
         "https://www.bundesanzeiger.de/pub/publication/oUJYVk8GYRXybnb9Y4h/content/oUJYVk8GYRXybnb9Y4h/BAnz%20AT%2010.11.2025%20B7.pdf",
+        "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2026-12-04-berechnung-ermittlung-LSt-ab-Januar-2027.pdf?__blob=publicationFile&v=3",
         "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/04/2026-04-01-senkung-der-luftverkehrsteuer.html",
+        "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html",
         "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2021/bvg21-069.html",
         "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_369_712.html",
         "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/Gleitzone-Uebergangsbereich/uebergangsbereich_gleitzone.html",
@@ -1755,6 +1788,7 @@
         "https://www.gesetze-im-internet.de/erbstg_1974/__16.html",
         "https://www.gesetze-im-internet.de/erbstg_1974/__19.html",
         "https://www.gesetze-im-internet.de/estg/__1.html",
+        "https://www.gesetze-im-internet.de/estg/__10c.html",
         "https://www.gesetze-im-internet.de/estg/__17.html",
         "https://www.gesetze-im-internet.de/estg/__18.html",
         "https://www.gesetze-im-internet.de/estg/__19.html",
@@ -1762,10 +1796,14 @@
         "https://www.gesetze-im-internet.de/estg/__21.html",
         "https://www.gesetze-im-internet.de/estg/__22.html",
         "https://www.gesetze-im-internet.de/estg/__23.html",
+        "https://www.gesetze-im-internet.de/estg/__24a.html",
+        "https://www.gesetze-im-internet.de/estg/__24b.html",
         "https://www.gesetze-im-internet.de/estg/__32.html",
         "https://www.gesetze-im-internet.de/estg/__32a.html",
         "https://www.gesetze-im-internet.de/estg/__32d.html",
+        "https://www.gesetze-im-internet.de/estg/__34.html",
         "https://www.gesetze-im-internet.de/estg/__38b.html",
+        "https://www.gesetze-im-internet.de/estg/__39b.html",
         "https://www.gesetze-im-internet.de/estg/__43.html",
         "https://www.gesetze-im-internet.de/estg/__43a.html",
         "https://www.gesetze-im-internet.de/estg/__48.html",
@@ -1785,12 +1823,19 @@
         "https://www.gesetze-im-internet.de/ksvg/__1.html",
         "https://www.gesetze-im-internet.de/ksvg/__3.html",
         "https://www.gesetze-im-internet.de/luftvstg/__11.html",
+        "https://www.gesetze-im-internet.de/milov5/__1.html",
         "https://www.gesetze-im-internet.de/minstg/BJNR18D0B0023.html",
         "https://www.gesetze-im-internet.de/pbav_2025/BJNR1BE0A0024.html",
         "https://www.gesetze-im-internet.de/rvbeitrsbek_2026/BJNR1230A0025.html",
+        "https://www.gesetze-im-internet.de/rvbeitrsbek_2027/RVBeitrSBek_2027.pdf",
+        "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+        "https://www.gesetze-im-internet.de/sgb_11/__58.html",
         "https://www.gesetze-im-internet.de/sgb_3/__341.html",
+        "https://www.gesetze-im-internet.de/sgb_4/__20.html",
+        "https://www.gesetze-im-internet.de/sgb_4/__23a.html",
         "https://www.gesetze-im-internet.de/sgb_4/__7.html",
         "https://www.gesetze-im-internet.de/sgb_5/__240.html",
+        "https://www.gesetze-im-internet.de/sgb_5/__241.html",
         "https://www.gesetze-im-internet.de/sgb_6/__2.html",
         "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
         "https://www.gesetze-im-internet.de/solzg_1995/__4.html",
@@ -1808,6 +1853,12 @@
         "https://www.knappschaft.de/shareddocs/downloads/broschueren-listen-berichte/groessen-kv-12256.pdf?__blob=publicationFile",
         "https://www.lfst.bayern.de/steuerinfos/haeufig-gestellte-fragen/grunderwerbsteuer",
         "https://www.minijob-zentrale.de/DE/fuer-gewerbetreibende/abgaben-und-steuern/detailseite",
+        "https://www.recht.bund.de/bgbl/1/2026/228/regelungstext.pdf?__blob=publicationFile&v=1",
+        "https://www.recht.bund.de/bgbl/1/2026/262/regelungstext.pdf?__blob=publicationFile&v=1",
+        "https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile&v=1",
+        "https://www.recht.bund.de/bgbl/1/2026/393/regelungstext.pdf?__blob=publicationFile&v=1",
+        "https://www.recht.bund.de/bgbl/1/2026/408/regelungstext.pdf?__blob=publicationFile&v=1",
+        "https://www.recht.bund.de/bgbl/1/2026/411/regelungstext.pdf?__blob=publicationFile&v=1",
         "https://www.recht.bund.de/eli/bund/bgbl-1/2026/197",
         "https://www.revosax.sachsen.de/vorschrift/19470-Saechsisches-Grundsteuermesszahlengesetz-",
         "https://www.revosax.sachsen.de/vorschrift/19800-Saechsisches-Grunderwerbsteuersatzgesetz",
@@ -1827,7 +1878,8 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -1958,11 +2010,12 @@
         "spain/2026/bi.json",
         "spain/2026/gi.json",
         "spain/2026/al.json",
-        "spain/2026/nc.json"
+        "spain/2026/nc.json",
+        "spain/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/spain/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/spain/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf",
@@ -1974,6 +2027,7 @@
         "https://sede.agenciatributaria.gob.es/Sede/empresarios-individuales-profesionales/contribuyentes-modulos/quien-se-aplica/irpf.html",
         "https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/franquicias-tabaco-alcohol-otras-mercancias.html",
         "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf",
+        "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2027/ALGORITMO_2027.pdf",
         "https://sede.hacienda.gob.es/es-es/procedimientos/paginas/default?procAdminId=138",
         "https://web.araba.eus/documents/d/araba/indice_norma-foral-itp-ajd-cas-2-pdf",
         "https://web.araba.eus/documents/d/araba/indice_norma-foral_irpf_cas-4-pdf",
@@ -2014,6 +2068,7 @@
         "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2015-945",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750",
@@ -2023,13 +2078,21 @@
         "https://www.boe.es/buscar/act.php?id=BOE-A-2020-12355",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2020-12356",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17915",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2022-12482",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22684",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26694",
         "https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24701",
         "https://www.boe.es/buscar/act.php?id=BON-n-1999-90001",
         "https://www.boe.es/buscar/act.php?id=BON-n-2008-90013",
         "https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19331",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7296",
         "https://www.gipuzkoa.eus/documents/2456431/2530214/NF%2B18-1987-2011-1.pdf/32b8a85c-4d4f-68b7-062b-7f4bf1d9fabf",
         "https://www.gipuzkoa.eus/documents/2456431/6152795/NF+2-2014+%282018-2%29.pdf/455bab18-3572-b107-d24c-199d86f7bfff"
@@ -2043,17 +2106,21 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "netherlands/2026.json"
+        "netherlands/2026.json",
+        "netherlands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/netherlands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/netherlands/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
+        "https://download.belastingdienst.nl/belastingdienst/dl/rekenhulpen/loonheffing/2027/v01/pdf/wit_bb_nl_std_20270101.pdf",
         "https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2026-lh2091b64fd.pdf",
+        "https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2027-lh2091b71fd.pdf",
         "https://download.belastingdienst.nl/belastingdienst/docs/handboek-loonheffingen-lh0221t62fd.pdf",
         "https://ind.nl/en/forms/3086.pdf",
         "https://ind.nl/en/residence-permits/work/self-employed-person",
@@ -2086,6 +2153,10 @@
         "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/inkomensafhankelijke_bijdrage_zorgverzekeringswet",
         "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/premie_volksverzekeringen",
         "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland",
+        "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/inkomensafhankelijke_bijdrage_zorgverzekeringswet",
+        "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/ondernemersaftrek_en_investeringsaftrek",
+        "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/premie_volksverzekeringen",
+        "https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/afbouw-tarief-aftrekposten-bij-hoog-inkomen",
         "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/geen-nieuwe-modelovereenkomsten-meer",
         "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/handhaving",
         "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/wanneer-is-sprake-van-loondienst",
@@ -2100,15 +2171,20 @@
         "https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting",
         "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait",
         "https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tarieven-schenkbelasting",
+        "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
         "https://www.douane.nl/en/themes/travel-and-holiday/purchases-abroad/",
         "https://www.douane.nl/en/themes/travel-and-holiday/purchases-abroad/cigarettes-or-tobacco/",
         "https://www.douane.nl/en/themes/travel-and-holiday/restricted-prohibited-to-import-or-export/cash-and-gold/",
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/belangrijkste-belastingwijzigingen-2027",
+        "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huis-kopen/vrijstelling-overdrachtsbelasting",
+        "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/vakantiedagen-en-vakantiegeld/hoe-hoog-is-mijn-vakantiegeld",
         "https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/vraag-en-antwoord/accijns-betalen",
         "https://www.rijksoverheid.nl/onderwerpen/duurzame-economie/verduurzaming-industrie/co2-heffing-industrie",
         "https://www.rijksoverheid.nl/onderwerpen/gemeenten/vraag-en-antwoord/welke-belastingen-heft-de-gemeente",
         "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/soorten-inkomstenbelasting",
         "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
         "https://www.rijksoverheid.nl/themas/werk/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+        "https://www.rijksoverheid.nl/themas/werk/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
         "https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A36912"
       ],
       "rowCount": 210,
@@ -2120,15 +2196,17 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "france/2026.json"
+        "france/2026.json",
+        "france/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/france/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/france/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://bofip.impots.gouv.fr/bofip/11255-PGP.html/identifiant=BOI-BAREME-000037-20260706",
         "https://bofip.impots.gouv.fr/bofip/13631-PGP.html/identifiant=BOI-BAREME-000043-20260402",
@@ -2140,7 +2218,10 @@
         "https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701",
         "https://bofip.impots.gouv.fr/doctrine/pgp/343-PGP",
         "https://bofip.impots.gouv.fr/doctrine/pgp/4618-PGP",
+        "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires",
         "https://code.travail.gouv.fr/code-du-travail/l1254-2",
+        "https://entreprendre.service-public.gouv.fr/actualites/A19175",
+        "https://entreprendre.service-public.gouv.fr/actualites/A19192",
         "https://entreprendre.service-public.gouv.fr/vosdroits/F22576",
         "https://entreprendre.service-public.gouv.fr/vosdroits/F23510",
         "https://entreprendre.service-public.gouv.fr/vosdroits/F23546",
@@ -2193,7 +2274,7 @@
         "https://www.legifrance.gouv.fr/conv_coll/id/KALIARTI000051474222/?idConteneur=KALICONT000051488446",
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053228984",
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054248488",
-        "https://www.service-public.fr/particuliers/vosdroits/F2300",
+        "https://www.service-public.gouv.fr/entreprendre/actualites/A15386?profil=societe",
         "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864",
         "https://www.service-public.gouv.fr/particuliers/vosdroits/F138",
         "https://www.service-public.gouv.fr/particuliers/vosdroits/F14203",
@@ -2221,15 +2302,17 @@
       "currency": "SGD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "singapore/2026.json"
+        "singapore/2026.json",
+        "singapore/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/singapore/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/singapore/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://isomer-user-content.by.gov.sg/174/fcbe28a5-ec67-4fd9-85b1-e1ed4171d488/List%20Of%20Dutiable%20Goods.pdf",
         "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/tax-structure.html",
@@ -2251,6 +2334,7 @@
         "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/consumers-importing-goods-into-singapore",
         "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/gst-on-imported-low-value-goods",
         "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst",
+        "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs",
         "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
         "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-relief-for-self-employed-employee-who-is-also-self-employed",
         "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
@@ -2279,6 +2363,7 @@
         "https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-professional-(consultant-trainer-coach-etc-)/treatment-of-income-for-non-resident-professional",
         "https://www.mom.gov.sg/employment-practices/contract-of-service/what-is-a-contract-of-service",
         "https://www.mom.gov.sg/employment-practices/platform-workers-act/platform-worker",
+        "https://www.mom.gov.sg/newsroom/press-releases/2026/0303-partnering-businesses-and-workers-to-thrive-in-a-changed-world",
         "https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility",
         "https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements",
         "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/construction-sector-requirements",
@@ -2492,7 +2577,7 @@
       ],
       "pageUrl": "https://calcbloc.com/italy/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/italy/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ambankara.esteri.it/wp-content/uploads/2026/05/06_RESIDENZA-ELETTIVA_.pdf",
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
@@ -2652,7 +2737,7 @@
       ],
       "pageUrl": "https://calcbloc.com/portugal/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/portugal/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://at.madeira.gov.pt/ficheiros/IISerie-013-2026-01-20Supl4.pdf",
         "https://at.madeira.gov.pt/ficheiros/Portaria_480_A_2025_1%5B1%5D.pdf",
@@ -2665,6 +2750,7 @@
         "https://files.diariodarepublica.pt/1s/2009/02/03000/0092601029.pdf",
         "https://files.diariodarepublica.pt/1s/2023/04/06600/0000200085.pdf",
         "https://files.diariodarepublica.pt/1s/2026/11/21400/0000500006.pdf",
+        "https://files.diariodarepublica.pt/1s/2026/12/23501/0000200003.pdf",
         "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf",
         "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANA.PDF",
         "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF",
@@ -2725,7 +2811,8 @@
       "currency": "CHF",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -2886,11 +2973,12 @@
         "switzerland/2026/vs.json",
         "switzerland/2026/ne.json",
         "switzerland/2026/ge.json",
-        "switzerland/2026/ju.json"
+        "switzerland/2026/ju.json",
+        "switzerland/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/switzerland/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/switzerland/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ai.clex.ch/app/de/texts_of_law/640.000",
         "https://ar.clex.ch/app/de/texts_of_law/621.11",
@@ -2908,6 +2996,7 @@
         "https://m4.ti.ch/fileadmin/POTERI/GC/allegati/rapporti/29926_8163%20R.pdf",
         "https://srl.lu.ch/app/de/texts_of_law/645",
         "https://www.admin.ch/de/newnsb/yGTqBPowRqyVh0zPokW-q",
+        "https://www.ahv-iv.ch/p/1.2027.d",
         "https://www.ahv-iv.ch/p/2.01.d",
         "https://www.ahv-iv.ch/p/2.02.d",
         "https://www.ahv-iv.ch/p/2.07.d",
@@ -2920,11 +3009,15 @@
         "https://www.bazg.admin.ch/de/wertfreigrenze-mehrwertsteuer-einreise-150-franken",
         "https://www.belex.sites.be.ch/app/de/texts_of_law/215.326.2",
         "https://www.bs.ch/wsu/awa/arbeitsbeziehungen/loehne/mindestlohn/haeufige-fragen-zum-kantonalen-mindestlohn-faq",
+        "https://www.bsv.admin.ch/dam/de/sd-web/GZplHByBJoFc/Internet_Masszahlenarticles_26_27_d.pdf",
         "https://www.bsv.admin.ch/dam/de/sd-web/pOeFN0JP-S5E/uebersicht-schweizerische-soziale-sicherheit.pdf",
         "https://www.bsv.admin.ch/dam/de/sd-web/sAgdISSXenMT/d_Betr%C3%A4ge%202026.pdf",
+        "https://www.bsv.admin.ch/de/altersvorsorge-beruflichen-vorsorge",
+        "https://www.elcom.admin.ch/de/newnsb/1miE201yRzoA",
         "https://www.elcom.admin.ch/de/newnsb/8nuE_fvwnfqCu8OHNOwKu",
         "https://www.estv.admin.ch/dam/de/sd-web/4oSgyA16UbBY/steuerfuesse-jp-1995-2026.xlsx",
         "https://www.estv.admin.ch/dam/de/sd-web/FZNWlk7WvHJA/steuerfuesse-np-1995-2026.xlsx",
+        "https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf",
         "https://www.estv.admin.ch/dam/de/sd-web/vFK3ntWLQ4s4/2-215-D-2025-d.pdf",
         "https://www.estv.admin.ch/de/ergaenzungssteuer",
         "https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz",
@@ -2970,7 +3063,8 @@
         "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/fza/20220403-rs-homeoffice-fza-drittstaaten.pdf.download.pdf/20220403-rs-homeoffice-fza-drittstaaten-d.pdf",
         "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
         "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html",
-        "https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-societes/les-impots/transferts-immobiliers"
+        "https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-societes/les-impots/transferts-immobiliers",
+        "https://www.zh.ch/de/steuern-finanzen/steuern/steuerstatistiken/aktuelle-gemeinde-steuerfuesse.html"
       ],
       "rowCount": 319,
       "underReviewRows": 2
@@ -2981,7 +3075,8 @@
       "currency": "DKK",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -3016,11 +3111,12 @@
         "denmark/2026/sjaelland.json",
         "denmark/2026/syddanmark.json",
         "denmark/2026/midtjylland.json",
-        "denmark/2026/nordjylland.json"
+        "denmark/2026/nordjylland.json",
+        "denmark/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/denmark/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/denmark/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://info.skat.dk/data.aspx?oid=2048530",
         "https://lifeindenmark.borger.dk/working/work-rights/working-conditions/pay",
@@ -3032,6 +3128,7 @@
         "https://skat.dk/erhverv/selskaber-fonde-og-foreninger/selskaber-og-fonde/global-minimumsskat-for-store-koncerner-globe",
         "https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx",
         "https://svmn.dk/media/Skatteministeriet/Dokumenter/PDF'er/skatteberegningsreglerne_2.pdf",
+        "https://svmn.dk/media/edpptjbc/kommuneskattesatser_2027.xlsx",
         "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/arbejdsmarkedsbidragsloven",
         "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/boafgiftsloven",
         "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/chokoladeafgiftsloven",
@@ -3053,6 +3150,7 @@
         "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/vaegtafgiftsloven",
         "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/virksomhedsskatteloven",
         "https://svmn.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatter-gennemsnitsprocenten-i-2026",
+        "https://svmn.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatter-gennemsnitsprocenten-i-2027",
         "https://toldst.dk/borger/internethandel/internethandel-uden-for-eu",
         "https://toldst.dk/borger/internethandel/nyt-gebyr-paa-e-handelsvarer-fra-lande-uden-for-eu",
         "https://toldst.dk/borger/rejser",
@@ -3074,7 +3172,8 @@
       "currency": "SEK",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -3205,11 +3304,12 @@
         "sweden/2026/y.json",
         "sweden/2026/z.json",
         "sweden/2026/ac.json",
-        "sweden/2026/bd.json"
+        "sweden/2026/bd.json",
+        "sweden/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/sweden/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/sweden/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://data.riksdagen.se/dokument/H712819.html",
         "https://data.riksdagen.se/dokument/HEB320.html",
@@ -3227,8 +3327,10 @@
         "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/",
         "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2007460-om-skatt-pa-trafikforsakringspremie_sfs-2007-460/",
         "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/statistiknyhet/kommunalskatterna-2026/",
+        "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/statistiknyhet/kommunalskatterna-2027/",
         "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/",
         "https://www.skatteverket.se/download/18.1522bf3f19aea8075ba55c/1766385913260/teknisk-beskrivning-skv-433-2026-utgava-36.pdf",
+        "https://www.skatteverket.se/download/18.57256371a2661eba5b44a/1797273848289/teknisk-beskrivning-skv-433-2027-utgava-37.pdf",
         "https://www.skatteverket.se/foretag/arbetsgivare/arbetsgivaravgifterochskatteavdrag/skatteavdrag/skatteavdragmed30procent.4.5c1163881590be297b511bc9.html",
         "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/enskildnaringsverksamhet/egenavgifterochsarskildloneskatt.4.361dc8c15312eff6fd1f678.html",
         "https://www.skatteverket.se/foretag/drivaforetag/startaochregistrera/fochfaskatt.4.58d555751259e4d661680006355.html",
@@ -3245,6 +3347,7 @@
         "https://www.skatteverket.se/privat/fastigheterochbostad/fastighetsavgiftochfastighetsskatt.4.69ef368911e1304a625800013531.html",
         "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/hyrautprivatbostadbostadsrattsmahusochhyresratt.4.233f91f71260075abe8800033479.html",
         "https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.4.1522bf3f19aea8075ba21.html",
+        "https://www.skatteverket.se/privat/skatter/beloppochprocent/2027",
         "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0101/BegrochKyrkoavg2000/",
         "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/fordonsskatt/skattens-storlek/",
         "https://www.tullverket.se/en/startpage/private/travelling/bringinggoodswhentravelling/buyingalcoholwhentravelling.4.311bf4f016e69d6ea0d5e0.html",
@@ -3263,15 +3366,17 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "austria/2026.json"
+        "austria/2026.json",
+        "austria/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/austria/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/austria/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://findok.bmf.gv.at/findok/iwg/84/84040/84040.1.pdf",
         "https://ris.bka.gv.at/eli/bgbl/1984/501/A1P25a/NOR40260995",
@@ -3286,6 +3391,7 @@
         "https://ris.bka.gv.at/eli/bgbl/1988/401/P22/NOR40269396",
         "https://ris.bka.gv.at/eli/bgbl/1994/663/P6/NOR40273856",
         "https://ris.bka.gv.at/eli/bgbl/ii/2001/417/P1/NOR40274882",
+        "https://www.bmf.gv.at/dam/jcr:0be4f02c-121a-4dc8-a144-ac0d622e24e0/BGBLA_2026_II_260.2026-08-31-15-51-44.pdf",
         "https://www.bmf.gv.at/dam/jcr:436f8c01-38e0-41bf-b904-c0e62a862bf1/251117_Steuerbuch2026_DE_BF.pdf",
         "https://www.bmf.gv.at/themen/klimapolitik/carbon-markets/nationales-emissionszertifikatehandelsgesetz-2022-NEHG-2022/entwicklung-und-handelsphasen.html",
         "https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/dienstvertrag-freier-dienstvertrag-werkvertrag/merkmale-dienstverhaeltnis.html",
@@ -3318,11 +3424,14 @@
         "https://www.oesterreich.gv.at/de/lexicon/E/Seite.991707",
         "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/5/Seite.180303",
         "https://www.parlament.gv.at/dokument/XXIV/AB/14757/fnameorig_319448.html",
+        "https://www.parlament.gv.at/dokument/XXVIII/BNR/198/fnameorig_1770846.html",
+        "https://www.pv.at/cdscontent/load?contentid=10008.781990&version=1713328925",
         "https://www.ris.bka.gv.at/eli/bgbl/1955/189/P412a/NOR40211138",
         "https://www.ris.bka.gv.at/eli/bgbl/1961/194/P26/NOR12043723",
         "https://www.sozialministerium.gv.at/Themen/Arbeit/Arbeitsrecht/Entlohnung/Mindestlohn-in-OE.html",
         "https://www.svs.at/cdscontent/?contentid=10007.816638&portal=svsportal",
         "https://www.svs.at/cdscontent/?contentid=10007.816718&portal=svsportal",
+        "https://www.svs.at/cdscontent/?contentid=10007.914499&portal=svsportal",
         "https://www.usp.gv.at/steuern-finanzen/weitere-steuern-und-abgaben/digitalsteuergesetz.html",
         "https://www.usp.gv.at/steuern-finanzen/weitere-steuern-und-abgaben/flugabgabe.html",
         "https://www.usp.gv.at/steuern-finanzen/weitere-steuern-und-abgaben/verbrauchsteuern_und_energieabgaben/alkoholsteuer.html",
@@ -3350,15 +3459,17 @@
       "currency": "PLN",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "poland/2026.json"
+        "poland/2026.json",
+        "poland/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/poland/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/poland/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://api.sejm.gov.pl/eli/acts/DU/1950/87/text.html",
         "https://api.sejm.gov.pl/eli/acts/DU/2026/1252/text.pdf",
@@ -3399,6 +3510,23 @@
         "https://ext-isztar4.mf.gov.pl/taryfa_celna/",
         "https://monitorpolski.gov.pl/M2025000072601.pdf",
         "https://monitorpolski.gov.pl/M2025000127401.pdf",
+        "https://podatki.gov.pl/en/cross-border-commuters",
+        "https://podatki.gov.pl/media/mempfmgk/stawki-podatku-akcyzowego-od-1-stycznia-2026-pl.docx",
+        "https://podatki.gov.pl/podatki-firmowe/pit/stawki-i-limity",
+        "https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-najmu",
+        "https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-pracy",
+        "https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-praw-autorskich",
+        "https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-umowy-zlecenia-lub-o-dzielo",
+        "https://podatki.gov.pl/podatki-osobiste/pit/stawki-i-limity",
+        "https://podatki.gov.pl/podatki-osobiste/sd/stawki-i-limity",
+        "https://podatki.gov.pl/ulgi-i-odliczenia/odliczenie-skladek-na-ubezpieczenie-zdrowotne-pit",
+        "https://podatki.gov.pl/ulgi-i-odliczenia/ulga-dla-mlodych-pit",
+        "https://www.biznes.gov.pl/pl/portal/00246",
+        "https://www.biznes.gov.pl/pl/portal/00251",
+        "https://www.biznes.gov.pl/pl/portal/00254",
+        "https://www.biznes.gov.pl/pl/portal/00263",
+        "https://www.biznes.gov.pl/pl/portal/00286",
+        "https://www.biznes.gov.pl/pl/portal/0083",
         "https://www.gov.pl/attachment/c72bfd02-6133-4e15-a439-cb0d3f11d53b",
         "https://www.gov.pl/web/poland-businessharbour-en/it-specialist",
         "https://www.zus.pl/baza-wiedzy/skladki-wskazniki-odsetki/skladki/wysokosc-skladek-na-ubezpieczenia-spoleczne"
@@ -3539,20 +3667,24 @@
       "currency": "NOK",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "norway/2026.json"
+        "norway/2026.json",
+        "norway/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/norway/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/norway/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://kartverket.no/en/about-kartverket/faq",
         "https://lovdata.no/dokument/NL/lov/1975-06-06-29",
         "https://lovdata.no/dokument/NL/lov/1992-12-04-127",
         "https://lovdata.no/dokument/NL/lov/1995-02-24-12",
+        "https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A710-11",
+        "https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A715-5",
         "https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A718-2",
         "https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A77-2",
         "https://lovdata.no/dokument/NL/lov/2005-12-21-124",
@@ -3560,6 +3692,17 @@
         "https://lovdata.no/dokument/NL/lov/2020-04-24-31",
         "https://lovdata.no/dokument/STV/forskrift/2025-12-18-2747",
         "https://lovdata.no/dokument/STV/forskrift/2025-12-18-2748",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2922",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2923",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2926",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2927",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2928",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2930",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2931",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2936",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2939",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2941",
+        "https://lovdata.no/dokument/STV/forskrift/2026-12-14-2949",
         "https://stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2024-2025/vedtak-202425-110/",
         "https://toll.no/no/varer/alkohol-og-tobakk/kvote/",
         "https://www.arbeidstilsynet.no/en/pay-and-engagement-of-employees/pay-and-minimum-rates-of-pay/minimum-wage/",
@@ -3606,7 +3749,8 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -3725,11 +3869,12 @@
         "finland/2026/north-ostrobothnia.json",
         "finland/2026/kainuu.json",
         "finland/2026/lapland.json",
-        "finland/2026/aland.json"
+        "finland/2026/aland.json",
+        "finland/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/finland/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/finland/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
@@ -3737,9 +3882,14 @@
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382",
         "https://www.eduskunta.fi/pdf/EV+120/2025",
+        "https://www.eduskunta.fi/pdf/EV+157/2026",
+        "https://www.eduskunta.fi/pdf/EV+160/2026",
+        "https://www.eduskunta.fi/pdf/EV+161/2026",
+        "https://www.eduskunta.fi/pdf/EV+189/2026",
         "https://www.eduskunta.fi/riksdagshandlingar/SSS+54/2020",
         "https://www.eduskunta.fi/valtiopaivaasiakirjat/VaVM+15/2022",
         "https://www.etk.fi/ajankohtaista/tyoelakemaksut-vuonna-2026/",
+        "https://www.etk.fi/ajankohtaista/tyoelakemaksut-vuonna-2027/",
         "https://www.etk.fi/en/finnish-pension-system/pensions/pension-coverage-and-insurance/faqs-on-yel-insurance/",
         "https://www.finlex.fi/fi/lainsaadanto/2001/55",
         "https://www.finlex.fi/fi/lainsaadanto/2004/301",
@@ -3777,7 +3927,9 @@
         "https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/verokortti/veroprosentti-ja-tuloraja/veroperusteet/",
         "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/49038/verotettavan-tulon-laskeminen-henkiloverotuksessa9/",
         "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47363/verohallinnon-paatos-ennakonpidatysprosenttien-laskentaperusteista-palkkatuloa-varten-ja-ennakonkannossa-maarattavan-ennakkoveron-laskentaperusteista-vuodelle-2026/",
+        "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47363/verohallinnon-paatos-ennakonpidatysprosenttien-laskentaperusteista-palkkatuloa-varten-ja-ennakonkannossa-maarattavan-ennakkoveron-laskentaperusteista-vuodelle-2027/",
         "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/",
+        "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2027/",
         "https://www.vero.fi/yritykset-ja-yhteisot/tietoa-yritysverotuksesta/yritys_tyonantajana/sosiaalivakuutusmaksut/",
         "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/yritys_tyonantajana/sosiaalivakuutusmaksut/"
       ],
@@ -3790,15 +3942,17 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "slovenia/2026.json"
+        "slovenia/2026.json",
+        "slovenia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/slovenia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/slovenia/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
@@ -3831,6 +3985,7 @@
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Dohodek_iz_kapitala/Opis/Obresti_dividende_in_dobicek_iz_kapitala.doc",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Dohodek_iz_zaposlitve/Opis/Drugo_pogodbeno_razmerje.docx",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Letna_odmera_dohodnine/Opis/Lestvica_za_leto_2026.docx",
+        "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Letna_odmera_dohodnine/Opis/Lestvica_za_leto_2027.docx",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Mednarodno_obdavcenje/Opis/Brosura_Mednarodna_obdavcitev_posameznikov.docx",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Mednarodno_obdavcenje/Opis/Dividende_obresti_in_premozenjske_pravice.docx",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Mednarodno_obdavcenje/Opis/Obdavcitev_tujcev_z_dovoljenjem_za_zacasno_prebivanje_za_digitalnega_nomada_po_ZDoh-2_in_mednarodnih_pogodbah.doc",
@@ -3838,6 +3993,7 @@
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Brosura_o_placevanju_prispevkov_za_socialno_varnost.doc",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Obvezni_zdravstveni_prispevek_-_OZP.docx",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Pavsalni_prispevki_2026.docx",
+        "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Pavsalni_prispevki_2027.docx",
         "https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Samozaposleni/SZ_10_2026.xlsx",
         "https://www.fu.gov.si/podrocja/",
         "https://www.gov.si/assets/ministrstva/MNZJU/MJU/ZUP/Taksna-tarifa-priloga-Zakona-o-upravnih-taksah-v2.pdf",
@@ -3857,15 +4013,17 @@
       "currency": "RON",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "romania/2026.json"
+        "romania/2026.json",
+        "romania/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/romania/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/romania/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
@@ -3874,6 +4032,7 @@
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382",
         "https://igi.mai.gov.ro/wp-content/uploads/2026/04/ORDONANTA-DE-URGENTA-nr.-194-din-12-decembrie-2002.pdf",
+        "https://mfinante.gov.ro/static/10/Mfp/transparenta/proiectbuget2027/raportproiectlegeabugetuluidestat2027.pdf",
         "https://senat.ro/legis/PDF/2016/16L570FP.pdf",
         "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm",
         "https://static.anaf.ro/static/10/Anaf/legislatie/HG_146_2026.pdf",
@@ -3892,20 +4051,25 @@
       "currency": "HUF",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "hungary/2026.json"
+        "hungary/2026.json",
+        "hungary/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/hungary/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/hungary/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://eur-lex.europa.eu/eli/dir/2007/74/oj/eng",
         "https://eur-lex.europa.eu/eli/reg/2018/1672/oj/eng",
         "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382",
         "https://kormanyhivatalok.hu/sites/default/files/2026-02/mennyi-is-2026-ban.pdf",
         "https://nav.gov.hu/Elethelyzetek-adozasa/nyugdijas-evek/Nyugdij-melletti-munkavallalas",
         "https://nav.gov.hu/Elethelyzetek-adozasa/vagyonugyek/Lakaskiadas",
@@ -3921,28 +4085,41 @@
         "https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/nezzen-utana/inf_fuz/2026/92.-Kisvallalati-ado-szabalyozasa-2026.-05.-18",
         "https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/nezzen-utana/inf_fuz/2026/94.-a-rehabilitacios-hozzajarulas-2026.-01.-12",
         "https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/nezzen-utana/inf_fuz/2026/99.-Kisadozo-vallalkozok-teteles-adoja-kata-2026.-02.-20",
+        "https://nav.gov.hu/print/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/jovedeki-ado/adomertek",
         "https://nav.gov.hu/print/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/jovedeki-ado/adomertek/adomertekek",
+        "https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/belfoldi-gepjarmuado/belfoldi-gepjarmuado-2027",
         "https://njt.jog.gov.hu/jogszabaly/1990-100-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/1990-100-00-00.101",
         "https://njt.jog.gov.hu/jogszabaly/1990-93-00-00",
         "https://njt.jog.gov.hu/jogszabaly/1991-82-00-00",
         "https://njt.jog.gov.hu/jogszabaly/1995-117-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/1995-117-00-00.232",
         "https://njt.jog.gov.hu/jogszabaly/1996-81-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/1996-81-00-00.165",
         "https://njt.jog.gov.hu/jogszabaly/1997-82-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2007-127-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/2007-127-00-00.82",
         "https://njt.jog.gov.hu/jogszabaly/2011-85-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2012-102-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/2012-102-00-00.9",
         "https://njt.jog.gov.hu/jogszabaly/2012-116-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/2012-116-00-00.24",
+        "https://njt.jog.gov.hu/jogszabaly/2012-147-00-00.48",
         "https://njt.jog.gov.hu/jogszabaly/2012-56-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2016-68-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2018-52-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/2018-52-00-00.39",
         "https://njt.jog.gov.hu/jogszabaly/2019-122-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2020-45-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/2020-45-00-00.13",
         "https://njt.jog.gov.hu/jogszabaly/2023-84-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2024-55-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2025-14-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2025-15-00-00",
         "https://njt.jog.gov.hu/jogszabaly/2025-426-20-22",
+        "https://njt.jog.gov.hu/jogszabaly/2026-75-00-00",
+        "https://njt.jog.gov.hu/jogszabaly/2026-76-00-00.3",
         "https://oif.gov.hu/tajekoztatok/feher-kartya-digitalis-nomad-tartozkodas",
         "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
       ],
@@ -3955,21 +4132,26 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "slovakia/2026.json"
+        "slovakia/2026.json",
+        "slovakia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/slovakia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/slovakia/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://employment.gov.sk/sk/socialne-poistenie-dochodkovy-system/socialne-poistenie/najvyznamnejsie-zmeny-socialnom-poisteni/zmeny-od-1-jula-2026.html",
         "https://eur-lex.europa.eu/eli/dir/2007/74/oj/eng",
         "https://eur-lex.europa.eu/eli/reg/2018/1672/oj/eng",
         "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382",
         "https://podpora.financnasprava.sk/214187-Nezdanite%C4%BEn%C3%A1-%C4%8Das%C5%A5-z%C3%A1kladu-dane-na-da%C5%88ovn%C3%ADka-za-rok-2026",
         "https://podpora.financnasprava.sk/418585-V%C3%BDpo%C4%8Det-preddavkov-na-da%C5%88---sadzba-dane",
         "https://podpora.financnasprava.sk/549090-Da%C5%88ov%C3%BD-bonus-na-vy%C5%BEivovan%C3%A9-die%C5%A5a-v-roku-2026",
@@ -3977,16 +4159,23 @@
         "https://static.slov-lex.sk/static/SK/ZZ/1995/145/20261101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2001/311/20260901.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2003/461/20260901.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2003/461/20270101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2003/595/20260101.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2003/595/20270101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/106/20260513.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2004/106/20270201.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/222/20260101.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2004/222/20270101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/43/20260801.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/5/20260801.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2004/5/20270101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/580/20260701.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/582/20260901.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2004/582/20270101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2004/98/20260101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2005/82/20250201.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2007/609/20260101.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2007/609/20270101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2009/563/20260901.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2011/404/20261001.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2011/530/20260101.html",
@@ -3998,9 +4187,12 @@
         "https://static.slov-lex.sk/static/SK/ZZ/2023/507/20251231.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2024/279/20260101.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2025/245/20250926.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2026/155/20260701.html",
         "https://static.slov-lex.sk/static/SK/ZZ/2026/232/20260923.html",
+        "https://static.slov-lex.sk/static/SK/ZZ/2026/232/vyhlasene_znenie.html",
         "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en",
         "https://www.financnasprava.sk/sk/obcania/clo/oslobodenie-od-cla-dph-a-spd",
+        "https://www.vszp.sk/platitelia/platenie-poistneho/oznamenia-zmeny/zmeny-od-01-01-2027/",
         "https://www.vszp.sk/platitelia/platenie-poistneho/oznamenia-zmeny/zmeny-od-01-01.2026/",
         "https://www.vszp.sk/platitelia/platenie-poistneho/samostatne-zarobkovo-cinna-osoba/"
       ],
@@ -4013,16 +4205,19 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "greece/2026.json"
+        "greece/2026.json",
+        "greece/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/greece/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/greece/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
+        "https://api.et.gr/apiFEK/1/2026/188/pdf",
         "https://api.et.gr/apiFEK/2/2026/1759/pdf",
         "https://api.et.gr/apiLAW/1/2013/4172/pdf",
         "https://api.et.gr/apiLAW/1/2017/4496/pdf",
@@ -4120,7 +4315,8 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [
         {
@@ -4251,11 +4447,12 @@
         "croatia/2026/istria.json",
         "croatia/2026/dubrovnik-neretva.json",
         "croatia/2026/medimurje.json",
-        "croatia/2026/city-of-zagreb.json"
+        "croatia/2026/city-of-zagreb.json",
+        "croatia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/croatia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/croatia/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://carina.gov.hr/UserDocsImages/11205/OSLOBO%C4%90ENJA%20I%20OGRANI%C4%8CENJA-HRV-2024.pdf",
         "https://carina.gov.hr/default.aspx?id=2741",
@@ -4271,6 +4468,7 @@
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017L2455",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382",
+        "https://mrosp.gov.hr/vijesti/donesena-uredba-o-visini-minimalne-place-za-2027-godinu/14162",
         "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
         "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_07_71_1505.html",
         "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
@@ -4317,17 +4515,20 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "estonia/2026.json"
+        "estonia/2026.json",
+        "estonia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/estonia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/estonia/2026",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
+        "https://emta.ee/ariklient/maksud-ja-tasumine/kaibemaks",
         "https://emta.ee/ariklient/maksud-ja-tasumine/kaibemaks/kaibemaksukohustuslasena-registreerimine/maksukohustuslasena-registreerimise-kohustus",
         "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
         "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/sotsiaalmaks",
@@ -4337,6 +4538,7 @@
         "https://emta.ee/eraklient/maksud-ja-tasumine/maksusoodustused/maksuvaba-tulu-arvestamine",
         "https://emta.ee/eraklient/maksud-ja-tasumine/maksustatavad-tulud/ettevotluskonto",
         "https://emta.ee/uudised/maksumuudatused-2026",
+        "https://emta.ee/uudised/maksumuudatused-2027-aastal",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017L2455",
@@ -4344,6 +4546,7 @@
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382",
         "https://www.e-resident.gov.ee/blog/posts/responsibilities-of-e-residents/",
         "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/alkohol",
+        "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/tubakatooted",
         "https://www.emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/tulumaks-ja-maksuvaba-tulu",
         "https://www.emta.ee/ariklient/registreerimine-ettevotlus/ettevotjale/fuusilisest-isikust-ettevotjale-fie/sotsiaalmaks",
         "https://www.emta.ee/en/private-client/consignments-travel-moving/consignments/taxation-consignments",
@@ -4383,15 +4586,17 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "bulgaria/2026.json"
+        "bulgaria/2026.json",
+        "bulgaria/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/bulgaria/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/bulgaria/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://dv.parliament.bg/DVWeb/fileUploadShowing.jsp?idFileAtt=753462&allowCache=true&openDirectly=false",
         "https://dv.parliament.bg/DVWeb/fileUploadShowing.jsp?idFileAtt=789780&allowCache=true&openDirectly=false",
@@ -4411,6 +4616,16 @@
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240166",
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242046",
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245041",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247238",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247995",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248012",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248034",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248035",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248036",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248404",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248405",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248406",
+        "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248496",
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27404",
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27405",
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2858",
@@ -4437,24 +4652,31 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "lithuania/2026.json"
+        "lithuania/2026.json",
+        "lithuania/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/lithuania/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/lithuania/2026",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://e-seimas.lrs.lt/rs/actualedition/5395de427bd511e6a0f68fd135e6f40c/yhvdFxZyWj/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.1327/bxoRMJvqWR/",
+        "https://e-seimas.lrs.lt/rs/actualedition/TAIS.157066/FsOdffuVSz/",
+        "https://e-seimas.lrs.lt/rs/actualedition/TAIS.163423/YaySvIZykw/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.163423/rGwdIQGCEj/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.171369/QTlvfEvkKY/",
+        "https://e-seimas.lrs.lt/rs/actualedition/TAIS.171369/YzgRKczapX/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.215829/bAAsfWCngt/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.232378/IOHiRhMlaI/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.234283/BiggAEzpdf/",
+        "https://e-seimas.lrs.lt/rs/actualedition/TAIS.28356/TeDtFrtgUJ/",
         "https://e-seimas.lrs.lt/rs/actualedition/TAIS.28356/vdUTTeWmTx/",
+        "https://e-seimas.lrs.lt/rs/legalact/TAD/be209fe1753d11f1a305c23ba1643967/",
         "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074",
         "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
@@ -4845,25 +5067,30 @@
       "currency": "JPY",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "japan/2026.json"
+        "japan/2026.json",
+        "japan/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/japan/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/japan/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://laws.e-gov.go.jp/law/325AC0000000226",
         "https://www.customs.go.jp/kaigairyoko/shiharaishudan.htm",
         "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1006_jr.htm",
         "https://www.customs.go.jp/tetsuzuki/c-answer/keitaibetsuso/7105_jr.htm",
         "https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX1111.pdf",
         "https://www.fsa.go.jp/policy/nisa2/about/index.html",
+        "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html",
         "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html",
         "https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf",
         "https://www.mhlw.go.jp/content/001692566.pdf",
         "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+        "https://www.mhlw.go.jp/content/rousaihokenritu_r05.pdf",
         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00024.html",
         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/rousaihoken06/rousai_hokenritsu_kaitei.html",
         "https://www.mlit.go.jp/kankocho/content/001996464.pdf",
@@ -4874,8 +5101,10 @@
         "https://www.moj.go.jp/isa/applications/status/designatedactivities10_00001.html",
         "https://www.moj.go.jp/isa/content/001422244.pdf",
         "https://www.nenkin.go.jp/service/kokunen/hokenryo/hokenryo.html",
+        "https://www.nenkin.go.jp/service/kokunen/hokenryo/zenno.html",
         "https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/01-07.pdf",
         "https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/denshi_01.pdf",
+        "https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2027/data/denshi_01.pdf",
         "https://www.nta.go.jp/publication/pamph/hojin/chihou_hojin/01.htm",
         "https://www.nta.go.jp/publication/pamph/hojin/kaisei_gaiyo2025/pdf/E.pdf",
         "https://www.nta.go.jp/publication/pamph/pdf/0025004-012.pdf",
@@ -4905,6 +5134,7 @@
         "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4155.htm",
         "https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4408.htm",
         "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+        "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm",
         "https://www.soumu.go.jp/main_content/001066239.pdf",
         "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_13.html",
         "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_06.html",
@@ -4922,7 +5152,7 @@
         "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
         "https://www.tax.metro.tokyo.lg.jp/kazei/leisure/shuk/shukuhakusha"
       ],
-      "rowCount": 371,
+      "rowCount": 486,
       "underReviewRows": 1
     },
     {
@@ -4931,15 +5161,17 @@
       "currency": "KRW",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "south-korea/2026.json"
+        "south-korea/2026.json",
+        "south-korea/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/south-korea/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/south-korea/2026",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://immigration.go.kr/bbs/immigration/47/580178/artclView.do",
         "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000270472",
@@ -4971,15 +5203,28 @@
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285763",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285905",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288525",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290817",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290819",
         "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292039",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292197",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292755",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292823",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292825",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292827",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292829",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292831",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292833",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292835",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292985",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=293043",
         "https://www.minimumwage.go.kr/minWage/policy/decisionMain.do",
         "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/33f56419478e90acef29f579d39c627c/9a9db098b587ee18b321c826f3707a49"
       ],
-      "rowCount": 234,
+      "rowCount": 279,
       "underReviewRows": 1
     },
     {
@@ -4988,15 +5233,17 @@
       "currency": "MXN",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "mexico/2026.json"
+        "mexico/2026.json",
+        "mexico/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/mexico/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/mexico/2026",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/02/Ley%20de%20Hacienda%20del%20Estado%20%28al%2030%20enero%202026%29.pdf",
         "http://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
@@ -5028,6 +5275,8 @@
         "https://legisver.gob.mx/leyes/LeyesPDF/CF01072022.pdf",
         "https://lgcg.puebla.gob.mx/images/ingresos/LEY_DE_INGRESOS_DEL_ESTADO_DE_PUEBLA_2026.pdf",
         "https://portaltributario.hidalgo.gob.mx/assets/pdf/2026%20Ley%20de%20Hacienda%20del%20Estado%20de%20Hidalgo.pdf",
+        "https://sidof.segob.gob.mx/notas/docFuente/5803757",
+        "https://sidof.segob.gob.mx/notas/docFuente/5803758",
         "https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaBCS.doc",
         "https://www.cbcs.gob.mx/LEYES-BCS/LIngresosBCS-2026.doc",
         "https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20260618_LEYHACES.PDF",
@@ -5048,6 +5297,7 @@
         "https://www.dof.gob.mx/nota_detalle.php?codigo=5777649&fecha=31%2F12%2F2025",
         "https://www.dof.gob.mx/nota_detalle.php?codigo=5778072&fecha=09%2F01%2F2026",
         "https://www.finanzasoaxaca.gob.mx/pdf/asistencia/leyes_fiscales/VIGENTES/pdf/LEY_ESTATAL_DE_HACIENDA%202026.pdf",
+        "https://www.gob.mx/conasami/articulos/se-publican-en-el-diario-oficial-de-la-federacion-los-salarios-minimos-vigentes-a-partir-del-1-de-enero-de-2027",
         "https://www.gob.mx/stps/prensa/consejo-de-representantes-de-la-conasami-acuerda-incremento-de-13-al-salario-minimo-general-en-2026-414320",
         "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/leyes/ley_de_hacienda_del_estado_de_nuevo_leon/",
         "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/paquete_fiscal/ley_de_hacienda_para_los_municipios_del_estado_de_nuevo_leon/",
@@ -5063,15 +5313,17 @@
       "currency": "BRL",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "brazil/2026.json"
+        "brazil/2026.json",
+        "brazil/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/brazil/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/brazil/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "http://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/01cc04eee53b3b30032564fb005c2ddf?OpenDocument=",
         "http://app1.sefaz.mt.gov.br/0325677500623408/07FA81BED2760C6B84256710004D3940/62CE5995729DDCEA03256921006ED745",
@@ -5079,10 +5331,16 @@
         "http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1989_4826_lei_itd.pdf",
         "http://www.al.ap.gov.br/ver_texto_consolidado.php?iddocumento=10488",
         "https://al.ms.gov.br/upload/Consolidacoes/Tributarias-Consolidado.pdf",
+        "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=DEC&numeroAto=00009580&seqAto=000&valorAno=2018&orgao=NI&cod_modulo=161&cod_menu=7155",
+        "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&tipo=LEI&numeroAto=00011033&seqAto=000&valorAno=2004&orgao=NI&nomeTitulo=codigos&desItem=&desItemFim=&cod_modulo=420&cod_menu=7145",
         "https://appasp.economia.go.gov.br/legislacao/arquivos/CTE/CTE.htm",
         "https://bancodeleis.alepa.pa.gov.br/arquivos/lei9755_2022_29351.pdf",
+        "https://estado.rs.gov.br/upload/arquivos/202612/apresentacao-ipva-2027.pdf",
         "https://fazenda.rs.gov.br/ipva-2026-ultima-semana-para-garantir-ate-21-6-de-desconto",
         "https://legis.ac.gov.br/detalhar/6246",
+        "https://legis.senado.leg.br/norma/37911511/publicacao/37928599",
+        "https://legis.senado.leg.br/norma/41758136/publicacao/41762089",
+        "https://legis.senado.leg.br/norma/551126/publicacao/34619642",
         "https://legisla.imprensaoficial.am.gov.br/diario_am/10/2023/4/9750",
         "https://legisla.imprensaoficial.am.gov.br/diario_am/10/2024/12/14989",
         "https://legislacao.fazenda.sp.gov.br/Paginas/RC32330_2025.aspx",
@@ -5109,18 +5367,24 @@
         "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/leis/l14941_2003.html",
         "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/leis/l6763_1975_02.html",
         "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-06-2026-rev-09-04-2026/tabelas.html",
+        "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
         "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal",
+        "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/decisoes-vinculantes-do-stf-e-do-stj-repercussao-geral-e-recursos-repetitivos/arquivos-e-imagens/parecer-sei-no-3465-2025-mf-publico-documento-reclassificado.pdf",
         "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessas-postal-e-expressa/preciso-pagar-impostos-nas-compras-internacionais/quanto-pagarei-de-imposto",
         "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/entrada-no-brasil/cota-de-isencao-duty-free-e-bagagem-tributavel",
         "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
         "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/exemplos-de-aplicacao-da-lei-15-270-2025",
+        "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf",
         "https://www.legis.ac.gov.br/detalhar/191",
         "https://www.legis.ac.gov.br/detalhar/4164",
         "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm",
         "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11482.htm",
         "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15079.htm",
         "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm",
         "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm",
         "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
         "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
@@ -5129,6 +5393,7 @@
         "https://www.planalto.gov.br/ccivil_03/leis/l7689.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/l8620.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/l8981.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
@@ -5138,6 +5403,7 @@
         "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
         "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
         "https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/107202321850.pdf",
         "https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/112202522645.pdf",
         "https://www.sefaz.pb.gov.br/legislacao/34-leis/64-icms/13798-lei-n-6-379-de-2-de-dezembro-de-1996-atualizada-em-06-09-2023",
@@ -5153,7 +5419,7 @@
         "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18305.htm",
         "https://www2.camara.leg.br/legin/fed/ressen/1992/resolucao-9-5-maio-1992-451294-publicacaooriginal-1-pl.html"
       ],
-      "rowCount": 223,
+      "rowCount": 228,
       "underReviewRows": 14
     },
     {
@@ -5162,18 +5428,23 @@
       "currency": "CLP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "chile/2026.json"
+        "chile/2026.json",
+        "chile/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/chile/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/chile/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://dt.gob.cl/portal/1628/w3-article-118076.html",
         "https://dt.gob.cl/portal/1628/w3-article-118077.html",
+        "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idLey=19728",
+        "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idLey=21735",
+        "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idLey=21850",
         "https://previsionsocial.gob.cl/organizaciones/empresas-y-empleadores-empleadoras/cotizaciones-previsionales/",
         "https://www.aduana.cl/cuanto-impuesto-se-paga-al-importar/aduana/2026-09-07/115201.html",
         "https://www.chileatiende.gob.cl/fichas/130973/1/pdf",
@@ -5188,12 +5459,14 @@
         "https://www.sii.cl/normativa_legislacion/circulares/2020/circu49.pdf",
         "https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf",
         "https://www.sii.cl/normativa_legislacion/herencias_asignaciones_donaciones.pdf",
+        "https://www.sii.cl/noticias/2026/191026noti01pcr.htm",
         "https://www.sii.cl/preguntas_frecuentes/declaracion_renta/001_140_4708.htm",
         "https://www.sii.cl/preguntas_frecuentes/herencias/001_160_6164.htm",
         "https://www.sii.cl/preguntas_frecuentes/tasac_fiscal_vehiculos/001_170_6636.htm",
         "https://www.sii.cl/siieduca/aprende-con-nosotros/cuales-son-los-impuestos-directos.html",
         "https://www.sii.cl/siieduca/aprende-con-nosotros/cuales-son-los-impuestos-indirectos.html",
         "https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2026.htm",
+        "https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2027.htm",
         "https://www.sii.cl/valores_y_fechas/renta/2026/personas_naturales.html"
       ],
       "rowCount": 91,
@@ -5205,16 +5478,21 @@
       "currency": "COP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "colombia/2026.json"
+        "colombia/2026.json",
+        "colombia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/colombia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/colombia/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr008.html",
+        "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr010.html",
+        "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr002.html",
         "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr004.html",
         "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr008.html",
         "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr010.html",
@@ -5231,14 +5509,16 @@
         "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr036.html",
         "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993.html",
         "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993_pr004.html",
+        "http://www.secretariasenado.gov.co/senado/basedoc/ley_0797_2003.html",
         "https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0238_2025.htm",
+        "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=87488&dt=S",
         "https://www.colpensiones.gov.co/educacion/publicaciones/2849/como-aportar-a-pension/",
         "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Modalidad-de-trafico-postal-y-envios-urgentes.aspx",
         "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=276596",
         "https://www.ugpp.gov.co/seguridad-social-trabajadores-independientes/",
         "https://www.ugpp.gov.co/sites/default/files/Parafiscales/Cartilla-anexo-detallado-empleadores-V3.pdf"
       ],
-      "rowCount": 72,
+      "rowCount": 85,
       "underReviewRows": 3
     },
     {
@@ -5247,17 +5527,20 @@
       "currency": "ARS",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "argentina/2026.json"
+        "argentina/2026.json",
+        "argentina/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/argentina/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/argentina/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://atm.mendoza.gov.ar/wp-content/uploads/2025/12/Ley-Impositiva-2026.pdf",
+        "https://biblioteca.afip.gob.ar/dcp/LEY_C_024674_1996_07_17",
         "https://biblioteca.arca.gob.ar/dcp/DEC_C_000604_2026_07_16",
         "https://documentosboletinoficial.buenosaires.gob.ar/publico/PL-LEY-LCABA-LCBA-6927-25-ANX.pdf",
         "https://normas.gba.gob.ar/documentos/Bd5moXfD.html",
@@ -5273,6 +5556,7 @@
         "https://www.arca.gob.ar/gananciasYBienes/ganancias/personas-humanas-sucesiones-indivisas/declaracion-jurada/documentos/Tabla-Art-94-LIG-per-ene-a-jun-2026.pdf",
         "https://www.arca.gob.ar/gananciasYBienes/ganancias/personas-humanas-sucesiones-indivisas/declaracion-jurada/documentos/Tabla-Art-94-LIG-per-jul-a-dic-2026.pdf",
         "https://www.arca.gob.ar/gananciasYBienes/ganancias/personas-juridicas/determinacion/documentos/Ganancias-Escala-PJ-2026.pdf",
+        "https://www.argentina.gob.ar/normativa/nacional/333564/actualizacion",
         "https://www.argentina.gob.ar/normativa/nacional/decreto-380-2001-66561/actualizacion",
         "https://www.argentina.gob.ar/normativa/nacional/ley-23349-42701/actualizacion",
         "https://www.argentina.gob.ar/sites/default/files/impuestos_internos_al_30.11.2025.pdf",
@@ -5283,7 +5567,7 @@
         "https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/leyimpositiva.pdf"
       ],
       "rowCount": 88,
-      "underReviewRows": 2
+      "underReviewRows": 6
     },
     {
       "country": "costa-rica",
@@ -5291,21 +5575,26 @@
       "currency": "CRC",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "costa-rica/2026.json"
+        "costa-rica/2026.json",
+        "costa-rica/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/costa-rica/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/costa-rica/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://www.ccss.sa.cr/patronos",
         "https://www.hacienda.go.cr/docs/TarifasRentasCapital.pdf",
         "https://www.imprentanacional.go.cr/pub/2025/12/05/COMP_05_12_2025.pdf",
+        "https://www.imprentanacional.go.cr/pub/2026/12/21/ALCA172_21_12_2026.pdf",
+        "https://www.imprentanacional.go.cr/pub/2026/12/21/ALCA173_21_12_2026.pdf",
         "https://www.mtss.go.cr/prensa/comunicados/2026/octubre/cp_022_2026.html",
         "https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2026.pdf",
+        "https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2027.pdf",
         "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/2010-2019/2015-2019/2018/156A8/180B1D.HTML"
       ],
       "rowCount": 62,
@@ -5317,15 +5606,17 @@
       "currency": "SAR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saudi-arabia/2026.json"
+        "saudi-arabia/2026.json",
+        "saudi-arabia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saudi-arabia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saudi-arabia/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://awareness.gosi.gov.sa/pdf/Contributions.pdf",
         "https://beta.gosi.gov.sa/en/insurance-protection",
@@ -5338,6 +5629,7 @@
         "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-on-Exempt-Income-from-Income-Tax.pdf",
         "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-on-Imports-and-Exports-under-VAT-Provision.pdf",
         "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Simplified-Guideline-for-Income-Tax.pdf",
+        "https://zatca.gov.sa/en/MediaCenter/News/Pages/Domestic-Minimum-Top-Up-Tax-on-MNEs.aspx",
         "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/disclosure-amounts.aspx",
         "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/luggage.aspx",
         "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/excise-tax.aspx"
@@ -5351,24 +5643,28 @@
       "currency": "QAR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "qatar/2026.json"
+        "qatar/2026.json",
+        "qatar/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/qatar/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/qatar/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://gta.gov.qa/assets/pdf/EN%20Qatar%20Pillar%20Two%20Regulations%20Decision%20No%202%20of%202026.pdf",
         "https://gta.gov.qa/assets/pdf/Excise%20Tax%20Law%20EN%202024.pdf",
         "https://gta.gov.qa/assets/pdf/Income%20Tax%20Law%20EN%202024.pdf",
         "https://gta.gov.qa/en/investors-guide",
+        "https://gta.gov.qa/en/taxes-info",
+        "https://www.daman.gov.qa/Arabic/Pensions/InsuranceProtection/Pages/default.aspx",
         "https://www.daman.gov.qa/English/Pensions/InsuranceProtection/Pages/QatariEmployeesWhoWorkinGCC.aspx"
       ],
-      "rowCount": 18,
-      "underReviewRows": 1
+      "rowCount": 21,
+      "underReviewRows": 0
     },
     {
       "country": "kuwait",
@@ -5376,11 +5672,13 @@
       "currency": "KWD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "kuwait/2026.json"
+        "kuwait/2026.json",
+        "kuwait/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/kuwait/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/kuwait/2026",
@@ -5401,11 +5699,13 @@
       "currency": "BHD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "bahrain/2026.json"
+        "bahrain/2026.json",
+        "bahrain/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/bahrain/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/bahrain/2026",
@@ -5422,8 +5722,8 @@
         "https://www.sio.gov.bh/en/law-no-24-of-1976",
         "https://www.sio.gov.bh/en/optional-insurance"
       ],
-      "rowCount": 20,
-      "underReviewRows": 3
+      "rowCount": 19,
+      "underReviewRows": 2
     },
     {
       "country": "oman",
@@ -5431,11 +5731,13 @@
       "currency": "OMR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "oman/2026.json"
+        "oman/2026.json",
+        "oman/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/oman/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/oman/2026",
@@ -5457,25 +5759,29 @@
       "currency": "ILS",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "israel/2026.json"
+        "israel/2026.json",
+        "israel/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/israel/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/israel/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://fs.knesset.gov.il/globaldocs/MMM/a4622f6b-9905-f111-a13e-005056aa7c52/2_a4622f6b-9905-f111-a13e-005056aa7c52_11_21431.pdf",
         "https://gefenpextinfo.mod.gov.il/modnews/OnlineDocuments/%D7%94%D7%A2%D7%9C%D7%90%D7%AA%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%20%D7%94%D7%9E%D7%A2%D7%9E%20%D7%9C%2018%20%D7%90%D7%97%D7%95%D7%96%20-%20%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%A1%D7%A4%D7%A7%D7%99%D7%9D.pdf",
         "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
         "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%A6%D7%9E%D7%90%D7%99%D7%9D.aspx",
+        "https://www.btl.gov.il/Laws1/00_0103_000000.pdf",
         "https://www.btl.gov.il/Mediniyut/GeneralData/Pages/%D7%A9%D7%9B%D7%A8%20%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D.aspx",
-        "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf"
+        "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+        "https://www.gov.il/BlobFolder/reports/press-income-tax-brackets/he/SalaryDataDetails_tax_bracket_2026.pdf"
       ],
-      "rowCount": 34,
-      "underReviewRows": 18
+      "rowCount": 43,
+      "underReviewRows": 11
     },
     {
       "country": "south-africa",
@@ -5536,18 +5842,33 @@
       "currency": "IDR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "indonesia/2026.json"
+        "indonesia/2026.json",
+        "indonesia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/indonesia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/indonesia/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2025KEPGUB00311142.pdf",
         "https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2026KEPGUB00311270.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/06ef74b0-c127-4f42-8785-6b34384841ec/2024pmkeuangan097.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/5e4ba9dc-7430-483a-bf1b-b0ad5bf85a3d/74TAHUN2021PP.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/770ecf1d-664b-48a1-88f4-8849b8ca7258/1TAHUN2022UU.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/a4245566-532d-4033-8f47-ca6dc3d8cf2f/10TAHUN2020UU.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/a9faab97-aca7-4f87-9fdc-faa8123d1454/7TAHUN2021UU.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/d057ff82-50e7-4127-b66b-f704a36f071d/2026pp020.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/f128868e-3cf6-4596-8407-c34eeca0e7be/2024pmkeuangan131.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/fulltext/2000/131TAHUN2000PP.pdf",
+        "https://jdih.kemenkeu.go.id/api/download/fulltext/2008/36TAHUN2008UU.htm",
+        "https://jdih.kemenkeu.go.id/api/download/fulltext/2009/68TAHUN2009PP.htm",
+        "https://jdih.kemenkeu.go.id/api/download/fulltext/2017/34TAHUN2017PP.pdf",
         "https://peraturan.bpk.go.id/Download/127554/Perpres%20Nomor%2064%20Tahun%202020.pdf",
         "https://peraturan.bpk.go.id/Download/141992/UU%20Nomor%2010%20Tahun%202020.pdf",
         "https://peraturan.bpk.go.id/Download/164275/PP%20Nomor%2074%20Tahun%202021.pdf",
@@ -5578,17 +5899,20 @@
       "currency": "CNY",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "china/2026.json"
+        "china/2026.json",
+        "china/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/china/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/china/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "http://beijing.chinatax.gov.cn/bjswj/c104825/202212/6a3b3b8c321c4c49851305a273f9786a/files/9de430fd2cf646378affd37290f2d11a.pdf",
+        "http://fgk.mof.gov.cn/ui/src/views/law_html/1862056228917706754.html",
         "http://m.mof.gov.cn/czxw/202308/t20230802_3899800.htm",
         "http://m.mof.gov.cn/czxw/202308/t20230827_3904226.htm",
         "http://m.mof.gov.cn/czxw/202411/t20241113_3947450.htm",
@@ -5605,8 +5929,10 @@
         "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202608/t20260821_4831461.html",
         "https://rsj.sh.gov.cn/tdjjf_17554/20200828/t0035_1393484.html",
         "https://rsj.sh.gov.cn/tdjjf_17554/20250120/t0035_1430072.html",
+        "https://rsj.sh.gov.cn/tgsgg_17341/20250918/t0035_1435637.html",
         "https://rsj.sh.gov.cn/tgsgg_17341/20260818/t0035_1443203.html",
         "https://rsj.sh.gov.cn/tgzfl_17732/20250714/t0035_1434097.html",
+        "https://rsj.sh.gov.cn/tshbx_17729/20260121/t0035_1438097.html",
         "https://shanghai.chinatax.gov.cn/zcfw/zcfgk/ccs/201112/t388916.html",
         "https://shanghai.chinatax.gov.cn/zcfw/zcfgk/tdzzs/200402/t252718.html",
         "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260827_4839720.html",
@@ -5616,18 +5942,24 @@
         "https://www.beijing.gov.cn/zhengce/zhengcefagui/202608/t20260824_4834975.html",
         "https://www.chinatax.gov.cn/chinatax/n810351/n810906/c5157152/content.html",
         "https://www.gov.cn/gongbao/content/2019/content_5386991.htm",
+        "https://www.gov.cn/gongbao/content/2019/content_5468861.htm",
         "https://www.gov.cn/zhengce/content/2018-12/22/content_5351181.htm",
         "https://www.gov.cn/zhengce/zhengceku/202306/content_6887734.htm",
+        "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
         "https://www.gov.cn/zhengce/zhengceku/202308/content_6900595.htm",
         "https://www.gov.cn/zhengce/zhengceku/202308/content_6900701.htm",
+        "https://www.gov.cn/zhengce/zhengceku/202607/content_7074231.htm",
+        "https://www.gov.cn/zhengce/zhengceku/202612/content_7088787.htm",
         "https://www.mof.gov.cn/gkml/caizhengwengao/caizhengbuwengao2008/caizhengbuwengao20085/200807/t20080701_55471.htm",
         "https://www.mof.gov.cn/gkml/caizhengwengao/wg2015/201510wg/201602/t20160202_1662802.htm",
         "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
         "https://www.shanghai.gov.cn/cmsres/affairs_resources/eb/eb919f7189344397b3e4d2d0d8e49820/96bc4f995b27681e73ff7ce4757cc8f6.pdf",
         "https://www.shanghai.gov.cn/nw12344/20200814/0001-12344_24523.html",
+        "https://www.shanghai.gov.cn/nw17239/20250704/649d8a7b2b1b4ceab2107b8d84fe805e.html",
+        "https://ybj.sh.gov.cn/gfxwj/20250225/e6a4b235d8734ed49ade29f5e05c0aaa.html",
         "https://ybj.sh.gov.cn/gfxwj/20260313/921e047144694b61b6df8ca0c5ef2cfc.html"
       ],
-      "rowCount": 114,
+      "rowCount": 131,
       "underReviewRows": 0
     },
     {
@@ -5636,11 +5968,13 @@
       "currency": "MYR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "malaysia/2026.json"
+        "malaysia/2026.json",
+        "malaysia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/malaysia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/malaysia/2026",
@@ -5676,15 +6010,17 @@
       "currency": "THB",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "thailand/2026.json"
+        "thailand/2026.json",
+        "thailand/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/thailand/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/thailand/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "http://en.customs.go.th/cont_strc_simple.php?lang=en&left_menu=&current_id=14232832404e505f47",
         "http://en.customs.go.th/content.php?ini_content=allowance&lang=en&left_menu=menu_allowance",
@@ -5693,6 +6029,10 @@
         "https://www.dol.go.th/dol-services/public-service-manual/land-registration/fees-taxes-duties/",
         "https://www.fpo.go.th/main/getattachment/General-information-public-service/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%84%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%B9%E0%B9%89/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87/%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%99%E0%B8%9A-2-%E0%B8%9E-%E0%B8%A3-%E0%B8%8E-2564.PDF.aspx?lang=th-TH",
         "https://www.mol.go.th/wp-content/uploads/sites/2/2025/08/%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-14-_1_-1.pdf",
+        "https://www.rd.go.th/2375.html",
+        "https://www.rd.go.th/2502.html",
+        "https://www.rd.go.th/5937.html",
+        "https://www.rd.go.th/5938.html",
         "https://www.rd.go.th/english/21986.html",
         "https://www.rd.go.th/english/6043.html",
         "https://www.rd.go.th/english/6044.html",
@@ -5700,7 +6040,10 @@
         "https://www.rd.go.th/fileadmin/download/english_form/2024/GUIDE_91_67_Complete.pdf",
         "https://www.rd.go.th/fileadmin/tax_pdf/pit/2568/Ins90_241268.pdf",
         "https://www.rd.go.th/fileadmin/user_upload/kormor/eng/ITA_Kung_Proofed.pdf",
-        "https://www.sso.go.th/wpr/Upload/sso/2026-01-078483.pdf"
+        "https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/dc807.pdf",
+        "https://www.sso.go.th/wpr/Upload/sso/2026-01-078483.pdf",
+        "https://www.sso.go.th/wpr/download/download_by_pool_file/47755",
+        "https://www.sso.go.th/wpr/main/service/%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1_detail_detail_1_125_697/237_237"
       ],
       "rowCount": 72,
       "underReviewRows": 0
@@ -5711,17 +6054,24 @@
       "currency": "VND",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "vietnam/2026.json"
+        "vietnam/2026.json",
+        "vietnam/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/vietnam/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/vietnam/2026",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/24/109signed-17692403594311667615452.pdf",
+        "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43559/53646-1-20241523-152451-2024-qh15.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat50.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/05-vbhn-bnv.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/12-vbhn-vpqh.pdf",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf",
         "https://vpcp.chinhphu.vn/chinh-phu-ban-hanh-nghi-dinh-moi-ve-le-phi-truoc-ba-115220115150149134.htm",
         "https://vpcp.chinhphu.vn/dinh-muc-hanh-ly-duoc-mien-thue-nhap-khau-11513042.htm",
         "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-188-2025-nd-cp-quy-dinh-moi-ve-doi-tuong-muc-dong-muc-ho-tro-dong-bao-hiem-y-te-119250711175642187.htm",
@@ -5735,10 +6085,12 @@
         "https://xaydungchinhsach.chinhphu.vn/thong-qua-nghi-quyet-cua-quoc-hoi-ve-giam-thue-gia-tri-gia-tang-119250617102022144.htm",
         "https://xaydungchinhsach.chinhphu.vn/thue-suat-thue-thu-nhap-doanh-nghiep-moi-ap-dung-tu-1-10-2025-119250730082233732.htm",
         "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-41-2024-qh15-bao-hiem-xa-hoi-119240723163650489.htm",
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-viec-lam-119250711173403835.htm",
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-43-2026-qh16-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-119260830184758301.htm",
         "https://xaydungchinhsach.chinhphu.vn/tu-1-7-chu-ho-kinh-doanh-ca-the-tham-gia-bhxh-bat-buoc-119250603163607248.htm",
         "https://xaydungchinhsach.chinhphu.vn/tu-1-7-nhieu-khoan-tro-cap-bhxh-thay-doi-the-nao-khi-luong-co-so-tang-119260523163024829.htm"
       ],
-      "rowCount": 55,
+      "rowCount": 62,
       "underReviewRows": 1
     },
     {
@@ -5747,15 +6099,17 @@
       "currency": "PHP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "philippines/2026.json"
+        "philippines/2026.json",
+        "philippines/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/philippines/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/philippines/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://bir-cdn.bir.gov.ph/BIR/pdf/RA12023.pdf",
         "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%2034-2025%20Annex%20A.pdf",
@@ -5769,12 +6123,14 @@
         "https://bir-cdn.bir.gov.ph/local/pdf/RMC%20No.%2069-2023%20v2.pdf",
         "https://bir-cdn.bir.gov.ph/local/pdf/RR%2012-2018.pdf",
         "https://nwpc.dole.gov.ph/ncr/",
+        "https://www.dbm.gov.ph/wp-content/uploads/Issuances/2024/Circular-Letter/CIRCULAR-LETTER-NO-2024-2-DATED-FEBRUARY-01-2024.pdf",
+        "https://www.philhealth.gov.ph/about_us/UHC-IRR_Signed.pdf",
         "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf",
         "https://www.philhealth.gov.ph/advisories/2026/PA2026-0042.pdf",
         "https://www.sss.gov.ph/wp-content/uploads/2024/12/CI-2024-006-Publication.pdf",
         "https://www.sss.gov.ph/wp-content/uploads/2024/12/CI-2024-008-Publication.pdf"
       ],
-      "rowCount": 44,
+      "rowCount": 52,
       "underReviewRows": 0
     },
     {
@@ -5865,12 +6221,14 @@
       ],
       "pageUrl": "https://calcbloc.com/nepal/tax-tables/2083-84",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/nepal/2083-84",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%20(%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%A4%20%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%E0%A5%A4%E0%A5%A6%E0%A5%A9%E0%A5%A4%E0%A5%A9%E0%A5%A6)_vzvsbtv.pdf",
         "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A4%95%20%E0%A4%AA%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE_fajpdfq.pdf",
+        "https://ird.gov.np/faq/",
         "https://ssf.gov.np/services/the-amount-to-be-deposited-in-the-fund-to-be-included-in-the-scheme"
       ],
-      "rowCount": 33,
+      "rowCount": 39,
       "underReviewRows": 0
     },
     {
@@ -5909,11 +6267,13 @@
       "currency": "TND",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "tunisia/2026.json"
+        "tunisia/2026.json",
+        "tunisia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/tunisia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/tunisia/2026",
@@ -5970,14 +6330,18 @@
       ],
       "pageUrl": "https://calcbloc.com/paraguay/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/paraguay/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://informacionpublica.paraguay.gov.py/public/241273-CartaOrgnicadelIPSpdf-CartaOrgnicadelIPS.pdf",
         "https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98-establece-el-regimen-unificado-de-jubilaciones-y-pensiones",
         "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
         "https://www.bacn.gov.py/leyes-paraguayas/969/ley-n-3966-organica-municipal",
+        "https://www.dnit.gov.py/documents/47797/47809/IRP_RSP_INGRESOS+EXCLUIDOS.pdf/fbe855d2-ca07-4310-25ae-ca5918be70ff?t=1680717118004",
+        "https://www.mtess.gov.py/?p=37765",
+        "https://www.mtess.gov.py/wp-content/uploads/2025/10/Guia-de-Seguridad-Social-para-trabajadores-Asalariados-del-Sector-Privado-MTESS-MODIFICADO-FINAL.pdf",
         "https://www.mtess.gov.py/wp-content/uploads/2026/07/Resolucion-MTESS-N%C2%B0-670-REGLAMENTACION-SALARIO-2026.pdf"
       ],
-      "rowCount": 46,
+      "rowCount": 50,
       "underReviewRows": 2
     },
     {
@@ -5986,24 +6350,31 @@
       "currency": "BOB",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "bolivia/2026.json"
+        "bolivia/2026.json",
+        "bolivia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/bolivia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/bolivia/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://media.economiayfinanzas.gob.bo/sites/default/files/2025-10/Bolet%C3%ADn%20SIP_diciembre%202024.pdf",
+        "https://mintrabajo.gob.bo/wp-content/uploads/2025/12/INSTRUCTIVO-DGTHSO-No0119-2025.pdf",
         "https://mintrabajo.gob.bo/wp-content/uploads/2026/04/COMUNICADO-DGTHSO-0014-26.pdf",
+        "https://www.bcb.gob.bo/webdocs/MesaDePartes/files/Ley-065-Pensiones.pdf",
         "https://www.bcb.gob.bo/webdocs/normativa/2010%20-%20LEY%200065%20-%20Pensiones.pdf",
+        "https://www.economiayfinanzas.gob.bo/sites/default/files/2024-10/L15821807NCPP.pdf",
         "https://www.impuestos.gob.bo/wp-content/uploads/2025/11/LEY1357.pdf",
+        "https://www.impuestos.gob.bo/wp-content/uploads/2025/12/RESOLUCION-NORMATIVA-DE-DIRECTORIO-No-102500000052.pdf",
         "https://www.impuestos.gob.bo/wp-content/uploads/2026/04/L17172033NCPP.pdf",
         "https://www.impuestos.gob.bo/wp-content/uploads/2026/04/L17182033NCPP.pdf",
         "https://www.impuestos.gob.bo/wp-content/uploads/2026/07/1.-LEY-N%C2%B0-843-06-26.pdf"
       ],
-      "rowCount": 47,
+      "rowCount": 63,
       "underReviewRows": 7
     },
     {
@@ -6012,11 +6383,13 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "el-salvador/2026.json"
+        "el-salvador/2026.json",
+        "el-salvador/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/el-salvador/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/el-salvador/2026",
@@ -6037,11 +6410,13 @@
       "currency": "HNL",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "honduras/2026.json"
+        "honduras/2026.json",
+        "honduras/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/honduras/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/honduras/2026",
@@ -6061,11 +6436,13 @@
       "currency": "JMD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "jamaica/2026.json"
+        "jamaica/2026.json",
+        "jamaica/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/jamaica/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/jamaica/2026",
@@ -6087,22 +6464,25 @@
       "currency": "TTD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "trinidad-and-tobago/2026.json"
+        "trinidad-and-tobago/2026.json",
+        "trinidad-and-tobago/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/trinidad-and-tobago/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/trinidad-and-tobago/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://www.ird.gov.tt/VAT",
         "https://www.ird.gov.tt/corporations",
         "https://www.ird.gov.tt/individual/deductions-and-required-supporting-documents",
         "https://www.ird.gov.tt/self-employed-sole-trader",
         "https://www.ird.gov.tt/small-business-person",
-        "https://www.nibtt.net/Contribution_Rates/NISContributions_20260105.pdf"
+        "https://www.nibtt.net/Contribution_Rates/NISContributions_20260105.pdf",
+        "https://www.ttparliament.org/wp-content/uploads/2025/12/a2025-14.pdf"
       ],
       "rowCount": 22,
       "underReviewRows": 1
@@ -6113,31 +6493,36 @@
       "currency": "EGP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "egypt/2026.json"
+        "egypt/2026.json",
+        "egypt/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/egypt/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/egypt/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf",
         "https://eta.gov.eg/sites/default/files/2024-03/law_no.7-2024.pdf",
         "https://eta.gov.eg/sites/default/files/2025-02/law_no.6.of_.2025.pdf",
         "https://eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf",
+        "https://eta.gov.eg/sites/default/files/2026-05/faqs-payroll-system-v4.pdf",
         "https://eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf",
         "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf",
         "https://eta.gov.eg/sites/default/files/2026-08/law.no_.151.of_.2026.pdf",
         "https://eta.gov.eg/sites/default/files/2026-08/law.no_.153.of_.2026.pdf",
         "https://mped.gov.eg/singlenews?id=6009",
         "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+        "https://www.eta.gov.eg/sites/default/files/2026-03/law.no_.14.of_.2025.pdf",
         "https://www.investinegypt.gov.eg/flip/library/AboutEgypt/AboutEgypt2022_EN/files/basic-html/page33.html",
+        "https://www.nosi.gov.eg/ar/Lists/NOSILibrary/2-12-2019%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.pdf",
         "https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx"
       ],
-      "rowCount": 51,
-      "underReviewRows": 2
+      "rowCount": 63,
+      "underReviewRows": 0
     },
     {
       "country": "nigeria",
@@ -6153,14 +6538,17 @@
       ],
       "pageUrl": "https://calcbloc.com/nigeria/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/nigeria/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://bpsr.gov.ng/wp-content/uploads/2025/08/Enhancing-Pension-Benefits-and-Sustainability.pdf",
+        "https://fmbn.gov.ng/backend/storage/uploads/37UNgpzsyASabzhQCnHuyzFtIpnsfmW2ODvAmQSG.pdf",
+        "https://itf.gov.ng/pdf/Reimbursement.pdf",
         "https://lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf",
         "https://lirs.gov.ng/assets/docs/withholding-tax-rates.pdf",
-        "https://statehouse.gov.ng/labour-leaders-praise-president-tinubu-over-approval-of-n70000-minimum-wage-and-promise-review-after-three-years/",
-        "https://www.pencom.gov.ng/wp-content/uploads/2020/06/FREQUENTLY-ASK-QUESTION-2020-ENGLISH-MAIN-VISUAL.pdf"
+        "https://nsitf.gov.ng/services",
+        "https://statehouse.gov.ng/labour-leaders-praise-president-tinubu-over-approval-of-n70000-minimum-wage-and-promise-review-after-three-years/"
       ],
-      "rowCount": 37,
+      "rowCount": 40,
       "underReviewRows": 1
     },
     {
@@ -6169,11 +6557,13 @@
       "currency": "KES",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "kenya/2026.json"
+        "kenya/2026.json",
+        "kenya/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/kenya/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/kenya/2026",
@@ -6221,11 +6611,13 @@
       "currency": "GHS",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "ghana/2026.json"
+        "ghana/2026.json",
+        "ghana/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/ghana/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/ghana/2026",
@@ -6255,15 +6647,17 @@
       "currency": "PEN",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "peru/2026.json"
+        "peru/2026.json",
+        "peru/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/peru/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/peru/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://busquedas.elperuano.pe/dispositivo/EX/2559163-1",
         "https://emprender.sunat.gob.pe/principales-impuestos/planilla/obligaciones-con-mis-trabajadores",
@@ -6289,9 +6683,11 @@
         "https://www.sunat.gob.pe/indicestasas/uit.html",
         "https://www.sunat.gob.pe/legislacion/igv/ley/apendiceIV-b.pdf",
         "https://www.sunat.gob.pe/legislacion/renta/ley/capvii.pdf",
-        "https://www.sunat.gob.pe/orientacionaduanera/despsimpimportacion/pagos.html"
+        "https://www.sunat.gob.pe/orientacionaduanera/despsimpimportacion/pagos.html",
+        "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/655742D28BB4292C05257EF400058AC6/$FILE/30334.pdf",
+        "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/94A2515BEBFE3D7905257DFE00575204/$FILE/ley_27735_de_gratificaciones.pdf"
       ],
-      "rowCount": 67,
+      "rowCount": 69,
       "underReviewRows": 2
     },
     {
@@ -6300,11 +6696,13 @@
       "currency": "UYU",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "uruguay/2026.json"
+        "uruguay/2026.json",
+        "uruguay/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/uruguay/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/uruguay/2026",
@@ -6331,15 +6729,17 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "ecuador/2026.json"
+        "ecuador/2026.json",
+        "ecuador/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/ecuador/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/ecuador/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.aduana.gob.ec/servicio-al-ciudadano/envios-courier-postal/",
         "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/canastas/2026/febrero/1.Informe_Ejecutivo_Canastas_Analiticas_feb_2026.pdf",
@@ -6350,7 +6750,7 @@
         "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/ac3a6ab4-a60b-4892-8ecf-0f5b939169ae/Tablas%20de%20C%C3%A1lculo%20de%20Impuesto%20a%20la%20Renta%20Herencias%20y%20Legados.pdf"
       ],
       "rowCount": 38,
-      "underReviewRows": 34
+      "underReviewRows": 26
     },
     {
       "country": "panama",
@@ -6358,16 +6758,20 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "panama/2026.json"
+        "panama/2026.json",
+        "panama/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/panama/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/panama/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "http://gacetas.procuraduria-admon.gob.pa/16989_1971.pdf",
+        "http://gacetas.procuraduria-admon.gob.pa/20858_1987.pdf",
         "http://gacetas.procuraduria-admon.gob.pa/30238_64368.pdf",
         "https://dgi.mef.gob.pa/DInforme/Formulario05",
         "https://dgi.mef.gob.pa/DInforme/Formulario07",
@@ -6379,9 +6783,11 @@
         "https://dgi.mef.gob.pa/DInforme/Formulario430",
         "https://dgi.mef.gob.pa/DInforme/Formulario433",
         "https://dgi.mef.gob.pa/DInforme/Tarifa",
-        "https://dgi.mef.gob.pa/INM/INM"
+        "https://dgi.mef.gob.pa/DInforme/pdf/RENTA%20-%20ASALARIADOS.pdf",
+        "https://dgi.mef.gob.pa/INM/INM",
+        "https://tramites.css.gob.pa/dialogo/doc/64.pdf"
       ],
-      "rowCount": 38,
+      "rowCount": 48,
       "underReviewRows": 0
     },
     {
@@ -6390,16 +6796,20 @@
       "currency": "DOP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "dominican-republic/2026.json"
+        "dominican-republic/2026.json",
+        "dominican-republic/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/dominican-republic/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/dominican-republic/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://ayuda.dgii.gov.do/conversations/discusiones/calculo-isr-para-asalariados/6037b5ae5ae3021355791df8",
+        "https://ayuda.dgii.gov.do/conversations/impuesto-sobre-la-renta-isr/ca108-hasta-qu-monto-el-salario-de-navidad-se-encuentra-exento-del-impuesto-sobre-la-renta-isr/5f3c175e8cd858ce8799bc7a",
         "https://ayuda.dgii.gov.do/conversations/impuesto-sobre-la-renta-isr/ca687-cul-es-la-escala-salarial-correspondiente-al-ao-2026-del-impuesto-sobre-la-renta-isr/696a664277932619036537b8",
         "https://ayuda.dgii.gov.do/conversations/retenciones-y-retribuciones-complementarias/ca4790-cundo-se-debe-aplicar-retencin-del-isr-a-los-pagos-girados-al-exterior-y-en-qu-porcentaje/628558cba19c15072c3c5c7d",
         "https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/Itbis.aspx",
@@ -6410,10 +6820,15 @@
         "https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/impuestosSucesiones.aspx",
         "https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Documents/2026/10-26.pdf",
         "https://dgii.gov.do/publicacionesOficiales/bibliotecaVirtual/contribuyentes/retencionesRetribucionesComplementarias/Documents/Retenciones-ISR-ITBIS.pdf",
+        "https://dgii.gov.do/transparencia/baseLegal/Documents/Leyes/30-26.pdf",
+        "https://memoriahistorica.senadord.gob.do/bitstreams/7d0a1269-56f8-4e0c-a47d-f6a1f2b3fdee/download",
+        "https://presidencia.gob.do/noticias/tesoreria-de-la-seguridad-social-informa-nuevos-topes-de-cotizacion-para-el-regimen",
+        "https://sb.gob.do/media/qd4piiir/ley_8701_y_sus_modificaciones_actualizado_julio_2020_2.pdf",
         "https://tss.gob.do/tss-informa-nuevos-topes-de-cotizacion-del-regimen-contributivo-del-sdss/",
-        "https://www.dida.gob.do/wp-content/uploads/2025/04/Manual-de-Preguntas-y-Respuestas-2020-ACTUALIZADO.pdf"
+        "https://www.dida.gob.do/wp-content/uploads/2025/04/Manual-de-Preguntas-y-Respuestas-2020-ACTUALIZADO.pdf",
+        "https://www.dida.gob.do/wp-content/uploads/2025/04/Res.-CNSS-72-03-Salario-Cotizable-para-fines-de-aportes-a-la-Seguridad-Social.pdf"
       ],
-      "rowCount": 46,
+      "rowCount": 53,
       "underReviewRows": 2
     },
     {
@@ -6422,11 +6837,13 @@
       "currency": "GTQ",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "guatemala/2026.json"
+        "guatemala/2026.json",
+        "guatemala/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/guatemala/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/guatemala/2026",
@@ -6450,23 +6867,27 @@
       "currency": "KZT",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "kazakhstan/2026.json"
+        "kazakhstan/2026.json",
+        "kazakhstan/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/kazakhstan/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/kazakhstan/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://adilet.zan.kz/rus/docs/K2300000224",
         "https://adilet.zan.kz/rus/docs/K2500000214",
         "https://adilet.zan.kz/rus/docs/Z1500000405",
         "https://adilet.zan.kz/rus/docs/Z2500000239",
+        "https://old.adilet.zan.kz/rus/docs/K2500000214",
+        "https://old.adilet.zan.kz/rus/docs/Z2600000014",
         "https://www.gov.kz/memleket/entities/kgd-vko/press/news/details/1246746?lang=ru"
       ],
-      "rowCount": 107,
+      "rowCount": 109,
       "underReviewRows": 1
     },
     {
@@ -6497,21 +6918,25 @@
       "currency": "AMD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "armenia/2026.json"
+        "armenia/2026.json",
+        "armenia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/armenia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/armenia/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://arlis.am/en/acts/216323",
         "https://arlis.am/en/acts/229557",
-        "https://arlis.am/en/acts/229632"
+        "https://arlis.am/en/acts/229632",
+        "https://src.am/storage/File_Link_Uploade/%D4%BB%D6%80%D5%A1%D5%A6%D5%A5%D5%AF%D5%B4%D5%A1%D5%B6%20%D5%A9%D5%A5%D6%80%D5%A9%D5%AB%D5%AF_694cddf322847.docx",
+        "https://www.arlis.am/hy/acts/172160"
       ],
-      "rowCount": 58,
+      "rowCount": 62,
       "underReviewRows": 0
     },
     {
@@ -6520,19 +6945,26 @@
       "currency": "AZN",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "azerbaijan/2026.json"
+        "azerbaijan/2026.json",
+        "azerbaijan/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/azerbaijan/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/azerbaijan/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
-        "https://e-qanun.az/framework/46948"
+        "https://e-qanun.az/framework/46948",
+        "https://frameworks.e-qanun.az/3/f_3813.html",
+        "https://frameworks.e-qanun.az/36/c_f_36310.html",
+        "https://meclis.gov.az//documents/297-VIIQD.pdf",
+        "https://www.taxes.gov.az/az/post/4461",
+        "https://www.taxes.gov.az/uploads/2026/flayer/1_12.pdf"
       ],
-      "rowCount": 43,
+      "rowCount": 62,
       "underReviewRows": 0
     },
     {
@@ -6541,19 +6973,22 @@
       "currency": "UZS",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "uzbekistan/2026.json"
+        "uzbekistan/2026.json",
+        "uzbekistan/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/uzbekistan/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/uzbekistan/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://lex.uz/docs/4131684",
         "https://lex.uz/docs/4674902"
       ],
-      "rowCount": 34,
+      "rowCount": 35,
       "underReviewRows": 0
     },
     {
@@ -6585,11 +7020,13 @@
       "currency": "TZS",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "tanzania/2026.json"
+        "tanzania/2026.json",
+        "tanzania/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/tanzania/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/tanzania/2026",
@@ -6649,15 +7086,17 @@
       "currency": "RWF",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "rwanda/2026.json"
+        "rwanda/2026.json",
+        "rwanda/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/rwanda/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/rwanda/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.rra.gov.rw/en/customs-services/travelers/allowances",
         "https://www.rra.gov.rw/en/domestic-tax-services/employment-tax-paye/calculate-paye",
@@ -6665,6 +7104,7 @@
         "https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/default-title-1",
         "https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/rental-income-tax",
         "https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/trading-license",
+        "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/cbhi-contribution",
         "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/maternity-leave-contribution",
         "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/medical-scheme-contribution",
         "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/pension-scheme-contribution",
@@ -6678,9 +7118,10 @@
         "https://www.rra.gov.rw/fileadmin/user_upload/Law_on_Tourism_May_2025.pdf",
         "https://www.rra.gov.rw/fileadmin/user_upload/OG_n___Special_of_28.10.2022_Imisoro_ku_musaruro_Taxes_on_income_01.pdf",
         "https://www.rra.gov.rw/fileadmin/user_upload/VAT_Law_of_2023_ok.pdf",
+        "https://www.rssb.rw/publications",
         "https://www.tra.go.tz/images/uploads/acts/2019_The_East_African_Community_Customs_Management_Act%2C_2004_%28Revised_30th_June_2019%29.pdf"
       ],
-      "rowCount": 64,
+      "rowCount": 66,
       "underReviewRows": 0
     },
     {
@@ -6720,8 +7161,9 @@
       ],
       "pageUrl": "https://calcbloc.com/mauritius/tax-tables/2026-27",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/mauritius/2026-27",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://www.mra.mu/download/PRGFGuide.pdf",
         "https://www.mra.mu/index.php/business/corporate-tax",
         "https://www.mra.mu/index.php/business/csg",
         "https://www.mra.mu/index.php/business/tds",
@@ -6734,7 +7176,7 @@
         "https://www.mra.mu/index.php/taxes-duties/gambling-taxes",
         "https://www.mra.mu/index.php/taxes-duties/overview-of-taxes"
       ],
-      "rowCount": 32,
+      "rowCount": 37,
       "underReviewRows": 0
     },
     {
@@ -6809,17 +7251,21 @@
       "currency": "MKD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "north-macedonia/2026.json"
+        "north-macedonia/2026.json",
+        "north-macedonia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/north-macedonia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/north-macedonia/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://kumanovo.gov.mk/wp-content/uploads/2026/03/%D0%9E%D0%94%D0%9B%D0%A3%D0%9A%D0%90-%D0%B7%D0%B0-%D1%83%D1%82%D0%B2%D1%80%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%B2%D0%B8%D1%81%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%81%D1%82%D0%B0%D0%BF%D0%BA%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%B8%D0%BC%D0%BE%D1%82-%D0%B4%D0%B0%D0%BD%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA-%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D1%82-%D0%BD%D0%B0-%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf",
+        "https://ujp.gov.mk/mk/javnost/soopstenija/pogledni/1187",
+        "https://ujp.gov.mk/mk/pravni_lica/category/641",
         "https://www.ujp.gov.mk/files/attachment/0000/0730/08-2102-1-Odanocuvanje_na_prihodi_ostvareni_od_vrsenje_na_samostojna_dejnost_09.03.2026.pdf",
         "https://www.ujp.gov.mk/files/attachment/0000/0965/Zakon_za_danok_na_dobivka_199_2023.pdf",
         "https://www.ujp.gov.mk/files/attachment/0000/0986/______________________________________.____________267____30.12.2025.pdf",
@@ -6827,10 +7273,10 @@
         "https://www.ujp.gov.mk/files/attachment/0000/1565/____________________________________________.pdf",
         "https://www.ujp.gov.mk/files/attachment/0000/1616/Precisten_tekst_na_ZPZSO_07_2026______________.pdf",
         "https://www.ujp.gov.mk/files/attachment/0000/1640/________________________________________________24.07.2026.pdf",
-        "https://www.ujp.gov.mk/mk/vodic/category/700"
+        "https://www.ujp.gov.mk/mk/plakjanje/licno_osloboduvanje"
       ],
-      "rowCount": 30,
-      "underReviewRows": 2
+      "rowCount": 33,
+      "underReviewRows": 0
     },
     {
       "country": "albania",
@@ -6838,23 +7284,27 @@
       "currency": "ALL",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "albania/2026.json"
+        "albania/2026.json",
+        "albania/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/albania/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/albania/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://qbz.gov.al/eli/fz/2026/274",
+        "https://tatime.gov.al/nga-1-janari-2026-rritet-paga-minimale-dhe-maksimale/",
         "https://tatime.gov.al/wp-content/uploads/2026/01/VKM-nr.776-dt-19.12.2025-Per-Percaktimin-e-Pages-Minimale-ne-Shkalle-Vendi.pdf",
         "https://tatime.gov.al/wp-content/uploads/2026/09/Ligj-Nr.-29-2023-Per-Tatimin-mbi-te-Ardhurat-i-ndryshuar.pdf",
         "https://tatime.gov.al/wp-content/uploads/2026/09/Ligji-Nr.-92-2014-Per-tatimin-mbi-vleren-e-shtuar-ne-Republiken-e-Shqiperise-i-ndryshuar.pdf",
         "https://tatime.gov.al/wp-content/uploads/2026/09/VKM-Nr.-77-date-28.1.2015-_Per-kontributet-e-detyrueshme-dhe-perfitimet-nga-sistemi-i-sigurimeve-shoqerore-dhe-sigurimi-i-kujdesit-shendetesor_-ndryshuar_.pdf",
         "https://tatime.gov.al/wp-content/uploads/2026/10/LigjNr-9632-Dt-30.10.2006-i-perditesuar-23.pdf"
       ],
-      "rowCount": 28,
+      "rowCount": 31,
       "underReviewRows": 0
     },
     {
@@ -6863,11 +7313,13 @@
       "currency": "BAM",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "bosnia-and-herzegovina/2026.json"
+        "bosnia-and-herzegovina/2026.json",
+        "bosnia-and-herzegovina/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/bosnia-and-herzegovina/2026",
@@ -6934,23 +7386,25 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "andorra/2026.json"
+        "andorra/2026.json",
+        "andorra/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/andorra/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/andorra/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.cass.ad/cotitzacions-del-treballadors-per-compte-propi",
         "https://www.cass.ad/cotitzacions-recarrecs-sancions",
         "https://www.consellgeneral.ad/ca/arxiu/arxiu-de-lleis-i-textos-aprovats-en-legislatures-anteriors/vi-legislatura-2011-2015/copy_of_lleis-aprovades/decret-legislatiu-del-23-07-2014-de-publicacio-del-text-refos-de-la-llei-11-2012-del-21-de-juny-de-l2019impost-general-indirecte/at_download/PDF",
         "https://www.consellgeneral.ad/fitxers/documents/lleis-2010/llei-95-2010.pdf",
-        "https://www.govern.ad/documents/d/guest/guia_irpf"
+        "https://www.portaljuridicandorra.ad/L2014005"
       ],
-      "rowCount": 18,
+      "rowCount": 24,
       "underReviewRows": 0
     },
     {
@@ -6959,11 +7413,13 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "monaco/2026.json"
+        "monaco/2026.json",
+        "monaco/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/monaco/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/monaco/2026",
@@ -6985,11 +7441,13 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "san-marino/2026.json"
+        "san-marino/2026.json",
+        "san-marino/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/san-marino/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/san-marino/2026",
@@ -7037,7 +7495,7 @@
         "https://www.rvd.gov.hk/en/progressive_rating_system.html",
         "https://www.td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/guidelines_for_importation_and_registration_of_mot/"
       ],
-      "rowCount": 96,
+      "rowCount": 97,
       "underReviewRows": 0
     },
     {
@@ -7046,18 +7504,21 @@
       "currency": "TWD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "taiwan/2026.json"
+        "taiwan/2026.json",
+        "taiwan/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/taiwan/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/taiwan/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031224/ch04/type3/gov30/num12/Eg.pdf",
         "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031225/ch04/type3/gov30/num11/Eg.pdf",
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch08/type3/gov70/num34/Eg.pdf",
         "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20657&lan=C",
         "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20809&lan=C",
         "https://law-out.mof.gov.tw/LawContent.aspx?id=FL005920",
@@ -7070,14 +7531,24 @@
         "https://law-out.mof.gov.tw/LawContent.aspx?id=FL006260",
         "https://www.bli.gov.tw/0000007.html",
         "https://www.bli.gov.tw/0005478.html",
+        "https://www.bli.gov.tw/0005613.html",
+        "https://www.bli.gov.tw/0110278.html",
         "https://www.bli.gov.tw/Files/11372",
+        "https://www.bli.gov.tw/Files/24759",
         "https://www.bli.gov.tw/Files/25661",
+        "https://www.bli.gov.tw/Files/25664",
+        "https://www.bli.gov.tw/Files/25690",
         "https://www.bli.gov.tw/Files/25709",
         "https://www.bli.gov.tw/Files/26684",
+        "https://www.bli.gov.tw/Files/26719",
         "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/business-tax/6opmkDW",
-        "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f64a5c43-ba27-48fe-8827-150818b8b1b7"
+        "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f64a5c43-ba27-48fe-8827-150818b8b1b7",
+        "https://www.ey.gov.tw/state/A01F61B9E9A9758D/a8110473-da2f-4c3f-84da-aeebbd92aab9",
+        "https://www.mof.gov.tw/download/0ee171de292b4237845ccddfdfd7d7ea",
+        "https://www.mof.gov.tw/download/38d2cb6cc0ce4bc09db7ca65f18780bd",
+        "https://www.mohw.gov.tw/dl-98958-6755418d-3a63-4df7-bf22-b305fdd5af51.html"
       ],
-      "rowCount": 100,
+      "rowCount": 165,
       "underReviewRows": 0
     },
     {
@@ -7086,11 +7557,13 @@
       "currency": "MOP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "macao/2026.json"
+        "macao/2026.json",
+        "macao/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/macao/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/macao/2026",
@@ -7109,11 +7582,13 @@
       "currency": "KHR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "cambodia/2026.json"
+        "cambodia/2026.json",
+        "cambodia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/cambodia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/cambodia/2026",
@@ -7139,24 +7614,27 @@
       "currency": "BND",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "brunei/2026.json"
+        "brunei/2026.json",
+        "brunei/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/brunei/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/brunei/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.customs.gov.bn/ref-rced-passenger-concession/",
         "https://www.mof.gov.bn/div_revenue_faq_corporatetax/",
         "https://www.mof.gov.bn/div_revenue_typesoftaxes_incometax/",
         "https://www.mof.gov.bn/div_revenue_typesoftaxes_stampduty/",
         "https://www.mof.gov.bn/div_revenue_withholdingoftax_whtrate/",
+        "https://www.tap.com.bn/employers-responsibilities-contribution",
         "https://www.tap.com.bn/spk-self-employed"
       ],
-      "rowCount": 28,
+      "rowCount": 36,
       "underReviewRows": 0
     },
     {
@@ -7173,16 +7651,18 @@
       ],
       "pageUrl": "https://calcbloc.com/cote-divoire/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/cote-divoire/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/2/189/14",
         "https://www.cnps.ci/employeur/",
         "https://www.cnps.ci/independant/",
+        "https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf",
         "https://www.dgi.gouv.ci/assets/documents/ANNEXE_FISCALE_2026/",
         "https://www.dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf",
         "https://www.dgi.gouv.ci/assets/documents/EBOOK/LE_SYTEME_FISCAL_IVOIRIEN/",
         "https://www.gouv.ci/uploads/publications/1671692497Communique-du-Conseil-des-Ministres-du-mercredi-21-decembre-2022.pdf"
       ],
-      "rowCount": 76,
+      "rowCount": 80,
       "underReviewRows": 0
     },
     {
@@ -7227,7 +7707,7 @@
         "https://www.cnps.cm/images/documentutile/decret%20fixant%20taux%20de%20cotisations%20sociales%20et%20plafonds%20des%20rmunrations_baremes.pdf",
         "https://www.impots.cm/sites/default/files/documents/CODE%20GENERAL%20DES%20IMPOTS%202026%20SITE%20DGI%20VERSION%20FRANCAISE.pdf"
       ],
-      "rowCount": 50,
+      "rowCount": 60,
       "underReviewRows": 0
     },
     {
@@ -7306,11 +7786,13 @@
       "currency": "BSD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "bahamas/2026.json"
+        "bahamas/2026.json",
+        "bahamas/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/bahamas/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/bahamas/2026",
@@ -7338,11 +7820,13 @@
       "currency": "BBD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "barbados/2026.json"
+        "barbados/2026.json",
+        "barbados/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/barbados/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/barbados/2026",
@@ -7376,24 +7860,29 @@
       "currency": "BZD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "belize/2026.json"
+        "belize/2026.json",
+        "belize/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/belize/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/belize/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://agm.gov.bz/uploads/laws/63976e6032352_Cap_55_Income_and_Business_Tax_Act.pdf",
+        "https://agm.gov.bz/uploads/laws/67fe7a0e17bb8_Act_No._40_of_2024_Income_and_Business_Tax_Amendment_Act__2024.pdf",
+        "https://media.bts.gov.bz/uploads/General_Sales_Tax_Act_2011_f573a52314.pdf",
         "https://pressoffice.gov.bz/wp-content/uploads/2024/12/Dec-9-PR208-24-Government-of-Belize-Announces-First-Ever-GST-Christmas-Waiver.pdf",
         "https://socialsecurity.org.bz/2019-contribution-reform/",
         "https://socialsecurity.org.bz/contributions/",
-        "https://socialsecurity.org.bz/self-employed/"
+        "https://socialsecurity.org.bz/self-employed/",
+        "https://socialsecurity.org.bz/wp-content/uploads/2023/08/2022_contribution_benefits.pdf"
       ],
-      "rowCount": 32,
-      "underReviewRows": 0
+      "rowCount": 54,
+      "underReviewRows": 3
     },
     {
       "country": "guyana",
@@ -7401,11 +7890,13 @@
       "currency": "GYD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "guyana/2026.json"
+        "guyana/2026.json",
+        "guyana/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/guyana/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/guyana/2026",
@@ -7427,7 +7918,7 @@
         "https://gra.gov.gy/tax-services/vat-services/register-for-vat/",
         "https://www.nis.org.gy/information_on_contributions"
       ],
-      "rowCount": 38,
+      "rowCount": 39,
       "underReviewRows": 0
     },
     {
@@ -7436,11 +7927,13 @@
       "currency": "SRD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "suriname/2026.json"
+        "suriname/2026.json",
+        "suriname/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/suriname/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/suriname/2026",
@@ -7565,11 +8058,13 @@
       "currency": "BTN",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "bhutan/2026.json"
+        "bhutan/2026.json",
+        "bhutan/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/bhutan/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/bhutan/2026",
@@ -7706,15 +8201,17 @@
       "currency": "FJD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "fiji/2026.json"
+        "fiji/2026.json",
+        "fiji/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/fiji/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/fiji/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://frcs.org.fj/files/2024/08/Act-10-Airport-Departure-Tax-Budget-Amendment-Act-2024.pdf",
         "https://frcs.org.fj/files/2026/06/Excise-Act-1986-Revised-1st-August-2025.pdf",
@@ -7725,9 +8222,10 @@
         "https://frcs.org.fj/our-services/taxation-section/non-individuals/reporting-and-paying-taxes/vat-guide/",
         "https://frcs.org.fj/tax-rates-and-codes",
         "https://myfnpf.com.fj/employers/",
+        "https://www.fnu.ac.fj/about-fnu/professional-services/finance/departments/levy-and-grants/",
         "https://www.parliament.gov.fj/wp-content/uploads/2024/06/2024-2025-Budget-Address.pdf"
       ],
-      "rowCount": 53,
+      "rowCount": 54,
       "underReviewRows": 0
     },
     {
@@ -7762,11 +8260,13 @@
       "currency": "WST",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "samoa/2026.json"
+        "samoa/2026.json",
+        "samoa/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/samoa/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/samoa/2026",
@@ -7815,11 +8315,13 @@
       "currency": "VUV",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "vanuatu/2026.json"
+        "vanuatu/2026.json",
+        "vanuatu/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/vanuatu/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/vanuatu/2026",
@@ -7842,11 +8344,13 @@
       "currency": "SBD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "solomon-islands/2026.json"
+        "solomon-islands/2026.json",
+        "solomon-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/solomon-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/solomon-islands/2026",
@@ -7935,11 +8439,13 @@
       "currency": "SCR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "seychelles/2026.json"
+        "seychelles/2026.json",
+        "seychelles/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/seychelles/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/seychelles/2026",
@@ -8069,8 +8575,9 @@
       ],
       "pageUrl": "https://calcbloc.com/jersey/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/jersey/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
+        "https://www.gov.je/Benefits/LongTermCareScheme/pages/funding.aspx",
         "https://www.gov.je/Industry/BusinessAdviceHub/BusinessTaxesSocialSecurity/pages/companytax.aspx",
         "https://www.gov.je/LifeEvents/MovingToJersey/LivingInJersey/Pages/MoneyTax.aspx",
         "https://www.gov.je/SiteCollectionDocuments/Government%20and%20administration/Budget%202026%20to%202029.pdf",
@@ -8085,7 +8592,7 @@
         "https://www.gov.je/Working/Contributions/Payments/Pages/Class2ContributionsStatement.aspx",
         "https://www.gov.je/Working/EmploymentRelations/Pages/MinimumWage.aspx"
       ],
-      "rowCount": 71,
+      "rowCount": 72,
       "underReviewRows": 0
     },
     {
@@ -8130,11 +8637,13 @@
       "currency": "KYD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "cayman-islands/2026.json"
+        "cayman-islands/2026.json",
+        "cayman-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/cayman-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/cayman-islands/2026",
@@ -8193,15 +8702,17 @@
       "currency": "DKK",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "greenland/2026.json"
+        "greenland/2026.json",
+        "greenland/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/greenland/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/greenland/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://aka.gl/da/borger/skat/forskudsregistrering",
         "https://aka.gl/da/borger/skat/skat-udskrivningsprocenter",
@@ -8211,7 +8722,9 @@
         "https://aka.gl/da/borger/studerende/studerende-i-danmark",
         "https://aka.gl/da/erhverv/introduktion-til-skat/skattesatser",
         "https://aka.gl/da/nyheder/skattekort-og-obligatorisk-pensionsordning",
-        "https://aka.gl/en/individuals/pension/obligatorisk-pension"
+        "https://aka.gl/en/individuals/pension/obligatorisk-pension",
+        "https://nalunaarutit.gl/Groenlandsk-lovgivning/2026/Inatsisartutlov-nr-19-af-29_05_2026?sc_lang=da",
+        "https://nalunaarutit.gl/groenlandsk-lovgivning/2025/selvstyrets-lovbekendtgoerelse-nr-67-af-25_09_2025?sc_lang=da"
       ],
       "rowCount": 31,
       "underReviewRows": 2
@@ -8288,7 +8801,7 @@
       ],
       "pageUrl": "https://calcbloc.com/guernsey/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/guernsey/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://gov.gg/RevenueService/Companies",
         "https://www.gov.gg/182077",
@@ -8299,8 +8812,8 @@
         "https://www.gov.gg/minimumwage",
         "https://www.gov.gg/wopa"
       ],
-      "rowCount": 21,
-      "underReviewRows": 21
+      "rowCount": 25,
+      "underReviewRows": 10
     },
     {
       "country": "antigua-and-barbuda",
@@ -8308,11 +8821,13 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "antigua-and-barbuda/2026.json"
+        "antigua-and-barbuda/2026.json",
+        "antigua-and-barbuda/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/antigua-and-barbuda/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/antigua-and-barbuda/2026",
@@ -8338,17 +8853,20 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saint-kitts-and-nevis/2026.json"
+        "saint-kitts-and-nevis/2026.json",
+        "saint-kitts-and-nevis/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saint-kitts-and-nevis/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://socialsecurity.kn/contributions-2/",
+        "https://socialsecurity.kn/press/change-of-levy-deduction-threshold/",
         "https://socialsecurity.kn/wp-content/uploads/2024/06/Things-You-Should-Know-12-06-24.pdf",
         "https://socialsecurity.kn/wp-content/uploads/2025/09/Self-employed-Booklet-2018_updated.pdf",
         "https://www.sknird.com/corporate-income-tax/",
@@ -8360,7 +8878,7 @@
         "https://www.sknird.com/vehicle-licence/",
         "https://www.sknird.com/wp-content/uploads/2020/10/IRD-VAT-When-to-Register.pdf"
       ],
-      "rowCount": 24,
+      "rowCount": 31,
       "underReviewRows": 2
     },
     {
@@ -8369,11 +8887,13 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saint-lucia/2026.json"
+        "saint-lucia/2026.json",
+        "saint-lucia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saint-lucia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saint-lucia/2026",
@@ -8394,25 +8914,29 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saint-vincent-and-the-grenadines/2026.json"
+        "saint-vincent-and-the-grenadines/2026.json",
+        "saint-vincent-and-the-grenadines/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saint-vincent-and-the-grenadines/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://ird.gov.vc/images/pdf/tax-tables-2024.pdf",
         "https://ird.gov.vc/index.php/faqs",
         "https://ird.gov.vc/index.php/rates/motor-vehicle-licence-rates",
         "https://ird.gov.vc/index.php/rates/property-tax-rates",
         "https://ird.gov.vc/index.php/rates/standard-deduction",
-        "https://ird.gov.vc/index.php/taxes"
+        "https://ird.gov.vc/index.php/taxes",
+        "https://www.nissvg.org/employers-guide/",
+        "https://www.nissvg.org/rates/"
       ],
-      "rowCount": 24,
-      "underReviewRows": 1
+      "rowCount": 28,
+      "underReviewRows": 5
     },
     {
       "country": "dominica",
@@ -8420,11 +8944,13 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "dominica/2026.json"
+        "dominica/2026.json",
+        "dominica/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/dominica/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/dominica/2026",
@@ -8449,21 +8975,24 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "grenada/2026.json"
+        "grenada/2026.json",
+        "grenada/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/grenada/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/grenada/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://grenadaparliament.gd/wp-content/uploads/2021/08/Act-No.-23-of-2015-Property-Transfer-Tax-Amendment.pdf",
         "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap149-INCOME-TAX-ACT.pdf",
         "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap333A-VALUE-ADDED-TAX-ACT.pdf",
         "https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-2-of-2017-Income-Tax-Amendment-Order.pdf",
         "https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-25-of-2018-Income-Tax-Amendment-Order-1.pdf",
+        "https://nisgrenada.org/2023-adjustments/",
         "https://nisgrenada.org/contributors/employer/",
         "https://nisgrenada.org/contributors/self-employed/",
         "https://www.finance.gd/docs/2025/Budget_Speech_2026.pdf"
@@ -8477,17 +9006,18 @@
       "currency": "AWG",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "aruba/2026.json"
+        "aruba/2026.json",
+        "aruba/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/aruba/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/aruba/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
-        "https://gobierno.aw/en/the-income-tax-and-payroll-tax-rate-will-change-from-january-1-2025",
         "https://www.gobierno.aw/en/introduction-of-a-minimum-hourly-wage-effective-january-1-2026",
         "https://www.impuesto.aw/belastingplan_2023",
         "https://www.impuesto.aw/bijzonder-belasting-verblijf",
@@ -8495,10 +9025,12 @@
         "https://www.impuesto.aw/hoeveel-bbo-en-bavp-moet-u-betalen",
         "https://www.impuesto.aw/premiegrenzen-aovaww",
         "https://www.impuesto.aw/premiegrenzen-azv",
+        "https://www.impuesto.aw/tarief-inkomstenbelasting-en-loonbelasting",
+        "https://www.impuesto.aw/toelichting-online-aangifte-inkomstenbelasting",
         "https://www.svbaruba.org/dono-di-trabao/resumen-di-tarifa/resumen-di-tarifa-2026/"
       ],
-      "rowCount": 34,
-      "underReviewRows": 4
+      "rowCount": 38,
+      "underReviewRows": 0
     },
     {
       "country": "curacao",
@@ -8564,12 +9096,13 @@
       ],
       "pageUrl": "https://calcbloc.com/cuba/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/cuba/2026",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.gacetaoficial.gob.cu/sites/default/files/go_o_053_2012.pdf",
-        "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2025-o99_1.pdf"
+        "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2025-o99_1.pdf",
+        "https://www.mfp.gob.cu/ficheros/imgnoticias/pdf828.pdf"
       ],
-      "rowCount": 42,
+      "rowCount": 49,
       "underReviewRows": 15
     },
     {
@@ -8781,11 +9314,13 @@
       "currency": "LRD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "liberia/2026.json"
+        "liberia/2026.json",
+        "liberia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/liberia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/liberia/2026",
@@ -8862,11 +9397,13 @@
       "currency": "SOS",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "somalia/2026.json"
+        "somalia/2026.json",
+        "somalia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/somalia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/somalia/2026",
@@ -8932,11 +9469,13 @@
       "currency": "AUD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "kiribati/2026.json"
+        "kiribati/2026.json",
+        "kiribati/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/kiribati/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/kiribati/2026",
@@ -8956,7 +9495,7 @@
         "https://tax.gov.ki/wp-content/uploads/2026/01/JAN-2026-Tax-Obligation-pamphlet.pdf"
       ],
       "rowCount": 34,
-      "underReviewRows": 1
+      "underReviewRows": 3
     },
     {
       "country": "marshall-islands",
@@ -8992,11 +9531,13 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "micronesia/2026.json"
+        "micronesia/2026.json",
+        "micronesia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/micronesia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/micronesia/2026",
@@ -9018,11 +9559,13 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "palau/2026.json"
+        "palau/2026.json",
+        "palau/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/palau/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/palau/2026",
@@ -9069,11 +9612,13 @@
       "currency": "AUD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "tuvalu/2026.json"
+        "tuvalu/2026.json",
+        "tuvalu/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/tuvalu/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/tuvalu/2026",
@@ -9096,11 +9641,13 @@
       "currency": "NZD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "cook-islands/2026.json"
+        "cook-islands/2026.json",
+        "cook-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/cook-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/cook-islands/2026",
@@ -9148,15 +9695,17 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "puerto-rico/2026.json"
+        "puerto-rico/2026.json",
+        "puerto-rico/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/puerto-rico/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/puerto-rico/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://hacienda.pr.gov/sites/default/files/1-2011.pdf",
         "https://www.dol.gov/agencies/whd/minimum-wage/state",
@@ -9176,26 +9725,34 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "us-virgin-islands/2026.json"
+        "us-virgin-islands/2026.json",
+        "us-virgin-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/us-virgin-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/us-virgin-islands/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://bir.vi.gov/content/form/202cacde-d788-4df8-a21a-d18d3a0a3063/index.pdf",
         "https://bir.vi.gov/content/form/41f8adb5-aeb2-4413-aa17-f079d78c07a5/index.pdf",
         "https://bir.vi.gov/content/form/54318eff-3ff8-4a04-ac40-9b51edc8bc18/index.pdf",
+        "https://oui.doleta.gov/unemploy/docs/final_credit_states_2026.xlsx",
+        "https://unemployment.vidol.gov/2025/12/22/virgin-islands-department-of-labor-commissioner-announces-the-maximum-weekly-benefit-amount-mwba-and-taxable-wage-base-twb/",
+        "https://vidol.gov/news/virgin-islands-minimum-wage-increase-to-12-00-per-hour-effective-april-24-2026",
         "https://www.dol.gov/agencies/whd/minimum-wage/state",
         "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
         "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
         "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-        "https://www.irs.gov/pub/irs-pdf/p570.pdf"
+        "https://www.irs.gov/pub/irs-pdf/p570.pdf",
+        "https://www.irs.gov/taxtopics/tc751",
+        "https://www.vidol.gov/2025/12/30/vidol-announces-2026-unemployment-insurance-tax-rates/"
       ],
-      "rowCount": 36,
+      "rowCount": 42,
       "underReviewRows": 0
     },
     {
@@ -9204,23 +9761,27 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "guam/2026.json"
+        "guam/2026.json",
+        "guam/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/guam/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/guam/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://col.guamcourts.gov/sites/default/files/11gc024_Q.pdf",
         "https://col.guamcourts.gov/sites/default/files/11gc026_Q.pdf",
         "https://www.dol.gov/agencies/whd/minimum-wage/state",
         "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
         "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
         "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-        "https://www.irs.gov/pub/irs-pdf/p570.pdf"
+        "https://www.irs.gov/pub/irs-pdf/p570.pdf",
+        "https://www.irs.gov/taxtopics/tc751"
       ],
       "rowCount": 46,
       "underReviewRows": 0
@@ -9231,11 +9792,13 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "british-virgin-islands/2026.json"
+        "british-virgin-islands/2026.json",
+        "british-virgin-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/british-virgin-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/british-virgin-islands/2026",
@@ -9259,11 +9822,13 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "turks-and-caicos-islands/2026.json"
+        "turks-and-caicos-islands/2026.json",
+        "turks-and-caicos-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/turks-and-caicos-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/turks-and-caicos-islands/2026",
@@ -9285,17 +9850,20 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "anguilla/2026.json"
+        "anguilla/2026.json",
+        "anguilla/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/anguilla/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/anguilla/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://assets.publishing.service.gov.uk/media/5a7c6e67ed915d6969f44cf9/about_treasury_support_ukoverseas_territories_030412.pdf",
+        "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
         "https://ird.gov.ai/Content/documents/GST%20GUIDE%20-COMPLETING%20THE%20GENERAL%20SERVICES%20TAX%20RETURN.pdf",
         "https://ird.gov.ai/Services/Tax/money_transmission_levy",
         "https://ird.gov.ai/Services/Tax/usl",
@@ -9303,7 +9871,7 @@
         "https://ssbai.com/contributions.php?type=self",
         "https://ssbai.com/post.php?post_id=107"
       ],
-      "rowCount": 17,
+      "rowCount": 18,
       "underReviewRows": 0
     },
     {
@@ -9312,11 +9880,13 @@
       "currency": "XPF",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "new-caledonia/2026.json"
+        "new-caledonia/2026.json",
+        "new-caledonia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/new-caledonia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/new-caledonia/2026",
@@ -9341,11 +9911,13 @@
       "currency": "XPF",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "french-polynesia/2026.json"
+        "french-polynesia/2026.json",
+        "french-polynesia/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/french-polynesia/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/french-polynesia/2026",
@@ -9559,11 +10131,13 @@
       "currency": "MZN",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "mozambique/2026.json"
+        "mozambique/2026.json",
+        "mozambique/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/mozambique/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/mozambique/2026",
@@ -9589,11 +10163,13 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "french-southern-territories/2026.json"
+        "french-southern-territories/2026.json",
+        "french-southern-territories/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/french-southern-territories/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/french-southern-territories/2026",
@@ -9611,11 +10187,13 @@
       "currency": "NZD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "pitcairn-islands/2026.json"
+        "pitcairn-islands/2026.json",
+        "pitcairn-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/pitcairn-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/pitcairn-islands/2026",
@@ -9633,15 +10211,17 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "american-samoa/2026.json"
+        "american-samoa/2026.json",
+        "american-samoa/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/american-samoa/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/american-samoa/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.americansamoa.gov/_files/ugd/4bfff9_1996ff9edcd146a3935f528e3a12435a.pdf",
         "https://www.americansamoa.gov/_files/ugd/4bfff9_a3bcba04ed65461ba9c6e20f503a8725.xlsx?dn=2025%20Tax%20Forms%20Updated-V3-%204.11.2026.xlsx",
@@ -9650,9 +10230,11 @@
         "https://www.dol.gov/agencies/whd/state/minimum-wage/american-samoa/miscellaneous",
         "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
         "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-        "https://www.irs.gov/pub/irs-pdf/p570.pdf"
+        "https://www.irs.gov/pub/irs-pdf/p570.pdf",
+        "https://www.irs.gov/pub/irs-prior/i1040--2000.pdf",
+        "https://www.irs.gov/taxtopics/tc751"
       ],
-      "rowCount": 43,
+      "rowCount": 46,
       "underReviewRows": 2
     },
     {
@@ -9661,15 +10243,17 @@
       "currency": "USD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "northern-mariana-islands/2026.json"
+        "northern-mariana-islands/2026.json",
+        "northern-mariana-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/northern-mariana-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/northern-mariana-islands/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-25",
       "sourceUrls": [
         "https://cnmilaw.gov/legacy/pdf/cmc_section/T4/1202.pdf",
         "https://cnmilaw.gov/legacy/pdf/cmc_section/T4/1204.pdf",
@@ -9688,8 +10272,10 @@
         "https://www.finance.gov.mp/division-forms/revenue-taxation/instructions/withholding_guidelines.pdf",
         "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
         "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
         "https://www.irs.gov/pub/irs-pdf/p15.pdf",
-        "https://www.irs.gov/pub/irs-pdf/p570.pdf"
+        "https://www.irs.gov/pub/irs-pdf/p570.pdf",
+        "https://www.irs.gov/taxtopics/tc751"
       ],
       "rowCount": 85,
       "underReviewRows": 0
@@ -9700,11 +10286,13 @@
       "currency": "XCD",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "montserrat/2026.json"
+        "montserrat/2026.json",
+        "montserrat/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/montserrat/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/montserrat/2026",
@@ -9730,17 +10318,20 @@
       "currency": "FKP",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "falkland-islands/2026.json"
+        "falkland-islands/2026.json",
+        "falkland-islands/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/falkland-islands/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/falkland-islands/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://www.gov.fk/customs/wp-content/uploads/sites/8/2026/06/CI-Duty-and-Charges-FY-2026-27-5.pdf",
+        "https://www.gov.fk/finance/wp-content/uploads/sites/32/2026/11/Budget-Book-2026-27-Final.pdf",
         "https://www.gov.fk/pensions/falkland-islands-pension-scheme/",
         "https://www.gov.fk/pensions/retirement-pension-scheme/",
         "https://www.gov.fk/press/reminder-of-the-increase-in-the-rate-of-embarkation-tax/",
@@ -9750,7 +10341,8 @@
         "https://www.gov.fk/taxation/individuals-employees/",
         "https://www.gov.fk/taxation/individuals-employees/self-employment-partnerships/",
         "https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/2026-Employers-Guide.pdf",
-        "https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/CT-guide0.pdf"
+        "https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/CT-guide0.pdf",
+        "https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/General_Tax_Guide_Individuals_2024_onwards.pdf"
       ],
       "rowCount": 27,
       "underReviewRows": 0
@@ -9785,15 +10377,17 @@
       "currency": "XCG",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "sint-maarten/2026.json"
+        "sint-maarten/2026.json",
+        "sint-maarten/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/sint-maarten/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/sint-maarten/2026",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "sourceUrls": [
         "https://lokaleregelgeving.overheid.nl/CVDR141922",
         "https://lokaleregelgeving.overheid.nl/CVDR142521",
@@ -9816,6 +10410,7 @@
         "https://www.sintmaartengov.org/Documents/Official%20Publications/AB%202026,%20no.%2011%20Bijlage%20II%20TABEL%20LOONBELASTING%202026.pdf",
         "https://www.sintmaartengov.org/news/Pages/Minister-Brug-Announces-Updated-Minimum-Hourly-Wage-Effective-January-1-2026.aspx",
         "https://www.szv.sx/publicfiles/868/documents/2026%20SZV%20AOV%20AWW%20Amounts.pdf",
+        "https://www.szv.sx/publicfiles/868/documents/Check-Lists/2027%20AOV-AWW%20Amounts%20&%20Wage%20Limits%20Web%20-%20Dec%202026.pdf",
         "https://www.szv.sx/publicfiles/868/documents/Check-Lists/SZV%20-%20Wage%20Limits%20&%20Premium_2024_April.pdf"
       ],
       "rowCount": 118,
@@ -9869,11 +10464,13 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saint-barthelemy/2026.json"
+        "saint-barthelemy/2026.json",
+        "saint-barthelemy/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saint-barthelemy/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saint-barthelemy/2026",
@@ -9893,11 +10490,13 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saint-martin/2026.json"
+        "saint-martin/2026.json",
+        "saint-martin/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saint-martin/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saint-martin/2026",
@@ -9915,11 +10514,13 @@
       "currency": "EUR",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "saint-pierre-and-miquelon/2026.json"
+        "saint-pierre-and-miquelon/2026.json",
+        "saint-pierre-and-miquelon/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/saint-pierre-and-miquelon/2026",
@@ -9941,11 +10542,13 @@
       "currency": "XPF",
       "current_year": "2026",
       "years": [
-        "2026"
+        "2026",
+        "2027"
       ],
       "regions": [],
       "files": [
-        "wallis-and-futuna/2026.json"
+        "wallis-and-futuna/2026.json",
+        "wallis-and-futuna/2027.json"
       ],
       "pageUrl": "https://calcbloc.com/wallis-and-futuna/tax-tables/2026",
       "apiUrl": "https://calcbloc.com/api/v1/tax-tables/wallis-and-futuna/2026",

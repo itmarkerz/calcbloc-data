@@ -1,6 +1,6 @@
 # Data dictionary: CalcBloc Tax Tables
 
-Version 2026.11.27 · 217 countries · 422 tables · 27,052 rows · CC BY 4.0 · Data by CalcBloc (calcbloc.com/data)
+Version 2026.12.26 · 217 countries · 544 tables · 33,056 rows · CC BY 4.0 · Data by CalcBloc (calcbloc.com/data)
 
 This file describes the columns of every CSV and JSON file in `dist/`. It is generated from the same column list as `datapackage.json`.
 
@@ -25,7 +25,7 @@ CSV files are UTF-8 without a byte-order mark, comma-separated, with a header ro
 | `region_name` | string | Region name; empty for national tables. | `California` |
 | `currency` | string, required | ISO 4217 currency code of every money amount in the table (value where unit is money, and the from/to band limits). | `EUR` |
 | `tax_year` | string, required | Tax year of the table: 2026 for a calendar tax year, 2026-27 for a split year (e.g. UK 6 April 2026 to 5 April 2027). | `2026-27` |
-| `is_current_year` | boolean, required | true for the country's current tax year; false for an earlier year kept for reference. | `true` |
+| `is_current_year` | boolean, required | true for the country's current tax year; false for another year: an earlier one kept for reference, or the next one, which may hold only the figures published so far. | `true` |
 | `section_id` | string, required | Stable identifier of the table section the row belongs to (also the anchor on the calcbloc.com page). | `income-tax-england` |
 | `section` | string, required | Section title. | `Income Tax bands: England and Northern Ireland` |
 | `group` | string, required | What the section covers: income-tax, employee, employer or other (see Groups). | `income-tax` |
@@ -85,7 +85,7 @@ A national table (`region_code` empty) holds the figures that apply nationwide. 
 
 - `tax_year` names the tax year; `effective_from` / `effective_to` give the period a figure applies to. Usually that is the tax year; a figure that has its own period (for example a rate in force since an earlier year, or a mid-year change) carries that period instead. An empty `effective_to` means in force until changed.
 - `retrieved_at` is the day the figure was taken from `source_url`. `last_verified` (summary and JSON files) is the latest `retrieved_at` in a table.
-- Only the current tax year has `is_current_year` = `true`. Earlier years are kept for reference where calcbloc.com still serves them.
+- Only the current tax year has `is_current_year` = `true`. Earlier years are kept for reference where calcbloc.com still serves them. The next tax year has its own files (122 national tables for 2027) and never changes the current year's: most hold only the figures officially published so far, and the table's `notice` in `dist/json/` says what is still missing.
 
 ## Summary columns (`tables-summary.csv`)
 

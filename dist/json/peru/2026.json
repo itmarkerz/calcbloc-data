@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-26",
-  "row_count": 67,
+  "last_verified": "2026-12-26",
+  "row_count": 69,
   "page_url": "https://calcbloc.com/peru/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/peru/2026",
   "sources": [
@@ -106,6 +106,16 @@
       "retrievedAt": "2026-11-26"
     },
     {
+      "title": "Ley N° 30334, inafectación de las gratificaciones",
+      "url": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/655742D28BB4292C05257EF400058AC6/$FILE/30334.pdf",
+      "retrievedAt": "2026-12-26"
+    },
+    {
+      "title": "Preguntas frecuentes - ONP",
+      "url": "https://orientacion.sunat.gob.pe/3366-02-preguntas-frecuentes-onp",
+      "retrievedAt": "2026-12-26"
+    },
+    {
       "title": "Impuesto al consumo de las bolsas de plástico (ICBPER): monto",
       "url": "https://orientacion.sunat.gob.pe/7282-03-monto",
       "retrievedAt": "2026-11-26"
@@ -119,6 +129,11 @@
       "title": "Decreto Supremo N° 015-2026-TR que incrementa la Remuneración Mínima Vital",
       "url": "https://busquedas.elperuano.pe/dispositivo/EX/2559163-1",
       "retrievedAt": "2026-11-26"
+    },
+    {
+      "title": "Ley N° 27735, gratificaciones por Fiestas Patrias y Navidad",
+      "url": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/94A2515BEBFE3D7905257DFE00575204/$FILE/ley_27735_de_gratificaciones.pdf",
+      "retrievedAt": "2026-12-26"
     },
     {
       "title": "Información de Impuesto Predial y Arbitrios",
@@ -909,6 +924,33 @@
       "currency": "PEN",
       "tax_year": "2026",
       "is_current_year": true,
+      "section_id": "social-security",
+      "section": "Social insurance contributions",
+      "group": "employee",
+      "label": "July and December bonuses: free of ONP and EsSalud contributions",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "No ONP and no EsSalud contributions are due on the July and December bonuses; the employer pays the EsSalud amount to the employee instead",
+      "unit": "text",
+      "basis": "",
+      "note": "SUNAT: \"No se realizan retenciones por ONP ni aportaciones a ESSALUD por las gratificaciones de Julio y Diciembre.\".",
+      "effective_from": "2015-06-25",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley N° 30334, inafectación de las gratificaciones",
+      "source_url": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/655742D28BB4292C05257EF400058AC6/$FILE/30334.pdf",
+      "retrieved_at": "2026-12-26",
+      "page_url": "https://calcbloc.com/peru/tax-tables/2026"
+    },
+    {
+      "country": "peru",
+      "country_name": "Peru",
+      "region_code": "",
+      "region_name": "",
+      "currency": "PEN",
+      "tax_year": "2026",
+      "is_current_year": true,
       "section_id": "employer-levies",
       "section": "Employer payroll taxes and levies",
       "group": "employer",
@@ -980,6 +1022,33 @@
       "source_title": "Decreto Supremo N° 015-2026-TR que incrementa la Remuneración Mínima Vital",
       "source_url": "https://busquedas.elperuano.pe/dispositivo/EX/2559163-1",
       "retrieved_at": "2026-11-26",
+      "page_url": "https://calcbloc.com/peru/tax-tables/2026"
+    },
+    {
+      "country": "peru",
+      "country_name": "Peru",
+      "region_code": "",
+      "region_name": "",
+      "currency": "PEN",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "minimum-wage",
+      "section": "Minimum wage",
+      "group": "employer",
+      "label": "July and December bonuses (gratificaciones): one month of pay each",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 2,
+      "unit": "number",
+      "basis": "",
+      "note": "monthly pay. Unit: months of pay a year (one in July, one in December).",
+      "effective_from": "2002-05-29",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Ley N° 27735, gratificaciones por Fiestas Patrias y Navidad",
+      "source_url": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/94A2515BEBFE3D7905257DFE00575204/$FILE/ley_27735_de_gratificaciones.pdf",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/peru/tax-tables/2026"
     },
     {

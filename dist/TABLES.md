@@ -1,6 +1,6 @@
 # Tables and official sources
 
-Version 2026.11.27 · 422 tables · 27,052 rows. One entry per table file in this dataset, with its tax year, row counts, last-verified date and links; the official sources of each country follow its tables. Generated from `tables/manifest.json`.
+Version 2026.12.26 · 544 tables · 33,056 rows. One entry per table file in this dataset, with its tax year, row counts, last-verified date and links; the official sources of each country follow its tables. Generated from `tables/manifest.json`.
 
 ## Albania
 
@@ -8,10 +8,13 @@ Currency ALL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 28 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/albania/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/albania/2026.csv) · [JSON](json/albania/2026.json) |
+| National | 2026 | 31 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/albania/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/albania/2026.csv) · [JSON](json/albania/2026.json) |
+| National | 2027 | 16 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/albania/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/albania/2027.csv) · [JSON](json/albania/2027.json) |
 
-**Official sources (5):**
+**Official sources (7):**
 
+- [Fletorja Zyrtare nr. 274, datë 16.12.2026: ligjet nr. 125/2026 (tatimi mbi të ardhurat) dhe nr. 126/2026 (TVSH) (Official Gazette)](https://qbz.gov.al/eli/fz/2026/274)
+- [Nga 1 janari 2026 rritet paga minimale dhe maksimale (minimum and maximum wage for contributions from 1 January 2026)](https://tatime.gov.al/nga-1-janari-2026-rritet-paga-minimale-dhe-maksimale/)
 - [VKM nr. 776, datë 19.12.2025 “Për përcaktimin e pagës minimale në shkallë vendi” (Council of Ministers decision on the national minimum wage)](https://tatime.gov.al/wp-content/uploads/2026/01/VKM-nr.776-dt-19.12.2025-Per-Percaktimin-e-Pages-Minimale-ne-Shkalle-Vendi.pdf)
 - [Ligj nr. 29/2023 “Për tatimin mbi të ardhurat”, i ndryshuar (Income Tax Law, consolidated text)](https://tatime.gov.al/wp-content/uploads/2026/09/Ligj-Nr.-29-2023-Per-Tatimin-mbi-te-Ardhurat-i-ndryshuar.pdf)
 - [Ligj nr. 92/2014 “Për tatimin mbi vlerën e shtuar në Republikën e Shqipërisë”, i ndryshuar (VAT Law, consolidated text)](https://tatime.gov.al/wp-content/uploads/2026/09/Ligji-Nr.-92-2014-Per-tatimin-mbi-vleren-e-shtuar-ne-Republiken-e-Shqiperise-i-ndryshuar.pdf)
@@ -43,9 +46,10 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 43 | 2 | verified | 2026-11-27 | [page](https://calcbloc.com/american-samoa/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/american-samoa/2026.csv) · [JSON](json/american-samoa/2026.json) |
+| National | 2026 | 46 | 2 | verified | 2026-12-26 | [page](https://calcbloc.com/american-samoa/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/american-samoa/2026.csv) · [JSON](json/american-samoa/2026.json) |
+| National | 2027 | 11 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/american-samoa/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/american-samoa/2027.csv) · [JSON](json/american-samoa/2027.json) |
 
-**Official sources (8):**
+**Official sources (10):**
 
 - [IRS 2000 Tax Table and Tax Rate Schedules (published by the American Samoa Tax Office for Form 390)](https://www.americansamoa.gov/_files/ugd/4bfff9_1996ff9edcd146a3935f528e3a12435a.pdf)
 - [Form 390 (2025), A.S. Individual Income Tax Return, with Schedules T8812, TEITC, A & B and C](https://www.americansamoa.gov/_files/ugd/4bfff9_a3bcba04ed65461ba9c6e20f503a8725.xlsx?dn=2025%20Tax%20Forms%20Updated-V3-%204.11.2026.xlsx)
@@ -55,6 +59,8 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Self-employment tax (Social Security and Medicare taxes)](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
 - [Publication 15 (2026), (Circular E), Employer's Tax Guide](https://www.irs.gov/pub/irs-pdf/p15.pdf)
 - [Publication 570 (2025), Tax Guide for Individuals With Income From U.S. Territories](https://www.irs.gov/pub/irs-pdf/p570.pdf)
+- [2000 Instructions for Form 1040: Deduction for Exemptions Worksheet (line 38)](https://www.irs.gov/pub/irs-prior/i1040--2000.pdf)
+- [Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
 
 ## Andorra
 
@@ -62,7 +68,8 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 18 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/andorra/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/andorra/2026.csv) · [JSON](json/andorra/2026.json) |
+| National | 2026 | 24 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/andorra/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/andorra/2026.csv) · [JSON](json/andorra/2026.json) |
+| National | 2027 | 9 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/andorra/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/andorra/2027.csv) · [JSON](json/andorra/2027.json) |
 
 **Official sources (5):**
 
@@ -70,7 +77,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Cotitzacions de les persones assalariades i assimilades (contributions of employees)](https://www.cass.ad/cotitzacions-recarrecs-sancions)
 - [Decret legislatiu del 23-07-2014 de publicació del text refós de la Llei 11/2012, del 21 de juny, de l'impost general indirecte (IGI, consolidated text, BOPA 45 of 30.7.2014)](https://www.consellgeneral.ad/ca/arxiu/arxiu-de-lleis-i-textos-aprovats-en-legislatures-anteriors/vi-legislatura-2011-2015/copy_of_lleis-aprovades/decret-legislatiu-del-23-07-2014-de-publicacio-del-text-refos-de-la-llei-11-2012-del-21-de-juny-de-l2019impost-general-indirecte/at_download/PDF)
 - [Llei 95/2010, del 29 de desembre, de l'impost sobre societats (Corporate Income Tax Law)](https://www.consellgeneral.ad/fitxers/documents/lleis-2010/llei-95-2010.pdf)
-- [Guia pràctica de l'IRPF 2025 (Government practical guide to personal income tax)](https://www.govern.ad/documents/d/guest/guia_irpf)
+- [Llei 5/2014, del 24 d'abril, de l'impost sobre la renda de les persones físiques (Text refós 13, in force since 17 April 2025)](https://www.portaljuridicandorra.ad/L2014005)
 
 ## Angola
 
@@ -96,11 +103,13 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 17 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/anguilla/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/anguilla/2026.csv) · [JSON](json/anguilla/2026.json) |
+| National | 2026 | 18 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/anguilla/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/anguilla/2026.csv) · [JSON](json/anguilla/2026.json) |
+| National | 2027 | 7 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/anguilla/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/anguilla/2027.csv) · [JSON](json/anguilla/2027.json) |
 
-**Official sources (7):**
+**Official sources (8):**
 
 - [HM Treasury support for the UK Overseas Territories (April 2012)](https://assets.publishing.service.gov.uk/media/5a7c6e67ed915d6969f44cf9/about_treasury_support_ukoverseas_territories_030412.pdf)
+- [Goods and Services Tax (GST) White Paper, March 2021](https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf)
 - [General Services Tax Guide: completing the GST return (August 2025)](https://ird.gov.ai/Content/documents/GST%20GUIDE%20-COMPLETING%20THE%20GENERAL%20SERVICES%20TAX%20RETURN.pdf)
 - [Money Transmission Levy](https://ird.gov.ai/Services/Tax/money_transmission_levy)
 - [Universal Social Levy (USL)](https://ird.gov.ai/Services/Tax/usl)
@@ -115,6 +124,7 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 27 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/antigua-and-barbuda/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/antigua-and-barbuda/2026.csv) · [JSON](json/antigua-and-barbuda/2026.json) |
+| National | 2027 | 14 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/antigua-and-barbuda/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/antigua-and-barbuda/2027.csv) · [JSON](json/antigua-and-barbuda/2027.json) |
 
 **Official sources (10):**
 
@@ -135,11 +145,13 @@ Currency ARS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 88 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/argentina/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/argentina/2026.csv) · [JSON](json/argentina/2026.json) |
+| National | 2026 | 88 | 6 | verified | 2026-12-26 | [page](https://calcbloc.com/argentina/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/argentina/2026.csv) · [JSON](json/argentina/2026.json) |
+| National | 2027 | 26 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/argentina/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/argentina/2027.csv) · [JSON](json/argentina/2027.json) |
 
-**Official sources (24):**
+**Official sources (26):**
 
 - [Ley Nº 9.680: Ley Impositiva 2026 de la Provincia de Mendoza](https://atm.mendoza.gov.ar/wp-content/uploads/2025/12/Ley-Impositiva-2026.pdf)
+- [Ley 24.674 de Impuestos Internos, texto actualizado](https://biblioteca.afip.gob.ar/dcp/LEY_C_024674_1996_07_17)
 - [Decreto N° 604/2026 (régimen de envíos postales y courier)](https://biblioteca.arca.gob.ar/dcp/DEC_C_000604_2026_07_16)
 - [Anexo Ley Impositiva para el año 2026 (Ley 6927), Título I: Impuesto sobre los Ingresos Brutos](https://documentosboletinoficial.buenosaires.gob.ar/publico/PL-LEY-LCABA-LCBA-6927-25-ANX.pdf)
 - [Ley 15.558: Ley Impositiva 2026 de la Provincia de Buenos Aires](https://normas.gba.gob.ar/documentos/Bd5moXfD.html)
@@ -155,6 +167,7 @@ Currency ARS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Escala del artículo 94 LIG - régimen de retención - período enero a junio 2026](https://www.arca.gob.ar/gananciasYBienes/ganancias/personas-humanas-sucesiones-indivisas/declaracion-jurada/documentos/Tabla-Art-94-LIG-per-ene-a-jun-2026.pdf)
 - [Escala del artículo 94 LIG - régimen de retención - período julio a diciembre 2026](https://www.arca.gob.ar/gananciasYBienes/ganancias/personas-humanas-sucesiones-indivisas/declaracion-jurada/documentos/Tabla-Art-94-LIG-per-jul-a-dic-2026.pdf)
 - [Impuesto a las Ganancias Personas Jurídicas - Escala 2026](https://www.arca.gob.ar/gananciasYBienes/ganancias/personas-juridicas/determinacion/documentos/Ganancias-Escala-PJ-2026.pdf)
+- [Ley 27.541 de Solidaridad Social y Reactivación Productiva - texto actualizado](https://www.argentina.gob.ar/normativa/nacional/333564/actualizacion)
 - [Decreto 380/2001, reglamentario del impuesto sobre los créditos y débitos en cuentas bancarias, texto actualizado (InfoLEG)](https://www.argentina.gob.ar/normativa/nacional/decreto-380-2001-66561/actualizacion)
 - [Ley de Impuesto al Valor Agregado (t.o. 1997), texto actualizado (InfoLEG)](https://www.argentina.gob.ar/normativa/nacional/ley-23349-42701/actualizacion)
 - [Impuestos internos: evolución de las tasas (al 30/11/2025)](https://www.argentina.gob.ar/sites/default/files/impuestos_internos_al_30.11.2025.pdf)
@@ -170,13 +183,16 @@ Currency AMD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 58 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/armenia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/armenia/2026.csv) · [JSON](json/armenia/2026.json) |
+| National | 2026 | 62 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/armenia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/armenia/2026.csv) · [JSON](json/armenia/2026.json) |
+| National | 2027 | 47 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/armenia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/armenia/2027.csv) · [JSON](json/armenia/2027.json) |
 
-**Official sources (3):**
+**Official sources (5):**
 
 - [Law of the Republic of Armenia on Funded Pensions (official English translation, with changes and additions by HO-31-N of 12 February 2025)](https://arlis.am/en/acts/216323)
 - [Law of the Republic of Armenia on Compensation for Damages Caused to Life or Health of Military Servicepersons While Defending the Republic of Armenia (HO-245-N; official English translation, with changes and additions by HO-477-N of 17 December 2025)](https://arlis.am/en/acts/229557)
 - [Tax Code of the Republic of Armenia (official English translation, with changes and additions by HO-487-N of 17 December 2025)](https://arlis.am/en/acts/229632)
+- [Information sheet on health insurance premiums paid by hired employees, individual entrepreneurs and notaries (with worked examples)](https://src.am/storage/File_Link_Uploade/%D4%BB%D6%80%D5%A1%D5%A6%D5%A5%D5%AF%D5%B4%D5%A1%D5%B6%20%D5%A9%D5%A5%D6%80%D5%A9%D5%AB%D5%AF_694cddf322847.docx)
+- [Law of the Republic of Armenia on the Minimum Monthly Salary (official incorporation)](https://www.arlis.am/hy/acts/172160)
 
 ## Aruba
 
@@ -184,11 +200,11 @@ Currency AWG · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 34 | 4 | unverified | 2026-11-27 | [page](https://calcbloc.com/aruba/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/aruba/2026.csv) · [JSON](json/aruba/2026.json) |
+| National | 2026 | 38 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/aruba/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/aruba/2026.csv) · [JSON](json/aruba/2026.json) |
+| National | 2027 | 11 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/aruba/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/aruba/2027.csv) · [JSON](json/aruba/2027.json) |
 
-**Official sources (9):**
+**Official sources (10):**
 
-- [The income tax and payroll tax rate will change from January 1, 2025](https://gobierno.aw/en/the-income-tax-and-payroll-tax-rate-will-change-from-january-1-2025)
 - [Introduction of a minimum hourly wage effective January 1, 2026](https://www.gobierno.aw/en/introduction-of-a-minimum-hourly-wage-effective-january-1-2026)
 - [Belastingplan 2023](https://www.impuesto.aw/belastingplan_2023)
 - [Bijzonder belasting verblijf](https://www.impuesto.aw/bijzonder-belasting-verblijf)
@@ -196,6 +212,8 @@ Currency AWG · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Hoeveel BBO en BAVP moet u betalen?](https://www.impuesto.aw/hoeveel-bbo-en-bavp-moet-u-betalen)
 - [Premiegrenzen AOV/AWW](https://www.impuesto.aw/premiegrenzen-aovaww)
 - [Premiegrenzen AZV](https://www.impuesto.aw/premiegrenzen-azv)
+- [Tarief inkomstenbelasting en loonbelasting (income tax and wage tax tables 2020 to 2027)](https://www.impuesto.aw/tarief-inkomstenbelasting-en-loonbelasting)
+- [Toelichting online aangifte inkomstenbelasting (notes to the online income tax return)](https://www.impuesto.aw/toelichting-online-aangifte-inkomstenbelasting)
 - [Resumen di Tarifa 2026](https://www.svbaruba.org/dono-di-trabao/resumen-di-tarifa/resumen-di-tarifa-2026/)
 
 ## Australia
@@ -309,8 +327,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 290 | 1 | verified | 2026-11-27 | [page](https://calcbloc.com/austria/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/austria/2026.csv) · [JSON](json/austria/2026.json) |
+| National | 2027 | 134 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/austria/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/austria/2027.csv) · [JSON](json/austria/2027.json) |
 
-**Official sources (67):**
+**Official sources (71):**
 
 - [Bundesministerium für Finanzen: LStR 2002 – Wartungserlass 2025 (GZ 2025-0.951.634, 18 December 2025, BMF-AV Nr. 182/2025), Rz 1406 Effektiv-Tarif: LSt-Tabelle 2026 für unselbständig Beschäftigte](https://findok.bmf.gv.at/findok/iwg/84/84040/84040.1.pdf)
 - [Gerichtsgebührengesetz, § 25a Temporäre Gebührenbefreiung bei dringendem Wohnbedürfnis (RIS, in force 19 April 2024 to 30 June 2026; not in the version in force on 14 November 2026)](https://ris.bka.gv.at/eli/bgbl/1984/501/A1P25a/NOR40260995)
@@ -325,6 +344,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Körperschaftsteuergesetz 1988, § 22 (RIS, version in force from 1 January 2026, BGBl. I Nr. 20/2025); Unternehmensserviceportal (content: BMF): Körperschaftsteuer (last updated 1 January 2026)](https://ris.bka.gv.at/eli/bgbl/1988/401/P22/NOR40269396)
 - [Umsatzsteuergesetz 1994, § 6 (1) Z 27 and § 6 (3) (RIS, version in force from 1 January 2026)](https://ris.bka.gv.at/eli/bgbl/1994/663/P6/NOR40273856)
 - [Verordnung über Mitteilungen gemäß § 109a EStG 1988 (BGBl. II Nr. 417/2001), §§ 1 and 3 (RIS, § 1 in force since 31 December 2025); EStG 1988 § 109a](https://ris.bka.gv.at/eli/bgbl/ii/2001/417/P1/NOR40274882)
+- [BGBl. II Nr. 260/2026: Inflationsanpassungsverordnung 2027 (31 August 2026, published by the BMF)](https://www.bmf.gv.at/dam/jcr:0be4f02c-121a-4dc8-a144-ac0d622e24e0/BGBLA_2026_II_260.2026-08-31-15-51-44.pdf)
 - [BMF: Das Steuerbuch 2026 (Wien 2025), chapter F. Sonstige Bezüge, pp. 67–68](https://www.bmf.gv.at/dam/jcr:436f8c01-38e0-41bf-b904-c0e62a862bf1/251117_Steuerbuch2026_DE_BF.pdf)
 - [BMF: NEHG 2022, Entwicklung und Handelsphasen (last updated 18 February 2026)](https://www.bmf.gv.at/themen/klimapolitik/carbon-markets/nationales-emissionszertifikatehandelsgesetz-2022-NEHG-2022/entwicklung-und-handelsphasen.html)
 - [BMF: Merkmale eines Dienstverhältnisses and Unterschied Dienstvertrag – freier Dienstvertrag/Werkvertrag (both last updated 1 January 2026); ASVG § 4 (2) (RIS, https://ris.bka.gv.at/eli/bgbl/1955/189/P4/NOR40242654)](https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/dienstvertrag-freier-dienstvertrag-werkvertrag/merkmale-dienstverhaeltnis.html)
@@ -357,11 +377,14 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [oesterreich.gv.at: Erbschaftssteuer (lexicon)](https://www.oesterreich.gv.at/de/lexicon/E/Seite.991707)
 - [oesterreich.gv.at: ORF-Beitrag (last updated 9 April 2025)](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/5/Seite.180303)
 - [Parlament: 14757/AB XXIV. GP, Anfragebeantwortung des Bundesministers für Finanzen (31 July 2013)](https://www.parlament.gv.at/dokument/XXIV/AB/14757/fnameorig_319448.html)
+- [Parlament Österreich: Budgetbegleitgesetz 2027-2028 (BGBl. I Nr. 62/2026), KStG § 22](https://www.parlament.gv.at/dokument/XXVIII/BNR/198/fnameorig_1770846.html)
+- [Pensionsversicherungsanstalt: Aktuelle Werte, Neuerungen, Werte und Anpassungen für das Jahr 2027 (December 2026)](https://www.pv.at/cdscontent/load?contentid=10008.781990&version=1713328925)
 - [ASVG §§ 412a to 412d (RIS), inserted by the Sozialversicherungs-Zuordnungsgesetz – SV-ZG (BGBl. I Nr. 125/2017, https://www.ris.bka.gv.at/eli/bgbl/I/2017/125/20170801)](https://www.ris.bka.gv.at/eli/bgbl/1955/189/P412a/NOR40211138)
 - [Bundesabgabenordnung, § 26 (RIS); EStG 1988 § 1 (2) and (3) (https://ris.bka.gv.at/eli/bgbl/1988/400/P1/NOR40274820)](https://www.ris.bka.gv.at/eli/bgbl/1961/194/P26/NOR12043723)
 - [Sozialministerium (BMASGPK): Mindestlohn in Österreich (last updated 12 August 2025)](https://www.sozialministerium.gv.at/Themen/Arbeit/Arbeitsrecht/Entlohnung/Mindestlohn-in-OE.html)
 - [SVS: Vorläufige Berechnung in den ersten drei Jahren (Gewerbetreibende, Neue Selbständige)](https://www.svs.at/cdscontent/?contentid=10007.816638&portal=svsportal)
 - [SVS: Aktuelle Werte – Werte und Grenzen für das Jahr 2026](https://www.svs.at/cdscontent/?contentid=10007.816718&portal=svsportal)
+- [Sozialversicherung der Selbständigen: Neuerungen zum 1. Jänner 2027](https://www.svs.at/cdscontent/?contentid=10007.914499&portal=svsportal)
 - [USP: Digitalsteuergesetz](https://www.usp.gv.at/steuern-finanzen/weitere-steuern-und-abgaben/digitalsteuergesetz.html)
 - [USP: Flugabgabe (last updated 1 January 2026)](https://www.usp.gv.at/steuern-finanzen/weitere-steuern-und-abgaben/flugabgabe.html)
 - [USP: Alkoholsteuer, Steuersätze (last updated 1 January 2026)](https://www.usp.gv.at/steuern-finanzen/weitere-steuern-und-abgaben/verbrauchsteuern_und_energieabgaben/alkoholsteuer.html)
@@ -386,11 +409,17 @@ Currency AZN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 43 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/azerbaijan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/azerbaijan/2026.csv) · [JSON](json/azerbaijan/2026.json) |
+| National | 2026 | 62 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/azerbaijan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/azerbaijan/2026.csv) · [JSON](json/azerbaijan/2026.json) |
+| National | 2027 | 6 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/azerbaijan/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/azerbaijan/2027.csv) · [JSON](json/azerbaijan/2027.json) |
 
-**Official sources (1):**
+**Official sources (6):**
 
 - [Azərbaycan Respublikasının Vergi Məcəlləsi (Tax Code of the Republic of Azerbaijan), current consolidated text](https://e-qanun.az/framework/46948)
+- [Sosial sığorta haqqında (Law on Social Insurance), consolidated](https://frameworks.e-qanun.az/3/f_3813.html)
+- [İşsizlikdən sığorta haqqında (Law on Unemployment Insurance), consolidated](https://frameworks.e-qanun.az/36/c_f_36310.html)
+- [Law No. 297-VIIQD of 9 December 2025 amending the Tax Code of the Republic of Azerbaijan and other laws](https://meclis.gov.az//documents/297-VIIQD.pdf)
+- [Qeyri-neft-qaz sektorunun özəl bölməsində fiziki şəxslərdən gəlir vergisi üzrə yeni güzəşt mexanizmi tətbiq olunacaq](https://www.taxes.gov.az/az/post/4461)
+- [Muzdlu işçisi olan qeyri-dövlət sektoru bunu bilməlidir! (leaflet for private employers outside oil and gas, 2026)](https://www.taxes.gov.az/uploads/2026/flayer/1_12.pdf)
 
 ## Bahamas
 
@@ -399,6 +428,7 @@ Currency BSD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 47 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/bahamas/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bahamas/2026.csv) · [JSON](json/bahamas/2026.json) |
+| National | 2027 | 39 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/bahamas/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bahamas/2027.csv) · [JSON](json/bahamas/2027.json) |
 
 **Official sources (12):**
 
@@ -421,7 +451,8 @@ Currency BHD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 20 | 3 | verified | 2026-11-22 | [page](https://calcbloc.com/bahrain/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bahrain/2026.csv) · [JSON](json/bahrain/2026.json) |
+| National | 2026 | 19 | 2 | verified | 2026-11-22 | [page](https://calcbloc.com/bahrain/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bahrain/2026.csv) · [JSON](json/bahrain/2026.json) |
+| National | 2027 | 3 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/bahrain/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bahrain/2027.csv) · [JSON](json/bahrain/2027.json) |
 
 **Official sources (10):**
 
@@ -456,6 +487,7 @@ Currency BBD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 59 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/barbados/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/barbados/2026.csv) · [JSON](json/barbados/2026.json) |
+| National | 2027 | 36 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/barbados/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/barbados/2027.csv) · [JSON](json/barbados/2027.json) |
 
 **Official sources (18):**
 
@@ -499,15 +531,19 @@ Currency BZD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 32 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/belize/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/belize/2026.csv) · [JSON](json/belize/2026.json) |
+| National | 2026 | 54 | 3 | verified | 2026-12-26 | [page](https://calcbloc.com/belize/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/belize/2026.csv) · [JSON](json/belize/2026.json) |
+| National | 2027 | 54 | 3 | verified | 2026-12-26 | [page](https://calcbloc.com/belize/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/belize/2027.csv) · [JSON](json/belize/2027.json) |
 
-**Official sources (5):**
+**Official sources (8):**
 
 - [Income and Business Tax Act, Chapter 55 (Revised Edition 2020, laws as at 31 December 2020)](https://agm.gov.bz/uploads/laws/63976e6032352_Cap_55_Income_and_Business_Tax_Act.pdf)
+- [Income and Business Tax (Amendment) Act, 2024 (Act No. 40 of 2024)](https://agm.gov.bz/uploads/laws/67fe7a0e17bb8_Act_No._40_of_2024_Income_and_Business_Tax_Amendment_Act__2024.pdf)
+- [General Sales Tax Act (Belize)](https://media.bts.gov.bz/uploads/General_Sales_Tax_Act_2011_f573a52314.pdf)
 - [Press release PR#208-24: Government of Belize Announces First-Ever GST Christmas Waiver](https://pressoffice.gov.bz/wp-content/uploads/2024/12/Dec-9-PR208-24-Government-of-Belize-Announces-First-Ever-GST-Christmas-Waiver.pdf)
 - [2019 Contribution Reform: contribution rate and insurable wage ceiling](https://socialsecurity.org.bz/2019-contribution-reform/)
 - [Contributions](https://socialsecurity.org.bz/contributions/)
 - [Self-Employed Persons](https://socialsecurity.org.bz/self-employed/)
+- [Contribution and Benefit Schedule, effective 4 April 2022](https://socialsecurity.org.bz/wp-content/uploads/2023/08/2022_contribution_benefits.pdf)
 
 ## Benin
 
@@ -555,6 +591,7 @@ Currency BTN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 50 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/bhutan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bhutan/2026.csv) · [JSON](json/bhutan/2026.json) |
+| National | 2027 | 48 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/bhutan/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bhutan/2027.csv) · [JSON](json/bhutan/2027.json) |
 
 **Official sources (7):**
 
@@ -572,13 +609,19 @@ Currency BOB · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 47 | 7 | verified | 2026-11-26 | [page](https://calcbloc.com/bolivia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bolivia/2026.csv) · [JSON](json/bolivia/2026.json) |
+| National | 2026 | 63 | 7 | verified | 2026-12-26 | [page](https://calcbloc.com/bolivia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bolivia/2026.csv) · [JSON](json/bolivia/2026.json) |
+| National | 2027 | 28 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/bolivia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bolivia/2027.csv) · [JSON](json/bolivia/2027.json) |
 
-**Official sources (6):**
+**Official sources (11):**
 
+- [Boletín del Sistema Integral de Pensiones, diciembre 2024 (Cuadro N° 3: contribuciones)](https://media.economiayfinanzas.gob.bo/sites/default/files/2025-10/Bolet%C3%ADn%20SIP_diciembre%202024.pdf)
+- [Instructivo DGTHSO N° 0119/2025, Pago del Aguinaldo de Navidad](https://mintrabajo.gob.bo/wp-content/uploads/2025/12/INSTRUCTIVO-DGTHSO-No0119-2025.pdf)
 - [Comunicado DGTHSO-014/2026: Planilla Complementaria de Adecuación al Salario Mínimo Nacional 2026 (DS 5516 de 13 de enero de 2026)](https://mintrabajo.gob.bo/wp-content/uploads/2026/04/COMUNICADO-DGTHSO-0014-26.pdf)
+- [Ley N° 065 de 10 de diciembre de 2010, de Pensiones](https://www.bcb.gob.bo/webdocs/MesaDePartes/files/Ley-065-Pensiones.pdf)
 - [Ley N° 065 de Pensiones, de 10 de diciembre de 2010](https://www.bcb.gob.bo/webdocs/normativa/2010%20-%20LEY%200065%20-%20Pensiones.pdf)
+- [Ley N° 1582 de 1 de octubre de 2024, Modificación de la Ley de Pensiones](https://www.economiayfinanzas.gob.bo/sites/default/files/2024-10/L15821807NCPP.pdf)
 - [Ley N° 1357: Impuesto a las Grandes Fortunas (IGF)](https://www.impuestos.gob.bo/wp-content/uploads/2025/11/LEY1357.pdf)
+- [Resolución Normativa de Directorio N° 102500000052 (aportes patronales)](https://www.impuestos.gob.bo/wp-content/uploads/2025/12/RESOLUCION-NORMATIVA-DE-DIRECTORIO-No-102500000052.pdf)
 - [Ley N° 1717 de 10 de abril de 2026: abroga la Ley N° 3446, Impuesto a las Transacciones Financieras (ITF)](https://www.impuestos.gob.bo/wp-content/uploads/2026/04/L17172033NCPP.pdf)
 - [Ley N° 1718 de 10 de abril de 2026: deroga el Artículo 18 de la Ley N° 1356 (crédito fiscal por la compra de gasolina o diésel)](https://www.impuestos.gob.bo/wp-content/uploads/2026/04/L17182033NCPP.pdf)
 - [Ley N° 843 (Texto Ordenado Vigente) y sus decretos reglamentarios, texto ordenado, complementado y actualizado al 30 de junio de 2026](https://www.impuestos.gob.bo/wp-content/uploads/2026/07/1.-LEY-N%C2%B0-843-06-26.pdf)
@@ -590,6 +633,7 @@ Currency BAM · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 18 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bosnia-and-herzegovina/2026.csv) · [JSON](json/bosnia-and-herzegovina/2026.json) |
+| National | 2027 | 14 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bosnia-and-herzegovina/2027.csv) · [JSON](json/bosnia-and-herzegovina/2027.json) |
 
 **Official sources (5):**
 
@@ -622,9 +666,10 @@ Currency BRL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 223 | 14 | verified | 2026-11-27 | [page](https://calcbloc.com/brazil/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/brazil/2026.csv) · [JSON](json/brazil/2026.json) |
+| National | 2026 | 228 | 14 | verified | 2026-12-26 | [page](https://calcbloc.com/brazil/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/brazil/2026.csv) · [JSON](json/brazil/2026.json) |
+| National | 2027 | 170 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/brazil/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/brazil/2027.csv) · [JSON](json/brazil/2027.json) |
 
-**Official sources (79):**
+**Official sources (93):**
 
 - [Lei Estadual nº 2.657, de 26 de dezembro de 1996 (ICMS do Estado do Rio de Janeiro), texto atualizado](http://alerjln1.alerj.rj.gov.br/contlei.nsf/f25edae7e64db53b032564fe005262ef/01cc04eee53b3b30032564fb005c2ddf?OpenDocument=)
 - [Lei nº 7.301, de 17 de julho de 2000 (IPVA do Estado de Mato Grosso), texto consolidado](http://app1.sefaz.mt.gov.br/0325677500623408/07FA81BED2760C6B84256710004D3940/62CE5995729DDCEA03256921006ED745)
@@ -632,10 +677,16 @@ Currency BRL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Lei nº 4.826, de 27 de janeiro de 1989 (ITD do Estado da Bahia), texto com notas](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1989_4826_lei_itd.pdf)
 - [Lei nº 0400, de 22 de dezembro de 1997 (Código Tributário do Estado do Amapá), texto consolidado](http://www.al.ap.gov.br/ver_texto_consolidado.php?iddocumento=10488)
 - [Consolidação de Leis Estaduais Tributárias 2021 (inclui a Lei nº 1.810, de 22 de dezembro de 1997, consolidada)](https://al.ms.gov.br/upload/Consolidacoes/Tributarias-Consolidado.pdf)
+- [Decreto nº 9.580, de 22 de novembro de 2018 (Regulamento do Imposto sobre a Renda)](https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=DEC&numeroAto=00009580&seqAto=000&valorAno=2018&orgao=NI&cod_modulo=161&cod_menu=7155)
+- [Lei nº 11.033, de 21 de dezembro de 2004 (tributação do mercado financeiro e de capitais)](https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&tipo=LEI&numeroAto=00011033&seqAto=000&valorAno=2004&orgao=NI&nomeTitulo=codigos&desItem=&desItemFim=&cod_modulo=420&cod_menu=7145)
 - [Código Tributário do Estado de Goiás (Lei nº 11.651, de 26 de dezembro de 1991), texto consolidado](https://appasp.economia.go.gov.br/legislacao/arquivos/CTE/CTE.htm)
 - [Lei nº 9.755, de 15 de dezembro de 2022 (altera a Lei 5.530/1989, ICMS)](https://bancodeleis.alepa.pa.gov.br/arquivos/lei9755_2022_29351.pdf)
+- [Apresentação IPVA 2027](https://estado.rs.gov.br/upload/arquivos/202612/apresentacao-ipva-2027.pdf)
 - [IPVA 2026: última semana para garantir até 21,6% de desconto](https://fazenda.rs.gov.br/ipva-2026-ultima-semana-para-garantir-ate-21-6-de-desconto)
 - [Lei Complementar nº 483, de 17 de dezembro de 2024 (IPVA do Estado do Acre), texto compilado](https://legis.ac.gov.br/detalhar/6246)
+- [Lei nº 14.754, de 12 de dezembro de 2023 (fundos de investimento)](https://legis.senado.leg.br/norma/37911511/publicacao/37928599)
+- [Lei nº 15.270, de 2025](https://legis.senado.leg.br/norma/41758136/publicacao/41762089)
+- [Lei nº 9.250, de 26 de dezembro de 1995 (IRPF), texto atualizado](https://legis.senado.leg.br/norma/551126/publicacao/34619642)
 - [Lei Complementar nº 244, de 27 de abril de 2023 (altera o Código Tributário do Estado do Amazonas, LC 19/1997)](https://legisla.imprensaoficial.am.gov.br/diario_am/10/2023/4/9750)
 - [Lei Complementar nº 269, de 23 de dezembro de 2024 (altera o Código Tributário do Estado do Amazonas)](https://legisla.imprensaoficial.am.gov.br/diario_am/10/2024/12/14989)
 - [Resposta à Consulta Tributária 32330/2025 (ICMS - alíquota interna, artigo 52, I, do RICMS/2000)](https://legislacao.fazenda.sp.gov.br/Paginas/RC32330_2025.aspx)
@@ -662,18 +713,24 @@ Currency BRL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Lei nº 14.941, de 29 de dezembro de 2003 (ITCD de Minas Gerais)](https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/leis/l14941_2003.html)
 - [Lei nº 6.763, de 26 de dezembro de 1975 (Consolidação da Legislação Tributária de Minas Gerais), arts. 12-13](https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/leis/l6763_1975_02.html)
 - [eSocial versão S-1.3 - Tabelas (cons. até NT 06/2026 rev.), Tabela 04 - Códigos e Alíquotas de FPAS/Terceiros](https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-06-2026-rev-09-04-2026/tabelas.html)
+- [CBS: o que muda no seu dia a dia a partir de janeiro (perguntas e respostas)](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/)
 - [Tabela de contribuição mensal (a partir da competência janeiro de 2026)](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal)
+- [Parecer SEI nº 3465/2025/MF (Tema 1.174 do STF: aposentadorias e pensões de residentes no exterior)](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/decisoes-vinculantes-do-stf-e-do-stj-repercussao-geral-e-recursos-repetitivos/arquivos-e-imagens/parecer-sei-no-3465-2025-mf-publico-documento-reclassificado.pdf)
 - [Quanto pagarei de imposto? (compras internacionais, remessas postal e expressa)](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessas-postal-e-expressa/preciso-pagar-impostos-nas-compras-internacionais/quanto-pagarei-de-imposto)
 - [Isenções, cotas, limites quantitativos e free shop (guia do viajante)](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/entrada-no-brasil/cota-de-isencao-duty-free-e-bagagem-tributavel)
 - [Tributação de 2026 - tabelas de incidência e deduções do IRPF em 2026](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026)
 - [Exemplos de Aplicação da Lei 15.270/2025](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/exemplos-de-aplicacao-da-lei-15-270-2025)
+- [Perguntas e Respostas IRPF 2026](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf)
 - [Lei Complementar nº 55, de 9 de julho de 1997 (ICMS do Estado do Acre), texto compilado](https://www.legis.ac.gov.br/detalhar/191)
 - [Lei Complementar nº 373, de 11 de dezembro de 2020 (ITCMD do Estado do Acre)](https://www.legis.ac.gov.br/detalhar/4164)
 - [Lei nº 11.033, de 21 de dezembro de 2004 (tributação do mercado financeiro e de capitais)](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm)
 - [Decreto nº 6.306, de 14 de dezembro de 2007 (Regulamento do IOF), texto compilado](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm)
+- [Lei nº 11.482, de 31 de maio de 2007 (tabela do IRPF), texto compilado](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11482.htm)
 - [Lei nº 15.079, de 27 de dezembro de 2024 (adicional da CSLL - tributação mínima global)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15079.htm)
 - [Decreto nº 12.797, de 23 de dezembro de 2025 (salário mínimo a partir de 1º de janeiro de 2026)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm)
 - [Lei nº 15.270, de 26 de novembro de 2025 (redução do IRPF e tributação mínima de altas rendas)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm)
+- [Decreto nº 13.219, de 23 de dezembro de 2026 (salário mínimo a partir de 1º de janeiro de 2027)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm)
+- [Medida Provisória nº 1.399, de 2026 (Imposto Seletivo em 2027)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm)
 - [Constituição da República Federativa do Brasil de 1988, art. 7º](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)
 - [Emenda Constitucional nº 132, de 20 de dezembro de 2023 (Reforma Tributária)](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm)
 - [Lei nº 10.637, de 30 de dezembro de 2002 (PIS/Pasep não cumulativo)](https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm)
@@ -682,6 +739,7 @@ Currency BRL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Lei nº 7.689, de 15 de dezembro de 1988 (CSLL), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l7689.htm)
 - [Lei nº 8.036, de 11 de maio de 1990 (FGTS), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm)
 - [Lei nº 8.212, de 24 de julho de 1991 (Lei Orgânica da Seguridade Social), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm)
+- [Lei nº 8.620, de 5 de janeiro de 1993](https://www.planalto.gov.br/ccivil_03/leis/l8620.htm)
 - [Lei nº 8.981, de 20 de janeiro de 1995, art. 21 (ganho de capital de pessoa física), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l8981.htm)
 - [Lei nº 9.249, de 26 de dezembro de 1995 (IRPJ e CSLL), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/l9249.htm)
 - [Lei nº 9.250, de 26 de dezembro de 1995 (IRPF), art. 4º](https://www.planalto.gov.br/ccivil_03/leis/l9250.htm)
@@ -691,6 +749,7 @@ Currency BRL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Lei Complementar nº 123, de 14 de dezembro de 2006 (Simples Nacional), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm)
 - [Lei Complementar nº 214, de 16 de janeiro de 2025 (IBS, CBS e Imposto Seletivo), texto compilado](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)
 - [Lei Complementar nº 227, de 13 de janeiro de 2026 (CGIBS; normas gerais do ITCMD)](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm)
+- [Lei Complementar nº 238, de 21 de outubro de 2026 (limite do MEI)](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm)
 - [Lei nº 21.850, de 2023 (altera a Lei 11.580/1996, ICMS), publicada no DOE 11.562 de 14.12.2023](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/107202321850.pdf)
 - [Lei nº 22.645, de 2025 (altera a Lei 14.260/2003, IPVA), publicada no DOE 11.992 de 23.9.2025](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/112202522645.pdf)
 - [Lei nº 6.379, de 2 de dezembro de 1996 (ICMS do Estado da Paraíba), atualizada](https://www.sefaz.pb.gov.br/legislacao/34-leis/64-icms/13798-lei-n-6-379-de-2-de-dezembro-de-1996-atualizada-em-06-09-2023)
@@ -713,6 +772,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 16 | 9 | verified | 2026-11-26 | [page](https://calcbloc.com/british-virgin-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/british-virgin-islands/2026.csv) · [JSON](json/british-virgin-islands/2026.json) |
+| National | 2027 | 6 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/british-virgin-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/british-virgin-islands/2027.csv) · [JSON](json/british-virgin-islands/2027.json) |
 
 **Official sources (8):**
 
@@ -731,15 +791,17 @@ Currency BND · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 28 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/brunei/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/brunei/2026.csv) · [JSON](json/brunei/2026.json) |
+| National | 2026 | 36 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/brunei/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/brunei/2026.csv) · [JSON](json/brunei/2026.json) |
+| National | 2027 | 21 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/brunei/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/brunei/2027.csv) · [JSON](json/brunei/2027.json) |
 
-**Official sources (6):**
+**Official sources (7):**
 
 - [Passenger Concession](https://www.customs.gov.bn/ref-rced-passenger-concession/)
 - [Revenue Division FAQ: Corporate Tax](https://www.mof.gov.bn/div_revenue_faq_corporatetax/)
 - [Types of Taxes: Income Tax (tax rates, newly incorporated companies, tax threshold)](https://www.mof.gov.bn/div_revenue_typesoftaxes_incometax/)
 - [Types of Taxes: Stamp Duty](https://www.mof.gov.bn/div_revenue_typesoftaxes_stampduty/)
 - [Withholding of Tax: WHT rate](https://www.mof.gov.bn/div_revenue_withholdingoftax_whtrate/)
+- [Employer responsibilities: contribution (Skim Persaraan Kebangsaan)](https://www.tap.com.bn/employers-responsibilities-contribution)
 - [SPK Self-Employed (Skim Persaraan Kebangsaan)](https://www.tap.com.bn/spk-self-employed)
 
 ## Bulgaria
@@ -749,8 +811,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 172 | 3 | unverified | 2026-11-27 | [page](https://calcbloc.com/bulgaria/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bulgaria/2026.csv) · [JSON](json/bulgaria/2026.json) |
+| National | 2027 | 51 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/bulgaria/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/bulgaria/2027.csv) · [JSON](json/bulgaria/2027.json) |
 
-**Official sources (34):**
+**Official sources (44):**
 
 - [Държавен вестник, бр. 52 от 27.06.2025: Закон за изменение и допълнение на Закона за чужденците в Република България (§ 17: art. 24с; art. 24 (1) item 23; § 1 item 36 of the additional provisions)](https://dv.parliament.bg/DVWeb/fileUploadShowing.jsp?idFileAtt=753462&allowCache=true&openDirectly=false)
 - [Държавен вестник, бр. 98 от 18.11.2025: Постановление № 243 от 13 ноември 2025 г. за определяне размера на минималната работна заплата за страната](https://dv.parliament.bg/DVWeb/fileUploadShowing.jsp?idFileAtt=789780&allowCache=true&openDirectly=false)
@@ -770,6 +833,16 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Държавен вестник, бр. 113 от 23.12.2025: Закон за събирането на приходи и извършването на разходи през 2026 г. до приемането на Закона за държавния бюджет … (§ 6: household waste fee for 2026)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240166)
 - [Държавен вестник, бр. 30 от 27.03.2026: Закон за изменение и допълнение на Закона за корпоративното подоходно облагане (§ 18: amendments to the Personal Income Taxes Act, art. 29; in force from 1 January 2026)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=242046)
 - [Държавен вестник, бр. 69 от 31.07.2026: Закон за държавния бюджет на Република България за 2026 г. (§ 31: art. 37 to 39 of the Excise Duties and Tax Warehouses Act; in force from 1 August 2026)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245041)
+- [Държавен вестник: ПМС № 235 от 29.10.2026 (бр. 100, 3.11.2026)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247238)
+- [Държавен вестник: Закон за изменение и допълнение на ЗДДФЛ (бр. 110, 8.12.2026), § 3](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=247995)
+- [Държавен вестник: Закон за изменение и допълнение на ЗКПО (бр. 110, 8.12.2026), § 4](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248012)
+- [Държавен вестник: Закон за изменение и допълнение на ЗМДТ (бр. 110, 8.12.2026), § 2](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248034)
+- [Държавен вестник: Закон за изменение и допълнение на ЗАДС (бр. 110, 8.12.2026)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248035)
+- [Държавен вестник: Закон за изменение и допълнение на ЗДДС (бр. 110, 8.12.2026), § 24](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248036)
+- [Държавен вестник: amendment of the Gambling Act (бр. 115, 22.12.2026)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248404)
+- [Държавен вестник: Закон за бюджета на държавното обществено осигуряване за 2027 г. (бр. 115, 22.12.2026), art. 9(3)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248405)
+- [Държавен вестник: Закон за бюджета на НЗОК за 2027 г. (бр. 115, 22.12.2026), art. 2](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248406)
+- [Държавен вестник: Закон за държавния бюджет за 2027 г. (бр. 115, 22.12.2026), § 2(5)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248496)
 - [Държавен вестник, бр. 95 от 01.12.2009: Закон за изменение и допълнение на Закона за местните данъци и такси (§ 10: art. 47 (2); in force from 1 January 2010)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27404)
 - [Държавен вестник, бр. 95 от 01.12.2009: Закон за изменение и допълнение на Закона за данъците върху доходите на физическите лица (§ 8: art. 29; § 11: art. 42; in force from 1 January 2010)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=27405)
 - [Държавен вестник, бр. 95 от 24.11.2006: Закон за данъците върху доходите на физическите лица (art. 4, 8 and 37; in force from 1 January 2007)](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2858)
@@ -833,6 +906,7 @@ Currency KHR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 36 | 9 | verified | 2026-11-26 | [page](https://calcbloc.com/cambodia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cambodia/2026.csv) · [JSON](json/cambodia/2026.json) |
+| National | 2027 | 27 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/cambodia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cambodia/2027.csv) · [JSON](json/cambodia/2027.json) |
 
 **Official sources (10):**
 
@@ -853,7 +927,7 @@ Currency XAF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 50 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/cameroon/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cameroon/2026.csv) · [JSON](json/cameroon/2026.json) |
+| National | 2026 | 60 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/cameroon/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cameroon/2026.csv) · [JSON](json/cameroon/2026.json) |
 
 **Official sources (3):**
 
@@ -881,12 +955,14 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Northwest Territories | 2026 | 13 | 2 | unverified | 2026-11-21 | [page](https://calcbloc.com/canada/tax-tables/2026/northwest-territories?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/canada/2026/nt.csv) · [JSON](json/canada/2026/nt.json) |
 | Nunavut | 2026 | 13 | 2 | unverified | 2026-11-21 | [page](https://calcbloc.com/canada/tax-tables/2026/nunavut?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/canada/2026/nu.csv) · [JSON](json/canada/2026/nu.json) |
 | Yukon | 2026 | 17 | 2 | unverified | 2026-11-21 | [page](https://calcbloc.com/canada/tax-tables/2026/yukon?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/canada/2026/yt.csv) · [JSON](json/canada/2026/yt.json) |
+| National | 2027 | 259 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/canada/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/canada/2027.csv) · [JSON](json/canada/2027.json) |
 
-**Official sources (93):**
+**Official sources (104):**
 
 - [Service Alberta and Red Tape Reduction: Land Titles and Surveys Common Documents Fee Schedule (effective October 1, 2026)](https://alberta.ca/system/files/sartr-land-titles-and-surveys-common-documents-fee-schedule.pdf)
 - [Ministère des Finances du Québec, Information Bulletin 2026-3, Increase in the small business deduction rate (April 29, 2026)](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf)
 - [Ministère des Finances du Québec: Bulletin d'information 2026-2 (17 avril 2026)](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-2.pdf)
+- [Ministère des Finances du Québec: Paramètres du régime d'imposition des particuliers pour l'année d'imposition 2027](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2027.pdf)
 - [Manitoba Finance: Land Transfer Tax](https://gov.mb.ca/finance/other/landtransfertax.html)
 - [Constitution Act, 1867, s. 92 (Justice Laws Website)](https://laws-lois.justice.gc.ca/eng/Const/page-3.html)
 - [Excise Tax Act, Schedule I (Justice Laws Website, current to 2026-10-29)](https://laws-lois.justice.gc.ca/eng/acts/E-15/page-114.html)
@@ -905,6 +981,7 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Service Nova Scotia: Municipal deed transfer and property tax](https://novascotia.ca/sns/access/land/deed-transfer-property-tax.asp)
 - [Service Nova Scotia: Municipal Deed Transfer Tax Rates (July 2026); Municipal deed transfer and property tax; Non-resident Provincial Deed Transfer Tax](https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf)
 - [Government of Nunavut legislation (not read)](https://nunavutlegislation.ca/en/file-download/download/public/376)
+- [Manitoba: The Health and Post Secondary Education Tax Levy Act (current as of December 22, 2026)](https://web2.gov.mb.ca/laws/statutes/ccsm/h024.php)
 - [Alberta.ca: Tax, levy and prescribed interest rates (corporate income tax, current, effective July 1, 2020)](https://www.alberta.ca/about-tax-levy-rates-prescribed-interest-rates)
 - [Alberta.ca: Education property tax](https://www.alberta.ca/education-property-tax)
 - [Services Charges Act, SNL 1998 c. S-13.2, s. 5 (amended to 2015 c10)](https://www.assembly.nl.ca/Legislation/sr/statutes/s13-2.htm)
@@ -913,6 +990,7 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Property Transfer Tax Regulation, B.C. Reg. 74/88 (current to November 10, 2026)](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/74_88)
 - [Property Transfer Tax Act, s. 3 (current to November 10, 2026)](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01)
 - [T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026 (CRA): What's new (Federal changes), Chapter 2 (BPAF formula), Chapter 4 Steps 2–3, Table 8.1 and Table 8.2](https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-26e.pdf)
+- [CRA: T4127 Payroll Deductions Formulas, 124th Edition, effective January 1, 2027](https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf)
 - [T4127 Payroll Deductions Formulas, 123rd Edition, effective July 1, 2026 (CRA), What's new (British Columbia), Chapter 5 Option 2 table (BC V and KP) and Table 8.2](https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jul/t4127-jul-26e.pdf)
 - [Department of Finance Canada: Government of Canada introduces new Productivity Mega Deduction (news release, 2026-09-15)](https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html)
 - [Environment and Climate Change Canada: Greenhouse Gas Pollution Pricing Act Annual Report for 2024 (date modified 2026-09-28)](https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/greenhouse-gas-annual-report-2024.html)
@@ -921,16 +999,20 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [CRA: LTN2 Subject vehicles under the Select Luxury Items Tax Act (page details 2022-09-07)](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ltn2/subject-vehicles-under-select-luxury-items-tax-act.html)
 - [CRA: RC4058 Quick Method of Accounting for GST/HST (page details 2025-07-21); CRA: When to register for and start charging the GST/HST (page details 2026-06-16)](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html)
 - [CRA: RC4110 Employee or Self-Employed? (page details 2023-10-06)](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html)
+- [CRA T4130 Employers' Guide: Taxable Benefits and Allowances, Security options (Taxable benefit; Payroll deductions; deductions under paragraphs 110(1)(d) and 110(1)(d.1); annual vesting limit examples)](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html)
 - [CRA: T4144 Income Tax Guide for Electing Under Section 216 (date modified 2026-01-20)](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4144/income-tax-guide-electing-under-section-216.html)
 - [CRA: Corporation tax rates (page details 2026-10-21)](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html)
 - [CRA: Type of supply – Learn about the different types of supplies (date modified 2025-11-19)](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html)
 - [CRA: GST/HST calculator (and rates) – GST/HST rates by province](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html)
 - [CRA: When to register for and start charging the GST/HST (date modified 2026-06-16)](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html)
+- [CRA: Second additional CPP contribution (CPP2) rates and maximums](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html)
 - [CRA: CPP contribution rates, maximums and exemptions; Second additional CPP contribution (CPP2) rates and maximums; T4127 (122nd Edition) Tables 8.3–8.6 and Chapter 6](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html)
 - [CRA: EI premium rates and maximums; T4127 (122nd Edition) Table 8.7 and Chapter 7](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html)
 - [CRA: Deemed disposition of property (date modified 2026-01-20)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/what-when-someone-died/deemed-disposition-property.html)
 - [CRA: Line 25400 – Capital gains deduction (date modified 2026-02-05)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25400-capital-gains-deduction.html)
+- [CRA: Calculating and reporting your capital gains and losses](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html)
 - [CRA: Pension income splitting (page details 2026-01-20)](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html)
+- [CRA: How contributions affect your RRSP deduction limit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html)
 - [CRA: Tax treatment of non-residents who perform services in Canada (page details 2025-05-20); Income Tax Regulations s. 105 (current to 2026-10-19)](https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/rendering-services-canada/tax-treatment-non-residents-who-perform-services-canada.html)
 - [CRA: MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE](https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html)
 - [CRA: Excise duty rates (date modified 2026-06-19)](https://www.canada.ca/en/revenue-agency/services/tax/technical-information/excise-duty/rates.html)
@@ -946,6 +1028,7 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Manitoba Finance: Personal tax credits, Homeowners Affordability Tax Credit](https://www.gov.mb.ca/finance/personal/pcredits.html)
 - [Manitoba Finance, Taxation Division, Information Bulletin HE 001, Health and Post Secondary Education Tax Levy: Information for Employers (revised January 2026), pp. 3-5](https://www.gov.mb.ca/finance/taxation/pubs/bulletins/001he.pdf)
 - [Manitoba Finance, Taxation Division: Retail Sales Tax](https://www.gov.mb.ca/finance/taxation/taxes/retail.html)
+- [Government of Newfoundland and Labrador, Budget 2026: A plan for lower taxes](https://www.gov.nl.ca/budget/2026/what-you-need-to-know/a-plan-for-lower-taxes/)
 - [Government of Newfoundland and Labrador, Department of Finance, Health and Post Secondary Education Tax (Payroll Tax)](https://www.gov.nl.ca/fin/tax-programs-incentives/business/education/)
 - [Government of Newfoundland and Labrador: Municipal and Community Affairs](https://www.gov.nl.ca/mca/)
 - [Information Services Corporation (land titles registry operator): Land Titles Fees (page not readable)](https://www.isc.ca/LandTitles/Pages/LandTitlesFees.aspx)
@@ -958,8 +1041,10 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Ontario Ministry of Finance: Non-Resident Speculation Tax (updated May 04, 2026)](https://www.ontario.ca/document/non-resident-speculation-tax)
 - [Ontario Regulation 400/98 (Education Act): Tax matters, tax rates for school purposes (consolidation period from January 1, 2026)](https://www.ontario.ca/laws/regulation/980400)
 - [Government of Ontario: Estate Administration Tax (updated June 24, 2026)](https://www.ontario.ca/page/estate-administration-tax)
+- [Ontario Ministry of Finance: Ontario dividend tax credit](https://www.ontario.ca/page/ontario-dividend-tax-credit)
 - [Government of Prince Edward Island (pages behind a bot check)](https://www.princeedwardisland.ca/en/topic/real-property-transfer-tax)
 - [Prince Edward Island: Real Property Transfer Tax Act, R.S.P.E.I. cap. R-5.1 (office consolidation current to May 29, 2026), section 3](https://www.princeedwardisland.ca/sites/default/files/legislation/r-05-1-real_property_transfer_tax_act.pdf)
+- [Gouvernement du Québec: Revenu maximal assurable (RQAP)](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/revenu-maximal-assurable)
 - [Québec.ca: Taux de cotisation au Régime québécois d'assurance parentale (dernière mise à jour 19 mars 2026)](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/taux-cotisations)
 - [Québec.ca: Droits sur les mutations immobilières (dernière mise à jour 17 février 2026)](https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres)
 - [Retraite Québec: Québec Pension Plan figures, basic information for 2026](https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures)
@@ -975,6 +1060,7 @@ Currency CAD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [City of Toronto: Municipal Land Transfer Tax and Municipal Non-Resident Speculation Tax, Rates and Fees](https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/)
 - [Government of New Brunswick: Real property tax (page not readable)](https://www2.gnb.ca/content/gnb/en/departments/finance/taxes/real_property.html)
 - [Government of B.C., Employer health tax overview, rates for 2024 and later (last updated June 17, 2026); Charitable or non-profit employers page (last updated June 17, 2026)](https://www2.gov.bc.ca/gov/content/taxes/employer-health-tax/employer-health-tax-overview)
+- [Government of B.C.: Employer health tax, charitable or non-profit employers](https://www2.gov.bc.ca/gov/content/taxes/employer-health-tax/employer-health-tax-overview/eht-charitable-nonprofit)
 - [Government of British Columbia: Provincial sales tax (PST)](https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst)
 - [Government of Yukon (page behind a bot check)](https://yukon.ca/en/find-out-land-titles-fees)
 
@@ -1018,6 +1104,7 @@ Currency KYD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 30 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/cayman-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cayman-islands/2026.csv) · [JSON](json/cayman-islands/2026.json) |
+| National | 2027 | 20 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/cayman-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cayman-islands/2027.csv) · [JSON](json/cayman-islands/2027.json) |
 
 **Official sources (9):**
 
@@ -1064,11 +1151,15 @@ Currency CLP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 91 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/chile/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/chile/2026.csv) · [JSON](json/chile/2026.json) |
+| National | 2027 | 67 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/chile/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/chile/2027.csv) · [JSON](json/chile/2027.json) |
 
-**Official sources (23):**
+**Official sources (28):**
 
 - [¿Cuál es el tope imponible de las remuneraciones para efectos previsionales, salud y accidentes del trabajo?](https://dt.gob.cl/portal/1628/w3-article-118076.html)
 - [¿Cuál es el tope imponible de las remuneraciones para efectos del seguro de cesantía?](https://dt.gob.cl/portal/1628/w3-article-118077.html)
+- [Ley 19.728 que establece un seguro de desempleo, texto consolidado](https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idLey=19728)
+- [Ley 21.735 (reforma de pensiones), texto consolidado](https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idLey=21735)
+- [Ley 21.850 para la reconstrucción nacional y el desarrollo económico y social](https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idLey=21850)
 - [Cotizaciones previsionales (empresas y empleadores)](https://previsionsocial.gob.cl/organizaciones/empresas-y-empleadores-empleadoras/cotizaciones-previsionales/)
 - [¿Cuánto impuesto se paga al importar?](https://www.aduana.cl/cuanto-impuesto-se-paga-al-importar/aduana/2026-09-07/115201.html)
 - [Trabajadores independientes en el Seguro Social Previsional (SSP) (actualizada 03/10/2026)](https://www.chileatiende.gob.cl/fichas/130973/1/pdf)
@@ -1083,12 +1174,14 @@ Currency CLP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Circular N° 49 de 2020: impuesto a las emisiones de fuentes fijas tras la Ley N° 21.210](https://www.sii.cl/normativa_legislacion/circulares/2020/circu49.pdf)
 - [Circular N° 53 de 2025: tasa transitoria del impuesto de primera categoría del régimen pro pyme (Ley N° 21.735)](https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf)
 - [Ley N° 16.271 sobre Impuesto a las Herencias, Asignaciones y Donaciones (texto publicado por el SII)](https://www.sii.cl/normativa_legislacion/herencias_asignaciones_donaciones.pdf)
+- [Ya se publicó en el Diario Oficial la Ley para la Reconstrucción Nacional y Desarrollo Económico y Social](https://www.sii.cl/noticias/2026/191026noti01pcr.htm)
 - [¿Qué tasas de Impuesto de Primera Categoría se aplican desde el año 1977 en adelante? (actualizada 25/05/2026)](https://www.sii.cl/preguntas_frecuentes/declaracion_renta/001_140_4708.htm)
 - [¿Cómo se calcula el Impuesto de Herencias por cada asignatario? (actualizada 04/02/2026)](https://www.sii.cl/preguntas_frecuentes/herencias/001_160_6164.htm)
 - [¿Cómo se determina el Impuesto Adicional a los vehículos motorizados nuevos livianos y medianos? (actualizada 17/06/2025)](https://www.sii.cl/preguntas_frecuentes/tasac_fiscal_vehiculos/001_170_6636.htm)
 - [¿Cuáles son los impuestos directos en Chile? (SII Educa)](https://www.sii.cl/siieduca/aprende-con-nosotros/cuales-son-los-impuestos-directos.html)
 - [¿Cuáles son los impuestos indirectos en Chile? (SII Educa)](https://www.sii.cl/siieduca/aprende-con-nosotros/cuales-son-los-impuestos-indirectos.html)
 - [Impuesto Único de Segunda Categoría - tablas mensuales 2026](https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2026.htm)
+- [Impuesto Único de Segunda Categoría 2027](https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2027.htm)
 - [Información general para personas naturales - año tributario 2026 (tabla del Impuesto Global Complementario y límites de exenciones)](https://www.sii.cl/valores_y_fechas/renta/2026/personas_naturales.html)
 
 ## China
@@ -1097,11 +1190,13 @@ Currency CNY · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 114 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/china/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/china/2026.csv) · [JSON](json/china/2026.json) |
+| National | 2026 | 131 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/china/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/china/2026.csv) · [JSON](json/china/2026.json) |
+| National | 2027 | 116 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/china/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/china/2027.csv) · [JSON](json/china/2027.json) |
 
-**Official sources (38):**
+**Official sources (47):**
 
 - [应税消费品名称、税率和计量单位对照表 (consumption tax rates and units, annex to the 2022 return form)](http://beijing.chinatax.gov.cn/bjswj/c104825/202212/6a3b3b8c321c4c49851305a273f9786a/files/9de430fd2cf646378affd37290f2d11a.pdf)
+- [关于促进房地产市场平稳健康发展有关税收政策的公告 (2024年第16号)](http://fgk.mof.gov.cn/ui/src/views/law_html/1862056228917706754.html)
 - [关于进一步支持小微企业和个体工商户发展有关税费政策的公告 (2023年第12号)](http://m.mof.gov.cn/czxw/202308/t20230802_3899800.htm)
 - [关于减半征收证券交易印花税的公告 (2023年第39号)](http://m.mof.gov.cn/czxw/202308/t20230827_3904226.htm)
 - [关于促进房地产市场平稳健康发展有关税收政策的公告 (2024年第16号)](http://m.mof.gov.cn/czxw/202411/t20241113_3947450.htm)
@@ -1118,8 +1213,10 @@ Currency CNY · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [关于2026年度各项社会保险缴费工资基数上下限的通告 (京人社发〔2026〕7号)](https://rsj.beijing.gov.cn/xxgk/2024zcwj/202608/t20260821_4831461.html)
 - [职工个人缴纳社会保险费的比例是多少？](https://rsj.sh.gov.cn/tdjjf_17554/20200828/t0035_1393484.html)
 - [单位缴纳社会保险费的比例是多少？](https://rsj.sh.gov.cn/tdjjf_17554/20250120/t0035_1430072.html)
+- [本市调整2025年度社保缴费基数上下限](https://rsj.sh.gov.cn/tgsgg_17341/20250918/t0035_1435637.html)
 - [本市调整2026年度社保缴费基数上下限](https://rsj.sh.gov.cn/tgsgg_17341/20260818/t0035_1443203.html)
 - [上海市人力资源和社会保障局关于调整本市最低工资标准的通知 (沪人社规〔2025〕10号)](https://rsj.sh.gov.cn/tgzfl_17732/20250714/t0035_1434097.html)
+- [关于调整本市工伤保险费率等问题的通知 (沪人社规〔2026〕2号)](https://rsj.sh.gov.cn/tshbx_17729/20260121/t0035_1438097.html)
 - [中华人民共和国车船税法 (Vehicle and Vessel Tax Law)](https://shanghai.chinatax.gov.cn/zcfw/zcfgk/ccs/201112/t388916.html)
 - [中华人民共和国土地增值税暂行条例 (Provisional Regulations on Land Appreciation Tax)](https://shanghai.chinatax.gov.cn/zcfw/zcfgk/tdzzs/200402/t252718.html)
 - [社保缴费基数上下限调整 各险种缴费比例变化吗？](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260827_4839720.html)
@@ -1129,15 +1226,21 @@ Currency CNY · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [北京住房公积金管理委员会办公室关于2026住房公积金年度缴存有关问题的通知](https://www.beijing.gov.cn/zhengce/zhengcefagui/202608/t20260824_4834975.html)
 - [环境保护税政策解读 (Environmental Protection Tax: policy explanation)](https://www.chinatax.gov.cn/chinatax/n810351/n810906/c5157152/content.html)
 - [国家税务总局公告2018年第61号: 个人所得税扣缴申报管理办法（试行） with withholding rate tables](https://www.gov.cn/gongbao/content/2019/content_5386991.htm)
+- [住房公积金管理条例 (Regulations on Management of Housing Provident Fund, as revised on 24 March 2019)](https://www.gov.cn/gongbao/content/2019/content_5468861.htm)
 - [国务院关于印发个人所得税专项附加扣除暂行办法的通知 (国发〔2018〕41号)](https://www.gov.cn/zhengce/content/2018-12/22/content_5351181.htm)
 - [关于延续和优化新能源汽车车辆购置税减免政策的公告 (2023年第10号)](https://www.gov.cn/zhengce/zhengceku/202306/content_6887734.htm)
+- [关于进一步支持小微企业和个体工商户发展有关税费政策的公告 (财政部 税务总局公告2023年第12号)](https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm)
 - [财政部 税务总局关于延续实施全年一次性奖金个人所得税政策的公告 (2023年第30号)](https://www.gov.cn/zhengce/zhengceku/202308/content_6900595.htm)
 - [关于延续实施外籍个人有关津补贴个人所得税政策的公告 (2023年第29号)](https://www.gov.cn/zhengce/zhengceku/202308/content_6900701.htm)
+- [关于调整节能汽车、新能源汽车车船税优惠政策的公告 (2026年第19号)](https://www.gov.cn/zhengce/zhengceku/202607/content_7074231.htm)
+- [关于调整消费税征收环节等有关事项的公告 (财政部 海关总署 税务总局公告2026年第31号)](https://www.gov.cn/zhengce/zhengceku/202612/content_7088787.htm)
 - [关于廉租住房经济适用住房和住房租赁有关税收政策的通知 (财税〔2008〕24号)](https://www.mof.gov.cn/gkml/caizhengwengao/caizhengbuwengao2008/caizhengbuwengao20085/200807/t20080701_55471.htm)
 - [关于上市公司股息红利差别化个人所得税政策有关问题的通知 (财税〔2015〕101号)](https://www.mof.gov.cn/gkml/caizhengwengao/wg2015/201510wg/201602/t20160202_1662802.htm)
 - [关于增值税法施行后增值税优惠政策衔接事项的公告 (财政部 税务总局公告2026年第10号)](https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm)
 - [关于2026年度上海市调整住房公积金缴存基数、比例以及月缴存额上下限的通知 (沪公积金管委会〔2026〕3号)](https://www.shanghai.gov.cn/cmsres/affairs_resources/eb/eb919f7189344397b3e4d2d0d8e49820/96bc4f995b27681e73ff7ce4757cc8f6.pdf)
 - [上海市开展对部分个人住房征收房产税试点的暂行办法 (沪府发〔2011〕3号)](https://www.shanghai.gov.cn/nw12344/20200814/0001-12344_24523.html)
+- [2025年度住房公积金缴存基数调整温馨提示](https://www.shanghai.gov.cn/nw17239/20250704/649d8a7b2b1b4ceab2107b8d84fe805e.html)
+- [关于继续阶段性降低本市职工基本医疗保险费费率的通知（自2025年3月1日起实施，有效期至2026年2月28日）](https://ybj.sh.gov.cn/gfxwj/20250225/e6a4b235d8734ed49ade29f5e05c0aaa.html)
 - [关于继续阶段性降低本市职工基本医疗保险费费率的通知](https://ybj.sh.gov.cn/gfxwj/20260313/921e047144694b61b6df8ca0c5ef2cfc.html)
 
 ## Colombia
@@ -1146,10 +1249,14 @@ Currency COP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 72 | 3 | verified | 2026-11-22 | [page](https://calcbloc.com/colombia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/colombia/2026.csv) · [JSON](json/colombia/2026.json) |
+| National | 2026 | 85 | 3 | verified | 2026-12-26 | [page](https://calcbloc.com/colombia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/colombia/2026.csv) · [JSON](json/colombia/2026.json) |
+| National | 2027 | 16 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/colombia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/colombia/2027.csv) · [JSON](json/colombia/2027.json) |
 
-**Official sources (22):**
+**Official sources (27):**
 
+- [Código Sustantivo del Trabajo, art. 249 - texto vigente](http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr008.html)
+- [Código Sustantivo del Trabajo, arts. 306 y 307 - texto vigente](http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr010.html)
+- [Estatuto Tributario, arts. 55 y 56 - texto vigente](http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr002.html)
 - [Estatuto Tributario, art. 114-1 - exoneración de aportes](http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr004.html)
 - [Estatuto Tributario (Decreto 624 de 1989), arts. 206 y siguientes - texto vigente](http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr008.html)
 - [Estatuto Tributario, arts. 240 a 247 - tarifas del impuesto sobre la renta](http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr010.html)
@@ -1166,7 +1273,9 @@ Currency COP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Estatuto Tributario, art. 908 - tarifas del Régimen Simple de Tributación](http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr036.html)
 - [Ley 100 de 1993 (Sistema de Seguridad Social Integral), arts. 18-27](http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993.html)
 - [Ley 100 de 1993, art. 204 - cotizaciones al régimen contributivo de salud](http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993_pr004.html)
+- [Ley 797 de 2003 (reforma del Sistema General de Pensiones) - texto vigente](http://www.secretariasenado.gov.co/senado/basedoc/ley_0797_2003.html)
 - [Resolución DIAN 000238 de 2025: valor de la UVT para 2026](https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0238_2025.htm)
+- [Ley 52 de 1975 (intereses sobre las cesantías)](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=87488&dt=S)
 - [¿Cómo aportar para mi pensión? (22/01/2026)](https://www.colpensiones.gov.co/educacion/publicaciones/2849/como-aportar-a-pension/)
 - [Modalidad de tráfico postal y envíos urgentes](https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Modalidad-de-trafico-postal-y-envios-urgentes.aspx)
 - [Concepto 062131 de 2026 (salario mínimo legal mensual vigente 2026)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=276596)
@@ -1194,6 +1303,7 @@ Currency NZD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 25 | 1 | verified | 2026-11-27 | [page](https://calcbloc.com/cook-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cook-islands/2026.csv) · [JSON](json/cook-islands/2026.json) |
+| National | 2027 | 17 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/cook-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cook-islands/2027.csv) · [JSON](json/cook-islands/2027.json) |
 
 **Official sources (8):**
 
@@ -1213,14 +1323,18 @@ Currency CRC · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 62 | 24 | verified | 2026-11-22 | [page](https://calcbloc.com/costa-rica/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/costa-rica/2026.csv) · [JSON](json/costa-rica/2026.json) |
+| National | 2027 | 33 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/costa-rica/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/costa-rica/2027.csv) · [JSON](json/costa-rica/2027.json) |
 
-**Official sources (6):**
+**Official sources (9):**
 
 - [Patronos: calcule sus cuotas (porcentajes de cotización obrero-patronales)](https://www.ccss.sa.cr/patronos)
 - [Tarifas de rentas de capital y ganancias de capital (actualizado a enero 2022)](https://www.hacienda.go.cr/docs/TarifasRentasCapital.pdf)
 - [La Gaceta N° 229 (5 de diciembre de 2025): Decreto Ejecutivo N° 45333-H, actualización de los tramos del impuesto sobre la renta - salario y utilidades - y sus créditos fiscales a partir del 1 de enero de 2026](https://www.imprentanacional.go.cr/pub/2025/12/05/COMP_05_12_2025.pdf)
+- [Alcance N° 172 a La Gaceta N° 241: Decreto Ejecutivo 46048-H, actualización del impuesto solidario, período 2027](https://www.imprentanacional.go.cr/pub/2026/12/21/ALCA172_21_12_2026.pdf)
+- [La Gaceta, Alcance N° 173 (21 de diciembre de 2026): Decreto Ejecutivo N° 46032-H, tramos del impuesto sobre la renta y créditos fiscales a partir del 1 de enero de 2027](https://www.imprentanacional.go.cr/pub/2026/12/21/ALCA173_21_12_2026.pdf)
 - [Salarios mínimos del sector privado aumentarán un 1,70 por ciento (COP-MTSS-PRE-022-2026)](https://www.mtss.go.cr/prensa/comunicados/2026/octubre/cp_022_2026.html)
 - [Lista de salarios mínimos por ocupación, sector privado, año 2026 (Decreto 45303-MTSS)](https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2026.pdf)
+- [Lista de salarios mínimos por ocupación, sector privado costarricense, año 2027 (Decreto 45994-MTSS)](https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2027.pdf)
 - [Ley del Impuesto sobre el Valor Agregado (Ley 6826, texto de la Ley 9635), texto vigente (SCIJ)](https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/2010-2019/2015-2019/2018/156A8/180B1D.HTML)
 
 ## Côte d’Ivoire
@@ -1229,12 +1343,14 @@ Currency XOF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 76 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/cote-divoire/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cote-divoire/2026.csv) · [JSON](json/cote-divoire/2026.json) |
+| National | 2026 | 80 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/cote-divoire/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cote-divoire/2026.csv) · [JSON](json/cote-divoire/2026.json) |
 
-**Official sources (6):**
+**Official sources (8):**
 
+- [Procédure relative aux prestations de la CMU: le paiement des cotisations](https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/2/189/14)
 - [Espace employeur: cotisations sociales, salaires plancher et plafond, taux de cotisation](https://www.cnps.ci/employeur/)
 - [Régime social des travailleurs indépendants (RSTI): taux de cotisation](https://www.cnps.ci/independant/)
+- [Communiqué à l'attention des employeurs: nouveau plafond des cotisations sociales de la CNPS](https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf)
 - [Annexe fiscale à la loi de Finances n° 2025-987 du 19 décembre 2025 portant Budget de l'Etat pour l'année 2026 (with DGI note de service n° 06499 on its entry into force)](https://www.dgi.gouv.ci/assets/documents/ANNEXE_FISCALE_2026/)
 - [Note de service n° 00026/MFB/DGI/DLCD du 03 janvier 2024: précisions relatives aux aménagements apportés par la réforme des impôts sur les traitements, salaires, pensions et rentes viagères](https://www.dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf)
 - [Le système fiscal ivoirien (DGI e-book: tax regimes, direct, indirect and miscellaneous taxes)](https://www.dgi.gouv.ci/assets/documents/EBOOK/LE_SYTEME_FISCAL_IVOIRIEN/)
@@ -1246,7 +1362,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 268 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026.csv) · [JSON](json/croatia/2026.json) |
+| National | 2026 | 268 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/croatia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026.csv) · [JSON](json/croatia/2026.json) |
 | Zagreb County | 2026 | 74 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026/zagreb-county?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026/zagreb-county.csv) · [JSON](json/croatia/2026/zagreb-county.json) |
 | Krapina-Zagorje County | 2026 | 72 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026/krapina-zagorje?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026/krapina-zagorje.csv) · [JSON](json/croatia/2026/krapina-zagorje.json) |
 | Sisak-Moslavina County | 2026 | 46 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026/sisak-moslavina?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026/sisak-moslavina.csv) · [JSON](json/croatia/2026/sisak-moslavina.json) |
@@ -1268,8 +1384,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Dubrovnik-Neretva County | 2026 | 52 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026/dubrovnik-neretva?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026/dubrovnik-neretva.csv) · [JSON](json/croatia/2026/dubrovnik-neretva.json) |
 | Međimurje County | 2026 | 58 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026/medimurje?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026/medimurje.csv) · [JSON](json/croatia/2026/medimurje.json) |
 | City of Zagreb | 2026 | 10 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/croatia/tax-tables/2026/city-of-zagreb?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2026/city-of-zagreb.csv) · [JSON](json/croatia/2026/city-of-zagreb.json) |
+| National | 2027 | 25 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/croatia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/croatia/2027.csv) · [JSON](json/croatia/2027.json) |
 
-**Official sources (50):**
+**Official sources (51):**
 
 - [Carinska uprava: Oslobođenja i ograničenja (traveller leaflet, 2024, linked from 'Info za putnike')](https://carina.gov.hr/UserDocsImages/11205/OSLOBO%C4%90ENJA%20I%20OGRANI%C4%8CENJA-HRV-2024.pdf)
 - [Carinska uprava: Unos i iznos novca (nova pravila od 26. ožujka 2026.)](https://carina.gov.hr/default.aspx?id=2741)
@@ -1285,6 +1402,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [EUR-Lex: Council Directive (EU) 2017/2455 (VAT obligations for supplies of services and distance sales of goods), recitals and Article 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017L2455)
 - [EUR-Lex: Regulation (EU) 2018/1672 on controls on cash entering or leaving the Union, Article 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672)
 - [EUR-Lex: Council Regulation (EU) 2026/382 of 11 February 2026 amending Regulation (EC) No 1186/2009 as regards the elimination of the threshold-based customs duty relief (OJ L, 2026/382, 18.2.2026)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382)
+- [MROSP: Donesena Uredba o visini minimalne plaće za 2027. godinu](https://mrosp.gov.hr/vijesti/donesena-uredba-o-visini-minimalne-place-za-2027-godinu/14162)
 - [Ministry of the Interior of the Republic of Croatia (MUP): Temporary stay of digital nomads](https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833)
 - [Narodne novine 71/2019: Pravilnik o najnižem i najvišem iznosu turističke pristojbe (Ministry of Tourism)](https://narodne-novine.nn.hr/clanci/sluzbeni/2019_07_71_1505.html)
 - [Narodne novine 110/2019 (29.11.2019.): Zakon o blagdanima, spomendanima i neradnim danima u Republici Hrvatskoj](https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html)
@@ -1328,12 +1446,13 @@ Currency CUP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 42 | 15 | unverified | 2026-11-26 | [page](https://calcbloc.com/cuba/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cuba/2026.csv) · [JSON](json/cuba/2026.json) |
+| National | 2026 | 49 | 15 | unverified | 2026-12-26 | [page](https://calcbloc.com/cuba/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/cuba/2026.csv) · [JSON](json/cuba/2026.json) |
 
-**Official sources (2):**
+**Official sources (3):**
 
 - [Ley 113 «Del Sistema Tributario» (Tax System Law), Gaceta Oficial No. 53 Ordinaria de 21 de noviembre de 2012](https://www.gacetaoficial.gob.cu/sites/default/files/go_o_053_2012.pdf)
 - [Ley 181 «Del Presupuesto del Estado para el año 2026» (State Budget Law for 2026), Gaceta Oficial No. 99 Ordinaria de 29 de diciembre de 2025](https://www.gacetaoficial.gob.cu/sites/default/files/goc-2025-o99_1.pdf)
+- [Adecuaciones a la aplicación del Impuesto sobre los Ingresos Personales y la Contribución Especial a la Seguridad Social de los trabajadores: ejemplos de la Resolución 41/2023](https://www.mfp.gob.cu/ficheros/imgnoticias/pdf828.pdf)
 
 ## Curaçao
 
@@ -1455,8 +1574,9 @@ Currency DKK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Region Syddanmark | 2026 | 88 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/denmark/tax-tables/2026/syddanmark?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/denmark/2026/syddanmark.csv) · [JSON](json/denmark/2026/syddanmark.json) |
 | Region Midtjylland | 2026 | 76 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/denmark/tax-tables/2026/midtjylland?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/denmark/2026/midtjylland.csv) · [JSON](json/denmark/2026/midtjylland.json) |
 | Region Nordjylland | 2026 | 44 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/denmark/tax-tables/2026/nordjylland?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/denmark/2026/nordjylland.csv) · [JSON](json/denmark/2026/nordjylland.json) |
+| National | 2027 | 147 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/denmark/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/denmark/2027.csv) · [JSON](json/denmark/2027.json) |
 
-**Official sources (42):**
+**Official sources (44):**
 
 - [Skattestyrelsen, Den juridiske vejledning: C.C.1.2.1 Selvstændig erhvervsvirksomhed, afgrænsning over for lønmodtagere](https://info.skat.dk/data.aspx?oid=2048530)
 - [Life in Denmark (written by the Ministry of Employment and Gender Equality): Pay (last updated 29 June 2026)](https://lifeindenmark.borger.dk/working/work-rights/working-conditions/pay)
@@ -1468,6 +1588,7 @@ Currency DKK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Skattestyrelsen (skat.dk): Global minimumsskat for store koncerner (GloBE)](https://skat.dk/erhverv/selskaber-fonde-og-foreninger/selskaber-og-fonde/global-minimumsskat-for-store-koncerner-globe)
 - [Skatte- og Vækstministeriet: Kommuneskattesatser 2026 (regneark, from 'Kommuneskatteprocenter siden 1977', page dated 31-10-2025)](https://svmn.dk/media/0oia30i5/kommuneskattesatser_2026.xlsx)
 - [Skatteministeriet: Skatteberegningsreglerne for personer – før og nu, 2. udgave, maj 2002, section 5.5.6 Ophævelse af formueskatten fra 1997](https://svmn.dk/media/Skatteministeriet/Dokumenter/PDF'er/skatteberegningsreglerne_2.pdf)
+- [Skatte- og Vækstministeriet: Kommuneskattesatser 2027 (regneark, from 'Kommuneskatteprocenter siden 1977')](https://svmn.dk/media/edpptjbc/kommuneskattesatser_2027.xlsx)
 - [Skatte- og Vækstministeriet: Satser og beløbsgrænser i arbejdsmarkedsbidragsloven, 2026 and 2027 (page dated 27-08-2026); Skattestyrelsen (skat.dk): Am-bidrag (arbejdsmarkedsbidrag)](https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/arbejdsmarkedsbidragsloven)
 - [Skatte- og Vækstministeriet: Satser og beløbsgrænser i lov om afgift af dødsboer og gaver (boafgiftsloven), 2026 and 2027 (page dated 27-08-2026)](https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/boafgiftsloven)
 - [Skatte- og Vækstministeriet: Afgiftssatser i lov om afgift af chokolade- og sukkervarer m.m. (chokoladeafgiftsloven), 2026 and 2027 (page dated 22-05-2026)](https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/chokoladeafgiftsloven)
@@ -1489,6 +1610,7 @@ Currency DKK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Skatte- og Vækstministeriet: Afgiftssatser i lov om vægtafgift af motorkøretøjer m.v. (vægtafgiftsloven), 2026 and 2027 (page dated 22-06-2026)](https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/vaegtafgiftsloven)
 - [Skatte- og Vækstministeriet: Satser og beløbsgrænser i lov om indkomstbeskatning af selvstændige erhvervsdrivende (virksomhedsskatteloven), 2026 and 2027 (page dated 03-09-2026)](https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/virksomhedsskatteloven)
 - [Skatte- og Vækstministeriet: Kommuneskatter - gennemsnitsprocenten i 2026 (dated 27-10-2025)](https://svmn.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatter-gennemsnitsprocenten-i-2026)
+- [Skatte- og Vækstministeriet: Kommuneskatter - gennemsnitsprocenten i 2027 (dated 26-10-2026)](https://svmn.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatter-gennemsnitsprocenten-i-2027)
 - [Toldstyrelsen (toldst.dk): Internethandel uden for EU](https://toldst.dk/borger/internethandel/internethandel-uden-for-eu)
 - [Toldstyrelsen (toldst.dk): Nyt gebyr på e-handelsvarer fra lande uden for EU](https://toldst.dk/borger/internethandel/nyt-gebyr-paa-e-handelsvarer-fra-lande-uden-for-eu)
 - [Toldstyrelsen (toldst.dk): Rejser](https://toldst.dk/borger/rejser)
@@ -1525,6 +1647,7 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 24 | 7 | verified | 2026-11-26 | [page](https://calcbloc.com/dominica/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/dominica/2026.csv) · [JSON](json/dominica/2026.json) |
+| National | 2027 | 8 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/dominica/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/dominica/2027.csv) · [JSON](json/dominica/2027.json) |
 
 **Official sources (9):**
 
@@ -1544,10 +1667,13 @@ Currency DOP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 46 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/dominican-republic/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/dominican-republic/2026.csv) · [JSON](json/dominican-republic/2026.json) |
+| National | 2026 | 53 | 2 | verified | 2026-12-26 | [page](https://calcbloc.com/dominican-republic/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/dominican-republic/2026.csv) · [JSON](json/dominican-republic/2026.json) |
+| National | 2027 | 36 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/dominican-republic/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/dominican-republic/2027.csv) · [JSON](json/dominican-republic/2027.json) |
 
-**Official sources (12):**
+**Official sources (19):**
 
+- [Cálculo ISR para asalariados (respuesta oficial)](https://ayuda.dgii.gov.do/conversations/discusiones/calculo-isr-para-asalariados/6037b5ae5ae3021355791df8)
+- [CA108 ¿Hasta qué monto el salario de navidad se encuentra exento del Impuesto Sobre la Renta (ISR)?](https://ayuda.dgii.gov.do/conversations/impuesto-sobre-la-renta-isr/ca108-hasta-qu-monto-el-salario-de-navidad-se-encuentra-exento-del-impuesto-sobre-la-renta-isr/5f3c175e8cd858ce8799bc7a)
 - [CA687 ¿Cuál es la escala salarial correspondiente al año 2026 del ISR? (solución oficial)](https://ayuda.dgii.gov.do/conversations/impuesto-sobre-la-renta-isr/ca687-cul-es-la-escala-salarial-correspondiente-al-ao-2026-del-impuesto-sobre-la-renta-isr/696a664277932619036537b8)
 - [CA4790 ¿Cuándo se debe aplicar retención del ISR a los pagos girados al exterior y en qué porcentaje? (solución oficial)](https://ayuda.dgii.gov.do/conversations/retenciones-y-retribuciones-complementarias/ca4790-cundo-se-debe-aplicar-retencin-del-isr-a-los-pagos-girados-al-exterior-y-en-qu-porcentaje/628558cba19c15072c3c5c7d)
 - [Impuesto a la Transferencia de Bienes Industrializados y Servicios (ITBIS)](https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/Itbis.aspx)
@@ -1558,8 +1684,13 @@ Currency DOP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Impuesto sobre Sucesiones](https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/impuestosSucesiones.aspx)
 - [Aviso: calendario de implementación de la Ley Núm. 30-26 de fecha 18 de junio de 2026](https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Documents/2026/10-26.pdf)
 - [Agentes de retención: retenciones del ISR y del ITBIS](https://dgii.gov.do/publicacionesOficiales/bibliotecaVirtual/contribuyentes/retencionesRetribucionesComplementarias/Documents/Retenciones-ISR-ITBIS.pdf)
+- [Ley núm. 30-26 de medidas pro-crecimiento económico, simplificación fiscal y mitigación de la crisis internacional (full text)](https://dgii.gov.do/transparencia/baseLegal/Documents/Leyes/30-26.pdf)
+- [Informe DETEREL 317/2007 sobre la Ley No. 116 que crea el INFOTEP](https://memoriahistorica.senadord.gob.do/bitstreams/7d0a1269-56f8-4e0c-a47d-f6a1f2b3fdee/download)
+- [Tesorería de la Seguridad Social informa nuevos topes de cotización para el régimen contributivo](https://presidencia.gob.do/noticias/tesoreria-de-la-seguridad-social-informa-nuevos-topes-de-cotizacion-para-el-regimen)
+- [Ley 87-01 que crea el Sistema Dominicano de Seguridad Social y sus modificaciones, actualizado julio 2020](https://sb.gob.do/media/qd4piiir/ley_8701_y_sus_modificaciones_actualizado_julio_2020_2.pdf)
 - [TSS informa nuevos topes de cotización del Régimen Contributivo del SDSS](https://tss.gob.do/tss-informa-nuevos-topes-de-cotizacion-del-regimen-contributivo-del-sdss/)
 - [Manual de preguntas y respuestas del Sistema Dominicano de Seguridad Social (actualizado)](https://www.dida.gob.do/wp-content/uploads/2025/04/Manual-de-Preguntas-y-Respuestas-2020-ACTUALIZADO.pdf)
+- [Resolución CNSS No. 72-03, salario cotizable](https://www.dida.gob.do/wp-content/uploads/2025/04/Res.-CNSS-72-03-Salario-Cotizable-para-fines-de-aportes-a-la-Seguridad-Social.pdf)
 
 ## DR Congo
 
@@ -1582,7 +1713,8 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 38 | 34 | unverified | 2026-11-26 | [page](https://calcbloc.com/ecuador/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ecuador/2026.csv) · [JSON](json/ecuador/2026.json) |
+| National | 2026 | 38 | 26 | unverified | 2026-12-26 | [page](https://calcbloc.com/ecuador/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ecuador/2026.csv) · [JSON](json/ecuador/2026.json) |
+| National | 2027 | 3 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/ecuador/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ecuador/2027.csv) · [JSON](json/ecuador/2027.json) |
 
 **Official sources (7):**
 
@@ -1600,22 +1732,26 @@ Currency EGP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 51 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/egypt/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/egypt/2026.csv) · [JSON](json/egypt/2026.json) |
+| National | 2026 | 63 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/egypt/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/egypt/2026.csv) · [JSON](json/egypt/2026.json) |
+| National | 2027 | 6 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/egypt/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/egypt/2027.csv) · [JSON](json/egypt/2027.json) |
 
-**Official sources (12):**
+**Official sources (15):**
 
 - [Law No. 30 of 2023 amending the Income Tax Law No. 91 of 2005, Official Gazette No. 24 (continued), 15 June 2023](https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf)
 - [Law No. 7 of 2024 amending the Income Tax Law No. 91 of 2005 (articles 8 and 13), Official Gazette No. 7 bis (a), 21 February 2024](https://eta.gov.eg/sites/default/files/2024-03/law_no.7-2024.pdf)
 - [Law No. 6 of 2025 on tax incentives and facilitations for enterprises with annual turnover not exceeding EGP 20 million, 12 February 2025](https://eta.gov.eg/sites/default/files/2025-02/law_no.6.of_.2025.pdf)
 - [Guide to the Egyptian Tax Authority services (second edition)](https://eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf)
+- [Frequently asked questions on the unified payroll tax system, version 4 (question 110)](https://eta.gov.eg/sites/default/files/2026-05/faqs-payroll-system-v4.pdf)
 - [Law No. 148 of 2026 amending Law No. 147 of 1984 imposing the state financial resources development fee, Official Gazette No. 30 bis (a), 28 July 2026](https://eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf)
 - [Law No. 149 of 2026 amending the Value Added Tax Law No. 67 of 2016, Official Gazette No. 30 bis (a), 28 July 2026](https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf)
 - [Law No. 151 of 2026 amending the Income Tax Law No. 91 of 2005, Official Gazette No. 30 bis (a), 28 July 2026](https://eta.gov.eg/sites/default/files/2026-08/law.no_.151.of_.2026.pdf)
 - [Law No. 153 of 2026 amending the Stamp Tax Law No. 111 of 1980 (article 83 bis), Official Gazette No. 30 bis (a), 28 July 2026](https://eta.gov.eg/sites/default/files/2026-08/law.no_.153.of_.2026.pdf)
 - [First meeting of the National Wages Council: private-sector minimum wage raised to EGP 7,000 from 1 March 2025](https://mped.gov.eg/singlenews?id=6009)
 - [Travel and tourism: exemptions and allowances for travellers](https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1)
+- [Labour Law No. 14 of 2025 (article 21), Official Gazette No. 18 (continued), 3 May 2025](https://www.eta.gov.eg/sites/default/files/2026-03/law.no_.14.of_.2025.pdf)
 - [About Egypt 2022, page 33: taxation](https://www.investinegypt.gov.eg/flip/library/AboutEgypt/AboutEgypt2022_EN/files/basic-html/page33.html)
-- [Raising the minimum and maximum insurable wage from 1 January 2026 (read in the Internet Archive copy of 21 July 2026; the live page refuses automated requests)](https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx)
+- [Social Insurance and Pensions Law No. 148 of 2019 (articles 19, 36, 46, 70 and 86), copy published by NOSI](https://www.nosi.gov.eg/ar/Lists/NOSILibrary/2-12-2019%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.pdf)
+- [Raising the minimum and maximum insurable wage from 1 January 2026](https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx)
 
 ## El Salvador
 
@@ -1624,6 +1760,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 28 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/el-salvador/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/el-salvador/2026.csv) · [JSON](json/el-salvador/2026.json) |
+| National | 2027 | 19 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/el-salvador/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/el-salvador/2027.csv) · [JSON](json/el-salvador/2027.json) |
 
 **Official sources (5):**
 
@@ -1640,10 +1777,12 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 194 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/estonia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/estonia/2026.csv) · [JSON](json/estonia/2026.json) |
+| National | 2027 | 51 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/estonia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/estonia/2027.csv) · [JSON](json/estonia/2027.json) |
 
-**Official sources (46):**
+**Official sources (49):**
 
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
+- [Maksu- ja Tolliamet: Käibemaks, changes from 1 January 2027](https://emta.ee/ariklient/maksud-ja-tasumine/kaibemaks)
 - [Maksu- ja Tolliamet: Maksukohustuslasena registreerimise kohustus (last updated 05.02.2026); Käibemaksumäärad ja maksuvaba käive (last updated 05.11.2025); Maksumäärad, 2026](https://emta.ee/ariklient/maksud-ja-tasumine/kaibemaks/kaibemaksukohustuslasena-registreerimine/maksukohustuslasena-registreerimise-kohustus)
 - [Maksu- ja Tolliamet: Maksumäärad ja maksuvaba tulu suurus, 2026 (last updated 26.03.2026); Maksumuudatused 2026. aastal (27.11.2025)](https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad)
 - [Maksu- ja Tolliamet: Sotsiaalmaks (last updated 20.07.2026); Riigi Teataja: 2026. aasta riigieelarve seadus § 2 lg 6 (RT I, 18.12.2025, 22)](https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/sotsiaalmaks)
@@ -1653,6 +1792,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Maksu- ja Tolliamet: Maksuvaba tulu arvestamine (last updated 25.05.2026); Maksumäärad ja maksuvaba tulu suurus, 2026 (last updated 26.03.2026)](https://emta.ee/eraklient/maksud-ja-tasumine/maksusoodustused/maksuvaba-tulu-arvestamine)
 - [Maksu- ja Tolliamet: Ettevõtluskonto (last updated 06.11.2026); Maksumuudatused 2026. aastal (27.11.2025)](https://emta.ee/eraklient/maksud-ja-tasumine/maksustatavad-tulud/ettevotluskonto)
 - [Maksu- ja Tolliamet: Maksumuudatused 2026. aastal (news, 27.11.2025)](https://emta.ee/uudised/maksumuudatused-2026)
+- [Maksu- ja Tolliamet: Maksumuudatused 2027. aastal (11.12.2026)](https://emta.ee/uudised/maksumuudatused-2027-aastal)
 - [EUR-Lex: Council Directive 2007/74/EC on the exemption from value added tax and excise duty of goods imported by persons travelling from third countries, Articles 7 to 11](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
 - [EUR-Lex: Council Regulation (EC) No 1186/2009 setting up a Community system of reliefs from customs duty, Article 23](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186)
 - [EUR-Lex: Council Directive (EU) 2017/2455 (VAT obligations for supplies of services and distance sales of goods), recitals and Article 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017L2455)
@@ -1660,6 +1800,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [EUR-Lex: Council Regulation (EU) 2026/382 of 11 February 2026 amending Regulation (EC) No 1186/2009 as regards the elimination of the threshold-based customs duty relief (OJ L, 2026/382, 18.2.2026)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382)
 - [e-Residency (Republic of Estonia): Responsibilities of e-residents (modified 06.08.2025)](https://www.e-resident.gov.ee/blog/posts/responsibilities-of-e-residents/)
 - [Maksu- ja Tolliamet: Alkohol, Aktsiisimäärad (last updated 30.10.2026)](https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/alkohol)
+- [Maksu- ja Tolliamet: Tubakatooted, aktsiisimäärad](https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/tubakatooted)
 - [Maksu- ja Tolliamet: Tulumaks ja maksuvaba tulu (last updated 09.01.2026)](https://www.emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/tulumaks-ja-maksuvaba-tulu)
 - [Maksu- ja Tolliamet: Füüsilisest isikust ettevõtjale (FIE): Sotsiaalmaks (last updated 14.04.2026); FIE sotsiaalmaksu avansiliste maksete tasumine; Maksumuudatused 2026. aastal (27.11.2025); Riigi Teataja: Sotsiaalmaksuseadus § 2 lg 1 p 5 and lg 5](https://www.emta.ee/ariklient/registreerimine-ettevotlus/ettevotjale/fuusilisest-isikust-ettevotjale-fie/sotsiaalmaks)
 - [Estonian Tax and Customs Board: Taxation of consignments (last updated 26.10.2026)](https://www.emta.ee/en/private-client/consignments-travel-moving/consignments/taxation-consignments)
@@ -1736,10 +1877,12 @@ Currency FKP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 27 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/falkland-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/falkland-islands/2026.csv) · [JSON](json/falkland-islands/2026.json) |
+| National | 2027 | 23 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/falkland-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/falkland-islands/2027.csv) · [JSON](json/falkland-islands/2027.json) |
 
-**Official sources (11):**
+**Official sources (13):**
 
 - [Customs & Immigration Charges – Financial Year 2026/2027](https://www.gov.fk/customs/wp-content/uploads/sites/8/2026/06/CI-Duty-and-Charges-FY-2026-27-5.pdf)
+- [Budget Book 2026/27: Approved Estimates of Revenue and Expenditure for the Financial Year 2026/27](https://www.gov.fk/finance/wp-content/uploads/sites/32/2026/11/Budget-Book-2026-27-Final.pdf)
 - [Falkland Islands Pension Scheme (FIPS)](https://www.gov.fk/pensions/falkland-islands-pension-scheme/)
 - [Retirement Pension Scheme: contributions 2026](https://www.gov.fk/pensions/retirement-pension-scheme/)
 - [Reminder of the increase in the Rate of Embarkation Tax (public service announcement, 23 December 2025)](https://www.gov.fk/press/reminder-of-the-increase-in-the-rate-of-embarkation-tax/)
@@ -1750,6 +1893,7 @@ Currency FKP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Self-Employment and Partnerships](https://www.gov.fk/taxation/individuals-employees/self-employment-partnerships/)
 - [Employers Guide 2026 (tax tables, Medical Services Tax, flat-rate POAT)](https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/2026-Employers-Guide.pdf)
 - [Guide to Corporation Tax in the Falkland Islands](https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/CT-guide0.pdf)
+- [General Tax Guide: Individuals (2024 onwards)](https://www.gov.fk/taxation/wp-content/uploads/sites/25/2026/02/General_Tax_Guide_Individuals_2024_onwards.pdf)
 
 ## Faroe Islands
 
@@ -1782,9 +1926,10 @@ Currency FJD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 53 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/fiji/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/fiji/2026.csv) · [JSON](json/fiji/2026.json) |
+| National | 2026 | 54 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/fiji/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/fiji/2026.csv) · [JSON](json/fiji/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/fiji/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/fiji/2027.csv) · [JSON](json/fiji/2027.json) |
 
-**Official sources (10):**
+**Official sources (11):**
 
 - [Airport Departure Tax (Budget Amendment) Act 2024 (Act No. 10 of 2024)](https://frcs.org.fj/files/2024/08/Act-10-Airport-Departure-Tax-Budget-Amendment-Act-2024.pdf)
 - [Excise Act 1986, revised to 1 August 2025: Schedule of excise duty rates](https://frcs.org.fj/files/2026/06/Excise-Act-1986-Revised-1st-August-2025.pdf)
@@ -1795,6 +1940,7 @@ Currency FJD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [VAT Guide: rates, registration threshold and tax codes](https://frcs.org.fj/our-services/taxation-section/non-individuals/reporting-and-paying-taxes/vat-guide/)
 - [Tax Rates: corporate and personal income tax, VAT, FBT, CGT, telecommunications levy, gambling turnover tax, withholding taxes and the tourism services tax](https://frcs.org.fj/tax-rates-and-codes)
 - [Employers: employer contribution (compulsory contribution rate from 1 August 2026)](https://myfnpf.com.fj/employers/)
+- [Department of Levy and Grants](https://www.fnu.ac.fj/about-fnu/professional-services/finance/departments/levy-and-grants/)
 - [2024-2025 National Budget Address](https://www.parliament.gov.fj/wp-content/uploads/2024/06/2024-2025-Budget-Address.pdf)
 
 ## Finland
@@ -1823,8 +1969,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Kainuu | 2026 | 38 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/finland/tax-tables/2026/kainuu?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/finland/2026/kainuu.csv) · [JSON](json/finland/2026/kainuu.json) |
 | Lapland | 2026 | 90 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/finland/tax-tables/2026/lapland?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/finland/2026/lapland.csv) · [JSON](json/finland/2026/lapland.json) |
 | Åland | 2026 | 70 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/finland/tax-tables/2026/aland?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/finland/2026/aland.csv) · [JSON](json/finland/2026/aland.json) |
+| National | 2027 | 154 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/finland/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/finland/2027.csv) · [JSON](json/finland/2027.json) |
 
-**Official sources (49):**
+**Official sources (56):**
 
 - [European Commission: TARIC Consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [Council Directive 2007/74/EC of 20 December 2007 on the exemption from VAT and excise duty of goods imported by persons travelling from third countries (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
@@ -1832,9 +1979,14 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Regulation (EU) 2018/1672 of 23 October 2018 on controls on cash entering or leaving the Union (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672)
 - [Council Regulation (EU) 2026/382 of 11 February 2026 amending Regulation (EC) No 1186/2009 as regards the elimination of the threshold-based customs duty relief (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382)
 - [Eduskunta (Parliament of Finland): Eduskunnan vastaus EV 120/2025 vp (HE 98/2025 vp), Laki vuoden 2026 tuloveroasteikosta, Helsinki 19 November 2025](https://www.eduskunta.fi/pdf/EV+120/2025)
+- [Eduskunta: Eduskunnan vastaus EV 157/2026 vp – HE 151/2026 vp (corporate income tax rate 18%)](https://www.eduskunta.fi/pdf/EV+157/2026)
+- [Eduskunta: Eduskunnan vastaus EV 160/2026 vp – HE 172/2026 vp (alcohol tax table 2027)](https://www.eduskunta.fi/pdf/EV+160/2026)
+- [Eduskunta: Eduskunnan vastaus EV 161/2026 vp – HE 171/2026 vp (tobacco tax tables E and F)](https://www.eduskunta.fi/pdf/EV+161/2026)
+- [Eduskunta: Eduskunnan vastaus EV 189/2026 vp – HE 174/2026 vp (laki vuoden 2027 tuloveroasteikosta)](https://www.eduskunta.fi/pdf/EV+189/2026)
 - [Eduskunta: Svar på skriftligt spörsmål SSS 54/2020 rd om införande av turistskatt i finländska kommuner (Finansminister Katri Kulmuni, Helsingfors 6.3.2020)](https://www.eduskunta.fi/riksdagshandlingar/SSS+54/2020)
 - [Eduskunta: Valtiovarainvaliokunnan mietintö VaVM 15/2022 vp – Kansalaisaloite lentoverosta (KAA 1/2020 vp), 17.6.2022 (text read from the Eduskunta open data service, VaskiData)](https://www.eduskunta.fi/valtiopaivaasiakirjat/VaVM+15/2022)
 - [Eläketurvakeskus (Finnish Centre for Pensions): Työeläkemaksut vuonna 2026 (7 October 2025)](https://www.etk.fi/ajankohtaista/tyoelakemaksut-vuonna-2026/)
+- [Eläketurvakeskus: Työeläkemaksut vuonna 2027](https://www.etk.fi/ajankohtaista/tyoelakemaksut-vuonna-2027/)
 - [Eläketurvakeskus (Finnish Centre for Pensions): FAQs on YEL insurance](https://www.etk.fi/en/finnish-pension-system/pensions/pension-coverage-and-insurance/faqs-on-yel-insurance/)
 - [Finlex: Työsopimuslaki (Employment Contracts Act) 55/2001, consolidated text, 2 luku 7 § Työehtosopimusten yleissitovuus and 10 § Palkka](https://www.finlex.fi/fi/lainsaadanto/2001/55)
 - [Finlex: Ulkomaalaislaki (Aliens Act) 301/2004, consolidated text, 5 luku 79 § Yrittäjän oleskelulupa and 79 a § Elinvoimakeskuksen osapäätös](https://www.finlex.fi/fi/lainsaadanto/2004/301)
@@ -1872,7 +2024,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Verohallinto: Veroperusteet 2026 (page last updated 22.11.2025)](https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/verokortti/veroprosentti-ja-tuloraja/veroperusteet/)
 - [Verohallinto: Verotettavan tulon laskeminen henkilöverotuksessa, detailed guidance VH/271/00.01.00/2026 of 15 January 2026 (page last updated 19.1.2026)](https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/49038/verotettavan-tulon-laskeminen-henkiloverotuksessa9/)
 - [Verohallinto: Verohallinnon päätös ennakonpidätysprosenttien laskentaperusteista palkkatuloa varten ja ennakonkannossa määrättävän ennakkoveron laskentaperusteista vuodelle 2026, VH/5046/00.01.00/2025 of 20 November 2025](https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47363/verohallinnon-paatos-ennakonpidatysprosenttien-laskentaperusteista-palkkatuloa-varten-ja-ennakonkannossa-maarattavan-ennakkoveron-laskentaperusteista-vuodelle-2026/)
+- [Verohallinto: Päätös ennakonpidätysprosenttien laskentaperusteista vuodelle 2027, VH/4933/00.01.00/2026 of 19 November 2026, section 6.1](https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47363/verohallinnon-paatos-ennakonpidatysprosenttien-laskentaperusteista-palkkatuloa-varten-ja-ennakonkannossa-maarattavan-ennakkoveron-laskentaperusteista-vuodelle-2027/)
 - [Verohallinto: Kuntien ja seurakuntien tuloveroprosentit vuonna 2026, decision VH/6585/00.01.00/2025 of 18 November 2025 (page last updated 18.11.2025)](https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2026/)
+- [Verohallinto (Finnish Tax Administration): Kuntien ja seurakuntien tuloveroprosentit vuonna 2027, decision VH/5774/00.01.00/2026 of 18 November 2026 (page last updated 19.11.2026)](https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2027/)
 - [Verohallinto: Sosiaalivakuutusmaksut (page last updated 8.12.2025)](https://www.vero.fi/yritykset-ja-yhteisot/tietoa-yritysverotuksesta/yritys_tyonantajana/sosiaalivakuutusmaksut/)
 - [Verohallinto: Sosiaalivakuutusmaksut (page last updated 8.12.2025)](https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/yritys_tyonantajana/sosiaalivakuutusmaksut/)
 
@@ -1882,9 +2036,10 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 511 | 15 | verified | 2026-11-27 | [page](https://calcbloc.com/france/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/france/2026.csv) · [JSON](json/france/2026.json) |
+| National | 2026 | 511 | 15 | verified | 2026-12-25 | [page](https://calcbloc.com/france/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/france/2026.csv) · [JSON](json/france/2026.json) |
+| National | 2027 | 11 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/france/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/france/2027.csv) · [JSON](json/france/2027.json) |
 
-**Official sources (81):**
+**Official sources (84):**
 
 - [BOFiP BOI-BAREME-000037-20260706: BAREME - IR - Prélèvement à la source de l'impôt sur le revenu - Grilles des taux par défaut et montant de l'abattement pour les contrats courts (publié le 6 juillet 2026)](https://bofip.impots.gouv.fr/bofip/11255-PGP.html/identifiant=BOI-BAREME-000037-20260706)
 - [BOFiP BOI-BAREME-000043-20260402: Tarif de la retenue à la source applicable aux traitements, salaires, pensions et rentes viagères servis à des non-résidents (version en vigueur du 02/04/2026); Légifrance: CGI art. 182 A (en vigueur depuis le 01 juillet 2026)](https://bofip.impots.gouv.fr/bofip/13631-PGP.html/identifiant=BOI-BAREME-000043-20260402)
@@ -1896,10 +2051,13 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [BOFiP BOI-TVA-DECLA-40-10-10-20260701: TVA - Franchise en base de droit commun - Champ d'application et limites (1 July 2026); CGI art. 293 B (version en vigueur depuis le 1er mars 2025)](https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701)
 - [BOFiP BOI-TVA-GEO-20-10: TVA, régimes territoriaux, départements d'outre-mer, taux applicables (version en vigueur du 05/06/2019)](https://bofip.impots.gouv.fr/doctrine/pgp/343-PGP)
 - [BOFiP BOI-IR-LIQ-20-30-10: IR, liquidation, réfactions d'impôt pour les contribuables domiciliés dans les départements d'outre-mer (version en vigueur du 26/02/2019)](https://bofip.impots.gouv.fr/doctrine/pgp/4618-PGP)
+- [Code du travail numérique (ministère du Travail): SMIC, une augmentation au 1er décembre 2026](https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires)
 - [Code du travail numérique (ministère du Travail): Code du travail, articles L1254-1 and L1254-2](https://code.travail.gouv.fr/code-du-travail/l1254-2)
+- [Service-Public Entreprendre: Augmentation du Smic](https://entreprendre.service-public.gouv.fr/actualites/A19175)
+- [Service-Public Entreprendre: bulletin de paie au 1er janvier 2027](https://entreprendre.service-public.gouv.fr/actualites/A19192)
 - [Entreprendre.Service-Public.fr: Taxe sur les salaires (vérifié le 01 janvier 2026)](https://entreprendre.service-public.gouv.fr/vosdroits/F22576)
 - [Entreprendre Service Public F23510: Contribution sociale sur l'impôt sur les sociétés (vérifié le 06 février 2026); Code général des impôts, article 235 ter ZC](https://entreprendre.service-public.gouv.fr/vosdroits/F23510)
-- [Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE) (vérifié le 22 juillet 2026)](https://entreprendre.service-public.gouv.fr/vosdroits/F23546)
+- [Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE)](https://entreprendre.service-public.gouv.fr/vosdroits/F23546)
 - [Entreprendre.Service-Public.fr: Cotisation foncière des entreprises (CFE) (vérifié le 02 avril 2026)](https://entreprendre.service-public.gouv.fr/vosdroits/F23547)
 - [Agirc-Arrco, Cotisations au régime Agirc-Arrco en 2026 (circulaire 2025-16 SG-DRJ du 30 octobre 2025)](https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes-1/cotisations-au-regime-agirc-arrco-en-2026.html)
 - [European Commission (DG TAXUD): Guidance and legal text on the temporary flat fee on low-value imports (8 June 2026)](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en)
@@ -1949,7 +2107,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Convention du 15 novembre 2024 relative à l'assurance chômage (agréée par arrêté du 19 décembre 2024), Règlement général art. 50-1 and art. 49; Convention art. 11 § 3](https://www.legifrance.gouv.fr/conv_coll/id/KALIARTI000051474222/?idConteneur=KALICONT000051488446)
 - [Arrêté du 30 décembre 2025 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles pour l'année 2026 (JORF n° 0306 du 31 décembre 2025)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053228984)
 - [Décret n° 2026-509 du 12 juin 2026 relatif aux modalités d'application de la RGDU (JORF n° 138 du 14 juin 2026); Code de la sécurité sociale, art. D241-7; Urssaf: La réduction générale dégressive unique (mis à jour le 13 juillet 2026)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054248488)
-- [Service-Public.fr: Smic (arrêté du 22 mai 2026)](https://www.service-public.fr/particuliers/vosdroits/F2300)
+- [Service-Public Entreprendre: plafond de la Sécurité sociale 2027 (arrêté du 18 novembre 2026)](https://www.service-public.gouv.fr/entreprendre/actualites/A15386?profil=societe)
 - [Service-Public.fr: Plus-value immobilière lors de la vente d'un bien (vérifié le 15 avril 2026)](https://www.service-public.gouv.fr/particuliers/vosdroits/F10864)
 - [Service-Public.fr: Calcul de l'impôt sur la fortune immobilière (IFI) (vérifié le 06 mars 2026)](https://www.service-public.gouv.fr/particuliers/vosdroits/F138)
 - [Service-Public.fr: Droits de donation (vérifié le 13 mai 2026)](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203)
@@ -1975,6 +2133,7 @@ Currency XPF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 26 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/french-polynesia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/french-polynesia/2026.csv) · [JSON](json/french-polynesia/2026.json) |
+| National | 2027 | 18 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/french-polynesia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/french-polynesia/2027.csv) · [JSON](json/french-polynesia/2027.json) |
 
 **Official sources (10):**
 
@@ -1996,6 +2155,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 4 | 2 | verified | 2026-11-27 | [page](https://calcbloc.com/french-southern-territories/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/french-southern-territories/2026.csv) · [JSON](json/french-southern-territories/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/french-southern-territories/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/french-southern-territories/2027.csv) · [JSON](json/french-southern-territories/2027.json) |
 
 **Official sources (2):**
 
@@ -2043,8 +2203,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 326 | 4 | verified | 2026-11-22 | [page](https://calcbloc.com/germany/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/germany/2026.csv) · [JSON](json/germany/2026.json) |
+| National | 2027 | 96 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/germany/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/germany/2027.csv) · [JSON](json/germany/2027.json) |
 
-**Official sources (103):**
+**Official sources (123):**
 
 - [Gesetz über die Festsetzung des Steuersatzes für die Grunderwerbsteuer vom 29. November 2010, geändert durch Gesetz vom 23. Juni 2015 (BRAVORS Brandenburg)](https://bravors.brandenburg.de/gesetze/mdf_2015)
 - [Bürger- und Unternehmensservice Sachsen-Anhalt: Grunderwerbsteuer](https://buerger.sachsen-anhalt.de/detail?pstId=9392869)
@@ -2064,7 +2225,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Senatsverwaltung für Finanzen Berlin: FAQ Grunderwerbsteuer](https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler-/faq-steuern/artikel.9062.php)
 - [BMF Lohn- und Einkommensteuerrechner: Berechnung der Lohnsteuer 2026 (Kirchensteuer nach Bundesland)](https://www.bmf-steuerrechner.de/bl/bl2026/eingabeformbl2026.xhtml)
 - [Bundesministerium für Gesundheit: Bekanntmachung des durchschnittlichen Zusatzbeitragssatzes nach § 242a Absatz 2 SGB V für das Jahr 2026 vom 7. November 2025 (BAnz AT 10.11.2025 B7); § 241 SGB V](https://www.bundesanzeiger.de/pub/publication/oUJYVk8GYRXybnb9Y4h/content/oUJYVk8GYRXybnb9Y4h/BAnz%20AT%2010.11.2025%20B7.pdf)
+- [BMF-Schreiben vom 4. Dezember 2026: Berechnung bzw. Ermittlung der Lohnsteuer ab Januar 2027](https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2026-12-04-berechnung-ermittlung-LSt-ab-Januar-2027.pdf?__blob=publicationFile&v=3)
 - [Bundesfinanzministerium: Bundeskabinett beschließt Gesetzentwurf zur Senkung der Luftverkehrsteuer ab dem 1. Juli 2026 (1 April 2026)](https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/04/2026-04-01-senkung-der-luftverkehrsteuer.html)
+- [BMG: durchschnittlicher Zusatzbeitragssatz 2027](https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html)
 - [Bundesverfassungsgericht, Pressemitteilung Nr. 69/2021 zum Beschluss vom 20. Juli 2021 (1 BvR 2756/20 u. a.)](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2021/bvg21-069.html)
 - [Statistisches Bundesamt (Destatis), Pressemitteilung Nr. 369 vom 15. Oktober 2026: Gewerbesteuereinnahmen im Jahr 2025 um 1,5 % höher als im Vorjahr](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_369_712.html)
 - [Deutsche Rentenversicherung: Gleitzone / Übergangsbereich; § 20 (2), (2a) SGB IV; Knappschaft-Bahn-See 'Größen des Versicherungs- und Beitragsrechts ab 1. Januar 2026'](https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/Gleitzone-Uebergangsbereich/uebergangsbereich_gleitzone.html)
@@ -2087,6 +2250,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Erbschaftsteuer- und Schenkungsteuergesetz § 16: Freibeträge](https://www.gesetze-im-internet.de/erbstg_1974/__16.html)
 - [Erbschaftsteuer- und Schenkungsteuergesetz § 19: Steuersätze](https://www.gesetze-im-internet.de/erbstg_1974/__19.html)
 - [§ 1 EStG Steuerpflicht; § 49 (1) Nr. 4 EStG Beschränkt steuerpflichtige Einkünfte (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__1.html)
+- [§ 10c EStG (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__10c.html)
 - [Einkommensteuergesetz § 17: Veräußerung von Anteilen an Kapitalgesellschaften](https://www.gesetze-im-internet.de/estg/__17.html)
 - [§ 18 Einkommensteuergesetz (EStG) Einkünfte aus selbständiger Arbeit (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__18.html)
 - [Einkommensteuergesetz § 19 Abs. 2: Versorgungsfreibetrag](https://www.gesetze-im-internet.de/estg/__19.html)
@@ -2094,10 +2258,14 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Einkommensteuergesetz § 21: Vermietung und Verpachtung](https://www.gesetze-im-internet.de/estg/__21.html)
 - [Einkommensteuergesetz § 22 Nr. 1 Satz 3 Buchstabe a Doppelbuchstabe aa: Besteuerungsanteil der Renten](https://www.gesetze-im-internet.de/estg/__22.html)
 - [Einkommensteuergesetz § 23: Private Veräußerungsgeschäfte](https://www.gesetze-im-internet.de/estg/__23.html)
+- [§ 24a EStG (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__24a.html)
+- [§ 24b EStG (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__24b.html)
 - [§ 32 (6) EStG Kinder, Freibeträge für Kinder (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__32.html)
 - [§ 32a EStG Einkommensteuertarif (gesetze-im-internet.de), Veranlagungszeitraum 2026](https://www.gesetze-im-internet.de/estg/__32a.html)
 - [Einkommensteuergesetz § 32d: Gesonderter Steuertarif für Einkünfte aus Kapitalvermögen](https://www.gesetze-im-internet.de/estg/__32d.html)
+- [§ 34 EStG Außerordentliche Einkünfte (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__34.html)
 - [§ 38b EStG Lohnsteuerklassen; § 39 (2) EStG Lohnsteuerabzugsmerkmale (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__38b.html)
+- [§ 39b (3) EStG Einbehaltung der Lohnsteuer (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__39b.html)
 - [§ 43 EStG Kapitalerträge mit Steuerabzug; § 49 (1) Nr. 2 a EStG; § 2 Nr. 1 KStG (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__43.html)
 - [§ 43a Einkommensteuergesetz (EStG) Bemessung der Kapitalertragsteuer; § 44a Abs. 9 Abstandnahme vom Steuerabzug (gesetze-im-internet.de; EStG last amended by Art. 1 G v. 15.10.2026 I Nr. 307)](https://www.gesetze-im-internet.de/estg/__43a.html)
 - [§ 48 EStG Steuerabzug (Bauabzugsteuer); § 48b Freistellungsbescheinigung (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/estg/__48.html)
@@ -2117,12 +2285,19 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Künstlersozialversicherungsgesetz (KSVG) § 1, § 14 and § 15 (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/ksvg/__1.html)
 - [§ 3 Künstlersozialversicherungsgesetz (KSVG) Versicherungsfreiheit (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/ksvg/__3.html)
 - [Luftverkehrsteuergesetz § 11: Steuersatz](https://www.gesetze-im-internet.de/luftvstg/__11.html)
+- [§ 1 MiLoV5 (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/milov5/__1.html)
 - [Mindeststeuergesetz (MinStG) vom 21.12.2023, §§ 1, 2, 54 and 101 (gesetze-im-internet.de; last amended by Art. 1 G v. 22.12.2025 I Nr. 353)](https://www.gesetze-im-internet.de/minstg/BJNR18D0B0023.html)
 - [Pflege-Beitragssatz-Anpassungsverordnung 2025 (BGBl. 2024 I Nr. 446); §§ 55, 58 SGB XI](https://www.gesetze-im-internet.de/pbav_2025/BJNR1BE0A0024.html)
 - [Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2026 vom 24. November 2025 (BGBl. 2025 I Nr. 291)](https://www.gesetze-im-internet.de/rvbeitrsbek_2026/BJNR1230A0025.html)
+- [Bekanntmachung der Beitragssätze in der Rentenversicherung für das Jahr 2027 (BGBl. 2026 I Nr. 375)](https://www.gesetze-im-internet.de/rvbeitrsbek_2027/RVBeitrSBek_2027.pdf)
+- [§ 55 SGB XI (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_11/__55.html)
+- [§ 58 SGB XI (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_11/__58.html)
 - [§ 341 SGB III Beitragssatz und Beitragsbemessung (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_3/__341.html)
+- [§ 20 SGB IV (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_4/__20.html)
+- [§ 23a SGB IV Einmalig gezahltes Arbeitsentgelt als beitragspflichtige Einnahmen (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_4/__23a.html)
 - [§ 7 SGB IV Beschäftigung; § 1 Lohnsteuer-Durchführungsverordnung (LStDV) Arbeitnehmer, Arbeitgeber (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_4/__7.html)
 - [§ 240 SGB V Beitragspflichtige Einnahmen freiwilliger Mitglieder; § 243 SGB V Ermäßigter Beitragssatz (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_5/__240.html)
+- [§ 241 SGB V (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_5/__241.html)
 - [§ 2 Sechstes Buch Sozialgesetzbuch (SGB VI) Selbständig Tätige; § 4 (2) Versicherungspflicht auf Antrag (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/sgb_6/__2.html)
 - [Solidaritätszuschlaggesetz 1995 (SolzG 1995) §§ 3 and 4 (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/solzg_1995/__3.html)
 - [§ 4 Solidaritätszuschlaggesetz 1995 (SolzG 1995) Zuschlagsatz; § 3 Bemessungsgrundlage (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/solzg_1995/__4.html)
@@ -2140,6 +2315,12 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Deutsche Rentenversicherung Knappschaft-Bahn-See: Größen des Versicherungs- und Beitragsrechts ab 1. Januar 2026 (Vordr. 12256 1.26); § 360 SGB III](https://www.knappschaft.de/shareddocs/downloads/broschueren-listen-berichte/groessen-kv-12256.pdf?__blob=publicationFile)
 - [Bayerisches Landesamt für Steuern: Häufig gestellte Fragen – Grunderwerbsteuer](https://www.lfst.bayern.de/steuerinfos/haeufig-gestellte-fragen/grunderwerbsteuer)
 - [Minijob-Zentrale (Deutsche Rentenversicherung Knappschaft-Bahn-See): Der gewerbliche Minijob: Beiträge, Umlagen und Steuern; Knappschaft-Bahn-See Größen des Versicherungs- und Beitragsrechts ab 1. Januar 2026; § 8 (1a) SGB IV; § 40a (2) EStG](https://www.minijob-zentrale.de/DE/fuer-gewerbetreibende/abgaben-und-steuern/detailseite)
+- [GKV-Beitragssatzstabilisierungsgesetz (BGBl. 2026 I Nr. 228)](https://www.recht.bund.de/bgbl/1/2026/228/regelungstext.pdf?__blob=publicationFile&v=1)
+- [Künstlersozialabgabe-Verordnung 2027 (BGBl. 2026 I Nr. 262)](https://www.recht.bund.de/bgbl/1/2026/262/regelungstext.pdf?__blob=publicationFile&v=1)
+- [Sozialversicherungsrechengrößen-Verordnung 2027 (BGBl. 2026 I Nr. 387)](https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile&v=1)
+- [Haushaltsbegleitgesetz 2027 (BGBl. 2026 I Nr. 393)](https://www.recht.bund.de/bgbl/1/2026/393/regelungstext.pdf?__blob=publicationFile&v=1)
+- [Jahressteuergesetz 2026 (BGBl. 2026 I Nr. 408)](https://www.recht.bund.de/bgbl/1/2026/408/regelungstext.pdf?__blob=publicationFile&v=1)
+- [Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung (BGBl. 2026 I Nr. 411)](https://www.recht.bund.de/bgbl/1/2026/411/regelungstext.pdf?__blob=publicationFile&v=1)
 - [Neuntes Gesetz zur Änderung von Vorschriften im Steuerberatungsrecht sowie im Steuerrecht vom 29. Juni 2026, BGBl. 2026 I Nr. 197 (ausgegeben 2. Juli 2026), Artikel 8 and Artikel 12 (recht.bund.de)](https://www.recht.bund.de/eli/bund/bgbl-1/2026/197)
 - [Sächsisches Grundsteuermesszahlengesetz (SächsGrStMG) vom 21. Dezember 2021, SächsGVBl. 2022 S. 9 (REVOSax, Fassung gültig ab 6. Januar 2022, Stand vom 13.11.2026)](https://www.revosax.sachsen.de/vorschrift/19470-Saechsisches-Grundsteuermesszahlengesetz-)
 - [Sächsisches Grunderwerbsteuersatzgesetz vom 20. Dezember 2022 (SächsGVBl. S. 705, 715), REVOSax, Fassung gültig ab 1. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19800-Saechsisches-Grunderwerbsteuersatzgesetz)
@@ -2157,6 +2338,7 @@ Currency GHS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 65 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/ghana/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ghana/2026.csv) · [JSON](json/ghana/2026.json) |
+| National | 2027 | 4 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/ghana/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ghana/2027.csv) · [JSON](json/ghana/2027.json) |
 
 **Official sources (14):**
 
@@ -2199,9 +2381,11 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 234 | 7 | verified | 2026-11-22 | [page](https://calcbloc.com/greece/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/greece/2026.csv) · [JSON](json/greece/2026.json) |
+| National | 2027 | 34 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/greece/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/greece/2027.csv) · [JSON](json/greece/2027.json) |
 
-**Official sources (26):**
+**Official sources (27):**
 
+- [Εθνικό Τυπογραφείο: ΦΕΚ Α΄ 188/13.11.2026, ν. 5355/2026, art. 4 (restates art. 15 of the Income Tax Code)](https://api.et.gr/apiFEK/1/2026/188/pdf)
 - [Εθνικό Τυπογραφείο (Government Gazette): Κοινή Υπουργική Απόφαση 8934/27.03.2026, ΦΕΚ Β' 1759/27.03.2026 (statutory minimum salary and daily wage from 1 April 2026)](https://api.et.gr/apiFEK/2/2026/1759/pdf)
 - [Εθνικό Τυπογραφείο (Government Gazette): Νόμος 4172/2013, Κώδικας Φορολογίας Εισοδήματος (ΚΦΕ), ΦΕΚ Α' 167/23.07.2013, original text (art. 3, 4, 43, 64)](https://api.et.gr/apiLAW/1/2013/4172/pdf)
 - [ΦΕΚ Α' 170/2017: Νόμος 4496/2017, packaging, Directive 2015/720/EU (environmental fee on plastic carrier bags)](https://api.et.gr/apiLAW/1/2017/4496/pdf)
@@ -2235,9 +2419,10 @@ Currency DKK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 31 | 2 | verified | 2026-11-27 | [page](https://calcbloc.com/greenland/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/greenland/2026.csv) · [JSON](json/greenland/2026.json) |
+| National | 2026 | 31 | 2 | verified | 2026-12-26 | [page](https://calcbloc.com/greenland/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/greenland/2026.csv) · [JSON](json/greenland/2026.json) |
+| National | 2027 | 7 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/greenland/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/greenland/2027.csv) · [JSON](json/greenland/2027.json) |
 
-**Official sources (9):**
+**Official sources (11):**
 
 - [Forskudsregistrering (standard deduction, tax-free B-income)](https://aka.gl/da/borger/skat/forskudsregistrering)
 - [Skat - udskrivningsprocenter (income tax rates by municipality, company tax, dividends, AMA)](https://aka.gl/da/borger/skat/skat-udskrivningsprocenter)
@@ -2248,6 +2433,8 @@ Currency DKK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Skat - udskrivningssatser (tax rates for businesses)](https://aka.gl/da/erhverv/introduktion-til-skat/skattesatser)
 - [Skattekort og obligatorisk pensionsordning (2026: collection of missing pension contributions suspended)](https://aka.gl/da/nyheder/skattekort-og-obligatorisk-pensionsordning)
 - [Mandatory pension (obligatorisk pension): savings basis and contribution rates by year](https://aka.gl/en/individuals/pension/obligatorisk-pension)
+- [Inatsisartutlov nr. 19 af 29. maj 2026 om ændring af Inatsisartutlov om obligatorisk pensionsordning (Act amending the Act on the obligatory pension scheme)](https://nalunaarutit.gl/Groenlandsk-lovgivning/2026/Inatsisartutlov-nr-19-af-29_05_2026?sc_lang=da)
+- [Selvstyrets lovbekendtgørelse nr. 67 af 25. september 2025: Inatsisartutlov om obligatorisk pensionsordning (consolidated Act)](https://nalunaarutit.gl/groenlandsk-lovgivning/2025/selvstyrets-lovbekendtgoerelse-nr-67-af-25_09_2025?sc_lang=da)
 
 ## Grenada
 
@@ -2256,14 +2443,16 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 23 | 1 | verified | 2026-11-27 | [page](https://calcbloc.com/grenada/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/grenada/2026.csv) · [JSON](json/grenada/2026.json) |
+| National | 2027 | 5 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/grenada/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/grenada/2027.csv) · [JSON](json/grenada/2027.json) |
 
-**Official sources (8):**
+**Official sources (9):**
 
 - [Property Transfer Tax (Amendment) Act, 2015](https://grenadaparliament.gd/wp-content/uploads/2021/08/Act-No.-23-of-2015-Property-Transfer-Tax-Amendment.pdf)
 - [Income Tax Act, Chapter 149 (2010 Continuous Revised Edition)](https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap149-INCOME-TAX-ACT.pdf)
 - [Value Added Tax Act, Chapter 333A](https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap333A-VALUE-ADDED-TAX-ACT.pdf)
 - [Income Tax (Amendment) Order, 2017](https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-2-of-2017-Income-Tax-Amendment-Order.pdf)
 - [Income Tax (Amendment) Order, 2018](https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-25-of-2018-Income-Tax-Amendment-Order-1.pdf)
+- [2023 adjustments: adjustment to contribution rate](https://nisgrenada.org/2023-adjustments/)
 - [Contributors: Employer](https://nisgrenada.org/contributors/employer/)
 - [Contributors: Self-Employed](https://nisgrenada.org/contributors/self-employed/)
 - [Budget Statement 2026](https://www.finance.gd/docs/2025/Budget_Speech_2026.pdf)
@@ -2275,16 +2464,19 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 46 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/guam/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guam/2026.csv) · [JSON](json/guam/2026.json) |
+| National | 2027 | 43 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/guam/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guam/2027.csv) · [JSON](json/guam/2027.json) |
 
-**Official sources (7):**
+**Official sources (9):**
 
 - [11 GCA Chapter 24, Real Property Tax](https://col.guamcourts.gov/sites/default/files/11gc024_Q.pdf)
 - [11 GCA Chapter 26, Business Privilege Tax Law (alcoholic beverage, liquid fuel and tobacco taxes)](https://col.guamcourts.gov/sites/default/files/11gc026_Q.pdf)
 - [State Minimum Wage Laws (updated November 5, 2026)](https://www.dol.gov/agencies/whd/minimum-wage/state)
 - [Self-employment tax (Social Security and Medicare taxes)](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
 - [Revenue Procedure 2025-32: 2026 inflation-adjusted tax items](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)
+- [Rev. Proc. 2026-35: 2027 adjusted items](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)
 - [Publication 15 (2026), (Circular E), Employer's Tax Guide](https://www.irs.gov/pub/irs-pdf/p15.pdf)
 - [Publication 570 (2025), Tax Guide for Individuals With Income From U.S. Territories](https://www.irs.gov/pub/irs-pdf/p570.pdf)
+- [Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
 
 ## Guatemala
 
@@ -2293,6 +2485,7 @@ Currency GTQ · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 19 | 6 | unverified | 2026-11-26 | [page](https://calcbloc.com/guatemala/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guatemala/2026.csv) · [JSON](json/guatemala/2026.json) |
+| National | 2027 | 5 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/guatemala/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guatemala/2027.csv) · [JSON](json/guatemala/2027.json) |
 
 **Official sources (8):**
 
@@ -2311,7 +2504,7 @@ Currency GBP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 21 | 21 | verified | 2026-11-27 | [page](https://calcbloc.com/guernsey/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guernsey/2026.csv) · [JSON](json/guernsey/2026.json) |
+| National | 2026 | 25 | 10 | verified | 2026-12-26 | [page](https://calcbloc.com/guernsey/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guernsey/2026.csv) · [JSON](json/guernsey/2026.json) |
 
 **Official sources (8):**
 
@@ -2358,7 +2551,8 @@ Currency GYD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 38 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/guyana/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guyana/2026.csv) · [JSON](json/guyana/2026.json) |
+| National | 2026 | 39 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/guyana/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guyana/2026.csv) · [JSON](json/guyana/2026.json) |
+| National | 2027 | 32 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/guyana/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/guyana/2027.csv) · [JSON](json/guyana/2027.json) |
 
 **Official sources (15):**
 
@@ -2397,6 +2591,7 @@ Currency HNL · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 27 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/honduras/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/honduras/2026.csv) · [JSON](json/honduras/2026.json) |
+| National | 2027 | 19 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/honduras/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/honduras/2027.csv) · [JSON](json/honduras/2027.json) |
 
 **Official sources (4):**
 
@@ -2411,7 +2606,7 @@ Currency HKD · current tax year 2026-27 · [tax tables on calcbloc.com](https:/
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026-27 | 96 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/hong-kong/tax-tables/2026-27?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/hong-kong/2026-27.csv) · [JSON](json/hong-kong/2026-27.json) |
+| National | 2026-27 | 97 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/hong-kong/tax-tables/2026-27?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/hong-kong/2026-27.csv) · [JSON](json/hong-kong/2026-27.json) |
 
 **Official sources (19):**
 
@@ -2442,13 +2637,17 @@ Currency HUF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 158 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/hungary/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/hungary/2026.csv) · [JSON](json/hungary/2026.json) |
+| National | 2027 | 67 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/hungary/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/hungary/2027.csv) · [JSON](json/hungary/2027.json) |
 
-**Official sources (43):**
+**Official sources (59):**
 
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [EUR-Lex: Council Directive 2007/74/EC of 20 December 2007 on the exemption from value added tax and excise duty of goods imported by persons travelling from third countries](https://eur-lex.europa.eu/eli/dir/2007/74/oj/eng)
 - [EUR-Lex: Regulation (EU) 2018/1672 of 23 October 2018 on controls on cash entering or leaving the Union](https://eur-lex.europa.eu/eli/reg/2018/1672/oj/eng)
 - [EUR-Lex: Council Regulation (EU) 2026/382 of 11 February 2026 amending Regulation (EC) No 1186/2009 as regards the elimination of the threshold-based customs duty relief](https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng)
+- [EUR-Lex: Council Directive 2007/74/EC, art. 7](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
+- [EUR-Lex: Regulation (EU) 2018/1672, art. 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672)
+- [EUR-Lex: Council Regulation (EU) 2026/382, art. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382)
 - [Budapest Főváros Kormányhivatala, Rehabilitációs Főosztály: Mennyi is 2026-ban? (amounts and rates for 2026), prepared 5 January 2026, section 7](https://kormanyhivatalok.hu/sites/default/files/2026-02/mennyi-is-2026-ban.pdf)
 - [NAV: Élethelyzetek adózása – Nyugdíj melletti munkavállalás (dated 3 August 2024)](https://nav.gov.hu/Elethelyzetek-adozasa/nyugdijas-evek/Nyugdij-melletti-munkavallalas)
 - [NAV: Élethelyzetek adózása – Lakáskiadás (dated 14 October 2026)](https://nav.gov.hu/Elethelyzetek-adozasa/vagyonugyek/Lakaskiadas)
@@ -2464,28 +2663,41 @@ Currency HUF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [NAV information booklet 92: Kisvállalati adó szabályozása (small business tax, KIVA), published 18 May 2026](https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/nezzen-utana/inf_fuz/2026/92.-Kisvallalati-ado-szabalyozasa-2026.-05.-18)
 - [NAV information booklet 94: Rehabilitációs hozzájárulás (rehabilitation contribution), published 12 January 2026, sections 1 and 5](https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/nezzen-utana/inf_fuz/2026/94.-a-rehabilitacios-hozzajarulas-2026.-01.-12)
 - [NAV information booklet 99: Kisadózó vállalkozók tételes adója (kata), published 20 February 2026](https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/nezzen-utana/inf_fuz/2026/99.-Kisadozo-vallalkozok-teteles-adoja-kata-2026.-02.-20)
+- [NAV: Jövedéki adó 2027. évre valorizált mértéke](https://nav.gov.hu/print/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/jovedeki-ado/adomertek)
 - [NAV: Jövedéki adó 2026. évre valorizált mértéke (updated 21 September 2026; indexed rates under Act LXVIII of 2016 § 132/A)](https://nav.gov.hu/print/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/jovedeki-ado/adomertek/adomertekek)
+- [NAV: Belföldi gépjárműadó 2027. évre valorizált mértéke](https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/valorizalt-adomertekek/belfoldi-gepjarmuado/belfoldi-gepjarmuado-2027)
 - [Nemzeti Jogszabálytár: 1990. évi C. törvény a helyi adókról (Local Taxes Act), version in force from 1 October 2026, §§ 1 and 40](https://njt.jog.gov.hu/jogszabaly/1990-100-00-00)
+- [Nemzeti Jogszabálytár: 1990. évi C. törvény a helyi adókról (Local Taxes Act), version in force from 1 October 2026, § 40](https://njt.jog.gov.hu/jogszabaly/1990-100-00-00.101)
 - [Nemzeti Jogszabálytár: 1990. évi XCIII. törvény az illetékekről (Duties Act), version in force from 1 October 2026, §§ 19 and 26](https://njt.jog.gov.hu/jogszabaly/1990-93-00-00)
 - [Nemzeti Jogszabálytár: 1991. évi LXXXII. törvény a gépjárműadóról, version in force from 1 January 2026, § 7](https://njt.jog.gov.hu/jogszabaly/1991-82-00-00)
 - [Nemzeti Jogszabálytár: 1995. évi CXVII. törvény a személyi jövedelemadóról (Personal Income Tax Act), version in force from 1 October 2026, § 8](https://njt.jog.gov.hu/jogszabaly/1995-117-00-00)
+- [NJT: 1995. évi CXVII. törvény a személyi jövedelemadóról, version in force from 1 January 2027, § 8](https://njt.jog.gov.hu/jogszabaly/1995-117-00-00.232)
 - [Nemzeti Jogszabálytár: 1996. évi LXXXI. törvény a társasági adóról és az osztalékadóról (Corporate Tax Act), version in force from 1 October 2026, § 19](https://njt.jog.gov.hu/jogszabaly/1996-81-00-00)
+- [NJT: 1996. évi LXXXI. törvény a társasági adóról és az osztalékadóról, version in force from 1 January 2027, § 19(1)](https://njt.jog.gov.hu/jogszabaly/1996-81-00-00.165)
 - [Nemzeti Jogszabálytár: 1997. évi LXXXII. törvény a magánnyugdíjról és a magánnyugdíjpénztárakról (Private Pension Act), version in force from 1 October 2026, § 3](https://njt.jog.gov.hu/jogszabaly/1997-82-00-00)
 - [Nemzeti Jogszabálytár: 2007. évi CXXVII. törvény az általános forgalmi adóról (VAT Act), version in force from 15 September 2026, § 82 and § 187-188](https://njt.jog.gov.hu/jogszabaly/2007-127-00-00)
+- [NJT: 2007. évi CXXVII. törvény az általános forgalmi adóról, version in force from 1 January 2027, § 82](https://njt.jog.gov.hu/jogszabaly/2007-127-00-00.82)
 - [Nemzeti Jogszabálytár: 2011. évi LXXXV. törvény a környezetvédelmi termékdíjról (Environmental Product Fee Act), version in force from 27 September 2026, § 1 and annex 2](https://njt.jog.gov.hu/jogszabaly/2011-85-00-00)
 - [Nemzeti Jogszabálytár: 2012. évi I. törvény a munka törvénykönyvéről (Labour Code), version in force from 14 November 2026, § 42](https://njt.jog.gov.hu/jogszabaly/2012-1-00-00)
 - [Nemzeti Jogszabálytár: 2012. évi CII. törvény a biztosítási adóról, version in force from 20 November 2025, § 5](https://njt.jog.gov.hu/jogszabaly/2012-102-00-00)
+- [NJT: 2012. évi CII. törvény a biztosítási adóról, version in force from 1 January 2027](https://njt.jog.gov.hu/jogszabaly/2012-102-00-00.9)
 - [Nemzeti Jogszabálytár: 2012. évi CXVI. törvény a pénzügyi tranzakciós illetékről, version in force from 1 October 2025, § 7](https://njt.jog.gov.hu/jogszabaly/2012-116-00-00)
+- [NJT: 2012. évi CXVI. törvény a pénzügyi tranzakciós illetékről, version in force from 1 January 2027, § 7(1)(a)](https://njt.jog.gov.hu/jogszabaly/2012-116-00-00.24)
+- [NJT: 2012. évi CXLVII. törvény (kata, kiva), version in force from 1 January 2027, § 21](https://njt.jog.gov.hu/jogszabaly/2012-147-00-00.48)
 - [Nemzeti Jogszabálytár: 2012. évi LVI. törvény a távközlési adóról (Telecommunications Tax Act), version in force from 15 March 2014, § 5](https://njt.jog.gov.hu/jogszabaly/2012-56-00-00)
 - [Nemzeti Jogszabálytár: 2016. évi LXVIII. törvény a jövedéki adóról (Excise Duty Act), version in force from 1 November 2026, § 145](https://njt.jog.gov.hu/jogszabaly/2016-68-00-00)
 - [Nemzeti Jogszabálytár: 2018. évi LII. törvény a szociális hozzájárulási adóról (Social Contribution Tax Act), version in force from 1 October 2026, §§ 1 and 2](https://njt.jog.gov.hu/jogszabaly/2018-52-00-00)
+- [NJT: 2018. évi LII. törvény a szociális hozzájárulási adóról, version in force from 1 January 2027, § 2(1)](https://njt.jog.gov.hu/jogszabaly/2018-52-00-00.39)
 - [Nemzeti Jogszabálytár: 2019. évi CXXII. törvény a társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások fedezetéről (Tbj.), version in force from 1 October 2026, § 25-26](https://njt.jog.gov.hu/jogszabaly/2019-122-00-00)
 - [Nemzeti Jogszabálytár: 2020. évi XLV. törvény a kiskereskedelmi adóról (Retail Tax Act), version in force from 31 July 2026, § 6](https://njt.jog.gov.hu/jogszabaly/2020-45-00-00)
+- [NJT: 2020. évi XLV. törvény a kiskereskedelmi adóról, version in force from 1 January 2027, § 5](https://njt.jog.gov.hu/jogszabaly/2020-45-00-00.13)
 - [Nemzeti Jogszabálytár: 2023. évi LXXXIV. törvény a globális minimum-adószintet biztosító kiegészítő adókról, version in force from 20 November 2025](https://njt.jog.gov.hu/jogszabaly/2023-84-00-00)
 - [Nemzeti Jogszabálytár: 2024. évi LV. törvény egyes adótörvények módosításáról, version in force from 2 January 2026, § 92 and the entry-into-force provisions](https://njt.jog.gov.hu/jogszabaly/2024-55-00-00)
 - [Nemzeti Jogszabálytár: 2025. évi XIV. törvény a két gyermeket nevelő anyák kedvezményéről (Act XIV of 2025 on the allowance for mothers raising two children), version in force from 1 January 2026, § 3-4](https://njt.jog.gov.hu/jogszabaly/2025-14-00-00)
 - [Nemzeti Jogszabálytár: 2025. évi XV. törvény a három gyermeket nevelő anyák kedvezményéről (Act XV of 2025 on the allowance for mothers raising three children)](https://njt.jog.gov.hu/jogszabaly/2025-15-00-00)
 - [Nemzeti Jogszabálytár: 426/2025. (XII. 23.) Korm. rendelet a kötelező legkisebb munkabér (minimálbér) és a garantált bérminimum megállapításáról, § 2-3](https://njt.jog.gov.hu/jogszabaly/2025-426-20-22)
+- [NJT: 2026. évi LXXV. törvény a vagyonadóról, § 12(1)](https://njt.jog.gov.hu/jogszabaly/2026-75-00-00)
+- [NJT: 2026. évi LXXVI. törvény a kisadózó egyéni vállalkozók tételes adójáról, version in force from 1 January 2027, § 7(1)](https://njt.jog.gov.hu/jogszabaly/2026-76-00-00.3)
 - [Országos Idegenrendészeti Főigazgatóság (OIF): Fehér Kártya – digitális nomád tartózkodás (White Card for digital nomads)](https://oif.gov.hu/tajekoztatok/feher-kartya-digitalis-nomad-tartozkodas)
 - [European Commission, VAT One Stop Shop: Register for OSS (import scheme)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en)
 
@@ -2548,7 +2760,7 @@ Currency INR · current tax year 2026-27 · [tax tables on calcbloc.com](https:/
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026-27 | 397 | 24 | unverified | 2026-11-22 | [page](https://calcbloc.com/india/tax-tables/2026-27?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/india/2026-27.csv) · [JSON](json/india/2026-27.json) |
+| National | 2026-27 | 398 | 24 | unverified | 2026-11-22 | [page](https://calcbloc.com/india/tax-tables/2026-27?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/india/2026-27.csv) · [JSON](json/india/2026-27.json) |
 
 **Official sources (55):**
 
@@ -2615,11 +2827,25 @@ Currency IDR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 216 | 4 | verified | 2026-11-22 | [page](https://calcbloc.com/indonesia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/indonesia/2026.csv) · [JSON](json/indonesia/2026.json) |
+| National | 2027 | 204 | 1 | verified | 2026-12-25 | [page](https://calcbloc.com/indonesia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/indonesia/2027.csv) · [JSON](json/indonesia/2027.json) |
 
-**Official sources (22):**
+**Official sources (35):**
 
 - [Keputusan Gubernur DKI Jakarta Nomor 1142 Tahun 2025 tentang Upah Minimum Provinsi Tahun 2026](https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2025KEPGUB00311142.pdf)
 - [Keputusan Gubernur DKI Jakarta Nomor 1270 Tahun 2026 tentang Upah Minimum Provinsi Tahun 2027](https://jdih.jakarta.go.id/dokumenPeraturanDirectory/0031/2026KEPGUB00311270.pdf)
+- [Peraturan Menteri Keuangan Nomor 97 Tahun 2024 (tobacco excise rates from 1 January 2025)](https://jdih.kemenkeu.go.id/api/download/06ef74b0-c127-4f42-8785-6b34384841ec/2024pmkeuangan097.pdf)
+- [Peraturan Pemerintah Nomor 74 Tahun 2021 (luxury-goods sales tax on motor vehicles)](https://jdih.kemenkeu.go.id/api/download/5e4ba9dc-7430-483a-bf1b-b0ad5bf85a3d/74TAHUN2021PP.pdf)
+- [Undang-Undang Nomor 1 Tahun 2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (regional taxes)](https://jdih.kemenkeu.go.id/api/download/770ecf1d-664b-48a1-88f4-8849b8ca7258/1TAHUN2022UU.pdf)
+- [Undang-Undang Nomor 10 Tahun 2020 tentang Bea Meterai (Stamp Duty Law)](https://jdih.kemenkeu.go.id/api/download/a4245566-532d-4033-8f47-ca6dc3d8cf2f/10TAHUN2020UU.pdf)
+- [Undang-Undang Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan (Tax Harmonisation Law)](https://jdih.kemenkeu.go.id/api/download/a9faab97-aca7-4f87-9fdc-faa8123d1454/7TAHUN2021UU.pdf)
+- [Peraturan Pemerintah Nomor 20 Tahun 2026 (amending PP 55/2022: final income tax for taxpayers with certain gross turnover)](https://jdih.kemenkeu.go.id/api/download/d057ff82-50e7-4127-b66b-f704a36f071d/2026pp020.pdf)
+- [Peraturan Pemerintah Nomor 58 Tahun 2023 tentang Tarif Pemotongan PPh Pasal 21 (effective withholding rates, TER)](https://jdih.kemenkeu.go.id/api/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf)
+- [Peraturan Menteri Keuangan Nomor 168 Tahun 2023 (PPh Pasal 21/26 withholding guidelines, with worked examples)](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)
+- [Peraturan Menteri Keuangan Nomor 131 Tahun 2024 (VAT on imports and supplies: 12% rate, other value of 11/12)](https://jdih.kemenkeu.go.id/api/download/f128868e-3cf6-4596-8407-c34eeca0e7be/2024pmkeuangan131.pdf)
+- [Peraturan Pemerintah Nomor 131 Tahun 2000 (income tax on deposit and savings interest)](https://jdih.kemenkeu.go.id/api/download/fulltext/2000/131TAHUN2000PP.pdf)
+- [Undang-Undang Nomor 36 Tahun 2008 (fourth amendment of the Income Tax Law, UU PPh)](https://jdih.kemenkeu.go.id/api/download/fulltext/2008/36TAHUN2008UU.htm)
+- [Peraturan Pemerintah Nomor 68 Tahun 2009 (PPh Pasal 21 on severance, pension lump sums and old-age benefits)](https://jdih.kemenkeu.go.id/api/download/fulltext/2009/68TAHUN2009PP.htm)
+- [Peraturan Pemerintah Nomor 34 Tahun 2017 (income tax on rental of land and buildings)](https://jdih.kemenkeu.go.id/api/download/fulltext/2017/34TAHUN2017PP.pdf)
 - [Peraturan Presiden Nomor 64 Tahun 2020 (second amendment of Perpres 82/2018 on health insurance, JKN)](https://peraturan.bpk.go.id/Download/127554/Perpres%20Nomor%2064%20Tahun%202020.pdf)
 - [Undang-Undang Nomor 10 Tahun 2020 tentang Bea Meterai (Stamp Duty Law)](https://peraturan.bpk.go.id/Download/141992/UU%20Nomor%2010%20Tahun%202020.pdf)
 - [Peraturan Pemerintah Nomor 74 Tahun 2021 (luxury-goods sales tax on motor vehicles)](https://peraturan.bpk.go.id/Download/164275/PP%20Nomor%2074%20Tahun%202021.pdf)
@@ -2648,14 +2874,18 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 240 | 3 | verified | 2026-11-22 | [page](https://calcbloc.com/ireland/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ireland/2026.csv) · [JSON](json/ireland/2026.json) |
+| National | 2027 | 25 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/ireland/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/ireland/2027.csv) · [JSON](json/ireland/2027.json) |
 
-**Official sources (57):**
+**Official sources (62):**
 
 - [Department of Social Protection: PRSI 2026 Contribution Rates and User Guide (SW 14), January 2026, pages 4–5 and 11–12](https://assets.gov.ie/static/documents/cb168977/PRSI_C20260116_Contribution_Rates_and_User_Guide_-_SW_14_-_English_Version_-_January_2026_.pdf-web.pdf)
+- [Department of Social Protection / NAERSA: MyFutureFund Employer Handbook](https://assets.gov.ie/static/documents/e245c4dc/MyFutureFund_Employer_Handbook.pdf)
 - [Department of Transport: Motor taxation, rates of duty on motor vehicles (effective 1 January 2021), linked from gov.ie 'Motor Tax Rates' (last updated 5 October 2022)](https://assets.gov.ie/static/documents/motor-tax-rates-01-january-2021.pdf)
 - [Law Reform Commission: Finance (Local Property Tax) Act 2012, Revised, updated to 7 May 2026, sections 19 to 21; Revenue: Valuation bands and rates, Local Adjustment Factor (published 27 October 2026); Revenue: LPT legislation (published 16 October 2026)](https://revisedacts.lawreform.ie/eli/2012/act/52/revised/en/html)
 - [gov.ie: Buy a Television Licence (Department of Culture, Communications and Sport; last updated 17 June 2025)](https://www.gov.ie/en/department-of-culture-communications-and-sport/services/buy-a-television-licence/)
 - [gov.ie: Auto-enrolment retirement savings system for employers (published 30 August 2024, last updated 14 January 2026)](https://www.gov.ie/en/department-of-social-protection/publications/auto-enrolment-retirement-savings-system-for-employers/)
+- [Social Welfare (Miscellaneous Provisions) Act 2024 (No. 24 of 2024), section 3](https://www.irishstatutebook.ie/eli/2024/act/24/enacted/en/print)
+- [S.I. No. 533/2026: National Minimum Wage Order 2026](https://www.irishstatutebook.ie/eli/2026/si/533/made/en/print)
 - [Revenue: What DIRT rate is applicable?](https://www.revenue.ie/en/additional-incomes/dirt/what-dirt-rate-is-applicable.aspx)
 - [Revenue: Corporation Tax (CT) — Basis of charge, published 25 September 2025](https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/basis-of-charge.aspx)
 - [Revenue: Corporation Tax (CT), Overview (published 16 October 2026)](https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/index.aspx)
@@ -2687,6 +2917,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Revenue: SARP: How do you calculate how much relief is due? (published 22 January 2026)](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/special-assignee-relief-programme/how-do-you-calculate-how-much-relief-is-due.aspx)
 - [Revenue: SARP: What are the conditions to qualify? (published 22 January 2026)](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/special-assignee-relief-programme/what-are-the-conditions-to-qualify.aspx)
 - [Revenue: Rent-a-Room Relief (published 8 January 2026)](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-a-room-relief/index.aspx)
+- [Revenue: Rent Tax Credit, how much can you claim?](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/how-much-claim.aspx)
 - [Revenue: Tax rates, bands and reliefs (tax year 2026 and previous years), published 1 January 2026](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx)
 - [Revenue: Who is liable for LPT? (published 22 October 2026)](https://www.revenue.ie/en/property/local-property-tax/lpt-liability/who-liable-lpt.aspx)
 - [Revenue: Local Property Tax (LPT), Valuation bands and rates (published 27 October 2026); Changes in valuation (published 27 October 2026)](https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx)
@@ -2708,6 +2939,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Revenue: Current VAT rates (table row 'Date effective from 1 January 2026'); Farmers and the Flat-rate Scheme, Overview (published 06 July 2026)](https://www.revenue.ie/en/vat/vat-rates/search-vat-rates/current-vat-rates.aspx)
 - [Revenue: VAT thresholds (published 27 October 2026; served at this address, linked as 'VAT thresholds' from Who needs to register for VAT?); Who needs to register for VAT? (published 27 October 2026); Overview of the EU VAT SME Scheme (published 10 November 2025)](https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/persons-required-register-goods-services-abroad.aspx)
 - [Revenue: Calculating VRT: Applying the tax](https://www.revenue.ie/en/vrt/calculating-vrt/applying-tax.aspx)
+- [Workplace Relations Commission: National minimum wage](https://www.workplacerelations.ie/en/what_you_should_know/hours-and-wages/national-minimum-wage/)
 
 ## Isle of Man
 
@@ -2738,16 +2970,19 @@ Currency ILS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 34 | 18 | unverified | 2026-11-22 | [page](https://calcbloc.com/israel/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/israel/2026.csv) · [JSON](json/israel/2026.json) |
+| National | 2026 | 43 | 11 | verified | 2026-12-26 | [page](https://calcbloc.com/israel/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/israel/2026.csv) · [JSON](json/israel/2026.json) |
+| National | 2027 | 1 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/israel/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/israel/2027.csv) · [JSON](json/israel/2027.json) |
 
-**Official sources (6):**
+**Official sources (8):**
 
 - [תיאור וניתוח ההצעה לריווח מדרגות מס הכנסה החל משנת 2026 (Description and analysis of the proposal to widen the income tax brackets from 2026), 9 February 2026](https://fs.knesset.gov.il/globaldocs/MMM/a4622f6b-9905-f111-a13e-005056aa7c52/2_a4622f6b-9905-f111-a13e-005056aa7c52_11_21431.pdf)
 - [העלאת שיעור המע"מ ל-18% - הנחיות לספקים (VAT rate raised to 18%: guidance for suppliers)](https://gefenpextinfo.mod.gov.il/modnews/OnlineDocuments/%D7%94%D7%A2%D7%9C%D7%90%D7%AA%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%20%D7%94%D7%9E%D7%A2%D7%9E%20%D7%9C%2018%20%D7%90%D7%97%D7%95%D7%96%20-%20%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%A1%D7%A4%D7%A7%D7%99%D7%9D.pdf)
 - [שיעורי דמי ביטוח לעובדים שכירים (National insurance and health insurance rates for employees)](https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx)
 - [שיעורי דמי הביטוח לעצמאים (Insurance contribution rates for the self-employed)](https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%A6%D7%9E%D7%90%D7%99%D7%9D.aspx)
+- [פקודת מס הכנסה נוסח חדש (Income Tax Ordinance, consolidated text including amendment 292 of 8 June 2026)](https://www.btl.gov.il/Laws1/00_0103_000000.pdf)
 - [שכר מינימום (Minimum wage)](https://www.btl.gov.il/Mediniyut/GeneralData/Pages/%D7%A9%D7%9B%D7%A8%20%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D.aspx)
 - [לוח עזר לחישוב מס הכנסה ממשכורת ושכר עבודה לחודש ינואר 2026 ואילך, מעודכן לאפריל 2026 (Income tax withholding booklet 2026, updated April 2026)](https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf)
+- [מדרגות מס הכנסה, ביטוח לאומי, ביטוח בריאות, מס ארגון ועלויות מעסיק: אפריל 2026 (Income tax brackets, national insurance, health insurance and employer costs, April 2026)](https://www.gov.il/BlobFolder/reports/press-income-tax-brackets/he/SalaryDataDetails_tax_bracket_2026.pdf)
 
 ## Italy
 
@@ -2764,7 +2999,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Emilia-Romagna | 2026 | 16 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/emilia-romagna?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/emr.csv) · [JSON](json/italy/2026/emr.json) |
 | Friuli Venezia Giulia | 2026 | 19 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/friuli-venezia-giulia?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/fvg.csv) · [JSON](json/italy/2026/fvg.json) |
 | Lazio | 2026 | 16 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/lazio?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/laz.csv) · [JSON](json/italy/2026/laz.json) |
-| Liguria | 2026 | 17 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/liguria?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/lig.csv) · [JSON](json/italy/2026/lig.json) |
+| Liguria | 2026 | 15 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/italy/tax-tables/2026/liguria?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/lig.csv) · [JSON](json/italy/2026/lig.json) |
 | Lombardy | 2026 | 16 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/lombardy?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/lom.csv) · [JSON](json/italy/2026/lom.json) |
 | Marche | 2026 | 15 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/marche?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/mar.csv) · [JSON](json/italy/2026/mar.json) |
 | Molise | 2026 | 15 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/italy/tax-tables/2026/molise?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/italy/2026/mol.csv) · [JSON](json/italy/2026/mol.json) |
@@ -2915,6 +3150,7 @@ Currency JMD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 32 | 3 | verified | 2026-11-26 | [page](https://calcbloc.com/jamaica/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/jamaica/2026.csv) · [JSON](json/jamaica/2026.json) |
+| National | 2027 | 28 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/jamaica/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/jamaica/2027.csv) · [JSON](json/jamaica/2027.json) |
 
 **Official sources (6):**
 
@@ -2931,19 +3167,23 @@ Currency JPY · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 371 | 1 | verified | 2026-11-27 | [page](https://calcbloc.com/japan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/japan/2026.csv) · [JSON](json/japan/2026.json) |
+| National | 2026 | 486 | 1 | verified | 2026-12-26 | [page](https://calcbloc.com/japan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/japan/2026.csv) · [JSON](json/japan/2026.json) |
+| National | 2027 | 311 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/japan/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/japan/2027.csv) · [JSON](json/japan/2027.json) |
 
-**Official sources (66):**
+**Official sources (72):**
 
+- [地方税法 (Local Tax Act), text in force from 24 November 2026](https://laws.e-gov.go.jp/law/325AC0000000226)
 - [支払手段等の携帯輸出入の手続](https://www.customs.go.jp/kaigairyoko/shiharaishudan.htm)
 - [1006 課税価格の合計額が１万円以下の物品の免税適用について（カスタムスアンサー）](https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1006_jr.htm)
 - [7105 海外旅行者の携帯品の免税範囲（カスタムスアンサー）](https://www.customs.go.jp/tetsuzuki/c-answer/keitaibetsuso/7105_jr.htm)
 - [1111 関税、消費税等の税額計算方法（カスタムスアンサー）](https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX1111.pdf)
 - [NISAを知る (About NISA)](https://www.fsa.go.jp/policy/nisa2/about/index.html)
+- [令和7年度の協会けんぽの保険料率は3月分（4月納付分）から改定されます (FY2025 Kyokai Kenpo rates by prefecture)](https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html)
 - [令和8年度の協会けんぽの保険料率は3月分（4月納付分）から改定されます (FY2026 Kyokai Kenpo rates by prefecture)](https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html)
 - [令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表（東京支部）](https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf)
 - [令和８（2026）年度 雇用保険料率のご案内](https://www.mhlw.go.jp/content/001692566.pdf)
 - [令和8年度 地域別最低賃金 全国一覧 (FY2026 regional minimum wages)](https://www.mhlw.go.jp/content/11200000/001753404.pdf)
+- [労災保険率表（令和６年４月１日施行）](https://www.mhlw.go.jp/content/rousaihokenritu_r05.pdf)
 - [厚生年金等の標準報酬月額の上限の段階的引上げについて](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00024.html)
 - [令和８年度の労災保険率について（令和７年度から変更ありません）](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/rousaihoken06/rousai_hokenritsu_kaitei.html)
 - [国際観光旅客税 税率 (International Tourist Tax rate leaflet)](https://www.mlit.go.jp/kankocho/content/001996464.pdf)
@@ -2954,8 +3194,10 @@ Currency JPY · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [在留資格「特定活動」（デジタルノマド（国際的なリモートワーク等を目的として本邦に滞在する者）及びその配偶者・子）](https://www.moj.go.jp/isa/applications/status/designatedactivities10_00001.html)
 - [デジタルノマド向け在留資格 Q&A（令和６年７月時点）](https://www.moj.go.jp/isa/content/001422244.pdf)
 - [国民年金保険料 (National Pension premium)](https://www.nenkin.go.jp/service/kokunen/hokenryo/hokenryo.html)
+- [国民年金保険料の前納 (Paying the National Pension premium in advance)](https://www.nenkin.go.jp/service/kokunen/hokenryo/zenno.html)
 - [給与所得の源泉徴収税額表（令和8年分）月額表](https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/01-07.pdf)
 - [令和８年分 月額表の甲欄を適用する給与等に対する税額の電算機計算の特例について (2026 computer method for column Kou of the monthly table)](https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/denshi_01.pdf)
+- [月額表の甲欄を適用する給与等に対する税額の電算機計算の特例について（令和９年分以降）](https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2027/data/denshi_01.pdf)
 - [地方法人税の税率の改正のお知らせ (Local corporate tax rate change)](https://www.nta.go.jp/publication/pamph/hojin/chihou_hojin/01.htm)
 - [令和７年度 法人税関係法令の改正の概要 ２ 防衛特別法人税の創設](https://www.nta.go.jp/publication/pamph/hojin/kaisei_gaiyo2025/pdf/E.pdf)
 - [グローバル・ミニマム課税への対応に関する改正のあらまし（２）](https://www.nta.go.jp/publication/pamph/pdf/0025004-012.pdf)
@@ -2985,6 +3227,7 @@ Currency JPY · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [No.4155 相続税の税率](https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4155.htm)
 - [No.4408 贈与税の計算と税率（暦年課税）](https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4408.htm)
 - [【リーフレット】飲食料品に係る２年間の消費税率引下げについて（令和８年９月）](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf)
+- [消費税率引下げ特設サイト (Consumption tax cut site)](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm)
 - [地方税法等の一部を改正する法律の概要 (Outline of the FY2026 Local Tax Act amendment)](https://www.soumu.go.jp/main_content/001066239.pdf)
 - [地方税制度 自動車税・軽自動車税 (Automobile tax and light vehicle tax overview)](https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_13.html)
 - [やさしい地方税 個人住民税 (Individual inhabitant tax)](https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_06.html)
@@ -3008,10 +3251,11 @@ Currency GBP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 71 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/jersey/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/jersey/2026.csv) · [JSON](json/jersey/2026.json) |
+| National | 2026 | 72 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/jersey/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/jersey/2026.csv) · [JSON](json/jersey/2026.json) |
 
-**Official sources (13):**
+**Official sources (14):**
 
+- [Long-Term Care Scheme: funding and contributions](https://www.gov.je/Benefits/LongTermCareScheme/pages/funding.aspx)
 - [Company tax](https://www.gov.je/Industry/BusinessAdviceHub/BusinessTaxesSocialSecurity/pages/companytax.aspx)
 - [Moving to Jersey: money and tax (tax and contribution rates at a glance)](https://www.gov.je/LifeEvents/MovingToJersey/LivingInJersey/Pages/MoneyTax.aspx)
 - [Budget (Government Plan) 2026-2029: budget proposals (tables 4 and 5)](https://www.gov.je/SiteCollectionDocuments/Government%20and%20administration/Budget%202026%20to%202029.pdf)
@@ -3053,14 +3297,17 @@ Currency KZT · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 107 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/kazakhstan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kazakhstan/2026.csv) · [JSON](json/kazakhstan/2026.json) |
+| National | 2026 | 109 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/kazakhstan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kazakhstan/2026.csv) · [JSON](json/kazakhstan/2026.json) |
+| National | 2027 | 103 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/kazakhstan/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kazakhstan/2027.csv) · [JSON](json/kazakhstan/2027.json) |
 
-**Official sources (5):**
+**Official sources (7):**
 
 - [Социальный кодекс Республики Казахстан (Social Code of the Republic of Kazakhstan), current text](https://adilet.zan.kz/rus/docs/K2300000224)
 - [Налоговый кодекс Республики Казахстан (Tax Code of the Republic of Kazakhstan), in force from 1 January 2026, current text](https://adilet.zan.kz/rus/docs/K2500000214)
 - [Закон Республики Казахстан «Об обязательном социальном медицинском страховании» (Law on compulsory social health insurance), current text](https://adilet.zan.kz/rus/docs/Z1500000405)
 - [Закон Республики Казахстан «О республиканском бюджете на 2026 – 2028 годы» (Republican Budget Law for 2026-2028)](https://adilet.zan.kz/rus/docs/Z2500000239)
+- [Налоговый кодекс Республики Казахстан (Tax Code of the Republic of Kazakhstan), current text](https://old.adilet.zan.kz/rus/docs/K2500000214)
+- [Закон Республики Казахстан «О республиканском бюджете на 2027 – 2029 годы» (Republican Budget Law for 2027-2029)](https://old.adilet.zan.kz/rus/docs/Z2600000014)
 - [Порядок ввоза товаров для личного пользования (Import of goods for personal use)](https://www.gov.kz/memleket/entities/kgd-vko/press/news/details/1246746?lang=ru)
 
 ## Kenya
@@ -3070,6 +3317,7 @@ Currency KES · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 51 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/kenya/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kenya/2026.csv) · [JSON](json/kenya/2026.json) |
+| National | 2027 | 44 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/kenya/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kenya/2027.csv) · [JSON](json/kenya/2027.json) |
 
 **Official sources (7):**
 
@@ -3087,7 +3335,8 @@ Currency AUD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 34 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/kiribati/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kiribati/2026.csv) · [JSON](json/kiribati/2026.json) |
+| National | 2026 | 34 | 3 | verified | 2026-11-26 | [page](https://calcbloc.com/kiribati/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kiribati/2026.csv) · [JSON](json/kiribati/2026.json) |
+| National | 2027 | 31 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/kiribati/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kiribati/2027.csv) · [JSON](json/kiribati/2027.json) |
 
 **Official sources (12):**
 
@@ -3123,6 +3372,7 @@ Currency KWD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 24 | 2 | verified | 2026-11-22 | [page](https://calcbloc.com/kuwait/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kuwait/2026.csv) · [JSON](json/kuwait/2026.json) |
+| National | 2027 | 22 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/kuwait/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/kuwait/2027.csv) · [JSON](json/kuwait/2027.json) |
 
 **Official sources (5):**
 
@@ -3244,6 +3494,7 @@ Currency LRD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 32 | 14 | unverified | 2026-11-27 | [page](https://calcbloc.com/liberia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/liberia/2026.csv) · [JSON](json/liberia/2026.json) |
+| National | 2027 | 3 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/liberia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/liberia/2027.csv) · [JSON](json/liberia/2027.json) |
 
 **Official sources (7):**
 
@@ -3313,17 +3564,23 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 126 | 16 | verified | 2026-11-21 | [page](https://calcbloc.com/lithuania/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/lithuania/2026.csv) · [JSON](json/lithuania/2026.json) |
+| National | 2027 | 26 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/lithuania/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/lithuania/2027.csv) · [JSON](json/lithuania/2027.json) |
 
-**Official sources (20):**
+**Official sources (25):**
 
 - [e-seimas: Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymas Nr. XII-2604, suvestinė redakcija nuo 2026-01-01, 5 straipsnio 3 dalis ir 14 straipsnio 3 dalis](https://e-seimas.lrs.lt/rs/actualedition/5395de427bd511e6a0f68fd135e6f40c/yhvdFxZyWj/)
 - [e-seimas: Lietuvos Respublikos valstybinio socialinio draudimo įstatymas Nr. I-1336, suvestinė redakcija nuo 2026-07-01 iki 2026-12-31, 2 straipsnio 16 dalis, 10 straipsnio 5, 7 ir 9 dalys; Seimas: įstatymas Nr. XV-632, 4 straipsnis](https://e-seimas.lrs.lt/rs/actualedition/TAIS.1327/bxoRMJvqWR/)
+- [e-Seimas: Pelno mokesčio įstatymas, art. 5, consolidated edition from 1 January 2027](https://e-seimas.lrs.lt/rs/actualedition/TAIS.157066/FsOdffuVSz/)
+- [e-Seimas: Pridėtinės vertės mokesčio įstatymas, consolidated edition from 1 January 2027](https://e-seimas.lrs.lt/rs/actualedition/TAIS.163423/YaySvIZykw/)
 - [e-seimas: Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas Nr. IX-751, suvestinė redakcija nuo 2026-07-01 iki 2026-12-31, 71 straipsnio 2 dalis](https://e-seimas.lrs.lt/rs/actualedition/TAIS.163423/rGwdIQGCEj/)
 - [e-seimas: Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas Nr. IX-1007, suvestinė redakcija nuo 2026-06-11 iki 2026-12-31, 6 straipsnio 1 dalis; Seimas: Valstybės socialinių fondų biudžetų 2026 metų rodiklių patvirtinimo įstatymas Nr. XV-632, 4 straipsnis](https://e-seimas.lrs.lt/rs/actualedition/TAIS.171369/QTlvfEvkKY/)
+- [e-Seimas: Gyventojų pajamų mokesčio įstatymas, consolidated edition from 1 January 2027, art. 6(1)](https://e-seimas.lrs.lt/rs/actualedition/TAIS.171369/YzgRKczapX/)
 - [e-seimas: Lietuvos Respublikos pensijų kaupimo įstatymas Nr. IX-1691, suvestinė redakcija nuo 2026-01-01 iki 2026-12-31, 4, 6, 8 ir 13 straipsniai](https://e-seimas.lrs.lt/rs/actualedition/TAIS.215829/bAAsfWCngt/)
 - [e-seimas: Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties Nr. IX-2206, suvestinė redakcija nuo 2026-11-01 iki 2026-12-31, 40 straipsnio 1 dalies 5-1 punktas ir 45-1 straipsnis](https://e-seimas.lrs.lt/rs/actualedition/TAIS.232378/IOHiRhMlaI/)
 - [e-seimas: Government resolution on alcohol and tobacco quantities natural persons may import free of excise (fiziniams asmenims taikomos alkoholio produktų ir tabako gaminių kiekio normos) (page not opened: HTTP 403)](https://e-seimas.lrs.lt/rs/actualedition/TAIS.234283/BiggAEzpdf/)
+- [e-Seimas: Sveikatos draudimo įstatymas, consolidated edition from 1 January 2027, art. 17](https://e-seimas.lrs.lt/rs/actualedition/TAIS.28356/TeDtFrtgUJ/)
 - [e-seimas: Lietuvos Respublikos sveikatos draudimo įstatymas Nr. I-1343, suvestinė redakcija nuo 2026-09-01 iki 2026-12-31, 17 straipsnis](https://e-seimas.lrs.lt/rs/actualedition/TAIS.28356/vdUTTeWmTx/)
+- [e-Seimas: Vyriausybės nutarimas Nr. 509 of 1 July 2026, Dėl 2027 metais taikomo minimaliojo darbo užmokesčio](https://e-seimas.lrs.lt/rs/legalact/TAD/be209fe1753d11f1a305c23ba1643967/)
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [EUR-Lex: Council Directive 2007/74/EC on the exemption from value added tax and excise duty of goods imported by persons travelling from third countries, Articles 7 to 11](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
 - [EUR-Lex: Council Regulation (EC) No 1186/2009 setting up a Community system of reliefs from customs duty, Article 23](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186)
@@ -3403,6 +3660,7 @@ Currency MOP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 19 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/macao/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/macao/2026.csv) · [JSON](json/macao/2026.json) |
+| National | 2027 | 4 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/macao/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/macao/2027.csv) · [JSON](json/macao/2027.json) |
 
 **Official sources (3):**
 
@@ -3445,6 +3703,7 @@ Currency MYR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 91 | 13 | verified | 2026-11-22 | [page](https://calcbloc.com/malaysia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/malaysia/2026.csv) · [JSON](json/malaysia/2026.json) |
+| National | 2027 | 3 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/malaysia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/malaysia/2027.csv) · [JSON](json/malaysia/2027.json) |
 
 **Official sources (20):**
 
@@ -3605,10 +3864,11 @@ Currency MUR · current tax year 2026-27 · [tax tables on calcbloc.com](https:/
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026-27 | 32 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/mauritius/tax-tables/2026-27?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/mauritius/2026-27.csv) · [JSON](json/mauritius/2026-27.json) |
+| National | 2026-27 | 37 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/mauritius/tax-tables/2026-27?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/mauritius/2026-27.csv) · [JSON](json/mauritius/2026-27.json) |
 
-**Official sources (11):**
+**Official sources (12):**
 
+- [Guide of Portable Retirement Gratuity Fund (PRGF)](https://www.mra.mu/download/PRGFGuide.pdf)
 - [Corporate Taxation](https://www.mra.mu/index.php/business/corporate-tax)
 - [Contribution Sociale Généralisée (CSG) / Social Contributions](https://www.mra.mu/index.php/business/csg)
 - [Frequently Asked Questions on Tax Deduction at Source (TDS)](https://www.mra.mu/index.php/business/tds)
@@ -3628,8 +3888,9 @@ Currency MXN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 255 | 179 | unverified | 2026-11-21 | [page](https://calcbloc.com/mexico/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/mexico/2026.csv) · [JSON](json/mexico/2026.json) |
+| National | 2027 | 19 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/mexico/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/mexico/2027.csv) · [JSON](json/mexico/2027.json) |
 
-**Official sources (55):**
+**Official sources (58):**
 
 - [Ley de Hacienda del Estado de San Luis Potosí (al 30 enero 2026), fecha última reforma 30-01-2026](http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/02/Ley%20de%20Hacienda%20del%20Estado%20%28al%2030%20enero%202026%29.pdf)
 - [Ley Aduanera, última reforma DOF 19-11-2025](http://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf)
@@ -3661,6 +3922,8 @@ Currency MXN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Código Financiero para el Estado de Veracruz de Ignacio de la Llave](https://legisver.gob.mx/leyes/LeyesPDF/CF01072022.pdf)
 - [Ley de Ingresos del Estado de Puebla, para el Ejercicio Fiscal 2026 — Periódico Oficial del Estado de Puebla, Edición Vespertina, 27-11-2025](https://lgcg.puebla.gob.mx/images/ingresos/LEY_DE_INGRESOS_DEL_ESTADO_DE_PUEBLA_2026.pdf)
 - [Ley de Hacienda del Estado de Hidalgo (Instituto de Estudios Legislativos text; última reforma publicada en el Alcance Uno del Periódico Oficial: 31 de diciembre de 2025) - posted on the state tax portal as '2026 Ley de Hacienda'](https://portaltributario.hidalgo.gob.mx/assets/pdf/2026%20Ley%20de%20Hacienda%20del%20Estado%20de%20Hidalgo.pdf)
+- [DECRETO por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027 (DOF 13-11-2026)](https://sidof.segob.gob.mx/notas/docFuente/5803757)
+- [DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta (DOF 13-11-2026)](https://sidof.segob.gob.mx/notas/docFuente/5803758)
 - [Ley de Hacienda del Estado de Baja California Sur (texto vigente, última reforma publicada BOGE 31-12-2025)](https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaBCS.doc)
 - [Ley de Ingresos del Estado de Baja California Sur para el Ejercicio Fiscal de 2026](https://www.cbcs.gob.mx/LEYES-BCS/LIngresosBCS-2026.doc)
 - [Ley de Hacienda del Estado de Baja California (última reforma P.O. No. 35, Número Especial, 18-Jun-2026)](https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20260618_LEYHACES.PDF)
@@ -3681,6 +3944,7 @@ Currency MXN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [DECRETO por el que se modifica el diverso que otorga el subsidio para el empleo (DOF 31-12-2025)](https://www.dof.gob.mx/nota_detalle.php?codigo=5777649&fecha=31%2F12%2F2025)
 - [UNIDAD de Medida y Actualización - valores 2026 (INEGI, DOF 09-01-2026)](https://www.dof.gob.mx/nota_detalle.php?codigo=5778072&fecha=09%2F01%2F2026)
 - [Ley Estatal de Hacienda (Oaxaca), texto vigente, última reforma 10-12-2025](https://www.finanzasoaxaca.gob.mx/pdf/asistencia/leyes_fiscales/VIGENTES/pdf/LEY_ESTATAL_DE_HACIENDA%202026.pdf)
+- [Se publican en el Diario Oficial de la Federación los salarios mínimos vigentes a partir del 1 de enero de 2027](https://www.gob.mx/conasami/articulos/se-publican-en-el-diario-oficial-de-la-federacion-los-salarios-minimos-vigentes-a-partir-del-1-de-enero-de-2027)
 - [Consejo de Representantes de la Conasami acuerda incremento de 13% al salario mínimo general en 2026 (Boletín 14/2025)](https://www.gob.mx/stps/prensa/consejo-de-representantes-de-la-conasami-acuerda-incremento-de-13-al-salario-minimo-general-en-2026-414320)
 - [Ley de Hacienda del Estado de Nuevo León](https://www.hcnl.gob.mx/trabajo_legislativo/leyes/leyes/ley_de_hacienda_del_estado_de_nuevo_leon/)
 - [Ley de Hacienda para los Municipios del Estado de Nuevo León](https://www.hcnl.gob.mx/trabajo_legislativo/leyes/paquete_fiscal/ley_de_hacienda_para_los_municipios_del_estado_de_nuevo_leon/)
@@ -3694,6 +3958,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 35 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/micronesia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/micronesia/2026.csv) · [JSON](json/micronesia/2026.json) |
+| National | 2027 | 29 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/micronesia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/micronesia/2027.csv) · [JSON](json/micronesia/2027.json) |
 
 **Official sources (6):**
 
@@ -3727,6 +3992,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 32 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/monaco/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/monaco/2026.csv) · [JSON](json/monaco/2026.json) |
+| National | 2027 | 25 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/monaco/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/monaco/2027.csv) · [JSON](json/monaco/2027.json) |
 
 **Official sources (6):**
 
@@ -3775,6 +4041,7 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 34 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/montserrat/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/montserrat/2026.csv) · [JSON](json/montserrat/2026.json) |
+| National | 2027 | 33 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/montserrat/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/montserrat/2027.csv) · [JSON](json/montserrat/2027.json) |
 
 **Official sources (10):**
 
@@ -3812,6 +4079,7 @@ Currency MZN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 81 | 4 | verified | 2026-11-27 | [page](https://calcbloc.com/mozambique/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/mozambique/2026.csv) · [JSON](json/mozambique/2026.json) |
+| National | 2027 | 31 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/mozambique/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/mozambique/2027.csv) · [JSON](json/mozambique/2027.json) |
 
 **Official sources (10):**
 
@@ -3876,11 +4144,13 @@ Currency NPR · current tax year 2083-84 · [tax tables on calcbloc.com](https:/
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2083-84 | 33 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/nepal/tax-tables/2083-84?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/nepal/2083-84.csv) · [JSON](json/nepal/2083-84.json) |
+| National | 2083-84 | 39 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/nepal/tax-tables/2083-84?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/nepal/2083-84.csv) · [JSON](json/nepal/2083-84.json) |
 
-**Official sources (2):**
+**Official sources (4):**
 
+- [आर्थिक ऐन, २०८३ (Finance Act, 2083), Nepal Gazette, volume 76, extraordinary issue 29, part 2, 2083/03/30](https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%20(%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%A4%20%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%E0%A5%A4%E0%A5%A6%E0%A5%A9%E0%A5%A4%E0%A5%A9%E0%A5%A6)_vzvsbtv.pdf)
 - [आर्थिक ऐन, २०८३: कर छुट, सहुलियत र अन्य ब्यवस्था सम्बन्धी जानकारीमूलक पुस्तिका (Finance Act, 2083: information booklet on tax exemptions, concessions and other provisions)](https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A4%95%20%E0%A4%AA%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE_fajpdfq.pdf)
+- [बारम्बार सोधिने प्रश्नहरु (Frequently asked questions): income tax, retirement contributions](https://ird.gov.np/faq/)
 - [योजनामा समावेश हुन कोषमा जम्मा गर्नुपर्ने रकम (Amount to be deposited in the Fund to join the scheme: formal sector)](https://ssf.gov.np/services/the-amount-to-be-deposited-in-the-fund-to-be-included-in-the-scheme)
 
 ## Netherlands
@@ -3890,10 +4160,13 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 210 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/netherlands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/netherlands/2026.csv) · [JSON](json/netherlands/2026.json) |
+| National | 2027 | 56 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/netherlands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/netherlands/2027.csv) · [JSON](json/netherlands/2027.json) |
 
-**Official sources (57):**
+**Official sources (68):**
 
+- [Belastingdienst: Witte tabel bijzondere beloning Nederland, Standaard (uitgave januari 2027)](https://download.belastingdienst.nl/belastingdienst/dl/rekenhulpen/loonheffing/2027/v01/pdf/wit_bb_nl_std_20270101.pdf)
 - [Belastingdienst: Tarieven, bedragen en percentages loonheffingen vanaf 1 januari 2026 (edition 4, 25 June 2026), table 1](https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2026-lh2091b64fd.pdf)
+- [Belastingdienst: Tarieven, bedragen en percentages loonheffingen vanaf 1 januari 2027 (Uitgave 1, 10 December 2026)](https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2027-lh2091b71fd.pdf)
 - [Belastingdienst: Handboek Loonheffingen 2026, version October 2026, chapter 24 (printed page 431)](https://download.belastingdienst.nl/belastingdienst/docs/handboek-loonheffingen-lh0221t62fd.pdf)
 - [IND: Coming to work in the Netherlands (publication 3086); IND form 7523 (2026/3); IND frequently asked questions (orientation year)](https://ind.nl/en/forms/3086.pdf)
 - [IND: Residence permit for a self-employed person (updated 13 October 2026); IND / RVO scoring system (July 2022); IND form 7524](https://ind.nl/en/residence-permits/work/self-employed-person)
@@ -3926,6 +4199,10 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Belastingdienst: Fiscale informatie 2026, chapter 28 Inkomensafhankelijke bijdrage Zorgverzekeringswet](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/inkomensafhankelijke_bijdrage_zorgverzekeringswet)
 - [Belastingdienst: Fiscale informatie 2026, chapter 27 Premie volksverzekeringen](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/premie_volksverzekeringen)
 - [Belastingdienst: Fiscale informatie 2026, chapter 30 U woont buiten Nederland; Wet inkomstenbelasting 2001, articles 2.1 and 7.2 (wetten.overheid.nl, version of 1 January 2026)](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland)
+- [Belastingdienst: Fiscale informatie 2027, Inkomensafhankelijke bijdrage Zvw](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/inkomensafhankelijke_bijdrage_zorgverzekeringswet)
+- [Belastingdienst: Fiscale informatie 2027, Ondernemersaftrek](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/ondernemersaftrek_en_investeringsaftrek)
+- [Belastingdienst: Fiscale informatie 2027, Premie volksverzekeringen](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/premie_volksverzekeringen)
+- [Belastingdienst: Afbouw tarief aftrekposten als u een hoog inkomen hebt](https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/afbouw-tarief-aftrekposten-bij-hoog-inkomen)
 - [Belastingdienst: Geen nieuwe modelovereenkomsten meer; Werken met modelovereenkomsten](https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/geen-nieuwe-modelovereenkomsten-meer)
 - [Belastingdienst: Arbeidsrelaties en handhaving door de Belastingdienst (Wet DBA)](https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/handhaving)
 - [Belastingdienst: Wanneer is er sprake van loondienst? (arbeidsrelaties)](https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/wanneer-is-sprake-van-loondienst)
@@ -3940,15 +4217,20 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Belastingdienst: Hoeveel vrijstelling heb ik in 2026 voor de erfbelasting?](https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting)
 - [Belastingdienst: Eigenwoningforfait - wat is het en hoe bereken ik het?](https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait)
 - [Belastingdienst: Tarieven schenkbelasting 2026](https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tarieven-schenkbelasting)
+- [Belastingdienst: Voorlopige aanslag 2027: gebruikte tarieven en heffingskortingen](https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen)
 - [Douane (Dutch Customs): Paying tax on purchases made abroad](https://www.douane.nl/en/themes/travel-and-holiday/purchases-abroad/)
 - [Douane (Dutch Customs): Cigarettes or tobacco from abroad](https://www.douane.nl/en/themes/travel-and-holiday/purchases-abroad/cigarettes-or-tobacco/)
 - [Douane (Dutch Customs): Cash and gold](https://www.douane.nl/en/themes/travel-and-holiday/restricted-prohibited-to-import-or-export/cash-and-gold/)
+- [Rijksoverheid: Belangrijkste belastingwijzigingen 2027 (16 December 2026, after adoption)](https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/belangrijkste-belastingwijzigingen-2027)
+- [Rijksoverheid: Wanneer krijg ik vrijstelling van overdrachtsbelasting?](https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huis-kopen/vrijstelling-overdrachtsbelasting)
+- [Rijksoverheid: Hoe hoog is mijn vakantiegeld? (Wet minimumloon en minimumvakantiebijslag, artikel 15)](https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/vakantiedagen-en-vakantiegeld/hoe-hoog-is-mijn-vakantiegeld)
 - [Rijksoverheid: Accijns betalen](https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/vraag-en-antwoord/accijns-betalen)
 - [Rijksoverheid: CO2-heffing industrie](https://www.rijksoverheid.nl/onderwerpen/duurzame-economie/verduurzaming-industrie/co2-heffing-industrie)
 - [Rijksoverheid: Welke belastingen heft de gemeente?](https://www.rijksoverheid.nl/onderwerpen/gemeenten/vraag-en-antwoord/welke-belastingen-heft-de-gemeente)
 - [Rijksoverheid: Soorten inkomstenbelasting](https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/soorten-inkomstenbelasting)
 - [Rijksoverheid: belastingvoordeel voor buitenlandse werknemers (30%-regeling); rates annex table 12](https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers)
 - [Rijksoverheid: bedragen minimumloon 2026](https://www.rijksoverheid.nl/themas/werk/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026)
+- [Rijksoverheid: Bedragen minimumloon 2027](https://www.rijksoverheid.nl/themas/werk/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027)
 - [Tweede Kamer der Staten-Generaal: Wetsvoorstel 36912, Wet basisverzekering arbeidsongeschiktheid zelfstandigen (status page)](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A36912)
 
 ## New Caledonia
@@ -3958,6 +4240,7 @@ Currency XPF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 33 | 13 | unverified | 2026-11-27 | [page](https://calcbloc.com/new-caledonia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/new-caledonia/2026.csv) · [JSON](json/new-caledonia/2026.json) |
+| National | 2027 | 13 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/new-caledonia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/new-caledonia/2027.csv) · [JSON](json/new-caledonia/2027.json) |
 
 **Official sources (9):**
 
@@ -4055,14 +4338,17 @@ Currency NGN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 37 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/nigeria/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/nigeria/2026.csv) · [JSON](json/nigeria/2026.json) |
+| National | 2026 | 40 | 1 | verified | 2026-12-26 | [page](https://calcbloc.com/nigeria/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/nigeria/2026.csv) · [JSON](json/nigeria/2026.json) |
 
-**Official sources (4):**
+**Official sources (7):**
 
+- [Report on Pension Reforms Roundtable and Workshop: Enhancing Pension Benefits and Sustainability in the Nigerian Public Service (executive summary)](https://bpsr.gov.ng/wp-content/uploads/2025/08/Enhancing-Pension-Benefits-and-Sustainability.pdf)
+- [National Housing Fund Act, Cap. N45, sections 4 and 9](https://fmbn.gov.ng/backend/storage/uploads/37UNgpzsyASabzhQCnHuyzFtIpnsfmW2ODvAmQSG.pdf)
+- [Reimbursement scheme: training contribution](https://itf.gov.ng/pdf/Reimbursement.pdf)
 - [Nigeria Tax Act, 2025 (Act No. 7), Federal Republic of Nigeria Official Gazette No. 117, Vol. 112, Government Notice No. 26, 26 June 2025 (copy published by the Lagos State Internal Revenue Service)](https://lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf)
 - [Withholding tax rates (table of transactions and rates for corporate and non-corporate, resident and non-resident suppliers)](https://lirs.gov.ng/assets/docs/withholding-tax-rates.pdf)
+- [Services: Employees' Compensation Scheme contribution](https://nsitf.gov.ng/services)
 - [Labour leaders praise President Tinubu over approval of N70,000 minimum wage and promise review after three years](https://statehouse.gov.ng/labour-leaders-praise-president-tinubu-over-approval-of-n70000-minimum-wage-and-promise-review-after-three-years/)
-- [Frequently asked questions on the Contributory Pension Scheme (2020)](https://www.pencom.gov.ng/wp-content/uploads/2020/06/FREQUENTLY-ASK-QUESTION-2020-ENGLISH-MAIN-VISUAL.pdf)
 
 ## Niue
 
@@ -4085,11 +4371,14 @@ Currency MKD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 30 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/north-macedonia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/north-macedonia/2026.csv) · [JSON](json/north-macedonia/2026.json) |
+| National | 2026 | 33 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/north-macedonia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/north-macedonia/2026.csv) · [JSON](json/north-macedonia/2026.json) |
+| National | 2027 | 24 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/north-macedonia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/north-macedonia/2027.csv) · [JSON](json/north-macedonia/2027.json) |
 
-**Official sources (9):**
+**Official sources (11):**
 
 - [Одлука за утврдување на висината на стапките на данок на имот, данок на наследство и подарок и данок на промет на недвижности во Општина Куманово (Municipality of Kumanovo: property tax rates decision)](https://kumanovo.gov.mk/wp-content/uploads/2026/03/%D0%9E%D0%94%D0%9B%D0%A3%D0%9A%D0%90-%D0%B7%D0%B0-%D1%83%D1%82%D0%B2%D1%80%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%B2%D0%B8%D1%81%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%81%D1%82%D0%B0%D0%BF%D0%BA%D0%B8%D1%82%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%B8%D0%BC%D0%BE%D1%82-%D0%B4%D0%B0%D0%BD%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA-%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BE%D0%BA-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D1%82-%D0%BD%D0%B0-%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf)
+- [Бруто плата 2026 - најниска и највисока основица за пресметување на придонеси, 22.01.2026 (lowest and highest contribution base for 2026)](https://ujp.gov.mk/mk/javnost/soopstenija/pogledni/1187)
+- [Стапки по видови социјални придонеси и просечна плата по работник (contribution rates by period, column '2020-30.06.2026', and average salary)](https://ujp.gov.mk/mk/pravni_lica/category/641)
 - [Оданочување на приходи остварени од вршење самостојна дејност во 2025 година, 09.03.2026 (PRO guide: taxation of self-employment income)](https://www.ujp.gov.mk/files/attachment/0000/0730/08-2102-1-Odanocuvanje_na_prihodi_ostvareni_od_vrsenje_na_samostojna_dejnost_09.03.2026.pdf)
 - [Закон за данокот на добивка, consolidated to Службен весник 199/2023 (Corporate Income Tax Law)](https://www.ujp.gov.mk/files/attachment/0000/0965/Zakon_za_danok_na_dobivka_199_2023.pdf)
 - [Закон за данокот на додадена вредност, consolidated to Службен весник 267/2025 of 30.12.2025 (VAT Law)](https://www.ujp.gov.mk/files/attachment/0000/0986/______________________________________.____________267____30.12.2025.pdf)
@@ -4097,7 +4386,7 @@ Currency MKD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Закон за минимален глобален данок на добивка, Службен весник 3/2025 (Law on the global minimum corporate tax)](https://www.ujp.gov.mk/files/attachment/0000/1565/____________________________________________.pdf)
 - [Закон за придонеси од задолжително социјално осигурување, пречистен текст 07/2026 (Law on compulsory social insurance contributions, consolidated to Службен весник 148/2026)](https://www.ujp.gov.mk/files/attachment/0000/1616/Precisten_tekst_na_ZPZSO_07_2026______________.pdf)
 - [Кампања „Фер Туризам“, Лето 2026, 24.07.2026 (PRO brochure: tax on short-term rental income)](https://www.ujp.gov.mk/files/attachment/0000/1640/________________________________________________24.07.2026.pdf)
-- [Стапки по видови на социјални придонеси и просечна плата (Rates per types of social contributions and average salary per employee, PRO guide)](https://www.ujp.gov.mk/mk/vodic/category/700)
+- [Даночно намалување за 2026 година (tax reduction for 2026, notice 23-6493/1 of 17.12.2025)](https://www.ujp.gov.mk/mk/plakjanje/licno_osloboduvanje)
 
 ## Northern Mariana Islands
 
@@ -4106,8 +4395,9 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 85 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/northern-mariana-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/northern-mariana-islands/2026.csv) · [JSON](json/northern-mariana-islands/2026.json) |
+| National | 2027 | 75 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/northern-mariana-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/northern-mariana-islands/2027.csv) · [JSON](json/northern-mariana-islands/2027.json) |
 
-**Official sources (19):**
+**Official sources (21):**
 
 - [4 CMC § 1202, Earnings Tax](https://cnmilaw.gov/legacy/pdf/cmc_section/T4/1202.pdf)
 - [4 CMC § 1204, Amount of Tax (wage and salary tax and earnings tax)](https://cnmilaw.gov/legacy/pdf/cmc_section/T4/1204.pdf)
@@ -4126,8 +4416,10 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Guidelines for Withholding of Taxes from Employees Wages and Salary (January 2023)](https://www.finance.gov.mp/division-forms/revenue-taxation/instructions/withholding_guidelines.pdf)
 - [Self-employment tax (Social Security and Medicare taxes)](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
 - [Revenue Procedure 2025-32: 2026 inflation-adjusted tax items](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)
+- [Rev. Proc. 2026-35: 2027 adjusted items](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)
 - [Publication 15 (2026), (Circular E), Employer's Tax Guide](https://www.irs.gov/pub/irs-pdf/p15.pdf)
 - [Publication 570 (2025), Tax Guide for Individuals With Income From U.S. Territories](https://www.irs.gov/pub/irs-pdf/p570.pdf)
+- [Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
 
 ## Norway
 
@@ -4136,13 +4428,16 @@ Currency NOK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 197 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/norway/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/norway/2026.csv) · [JSON](json/norway/2026.json) |
+| National | 2027 | 128 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/norway/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/norway/2027.csv) · [JSON](json/norway/2027.json) |
 
-**Official sources (47):**
+**Official sources (60):**
 
 - [Kartverket (Norwegian Mapping Authority, land registry): Ofte stilte spørsmål – dokumentavgift](https://kartverket.no/en/about-kartverket/faq)
 - [Lovdata: Lov om eigedomsskatt til kommunane (eigedomsskattelova), LOV-1975-06-06-29](https://lovdata.no/dokument/NL/lov/1975-06-06-29)
 - [Lovdata: Lov om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsloven), §§ 8-1 to 8-3 (as amended by lov 20 des 2019 nr. 110, in force 1 January 2020)](https://lovdata.no/dokument/NL/lov/1992-12-04-127)
 - [Lovdata: Lov om helligdager og helligdagsfred (helligdagsfredloven), LOV-1995-02-24-12, § 2; Lov om 1. og 17. mai som høgtidsdager (LOV-1947-04-26-1), § 1](https://lovdata.no/dokument/NL/lov/1995-02-24-12)
+- [Lovdata: skatteloven § 10-11 Skatteplikt for utbytte; Stortingets skattevedtak 2027 § 3-2](https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A710-11)
+- [Lovdata: skatteloven § 15-5 Særskilt fradrag i alminnelig inntekt i Finnmark og Nord-Troms](https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A715-5)
 - [Lovdata: Lov om skatt av formue og inntekt (skatteloven), § 18-2 Naturressursskatt til kommunen og fylkeskommunen (as amended by lov 20 des 2024 nr. 86, from the 2025 income year)](https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A718-2)
 - [Lovdata: Lov om skatt av formue og inntekt (skatteloven), § 7-2 Utleieinntekt mv. (as amended by lov 20 des 2024 nr. 86, from the 2025 income year)](https://lovdata.no/dokument/NL/lov/1999-03-26-14/%C2%A77-2)
 - [Lovdata: Lov om obligatorisk tjenestepensjon (OTP-loven), LOV-2005-12-21-124, last amended LOV-2021-12-22-164 from 01.01.2022](https://lovdata.no/dokument/NL/lov/2005-12-21-124)
@@ -4150,6 +4445,17 @@ Currency NOK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Lovdata: Lov om tros- og livssynssamfunn (trossamfunnsloven), LOV-2020-04-24-31, §§ 5 and 14](https://lovdata.no/dokument/NL/lov/2020-04-24-31)
 - [Lovdata: Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2026 (Stortingets skattevedtak), FOR-2025-12-18-2747, last amended FOR-2026-06-19-1243](https://lovdata.no/dokument/STV/forskrift/2025-12-18-2747)
 - [Lovdata: Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2026 (FOR-2025-12-18-2748), last amended FOR-2026-06-19-1244, §§ 1-5](https://lovdata.no/dokument/STV/forskrift/2025-12-18-2748)
+- [Lovdata: Stortingets skattevedtak for inntektsåret 2027 (FOR-2026-12-14-2922), § 3-1 Trinnskatt](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2922)
+- [Lovdata: Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2027 (FOR-2026-12-14-2923), §§ 1-5](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2923)
+- [Lovdata: Stortingsvedtak om merverdiavgift for 2027 (FOR-2026-12-14-2926)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2926)
+- [Lovdata: Stortingsvedtak om særavgift på tobakkvarer mv. for 2027 (FOR-2026-12-14-2927)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2927)
+- [Lovdata: Stortingsvedtak om særavgift på alkohol for 2027 (FOR-2026-12-14-2928)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2928)
+- [Lovdata: Stortingsvedtak om avgift på sukker mv. for 2027 (FOR-2026-12-14-2930)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2930)
+- [Lovdata: Stortingsvedtak om veibruksavgift på drivstoff for 2027 (FOR-2026-12-14-2931)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2931)
+- [Lovdata: Stortingsvedtak om CO2-avgift på mineralske produkter for 2027 (FOR-2026-12-14-2936)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2936)
+- [Lovdata: Stortingsvedtak om avgift på flyging av passasjerer for 2027 (FOR-2026-12-14-2939)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2939)
+- [Lovdata: Stortingsvedtak om avgift på elektrisk kraft for 2027 (FOR-2026-12-14-2941)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2941)
+- [Lovdata: Stortingsvedtak om avgift på trafikkforsikringer for 2027 (FOR-2026-12-14-2949)](https://lovdata.no/dokument/STV/forskrift/2026-12-14-2949)
 - [Stortinget: Lovvedtak 110 (2024–2025), lov om besøksbidrag](https://stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2024-2025/vedtak-202425-110/)
 - [Tolletaten (toll.no): Alkohol- og tobakkskvote](https://toll.no/no/varer/alkohol-og-tobakk/kvote/)
 - [Arbeidstilsynet (Norwegian Labour Inspection Authority): Minimum wage; Arbeidstilsynet: Pay](https://www.arbeidstilsynet.no/en/pay-and-engagement-of-employees/pay-and-minimum-rates-of-pay/minimum-wage/)
@@ -4194,6 +4500,7 @@ Currency OMR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 26 | 1 | verified | 2026-11-22 | [page](https://calcbloc.com/oman/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/oman/2026.csv) · [JSON](json/oman/2026.json) |
+| National | 2027 | 7 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/oman/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/oman/2027.csv) · [JSON](json/oman/2027.json) |
 
 **Official sources (6):**
 
@@ -4229,6 +4536,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 34 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/palau/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/palau/2026.csv) · [JSON](json/palau/2026.json) |
+| National | 2027 | 1 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/palau/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/palau/2027.csv) · [JSON](json/palau/2027.json) |
 
 **Official sources (6):**
 
@@ -4260,10 +4568,13 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 38 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/panama/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/panama/2026.csv) · [JSON](json/panama/2026.json) |
+| National | 2026 | 48 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/panama/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/panama/2026.csv) · [JSON](json/panama/2026.json) |
+| National | 2027 | 37 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/panama/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/panama/2027.csv) · [JSON](json/panama/2027.json) |
 
-**Official sources (12):**
+**Official sources (16):**
 
+- [Gaceta Oficial 16.989 de 1 de diciembre de 1971: Decreto de Gabinete 221 (décimo tercer mes)](http://gacetas.procuraduria-admon.gob.pa/16989_1971.pdf)
+- [Gaceta Oficial 20.858 de 5 de agosto de 1987: Ley 13 de 28 de julio de 1987 (Seguro Educativo)](http://gacetas.procuraduria-admon.gob.pa/20858_1987.pdf)
 - [Ley que modifica la Ley 51 de 2005, Orgánica de la Caja de Seguro Social (Gaceta Oficial Digital No. 30238, 18 de marzo de 2025)](http://gacetas.procuraduria-admon.gob.pa/30238_64368.pdf)
 - [Declaración jurada de retenciones o remesas al exterior, Formulario 05](https://dgi.mef.gob.pa/DInforme/Formulario05)
 - [Declaración jurada sobre el impuesto retenido sobre dividendos o cuotas de participación, Formulario 07](https://dgi.mef.gob.pa/DInforme/Formulario07)
@@ -4275,7 +4586,9 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Impuesto sobre la Transferencia de Bienes Corporales Muebles y la Prestación de Servicios (ITBMS), Formulario 430](https://dgi.mef.gob.pa/DInforme/Formulario430)
 - [Informe de retenciones del ITBMS, Formulario 433](https://dgi.mef.gob.pa/DInforme/Formulario433)
 - [Tarifas del Impuesto sobre la Renta (personas naturales y jurídicas)](https://dgi.mef.gob.pa/DInforme/Tarifa)
+- [Instructivo para llenar la declaración jurada de renta de personas naturales, asalariados puros](https://dgi.mef.gob.pa/DInforme/pdf/RENTA%20-%20ASALARIADOS.pdf)
 - [Impuesto de inmueble: cálculo y tarifas](https://dgi.mef.gob.pa/INM/INM)
+- [Legislación vigente sobre riesgos profesionales, Acuerdo No. 2](https://tramites.css.gob.pa/dialogo/doc/64.pdf)
 
 ## Papua New Guinea
 
@@ -4300,13 +4613,17 @@ Currency PYG · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 46 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/paraguay/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/paraguay/2026.csv) · [JSON](json/paraguay/2026.json) |
+| National | 2026 | 50 | 2 | verified | 2026-12-26 | [page](https://calcbloc.com/paraguay/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/paraguay/2026.csv) · [JSON](json/paraguay/2026.json) |
 
-**Official sources (4):**
+**Official sources (8):**
 
+- [Carta Orgánica del IPS (Decreto-Ley 1860/50 y modificaciones)](https://informacionpublica.paraguay.gov.py/public/241273-CartaOrgnicadelIPSpdf-CartaOrgnicadelIPS.pdf)
 - [Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica el Decreto-Ley N° 1860/50 (IPS)](https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98-establece-el-regimen-unificado-de-jubilaciones-y-pensiones)
 - [Ley N° 6380 de modernización y simplificación del sistema tributario nacional](https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional)
 - [Ley N° 3966 Orgánica Municipal](https://www.bacn.gov.py/leyes-paraguayas/969/ley-n-3966-organica-municipal)
+- [IRP-RSP: ingresos excluidos (consulta no vinculante)](https://www.dnit.gov.py/documents/47797/47809/IRP_RSP_INGRESOS+EXCLUIDOS.pdf/fbe855d2-ca07-4310-25ae-ca5918be70ff?t=1680717118004)
+- [Aguinaldo: derecho y cálculo](https://www.mtess.gov.py/?p=37765)
+- [Guía de Seguridad Social para trabajadores asalariados del sector privado](https://www.mtess.gov.py/wp-content/uploads/2025/10/Guia-de-Seguridad-Social-para-trabajadores-Asalariados-del-Sector-Privado-MTESS-MODIFICADO-FINAL.pdf)
 - [Resolución MTESS N° 670/2026 que reglamenta el Decreto N° 6.225 de 17 de junio de 2026 (salarios y jornales mínimos)](https://www.mtess.gov.py/wp-content/uploads/2026/07/Resolucion-MTESS-N%C2%B0-670-REGLAMENTACION-SALARIO-2026.pdf)
 
 ## Peru
@@ -4315,9 +4632,10 @@ Currency PEN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 67 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/peru/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/peru/2026.csv) · [JSON](json/peru/2026.json) |
+| National | 2026 | 69 | 2 | verified | 2026-12-26 | [page](https://calcbloc.com/peru/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/peru/2026.csv) · [JSON](json/peru/2026.json) |
+| National | 2027 | 39 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/peru/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/peru/2027.csv) · [JSON](json/peru/2027.json) |
 
-**Official sources (25):**
+**Official sources (27):**
 
 - [Decreto Supremo N° 015-2026-TR que incrementa la Remuneración Mínima Vital](https://busquedas.elperuano.pe/dispositivo/EX/2559163-1)
 - [Obligaciones con mis trabajadores (planilla, ONP, AFP, EsSalud)](https://emprender.sunat.gob.pe/principales-impuestos/planilla/obligaciones-con-mis-trabajadores)
@@ -4344,6 +4662,8 @@ Currency PEN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Ley del IGV e ISC, Apéndice IV, literal B: productos afectos a la aplicación del monto fijo](https://www.sunat.gob.pe/legislacion/igv/ley/apendiceIV-b.pdf)
 - [Ley del Impuesto a la Renta (TUO, D.S. 179-2004-EF), Capítulo VII: De las tasas del impuesto](https://www.sunat.gob.pe/legislacion/renta/ley/capvii.pdf)
 - [Despacho simplificado de importación: tributos a cancelar](https://www.sunat.gob.pe/orientacionaduanera/despsimpimportacion/pagos.html)
+- [Ley N° 30334, inafectación de las gratificaciones](https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/655742D28BB4292C05257EF400058AC6/$FILE/30334.pdf)
+- [Ley N° 27735, gratificaciones por Fiestas Patrias y Navidad](https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/94A2515BEBFE3D7905257DFE00575204/$FILE/ley_27735_de_gratificaciones.pdf)
 
 ## Philippines
 
@@ -4351,9 +4671,10 @@ Currency PHP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 44 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/philippines/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/philippines/2026.csv) · [JSON](json/philippines/2026.json) |
+| National | 2026 | 52 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/philippines/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/philippines/2026.csv) · [JSON](json/philippines/2026.json) |
+| National | 2027 | 37 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/philippines/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/philippines/2027.csv) · [JSON](json/philippines/2027.json) |
 
-**Official sources (16):**
+**Official sources (18):**
 
 - [Republic Act No. 12023: VAT on digital services (amending sections 105, 108, 109 and others of the NIRC)](https://bir-cdn.bir.gov.ph/BIR/pdf/RA12023.pdf)
 - [BIR Form No. 1701-MS (August 2024) with guidelines, Annex A to RMC No. 34-2025: Table 2, tax rates effective January 1, 2023 and onwards](https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%2034-2025%20Annex%20A.pdf)
@@ -4367,6 +4688,8 @@ Currency PHP · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Revenue Memorandum Circular No. 69-2023: reversion of the percentage tax, MCIT and RCIT rates from July 1, 2023](https://bir-cdn.bir.gov.ph/local/pdf/RMC%20No.%2069-2023%20v2.pdf)
 - [Revenue Regulations No. 12-2018: estate tax and donor's tax under the TRAIN Law](https://bir-cdn.bir.gov.ph/local/pdf/RR%2012-2018.pdf)
 - [NCR: current daily minimum wage rates (Wage Order No. NCR-28)](https://nwpc.dole.gov.ph/ncr/)
+- [Circular Letter No. 2024-2: Adjustment in the employer share in the premium contributions to the Pag-IBIG Fund effective February 2024](https://www.dbm.gov.ph/wp-content/uploads/Issuances/2024/Circular-Letter/CIRCULAR-LETTER-NO-2024-2-DATED-FEBRUARY-01-2024.pdf)
+- [Implementing Rules and Regulations of the Universal Health Care Act (Republic Act No. 11223)](https://www.philhealth.gov.ph/about_us/UHC-IRR_Signed.pdf)
 - [PhilHealth Advisory No. 2025-0002: Premium contribution for all direct contributors for CY 2025](https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf)
 - [PhilHealth Advisory No. 2026-0042: reimbursement claims abroad and premium contributions (21 July 2026)](https://www.philhealth.gov.ph/advisories/2026/PA2026-0042.pdf)
 - [SSS Circular No. 2024-006: Schedule of SSS contributions effective January 2025 (business employers and employees)](https://www.sss.gov.ph/wp-content/uploads/2024/12/CI-2024-006-Publication.pdf)
@@ -4379,6 +4702,7 @@ Currency NZD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 2 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/pitcairn-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/pitcairn-islands/2026.csv) · [JSON](json/pitcairn-islands/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/pitcairn-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/pitcairn-islands/2027.csv) · [JSON](json/pitcairn-islands/2027.json) |
 
 **Official sources (2):**
 
@@ -4391,9 +4715,10 @@ Currency PLN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 263 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/poland/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/poland/2026.csv) · [JSON](json/poland/2026.json) |
+| National | 2026 | 263 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/poland/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/poland/2026.csv) · [JSON](json/poland/2026.json) |
+| National | 2027 | 66 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/poland/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/poland/2027.csv) · [JSON](json/poland/2027.json) |
 
-**Official sources (42):**
+**Official sources (59):**
 
 - [Dziennik Ustaw 1950 nr 9 poz. 87: Ustawa z dnia 20 marca 1950 r. o przejęciu przez Państwo dóbr martwej ręki, poręczeniu proboszczom posiadania gospodarstw rolnych i utworzeniu Funduszu Kościelnego, arts 8 and 9 (in force)](https://api.sejm.gov.pl/eli/acts/DU/1950/87/text.html)
 - [Dziennik Ustaw 2026 poz. 1252: Obwieszczenie Marszałka Sejmu z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o dochodach jednostek samorządu terytorialnego, arts 4 to 8](https://api.sejm.gov.pl/eli/acts/DU/2026/1252/text.pdf)
@@ -4434,6 +4759,23 @@ Currency PLN · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Ministerstwo Finansów: ISZTAR4, the integrated customs tariff (Zintegrowana Taryfa Celna)](https://ext-isztar4.mf.gov.pl/taryfa_celna/)
 - [Monitor Polski 2025 poz. 726: Obwieszczenie Ministra Finansów i Gospodarki z dnia 1 sierpnia 2025 r. w sprawie górnych granic stawek kwotowych podatków i opłat lokalnych na rok 2026](https://monitorpolski.gov.pl/M2025000072601.pdf)
 - [Monitor Polski 2025 poz. 1274 (published 17 December 2025): Obwieszczenie Ministra Finansów i Gospodarki z dnia 12 grudnia 2025 r. on the health contribution deductible in 2026](https://monitorpolski.gov.pl/M2025000127401.pdf)
+- [Ministry of Finance, podatki.gov.pl: Cross-border commuters (updated 7 December 2026)](https://podatki.gov.pl/en/cross-border-commuters)
+- [Ministerstwo Finansów, podatki.gov.pl: Stawki podatku akcyzowego (stan na 1 stycznia 2026 r.)](https://podatki.gov.pl/media/mempfmgk/stawki-podatku-akcyzowego-od-1-stycznia-2026-pl.docx)
+- [Ministry of Finance, podatki.gov.pl: PIT for businesses, stawki i limity (prints the 2027 limits)](https://podatki.gov.pl/podatki-firmowe/pit/stawki-i-limity)
+- [Ministry of Finance, podatki.gov.pl: Dochody z najmu (updated 4 December 2026)](https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-najmu)
+- [Ministry of Finance, podatki.gov.pl: Dochody z pracy (updated 3 December 2026)](https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-pracy)
+- [Ministry of Finance, podatki.gov.pl: Dochody z praw autorskich](https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-praw-autorskich)
+- [Ministry of Finance, podatki.gov.pl: Dochody z umowy zlecenia lub o dzieło (updated 3 December 2026)](https://podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-umowy-zlecenia-lub-o-dzielo)
+- [Ministry of Finance, podatki.gov.pl: PIT, stawki i limity (prints the 2027 limits)](https://podatki.gov.pl/podatki-osobiste/pit/stawki-i-limity)
+- [Ministerstwo Finansów, podatki.gov.pl: Podatek od spadków i darowizn, stawki i limity](https://podatki.gov.pl/podatki-osobiste/sd/stawki-i-limity)
+- [Ministry of Finance, podatki.gov.pl: Odliczenie składek na ubezpieczenie zdrowotne (updated 30 November 2026)](https://podatki.gov.pl/ulgi-i-odliczenia/odliczenie-skladek-na-ubezpieczenie-zdrowotne-pit)
+- [Ministry of Finance, podatki.gov.pl: Ulga dla młodych (updated 6 October 2026)](https://podatki.gov.pl/ulgi-i-odliczenia/ulga-dla-mlodych-pit)
+- [Biznes.gov.pl: Kto musi płacić VAT (updated 18 December 2026)](https://www.biznes.gov.pl/pl/portal/00246)
+- [Biznes.gov.pl: Podatek CIT, informacje podstawowe (updated 14 December 2026)](https://www.biznes.gov.pl/pl/portal/00251)
+- [Biznes.gov.pl: Podatek od czynności cywilnoprawnych (updated 14 December 2026)](https://www.biznes.gov.pl/pl/portal/00254)
+- [Biznes.gov.pl: Ryczałt od przychodów ewidencjonowanych (updated 23 December 2026)](https://www.biznes.gov.pl/pl/portal/00263)
+- [Biznes.gov.pl: Obniżone składki ZUS przez 24 miesiące (updated 15 December 2026)](https://www.biznes.gov.pl/pl/portal/00286)
+- [Biznes.gov.pl: Wynagrodzenie pracownika i koszty pracodawcy (updated 23 December 2026)](https://www.biznes.gov.pl/pl/portal/0083)
 - [Ministerstwo Finansów / KAS: Poradnik turystyczny (travel guide of the National Revenue Administration, gov.pl/kas)](https://www.gov.pl/attachment/c72bfd02-6133-4e15-a439-cb0d3f11d53b)
 - [gov.pl: Poland. Business Harbour – IT Specialist (programme page; undated)](https://www.gov.pl/web/poland-businessharbour-en/it-specialist)
 - [ZUS: Wysokość składek na ubezpieczenia – Informacja o wysokości składek na ubezpieczenia społeczne w 2026 r. (published 2 February 2026)](https://www.zus.pl/baza-wiedzy/skladki-wskazniki-odsetki/skladki/wysokosc-skladek-na-ubezpieczenia-spoleczne)
@@ -4444,11 +4786,11 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 350 | 4 | verified | 2026-11-27 | [page](https://calcbloc.com/portugal/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/portugal/2026.csv) · [JSON](json/portugal/2026.json) |
+| National | 2026 | 350 | 4 | verified | 2026-12-25 | [page](https://calcbloc.com/portugal/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/portugal/2026.csv) · [JSON](json/portugal/2026.json) |
 | Madeira | 2026 | 41 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/portugal/tax-tables/2026/madeira?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/portugal/2026/ma.csv) · [JSON](json/portugal/2026/ma.json) |
 | Azores | 2026 | 47 | 4 | unverified | 2026-11-22 | [page](https://calcbloc.com/portugal/tax-tables/2026/azores?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/portugal/2026/ac.csv) · [JSON](json/portugal/2026/ac.json) |
 
-**Official sources (61):**
+**Official sources (62):**
 
 - [JORAM, II Série, n.º 13, 4.º Suplemento, 20 January 2026: Despacho n.º 19/2026 da Secretaria Regional das Finanças (tabelas de retenção na fonte, Região Autónoma da Madeira, 2026)](https://at.madeira.gov.pt/ficheiros/IISerie-013-2026-01-20Supl4.pdf)
 - [Portaria n.º 480-A/2025/1, de 30 de dezembro (DR n.º 250/2025, Suplemento, Série I): atualização anual do valor do indexante dos apoios sociais (AT legislation sheet)](https://at.madeira.gov.pt/ficheiros/Portaria_480_A_2025_1%5B1%5D.pdf)
@@ -4461,6 +4803,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Diário da República, 1.ª série, n.º 30, 12 de fevereiro de 2009: Lei n.º 7/2009 (Código do Trabalho), artigo 12.º Presunção de contrato de trabalho (n.º 1 unchanged by Lei n.º 13/2023)](https://files.diariodarepublica.pt/1s/2009/02/03000/0092601029.pdf)
 - [Diário da República, 1.ª série, n.º 66, 3 de abril de 2023: Lei n.º 13/2023 (agenda do trabalho digno), artigo 13.º adding artigo 12.º-A to the Código do Trabalho; artigo 37.º (entrada em vigor)](https://files.diariodarepublica.pt/1s/2023/04/06600/0000200085.pdf)
 - [Diário da República, 1.ª série, n.º 214, 4 de novembro de 2026, pp. 5-6: Decreto-Lei n.º 212/2026, de 4 de novembro (altera o artigo 68.º do Código do IRS)](https://files.diariodarepublica.pt/1s/2026/11/21400/0000500006.pdf)
+- [Portaria n.º 562-A/2026/1, de 4 de dezembro (Diário da República): ISP rates on petrol and diesel, mainland](https://files.diariodarepublica.pt/1s/2026/12/23501/0000200003.pdf)
 - [Autoridade Tributária e Aduaneira: Sistema Fiscal Português, Taxas aplicáveis 2026 (folheto informativo)](https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf)
 - [Portal das Finanças (AT): Declaração modelo 22, anexo A (derrama municipal) and its filling instructions (modelo em vigor a partir de janeiro de 2025), quoting artigo 18.º da Lei n.º 73/2013, de 3 de setembro](https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANA.PDF)
 - [Portal das Finanças (AT): Declaração modelo 22, anexo C (Regiões Autónomas), filling instructions (modelo em vigor a partir de janeiro de 2026), quoting artigo 5.º n.º 1 do DLR n.º 2/99/A as amended by DLR n.º 15/2024/A](https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/irc/Documents/M22ANC.PDF)
@@ -4519,6 +4862,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 47 | 27 | unverified | 2026-11-27 | [page](https://calcbloc.com/puerto-rico/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/puerto-rico/2026.csv) · [JSON](json/puerto-rico/2026.json) |
+| National | 2027 | 17 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/puerto-rico/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/puerto-rico/2027.csv) · [JSON](json/puerto-rico/2027.json) |
 
 **Official sources (8):**
 
@@ -4537,14 +4881,17 @@ Currency QAR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 18 | 1 | verified | 2026-11-22 | [page](https://calcbloc.com/qatar/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/qatar/2026.csv) · [JSON](json/qatar/2026.json) |
+| National | 2026 | 21 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/qatar/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/qatar/2026.csv) · [JSON](json/qatar/2026.json) |
+| National | 2027 | 19 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/qatar/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/qatar/2027.csv) · [JSON](json/qatar/2027.json) |
 
-**Official sources (5):**
+**Official sources (7):**
 
 - [Council of Ministers Decision No. 2 of 2026: Pillar Two regulations (Income Inclusion Rule and Domestic Minimum Top-Up Tax)](https://gta.gov.qa/assets/pdf/EN%20Qatar%20Pillar%20Two%20Regulations%20Decision%20No%202%20of%202026.pdf)
 - [Excise Tax Law and its Executive Regulations, 2024 edition (Law No. 25 of 2018)](https://gta.gov.qa/assets/pdf/Excise%20Tax%20Law%20EN%202024.pdf)
 - [Income Tax Law and its Executive Regulations, 2024 edition (Law No. 24 of 2018 as amended by Law No. 11 of 2022)](https://gta.gov.qa/assets/pdf/Income%20Tax%20Law%20EN%202024.pdf)
 - [Investors Guide: FAQ on taxes in Qatar for foreign investors](https://gta.gov.qa/en/investors-guide)
+- [Taxes info: excise tax](https://gta.gov.qa/en/taxes-info)
+- [الحماية التأمينية (insurance protection extension for GCC nationals)](https://www.daman.gov.qa/Arabic/Pensions/InsuranceProtection/Pages/default.aspx)
 - [Qatari employees who work in GCC: insurance protection and contribution rates](https://www.daman.gov.qa/English/Pensions/InsuranceProtection/Pages/QatariEmployeesWhoWorkinGCC.aspx)
 
 ## Republic of the Congo
@@ -4566,8 +4913,9 @@ Currency RON · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 259 | 1 | verified | 2026-11-22 | [page](https://calcbloc.com/romania/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/romania/2026.csv) · [JSON](json/romania/2026.json) |
+| National | 2027 | 21 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/romania/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/romania/2027.csv) · [JSON](json/romania/2027.json) |
 
-**Official sources (15):**
+**Official sources (16):**
 
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [EUR-Lex: Council Directive 2007/74/EC on the exemption from value added tax and excise duty of goods imported by persons travelling from third countries, Articles 7 to 11](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
@@ -4576,6 +4924,7 @@ Currency RON · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [EUR-Lex: Regulation (EU) 2018/1672 on controls on cash entering or leaving the Union, Article 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672)
 - [EUR-Lex: Council Regulation (EU) 2026/382 of 11 February 2026 amending Regulation (EC) No 1186/2009 as regards the elimination of the threshold-based customs duty relief (OJ L, 2026/382, 18.2.2026)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382)
 - [IGI (General Inspectorate for Immigration): Ordonanța de urgență nr. 194/2002 privind regimul străinilor în România, republished, consolidated form valid on 30 April 2026, art. 2 lit. n^4), art. 24, art. 30 alin. (7), art. 49 alin. (1) lit. f^1) and (2^1), art. 69](https://igi.mai.gov.ro/wp-content/uploads/2026/04/ORDONANTA-DE-URGENTA-nr.-194-din-12-decembrie-2002.pdf)
+- [Ministerul Finanțelor: Raport la proiectul legii bugetului de stat pe anul 2027 (legislative measures in force, among them OUG 54/2026)](https://mfinante.gov.ro/static/10/Mfp/transparenta/proiectbuget2027/raportproiectlegeabugetuluidestat2027.pdf)
 - [Parlamentul României: Lege privind eliminarea unor taxe și tarife, precum și pentru modificarea și completarea unor acte normative (Law 1/2017, form sent for promulgation, signed 6 January 2017)](https://senat.ro/legis/PDF/2016/16L570FP.pdf)
 - [ANAF: Legea nr. 227/2015 privind Codul fiscal, consolidated text with the methodological norms (last update: Legea nr. 204/2026), art. 64 and art. 78](https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm)
 - [ANAF: Hotărârea Guvernului nr. 146 din 12 martie 2026 pentru stabilirea salariului de bază minim brut pe țară garantat în plată (Monitorul Oficial nr. 196 din 13 martie 2026), art. 1-2](https://static.anaf.ro/static/10/Anaf/legislatie/HG_146_2026.pdf)
@@ -4605,9 +4954,10 @@ Currency RWF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 64 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/rwanda/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/rwanda/2026.csv) · [JSON](json/rwanda/2026.json) |
+| National | 2026 | 66 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/rwanda/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/rwanda/2026.csv) · [JSON](json/rwanda/2026.json) |
+| National | 2027 | 59 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/rwanda/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/rwanda/2027.csv) · [JSON](json/rwanda/2027.json) |
 
-**Official sources (20):**
+**Official sources (22):**
 
 - [Travelers: Allowances](https://www.rra.gov.rw/en/customs-services/travelers/allowances)
 - [Calculate PAYE (tax bands)](https://www.rra.gov.rw/en/domestic-tax-services/employment-tax-paye/calculate-paye)
@@ -4615,6 +4965,7 @@ Currency RWF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Tax on sale of immovable property](https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/default-title-1)
 - [Rental Income Tax](https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/rental-income-tax)
 - [Trading License](https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/trading-license)
+- [CBHI contribution](https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/cbhi-contribution)
 - [Maternity Leave contribution](https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/maternity-leave-contribution)
 - [Medical Scheme contribution](https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/medical-scheme-contribution)
 - [Pension Scheme contribution](https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/pension-scheme-contribution)
@@ -4628,6 +4979,7 @@ Currency RWF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Law nº 015/2025 of 27/05/2025 establishing a tourism tax on accommodation](https://www.rra.gov.rw/fileadmin/user_upload/Law_on_Tourism_May_2025.pdf)
 - [Law Nº 027/2022 of 20/10/2022 establishing taxes on income (Official Gazette nº Special of 28/10/2022)](https://www.rra.gov.rw/fileadmin/user_upload/OG_n___Special_of_28.10.2022_Imisoro_ku_musaruro_Taxes_on_income_01.pdf)
 - [Law Nº 049/2023 of 05/09/2023 establishing value added tax](https://www.rra.gov.rw/fileadmin/user_upload/VAT_Law_of_2023_ok.pdf)
+- [Publications: Separate Declaration and Payment of Pension and Occupational Hazards Contributions (November 2026)](https://www.rssb.rw/publications)
 - [East African Community Customs Management Act, 2004 (revised 30 June 2019), as published by the Tanzania Revenue Authority](https://www.tra.go.tz/images/uploads/acts/2019_The_East_African_Community_Customs_Management_Act%2C_2004_%28Revised_30th_June_2019%29.pdf)
 
 ## Saint Helena
@@ -4651,11 +5003,13 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 24 | 2 | verified | 2026-11-26 | [page](https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-kitts-and-nevis/2026.csv) · [JSON](json/saint-kitts-and-nevis/2026.json) |
+| National | 2026 | 31 | 2 | verified | 2026-12-26 | [page](https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-kitts-and-nevis/2026.csv) · [JSON](json/saint-kitts-and-nevis/2026.json) |
+| National | 2027 | 20 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-kitts-and-nevis/2027.csv) · [JSON](json/saint-kitts-and-nevis/2027.json) |
 
-**Official sources (11):**
+**Official sources (12):**
 
 - [Contributions](https://socialsecurity.kn/contributions-2/)
+- [Change of levy deduction threshold (16 July 2025)](https://socialsecurity.kn/press/change-of-levy-deduction-threshold/)
 - [Things you should know about Social Security (June 2024)](https://socialsecurity.kn/wp-content/uploads/2024/06/Things-You-Should-Know-12-06-24.pdf)
 - [Self-employed persons and Social Security (booklet, updated)](https://socialsecurity.kn/wp-content/uploads/2025/09/Self-employed-Booklet-2018_updated.pdf)
 - [Corporate Income Tax](https://www.sknird.com/corporate-income-tax/)
@@ -4674,6 +5028,7 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 43 | 23 | unverified | 2026-11-26 | [page](https://calcbloc.com/saint-lucia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-lucia/2026.csv) · [JSON](json/saint-lucia/2026.json) |
+| National | 2027 | 20 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/saint-lucia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-lucia/2027.csv) · [JSON](json/saint-lucia/2027.json) |
 
 **Official sources (5):**
 
@@ -4690,6 +5045,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 31 | 17 | unverified | 2026-11-27 | [page](https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-pierre-and-miquelon/2026.csv) · [JSON](json/saint-pierre-and-miquelon/2026.json) |
+| National | 2027 | 12 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-pierre-and-miquelon/2027.csv) · [JSON](json/saint-pierre-and-miquelon/2027.json) |
 
 **Official sources (6):**
 
@@ -4706,9 +5062,10 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 24 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-vincent-and-the-grenadines/2026.csv) · [JSON](json/saint-vincent-and-the-grenadines/2026.json) |
+| National | 2026 | 28 | 5 | unverified | 2026-12-25 | [page](https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-vincent-and-the-grenadines/2026.csv) · [JSON](json/saint-vincent-and-the-grenadines/2026.json) |
+| National | 2027 | 24 | 4 | unverified | 2026-12-25 | [page](https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-vincent-and-the-grenadines/2027.csv) · [JSON](json/saint-vincent-and-the-grenadines/2027.json) |
 
-**Official sources (6):**
+**Official sources (8):**
 
 - [PAYE tax tables, code 245 ($25,000 standard deduction), effective January 1, 2024](https://ird.gov.vc/images/pdf/tax-tables-2024.pdf)
 - [Frequently asked questions](https://ird.gov.vc/index.php/faqs)
@@ -4716,6 +5073,8 @@ Currency XCD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Property tax rates](https://ird.gov.vc/index.php/rates/property-tax-rates)
 - [Standard deduction by year](https://ird.gov.vc/index.php/rates/standard-deduction)
 - [List of taxes: rates and due dates](https://ird.gov.vc/index.php/taxes)
+- [Employer's guide](https://www.nissvg.org/employers-guide/)
+- [Contribution rates](https://www.nissvg.org/rates/)
 
 ## Saint-Barthélemy
 
@@ -4724,6 +5083,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 35 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/saint-barthelemy/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-barthelemy/2026.csv) · [JSON](json/saint-barthelemy/2026.json) |
+| National | 2027 | 14 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/saint-barthelemy/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-barthelemy/2027.csv) · [JSON](json/saint-barthelemy/2027.json) |
 
 **Official sources (4):**
 
@@ -4739,6 +5099,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 49 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/saint-martin/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-martin/2026.csv) · [JSON](json/saint-martin/2026.json) |
+| National | 2027 | 47 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/saint-martin/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saint-martin/2027.csv) · [JSON](json/saint-martin/2027.json) |
 
 **Official sources (2):**
 
@@ -4752,6 +5113,7 @@ Currency WST · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 25 | 3 | verified | 2026-11-26 | [page](https://calcbloc.com/samoa/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/samoa/2026.csv) · [JSON](json/samoa/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/samoa/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/samoa/2027.csv) · [JSON](json/samoa/2027.json) |
 
 **Official sources (7):**
 
@@ -4770,6 +5132,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 18 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/san-marino/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/san-marino/2026.csv) · [JSON](json/san-marino/2026.json) |
+| National | 2027 | 16 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/san-marino/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/san-marino/2027.csv) · [JSON](json/san-marino/2027.json) |
 
 **Official sources (2):**
 
@@ -4783,8 +5146,9 @@ Currency SAR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 48 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/saudi-arabia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saudi-arabia/2026.csv) · [JSON](json/saudi-arabia/2026.json) |
+| National | 2027 | 33 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/saudi-arabia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/saudi-arabia/2027.csv) · [JSON](json/saudi-arabia/2027.json) |
 
-**Official sources (14):**
+**Official sources (15):**
 
 - [الدليل التعريفي للمشتركين الجدد بنظام التأمينات الاجتماعية الجديد 1445هـ (Guide for new contributors under the new Social Insurance Law 1445H: gradual increase of contribution rates)](https://awareness.gosi.gov.sa/pdf/Contributions.pdf)
 - [Unified Law for Extension of Insurance Coverage to GCC citizens](https://beta.gosi.gov.sa/en/insurance-protection)
@@ -4797,6 +5161,7 @@ Currency SAR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Guideline on Exempt Income from Income Tax (Issue 2, May 2026)](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-on-Exempt-Income-from-Income-Tax.pdf)
 - [Guideline on Imports and Exports under VAT Provision (Second Edition, May 2026)](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-on-Imports-and-Exports-under-VAT-Provision.pdf)
 - [Simplified Guideline for Income Tax (Second Version, May 2026)](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Simplified-Guideline-for-Income-Tax.pdf)
+- [ZATCA to Apply Domestic Minimum Top-Up Tax on MNEs with Annual Revenues of EUR 750M or More Starting January 1, 2027](https://zatca.gov.sa/en/MediaCenter/News/Pages/Domestic-Minimum-Top-Up-Tax-on-MNEs.aspx)
 - [Guidelines for Travelers: disclosure amounts](https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/disclosure-amounts.aspx)
 - [Luggage (travellers' customs exemptions)](https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/luggage.aspx)
 - [Goods Subject to Excise Tax](https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/excise-tax.aspx)
@@ -4861,6 +5226,7 @@ Currency SCR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 49 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/seychelles/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/seychelles/2026.csv) · [JSON](json/seychelles/2026.json) |
+| National | 2027 | 3 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/seychelles/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/seychelles/2027.csv) · [JSON](json/seychelles/2027.json) |
 
 **Official sources (5):**
 
@@ -4893,8 +5259,9 @@ Currency SGD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 302 | 1 | verified | 2026-11-22 | [page](https://calcbloc.com/singapore/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/singapore/2026.csv) · [JSON](json/singapore/2026.json) |
+| National | 2027 | 104 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/singapore/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/singapore/2027.csv) · [JSON](json/singapore/2027.json) |
 
-**Official sources (58):**
+**Official sources (60):**
 
 - [Singapore Customs: List of Dutiable Goods (PDF linked from the List of Dutiable Goods page, last updated 9 March 2026)](https://isomer-user-content.by.gov.sg/174/fcbe28a5-ec67-4fd9-85b1-e1ed4171d488/List%20Of%20Dutiable%20Goods.pdf)
 - [Land Transport Authority (OneMotoring): Tax structure for registering a car (last updated 30 October 2026)](https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/tax-structure.html)
@@ -4916,6 +5283,7 @@ Currency SGD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [IRAS: Consumers importing goods into Singapore (last updated 2 June 2026)](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/consumers-importing-goods-into-singapore)
 - [IRAS: GST on imported low-value goods (last updated 10 August 2026)](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/gst-on-imported-low-value-goods)
 - [IRAS: Do I need to register for GST? (last updated 5 November 2026)](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst)
+- [IRAS: Tax reliefs](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs)
 - [IRAS: CPF relief for employees](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees)
 - [IRAS: CPF relief for self-employed / employee who is also self-employed; CPF Board: voluntary top-up limit, Basic Healthcare Sum for 2026](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-relief-for-self-employed-employee-who-is-also-self-employed)
 - [IRAS: Earned Income Relief](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief)
@@ -4944,6 +5312,7 @@ Currency SGD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [IRAS: Treatment of income for non-resident professional (last updated 14 August 2026); Non-resident professional vs. Employee (last updated 11 August 2026)](https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-professional-(consultant-trainer-coach-etc-)/treatment-of-income-for-non-resident-professional)
 - [Ministry of Manpower: What is a contract of service; FAQ: How do I know if I am engaged under a contract of service or contract for service? (both last updated 29 December 2025)](https://www.mom.gov.sg/employment-practices/contract-of-service/what-is-a-contract-of-service)
 - [Ministry of Manpower: Platform workers (Platform Workers Act) (last updated 3 July 2026)](https://www.mom.gov.sg/employment-practices/platform-workers-act/platform-worker)
+- [Ministry of Manpower, press release of 3 March 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0303-partnering-businesses-and-workers-to-thrive-in-a-changed-world)
 - [Ministry of Manpower: EntrePass eligibility and key facts; Overseas Networks & Expertise Pass eligibility and key facts; EDB: Tech.Pass](https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility)
 - [Ministry of Manpower: S Pass quota and levy requirements (last updated 19 February 2026)](https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements)
 - [Ministry of Manpower: Construction sector: Work Permit requirements (last updated 21 October 2026), Quota and levy](https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/construction-sector-requirements)
@@ -4962,8 +5331,9 @@ Currency XCG · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 118 | 1 | verified | 2026-11-27 | [page](https://calcbloc.com/sint-maarten/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/sint-maarten/2026.csv) · [JSON](json/sint-maarten/2026.json) |
+| National | 2027 | 82 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/sint-maarten/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/sint-maarten/2027.csv) · [JSON](json/sint-maarten/2027.json) |
 
-**Official sources (22):**
+**Official sources (23):**
 
 - [Landsverordening betreffende de zegelbelasting (Sint Maarten)](https://lokaleregelgeving.overheid.nl/CVDR141922)
 - [Landsverordening tot heffing van een bijzonder invoerrecht op benzine (Sint Maarten)](https://lokaleregelgeving.overheid.nl/CVDR142521)
@@ -4986,6 +5356,7 @@ Currency XCG · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Loonbelastingtabellen Sint Maarten 2026 (Bijlage II, Regeling aanpassing inkomsten- en loonbelastingtabellen 2026)](https://www.sintmaartengov.org/Documents/Official%20Publications/AB%202026,%20no.%2011%20Bijlage%20II%20TABEL%20LOONBELASTING%202026.pdf)
 - [Minister Brug Announces Updated Minimum Hourly Wage Effective January 1 2026](https://www.sintmaartengov.org/news/Pages/Minister-Brug-Announces-Updated-Minimum-Hourly-Wage-Effective-January-1-2026.aspx)
 - [2026 AOV/AWW amounts](https://www.szv.sx/publicfiles/868/documents/2026%20SZV%20AOV%20AWW%20Amounts.pdf)
+- [2027 AOV/AWW amounts and wage limits (December 2026)](https://www.szv.sx/publicfiles/868/documents/Check-Lists/2027%20AOV-AWW%20Amounts%20&%20Wage%20Limits%20Web%20-%20Dec%202026.pdf)
 - [Wage Limits & Premiums (April 2024)](https://www.szv.sx/publicfiles/868/documents/Check-Lists/SZV%20-%20Wage%20Limits%20&%20Premium_2024_April.pdf)
 
 ## Slovakia
@@ -4995,14 +5366,18 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 198 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/slovakia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/slovakia/2026.csv) · [JSON](json/slovakia/2026.json) |
+| National | 2027 | 67 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/slovakia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/slovakia/2027.csv) · [JSON](json/slovakia/2027.json) |
 
-**Official sources (38):**
+**Official sources (51):**
 
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [Ministerstvo práce, sociálnych vecí a rodiny SR: Zmeny od 1. júla 2026 (social insurance); Social Insurance Act § 138 ods. 9 and 10](https://employment.gov.sk/sk/socialne-poistenie-dochodkovy-system/socialne-poistenie/najvyznamnejsie-zmeny-socialnom-poisteni/zmeny-od-1-jula-2026.html)
 - [EUR-Lex: Council Directive 2007/74/EC of 20 December 2007 on the exemption from value added tax and excise duty of goods imported by persons travelling from third countries](https://eur-lex.europa.eu/eli/dir/2007/74/oj/eng)
 - [EUR-Lex: Regulation (EU) 2018/1672 of 23 October 2018 on controls on cash entering or leaving the Union](https://eur-lex.europa.eu/eli/reg/2018/1672/oj/eng)
 - [EUR-Lex: Council Regulation (EU) 2026/382 of 11 February 2026 amending Regulation (EC) No 1186/2009 as regards the elimination of the threshold-based customs duty relief](https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng)
+- [EUR-Lex: Council Directive 2007/74/EC, art. 7](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
+- [EUR-Lex: Regulation (EU) 2018/1672, art. 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R1672)
+- [EUR-Lex: Council Regulation (EU) 2026/382, art. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0382)
 - [Finančná správa (podpora): Nezdaniteľná časť základu dane na daňovníka za rok 2026](https://podpora.financnasprava.sk/214187-Nezdanite%C4%BEn%C3%A1-%C4%8Das%C5%A5-z%C3%A1kladu-dane-na-da%C5%88ovn%C3%ADka-za-rok-2026)
 - [Finančná správa (podpora): Výpočet preddavkov na daň – sadzba dane; Slov-Lex: Zákon č. 595/2003 Z. z. o dani z príjmov (version in force 1 January to 30 December 2026), § 15 písm. a) prvý bod and § 52zzzj](https://podpora.financnasprava.sk/418585-V%C3%BDpo%C4%8Det-preddavkov-na-da%C5%88---sadzba-dane)
 - [Finančná správa (podpora): Daňový bonus na vyživované dieťa v roku 2026; Income Tax Act § 33](https://podpora.financnasprava.sk/549090-Da%C5%88ov%C3%BD-bonus-na-vy%C5%BEivovan%C3%A9-die%C5%A5a-v-roku-2026)
@@ -5010,16 +5385,23 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Slov-Lex: Zákon č. 145/1995 Z. z. o správnych poplatkoch, version in force from 1 November 2026, tariff item 11](https://static.slov-lex.sk/static/SK/ZZ/1995/145/20261101.html)
 - [Slov-Lex: Zákon č. 311/2001 Z. z. Zákonník práce (Labour Code), version in force from 1 September 2026, § 1](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20260901.html)
 - [Slov-Lex: Zákon č. 461/2003 Z. z. o sociálnom poistení (Social Insurance Act), version in force 1 September to 30 December 2026, § 130 to § 137](https://static.slov-lex.sk/static/SK/ZZ/2003/461/20260901.html)
+- [Slov-Lex: zákon č. 461/2003 Z. z. o sociálnom poistení, version in force 1 January to 31 December 2027, § 130](https://static.slov-lex.sk/static/SK/ZZ/2003/461/20270101.html)
 - [Slov-Lex: Zákon č. 595/2003 Z. z. o dani z príjmov (version in force 1 January to 30 December 2026), § 11 ods. 8 to 10](https://static.slov-lex.sk/static/SK/ZZ/2003/595/20260101.html)
+- [Slov-Lex: zákon č. 595/2003 Z. z. o dani z príjmov, version in force from 1 January 2027, § 15](https://static.slov-lex.sk/static/SK/ZZ/2003/595/20270101.html)
 - [Slov-Lex: Zákon č. 106/2004 Z. z. o spotrebnej dani z tabakových výrobkov, version in force from 13 May 2026, § 6](https://static.slov-lex.sk/static/SK/ZZ/2004/106/20260513.html)
+- [Slov-Lex: zákon č. 106/2004 Z. z. o spotrebnej dani z tabakových výrobkov, version from 1 February 2027](https://static.slov-lex.sk/static/SK/ZZ/2004/106/20270201.html)
 - [Slov-Lex: Zákon č. 222/2004 Z. z. o dani z pridanej hodnoty (VAT Act), version in force 1 January to 31 December 2026, § 4 ods. 1 and § 27](https://static.slov-lex.sk/static/SK/ZZ/2004/222/20260101.html)
+- [Slov-Lex: zákon č. 222/2004 Z. z. o dani z pridanej hodnoty, version in force from 1 January 2027, § 27](https://static.slov-lex.sk/static/SK/ZZ/2004/222/20270101.html)
 - [Slov-Lex: Zákon č. 43/2004 Z. z. o starobnom dôchodkovom sporení (Old-Age Pension Savings Act), version in force from 1 August 2026, § 22](https://static.slov-lex.sk/static/SK/ZZ/2004/43/20260801.html)
 - [Slov-Lex: Zákon č. 5/2004 Z. z. o službách zamestnanosti, version in force from 1 August 2026, §§ 63 and 65](https://static.slov-lex.sk/static/SK/ZZ/2004/5/20260801.html)
+- [Slov-Lex: Zákon č. 5/2004 Z. z. o službách zamestnanosti, version in force from 1 August 2026, §§ 63 and 65](https://static.slov-lex.sk/static/SK/ZZ/2004/5/20270101.html)
 - [Slov-Lex: Zákon č. 580/2004 Z. z. o zdravotnom poistení (Health Insurance Act), version in force 1 July to 30 December 2026, § 12 and § 38ezk; VšZP: Zmeny od 01. 01. 2026](https://static.slov-lex.sk/static/SK/ZZ/2004/580/20260701.html)
 - [Slov-Lex: Zákon č. 582/2004 Z. z. o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady, version in force from 1 September 2026, §§ 2, 8, 12 and 16](https://static.slov-lex.sk/static/SK/ZZ/2004/582/20260901.html)
+- [Slov-Lex: Zákon č. 582/2004 Z. z. o miestnych daniach ..., version in force from 1 September 2026](https://static.slov-lex.sk/static/SK/ZZ/2004/582/20270101.html)
 - [Slov-Lex: Zákon č. 98/2004 Z. z. o spotrebnej dani z minerálneho oleja, version in force from 1 January 2026, § 6](https://static.slov-lex.sk/static/SK/ZZ/2004/98/20260101.html)
 - [Slov-Lex: Zákon č. 82/2005 Z. z. o nelegálnej práci a nelegálnom zamestnávaní, version in force from 1 February 2025, § 2](https://static.slov-lex.sk/static/SK/ZZ/2005/82/20250201.html)
 - [Slov-Lex: Zákon č. 609/2007 Z. z. o spotrebnej dani z elektriny, uhlia a zemného plynu, version in force from 1 January 2026, §§ 6, 18 and 30](https://static.slov-lex.sk/static/SK/ZZ/2007/609/20260101.html)
+- [Slov-Lex: Zákon č. 609/2007 Z. z. o spotrebnej dani z elektriny, uhlia a zemného plynu, version in force from 1 January 2026](https://static.slov-lex.sk/static/SK/ZZ/2007/609/20270101.html)
 - [Slov-Lex: Zákon č. 563/2009 Z. z. o správe daní (daňový poriadok), version in force 1 September to 31 December 2026, § 2 písm. b) and footnote 1](https://static.slov-lex.sk/static/SK/ZZ/2009/563/20260901.html)
 - [Slov-Lex: Zákon č. 404/2011 Z. z. o pobyte cudzincov, version in force from 1 October 2026, § 15 and § 21](https://static.slov-lex.sk/static/SK/ZZ/2011/404/20261001.html)
 - [Slov-Lex: Zákon č. 530/2011 Z. z. o spotrebnej dani z alkoholických nápojov, version in force from 1 January 2026, § 6](https://static.slov-lex.sk/static/SK/ZZ/2011/530/20260101.html)
@@ -5031,9 +5413,12 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Slov-Lex: Zákon č. 507/2023 Z. z. o dorovnávacej dani, version in force from 31 December 2025 (first version in force from 31 December 2023)](https://static.slov-lex.sk/static/SK/ZZ/2023/507/20251231.html)
 - [Slov-Lex: Zákon č. 279/2024 Z. z. o dani z finančných transakcií, version in force from 1 January 2026, §§ 3 and 6](https://static.slov-lex.sk/static/SK/ZZ/2024/279/20260101.html)
 - [Slov-Lex: Oznámenie Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 245/2025 Z. z. o sume minimálnej mzdy na rok 2026 (published 26 September 2025)](https://static.slov-lex.sk/static/SK/ZZ/2025/245/20250926.html)
+- [Slov-Lex: opatrenie č. 155/2026 Z. z. o úprave súm životného minima](https://static.slov-lex.sk/static/SK/ZZ/2026/155/20260701.html)
 - [Slov-Lex: Oznámenie Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 232/2026 Z. z. o sume minimálnej mzdy na rok 2027 (published 23 September 2026)](https://static.slov-lex.sk/static/SK/ZZ/2026/232/20260923.html)
+- [Slov-Lex: oznámenie č. 232/2026 Z. z. o sume minimálnej mzdy na rok 2027](https://static.slov-lex.sk/static/SK/ZZ/2026/232/vyhlasene_znenie.html)
 - [European Commission, VAT One Stop Shop: Register for OSS (import scheme)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en)
 - [Finančná správa SR: Oslobodenie od cla, DPH a SPD](https://www.financnasprava.sk/sk/obcania/clo/oslobodenie-od-cla-dph-a-spd)
+- [VšZP: Zmeny od 01. 01. 2027](https://www.vszp.sk/platitelia/platenie-poistneho/oznamenia-zmeny/zmeny-od-01-01-2027/)
 - [Všeobecná zdravotná poisťovňa (VšZP): Zmeny od 01. 01. 2026, section 3 'Minimálne poistné a minimálny preddavok zamestnanca od 1. 1. 2026'](https://www.vszp.sk/platitelia/platenie-poistneho/oznamenia-zmeny/zmeny-od-01-01.2026/)
 - [Všeobecná zdravotná poisťovňa (VšZP): Samostatne zárobkovo činná osoba (table of assessment bases and advances for 2026); Health Insurance Act § 13 ods. 10 and § 38ezk](https://www.vszp.sk/platitelia/platenie-poistneho/samostatne-zarobkovo-cinna-osoba/)
 
@@ -5044,8 +5429,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 232 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/slovenia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/slovenia/2026.csv) · [JSON](json/slovenia/2026.json) |
+| National | 2027 | 52 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/slovenia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/slovenia/2027.csv) · [JSON](json/slovenia/2027.json) |
 
-**Official sources (47):**
+**Official sources (49):**
 
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [EUR-Lex: Council Directive 2007/74/EC on the exemption from value added tax and excise duty of goods imported by persons travelling from third countries, Articles 7 to 11](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0074)
@@ -5078,6 +5464,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [FURS: Obresti, dividende in dobiček iz kapitala](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Dohodek_iz_kapitala/Opis/Obresti_dividende_in_dobicek_iz_kapitala.doc)
 - [FURS: Dohodek iz drugega pogodbenega razmerja](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Dohodek_iz_zaposlitve/Opis/Drugo_pogodbeno_razmerje.docx)
 - [FURS (Finančna uprava RS): Obvestilo o lestvici za odmero dohodnine in olajšave za leto 2026 (dated 15. 12. 2025)](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Letna_odmera_dohodnine/Opis/Lestvica_za_leto_2026.docx)
+- [FURS: Obvestilo o lestvici za odmero dohodnine in olajšave za leto 2027, 24 December 2026 (Uradni list RS, št. 2623/26)](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Dohodnina/Letna_odmera_dohodnine/Opis/Lestvica_za_leto_2027.docx)
 - [FURS: Brošura: Mednarodna obdavčitev posameznikov](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Mednarodno_obdavcenje/Opis/Brosura_Mednarodna_obdavcitev_posameznikov.docx)
 - [FURS: Dividende, obresti in premoženjske pravice (international taxation guide; treaty rates on 1 January 2026)](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Mednarodno_obdavcenje/Opis/Dividende_obresti_in_premozenjske_pravice.docx)
 - [FURS: Obdavčitev tujcev z dovoljenjem za začasno prebivanje za digitalnega nomada po ZDoh-2 in mednarodnih pogodbah, podrobnejši opis (1. izdaja, januar 2026)](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Mednarodno_obdavcenje/Opis/Obdavcitev_tujcev_z_dovoljenjem_za_zacasno_prebivanje_za_digitalnega_nomada_po_ZDoh-2_in_mednarodnih_pogodbah.doc)
@@ -5085,6 +5472,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [FURS: Brošura o plačevanju prispevkov za socialno varnost, podrobnejši opis (16. izdaja, maj 2026), 2.2 Vrste in stopnje prispevkov](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Brosura_o_placevanju_prispevkov_za_socialno_varnost.doc)
 - [FURS: Obvezni zdravstveni prispevek - OZP (višina in usklajeni zneski OZP)](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Obvezni_zdravstveni_prispevek_-_OZP.docx)
 - [FURS: Obvestilo: Plačevanje pavšalnih prispevkov v letu 2026](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Pavsalni_prispevki_2026.docx)
+- [FURS: Obvestilo, Plačevanje pavšalnih prispevkov v letu 2027](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Opis/Pavsalni_prispevki_2027.docx)
 - [FURS: Prispevki za socialno varnost samozaposlenih - OKTOBER 2026 (Osnove za plačilo ter zneski prispevkov za socialno varnost, page updated 22. 10. 2026)](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Prispevki_za_socialno_varnost/Samozaposleni/SZ_10_2026.xlsx)
 - [FURS (Finančna uprava RS): Področja – the taxes, contributions, excise duties, environmental levies and customs it administers](https://www.fu.gov.si/podrocja/)
 - [GOV.SI (Ministry responsible for public administration): Taksna tarifa – priloga Zakona o upravnih taksah, linked from the 'Upravne takse' page (last changed 18 June 2026)](https://www.gov.si/assets/ministrstva/MNZJU/MJU/ZUP/Taksna-tarifa-priloga-Zakona-o-upravnih-taksah-v2.pdf)
@@ -5102,6 +5490,7 @@ Currency SBD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 33 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/solomon-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/solomon-islands/2026.csv) · [JSON](json/solomon-islands/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/solomon-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/solomon-islands/2027.csv) · [JSON](json/solomon-islands/2027.json) |
 
 **Official sources (5):**
 
@@ -5118,6 +5507,7 @@ Currency SOS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 34 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/somalia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/somalia/2026.csv) · [JSON](json/somalia/2026.json) |
+| National | 2027 | 31 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/somalia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/somalia/2027.csv) · [JSON](json/somalia/2027.json) |
 
 **Official sources (2):**
 
@@ -5174,9 +5564,10 @@ Currency KRW · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 234 | 1 | verified | 2026-11-21 | [page](https://calcbloc.com/south-korea/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/south-korea/2026.csv) · [JSON](json/south-korea/2026.json) |
+| National | 2026 | 279 | 1 | verified | 2026-11-21 | [page](https://calcbloc.com/south-korea/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/south-korea/2026.csv) · [JSON](json/south-korea/2026.json) |
+| National | 2027 | 220 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/south-korea/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/south-korea/2027.csv) · [JSON](json/south-korea/2027.json) |
 
-**Official sources (37):**
+**Official sources (50):**
 
 - [디지털노마드(워케이션) 비자 제도 안내 (2024.02.22)](https://immigration.go.kr/bbs/immigration/47/580178/artclView.do)
 - [월별 건강보험료액의 상한과 하한에 관한 고시 시행 2026. 1. 1. 보건복지부고시 제2025-222호, 2025. 12. 24.](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000270472)
@@ -5208,11 +5599,24 @@ Currency KRW · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [국민건강증진법 (National Health Promotion Act) 시행 2026. 4. 30.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285763)
 - [농어촌특별세법 (Special Tax for Rural Development Act) 시행 2026. 5. 12.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285905)
 - [노인장기요양보험법 시행령 (Long-Term Care Insurance Act Enforcement Decree) 시행 2026. 5. 12.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011)
+- [국민건강보험법 (National Health Insurance Act) 시행 2027. 1. 1. 법률 제21687호, 2026. 5. 26. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213)
 - [관세법 시행규칙 (Customs Act Enforcement Rules) 시행 2026. 7. 31.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288525)
 - [국민건강보험법 시행령 (NHI Act Enforcement Decree) 시행 2026. 10. 1.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701)
 - [교통ㆍ에너지ㆍ환경세법 시행령 (TEE Tax Enforcement Decree) 시행 2026. 9. 30.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290817)
 - [개별소비세법 시행령 (ICT Enforcement Decree) 시행 2026. 9. 30.](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290819)
 - [국민연금법 (National Pension Act) 시행 2026. 10. 20. incl. 부칙 <법률 제20903호, 2025. 4. 2.>](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347)
+- [개별소비세법 시행령 (ICT Enforcement Decree) 시행 2026. 11. 30. 대통령령 제36869호, 2026. 11. 30. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292039)
+- [교통ㆍ에너지ㆍ환경세법 시행령 (TEE Tax Enforcement Decree) 시행 2026. 11. 30. 대통령령 제36868호, 2026. 11. 30. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292197)
+- [부가가치세법 (Value-Added Tax Act) 시행 2027. 1. 1. 법률 제22149호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292755)
+- [농어촌특별세법 (Special Tax for Rural Development Act) 시행 2027. 1. 1. 법률 제22147호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292823)
+- [법인세법 (Corporate Tax Act) 시행 2027. 1. 1. 법률 제22148호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292825)
+- [상속세 및 증여세법 (Inheritance Tax and Gift Tax Act) 시행 2027. 1. 1. 법률 제22150호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292827)
+- [소득세법 (Income Tax Act) 시행 2027. 1. 1. 법률 제22151호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292829)
+- [조세특례제한법 (Restriction of Special Taxation Act) 시행 2027. 1. 1. 법률 제22152호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292831)
+- [주세법 (Liquor Tax Act) 시행 2027. 1. 1. 법률 제22152호, 2026. 12. 22. 타법개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292833)
+- [종합부동산세법 (Comprehensive Real Estate Holding Tax Act) 시행 2027. 1. 1. 법률 제22153호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292835)
+- [국제조세조정에 관한 법률 (Adjustment of International Taxes Act) 시행 2027. 1. 1. 법률 제22146호, 2026. 12. 22. 일부개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292985)
+- [국민건강보험법 시행령 (NHI Act Enforcement Decree) 시행 2026. 12. 24. 대통령령 제36968호, 2026. 12. 23. 타법개정](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=293043)
 - [연도별 최저임금 결정현황 (Minimum wage decisions by year)](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do)
 - [TV 수신료 분리징수 관련 보도자료 (2023. 7. 11.)](https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/33f56419478e90acef29f579d39c627c/9a9db098b587ee18b321c826f3707a49)
 
@@ -5256,8 +5660,9 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Gipuzkoa | 2026 | 64 | 4 | unverified | 2026-11-22 | [page](https://calcbloc.com/spain/tax-tables/2026/gipuzkoa?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/spain/2026/gi.csv) · [JSON](json/spain/2026/gi.json) |
 | Álava | 2026 | 67 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/spain/tax-tables/2026/alava?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/spain/2026/al.csv) · [JSON](json/spain/2026/al.json) |
 | Navarra | 2026 | 42 | 2 | unverified | 2026-11-22 | [page](https://calcbloc.com/spain/tax-tables/2026/navarra?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/spain/2026/nc.csv) · [JSON](json/spain/2026/nc.json) |
+| National | 2027 | 207 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/spain/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/spain/2027.csv) · [JSON](json/spain/2027.json) |
 
-**Official sources (69):**
+**Official sources (79):**
 
 - [European Commission: TARIC consultation (integrated tariff of the European Union)](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en)
 - [Norma Foral 6/2025 (Gipuzkoa), Presupuestos Generales 2026, BOG 31-12-2025: amendments to NF 3/2014 arts. 75, 77, 79, 83](https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/12/31/c2508886.pdf)
@@ -5269,6 +5674,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Agencia Tributaria: Contribuyentes en módulos, A quién se aplica, En el IRPF; Manual práctico de IVA 2026, Regímenes especiales simplificado y de la agricultura, ganadería y pesca; Ley 35/2006 artículo 31 and disposición transitoria trigésima segunda; Ley 37/1992 artículo 122](https://sede.agenciatributaria.gob.es/Sede/empresarios-individuales-profesionales/contribuyentes-modulos/quien-se-aplica/irpf.html)
 - [Agencia Tributaria: Franquicias: Tabaco, alcohol y otras mercancías (viajeros)](https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/franquicias-tabaco-alcohol-otras-mercancias.html)
 - [AEAT: Algoritmo de cálculo del tipo de retención 2026; Reglamento del IRPF arts. 80–87 (BOE-A-2007-6820)](https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf)
+- [AEAT: Algoritmo de cálculo del tipo de retención a cuenta del IRPF 2027](https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2027/ALGORITMO_2027.pdf)
 - [Ministerio de Hacienda, sede electrónica: Entidades Locales. Tipos de gravamen, índices y coeficientes (consulta por provincia y municipio)](https://sede.hacienda.gob.es/es-es/procedimientos/paginas/default?procAdminId=138)
 - [Norma Foral 11/2003, de 31 de marzo, del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados (Álava), artículo 43 (texto actualizado por la Diputación Foral de Álava; últimas modificaciones citadas: Decreto Normativo de Urgencia Fiscal 2/2026, de 14 de abril)](https://web.araba.eus/documents/d/araba/indice_norma-foral-itp-ajd-cas-2-pdf)
 - [Norma Foral 33/2013 (Álava) IRPF, art. 79, consolidated text published by the Diputación Foral de Álava](https://web.araba.eus/documents/d/araba/indice_norma-foral_irpf_cas-4-pdf)
@@ -5309,6 +5715,7 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha, artículos 19 y 21 (BOE, texto consolidado, última actualización publicada el 30/03/2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2014-1368)
 - [Decreto Legislativo 1/2014, de 6 de junio, texto refundido de las disposiciones legales de la Comunidad Autónoma de las Illes Balears en materia de tributos cedidos por el Estado, artículos 10 y 15 (BOE, texto consolidado, última actualización publicada el 13/06/2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925)
 - [Real Decreto Legislativo 2/2015, texto refundido de la Ley del Estatuto de los Trabajadores, artículos 1.1 y 8.1 y disposición adicional vigesimotercera (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430)
+- [Texto refundido de la Ley General de la Seguridad Social (BOE, texto consolidado, actualizado a 25/11/2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)
 - [Decreto Legislativo 2/2014, de 22 de octubre, texto refundido de las disposiciones legales del Principado de Asturias en materia de tributos cedidos por el Estado, artículos 26 y 34 (BOE, texto consolidado, última actualización publicada el 31/12/2025)](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945)
 - [Ley 2/2016 de las Illes Balears, del impuesto sobre estancias turísticas, artículo 13 (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175)
 - [Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de La Rioja en materia de impuestos propios y tributos cedidos, artículos 44 y 48 (BOE, texto consolidado, última actualización publicada el 29/10/2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750)
@@ -5318,13 +5725,21 @@ Currency EUR · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Ley 4/2020, de 15 de octubre, del Impuesto sobre Determinados Servicios Digitales, artículos 8 y 11 (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2020-12355)
 - [Ley 5/2020, de 15 de octubre, del Impuesto sobre las Transacciones Financieras, artículos 2 y 7 (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2020-12356)
 - [Ley 5/2021, de 20 de octubre, de Tributos Cedidos de la Comunidad Autónoma de Andalucía, artículos 41, 43 y 49 (BOE, texto consolidado, última actualización publicada el 31/12/2025)](https://www.boe.es/buscar/act.php?id=BOE-A-2021-17915)
+- [Real Decreto-ley 13/2022, disposición transitoria primera, tabla 2025 (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2022-12482)
+- [Ley 31/2022, artículo 122 (BOE); en vigor en 2027 por la DA 2ª del Real Decreto-ley 46/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128)
 - [Ley 38/2022, artículo 3 (Impuesto Temporal de Solidaridad de las Grandes Fortunas) (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2022-22684)
 - [Ley 7/2022, de residuos y suelos contaminados para una economía circular, artículos 11, 78 y 93 (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809)
 - [Ley 7/2024, de 20 de diciembre, por la que se establecen un Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud ... (BOE, texto consolidado)](https://www.boe.es/buscar/act.php?id=BOE-A-2024-26694)
 - [Decreto Legislativo 1/2024, de 12 de marzo, libro sexto del Código tributario de Catalunya (tributos cedidos), artículos 641-1 y 642-1 (BOE, texto consolidado, última actualización publicada el 22/05/2026)](https://www.boe.es/buscar/act.php?id=BOE-A-2024-6951)
+- [Real Decreto-ley 43/2026, de 24 de noviembre (BOE)](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24701)
 - [Decreto Foral Legislativo 129/1999, de 26 de abril, texto refundido de las disposiciones del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados (Navarra), artículos 8 y 22 (BOE, texto consolidado, última actualización publicada el 20/04/2026)](https://www.boe.es/buscar/act.php?id=BON-n-1999-90001)
 - [Decreto Foral Legislativo 4/2008, texto refundido de la Ley Foral del IRPF de Navarra (BOE consolidated text, last update published 20/04/2026), arts. 59.1 and 62](https://www.boe.es/buscar/act.php?id=BON-n-2008-90013)
 - [Decreto Legislativo 1/2025, de 13 de octubre, texto refundido de las normas legales de Canarias sobre el Impuesto General Indirecto Canario y el AIEM, artículo 32 (BOC, reproducido en BOE.es)](https://www.boe.es/buscar/doc.php?id=BOC-j-2025-90249)
+- [Ley 5/2026 de la Generalitat (BOE), disposición transitoria tercera](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19331)
+- [Real Decreto-ley 38/2026, de 17 de noviembre, artículos 5 y 6 (BOE; convalidado, BOE-A-2026-25021)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120)
+- [Real Decreto 1013/2026, salario mínimo interprofesional para 2027 (BOE)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189)
+- [Real Decreto-ley 46/2026, de 15 de diciembre (BOE)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373)
+- [Real Decreto-ley 49/2026, de 21 de diciembre, artículo 1 (BOE)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787)
 - [Orden PJC/297/2026, de 30 de marzo: normas de cotización a la Seguridad Social para 2026 (arts. 3, 4, 16, 17, 33)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7296)
 - [Norma Foral 18/1987, de 30 de diciembre, del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados (Gipuzkoa), artículo 11 (texto actualizado sin carácter oficial, últimas modificaciones citadas de 2016, Diputación Foral de Gipuzkoa)](https://www.gipuzkoa.eus/documents/2456431/2530214/NF%2B18-1987-2011-1.pdf/32b8a85c-4d4f-68b7-062b-7f4bf1d9fabf)
 - [Norma Foral 2/2014, de 17 de enero, del Impuesto sobre Sociedades del Territorio Histórico de Gipuzkoa (texto vigente a 31/12/2018, Diputación Foral de Gipuzkoa)](https://www.gipuzkoa.eus/documents/2456431/6152795/NF+2-2014+%282018-2%29.pdf/455bab18-3572-b107-d24c-199d86f7bfff)
@@ -5367,6 +5782,7 @@ Currency SRD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 29 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/suriname/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/suriname/2026.csv) · [JSON](json/suriname/2026.json) |
+| National | 2027 | 27 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/suriname/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/suriname/2027.csv) · [JSON](json/suriname/2027.json) |
 
 **Official sources (6):**
 
@@ -5405,8 +5821,9 @@ Currency SEK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Jämtland County | 2026 | 14 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/sweden/tax-tables/2026/jamtland?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/sweden/2026/z.csv) · [JSON](json/sweden/2026/z.json) |
 | Västerbotten County | 2026 | 21 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/sweden/tax-tables/2026/vasterbotten?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/sweden/2026/ac.csv) · [JSON](json/sweden/2026/ac.json) |
 | Norrbotten County | 2026 | 20 | 0 | verified | 2026-11-21 | [page](https://calcbloc.com/sweden/tax-tables/2026/norrbotten?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/sweden/2026/bd.csv) · [JSON](json/sweden/2026/bd.json) |
+| National | 2027 | 149 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/sweden/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/sweden/2027.csv) · [JSON](json/sweden/2027.json) |
 
-**Official sources (42):**
+**Official sources (45):**
 
 - [Sveriges riksdag: Svar på fråga 2019/20:819 Turistskatt och fråga 2019/20:833 Turistavgift (Finansministern, Fi2020/00306/S2 och Fi2020/00370/S2), 5 February 2020](https://data.riksdagen.se/dokument/H712819.html)
 - [SOU 2026:20 Belägg för broms? Åtgärder för starkare incitament till lägre kommunalskattesatser (Utredningen om incitament för lägre skattesatser i kommunsektorn), chapter 2 Den kommunala beskattningen](https://data.riksdagen.se/dokument/HEB320.html)
@@ -5424,8 +5841,10 @@ Currency SEK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Sveriges riksdag: Lag (1989:253) om allmänna helgdagar (ändrad t.o.m. SFS 2004:1320)](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/)
 - [Sveriges riksdag: Lag (2007:460) om skatt på trafikförsäkringspremie m.m., 1, 3 and 10 §§ (amended up to SFS 2011:1421)](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2007460-om-skatt-pa-trafikforsakringspremie_sfs-2007-460/)
 - [SCB (Statistics Sweden): Kommunalskatterna 2026, statistiknyhet 15 December 2025](https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/statistiknyhet/kommunalskatterna-2026/)
+- [SCB: Kommunalskatterna 2027 (statistiknyhet, 14 December 2026)](https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/statistiknyhet/kommunalskatterna-2027/)
 - [SCB (Statistics Sweden): Totala kommunala skattesatser 2026, kommunvis; Statistikdatabasen table OE0101 Kommunalskatter2000 (updated 15 December 2025)](https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/kommunalskatterna/pong/tabell-och-diagram/totala-kommunala-skattesatser-2026-kommunvis/)
 - [Skatteverket: Teknisk beskrivning för skattetabeller 2026, SKV 433 utgåva 36 (dated 2025-12-10), section 6.1 Grundavdrag; Belopp och procent – inkomstår 2026 (Grundavdrag)](https://www.skatteverket.se/download/18.1522bf3f19aea8075ba55c/1766385913260/teknisk-beskrivning-skv-433-2026-utgava-36.pdf)
+- [Skatteverket: Teknisk beskrivning för skattetabeller 2027, SKV 433 utgåva 37 (dated 2026-12-14), section 6.1 Grundavdrag; Belopp och procent – inkomstår 2027 (Grundavdrag)](https://www.skatteverket.se/download/18.57256371a2661eba5b44a/1797273848289/teknisk-beskrivning-skv-433-2027-utgava-37.pdf)
 - [Skatteverket: Skatteavdrag med 30 procent](https://www.skatteverket.se/foretag/arbetsgivare/arbetsgivaravgifterochskatteavdrag/skatteavdrag/skatteavdragmed30procent.4.5c1163881590be297b511bc9.html)
 - [Skatteverket: Egenavgifter och särskild löneskatt (Nedsättning av egenavgifter och allmän löneavgift)](https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/enskildnaringsverksamhet/egenavgifterochsarskildloneskatt.4.361dc8c15312eff6fd1f678.html)
 - [Skatteverket: F-skatt och FA-skatt](https://www.skatteverket.se/foretag/drivaforetag/startaochregistrera/fochfaskatt.4.58d555751259e4d661680006355.html)
@@ -5442,6 +5861,7 @@ Currency SEK · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Skatteverket: Fastighetsavgift och fastighetsskatt](https://www.skatteverket.se/privat/fastigheterochbostad/fastighetsavgiftochfastighetsskatt.4.69ef368911e1304a625800013531.html)
 - [Skatteverket: Hyra ut privatbostad – bostadsrätt, småhus och hyresrätt](https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/hyrautprivatbostadbostadsrattsmahusochhyresratt.4.233f91f71260075abe8800033479.html)
 - [Skatteverket: Belopp och procent – inkomstår 2026 (Skiktgräns; Statlig inkomstskatt, fysiska personer; Brytpunkt)](https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.4.1522bf3f19aea8075ba21.html)
+- [Skatteverket: Belopp och procent – inkomstår 2027 (Prisbasbelopp; Inkomstbasbelopp)](https://www.skatteverket.se/privat/skatter/beloppochprocent/2027)
 - [SCB (Statistics Sweden): Statistikdatabasen table OE0101 BegrochKyrkoavg2000, Begravningsavgift samt kyrkoavgift till Svenska kyrkan, i procent av beskattningsbar förvärvsinkomst efter region (updated 15 December 2025)](https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0101/BegrochKyrkoavg2000/)
 - [Transportstyrelsen: Skattens storlek (fordonsskatt)](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/fordonsskatt/skattens-storlek/)
 - [Tullverket: Buying alcohol when travelling (last updated 2026-11-18)](https://www.tullverket.se/en/startpage/private/travelling/bringinggoodswhentravelling/buyingalcoholwhentravelling.4.311bf4f016e69d6ea0d5e0.html)
@@ -5484,8 +5904,9 @@ Currency CHF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Neuchâtel | 2026 | 53 | 2 | unverified | 2026-11-22 | [page](https://calcbloc.com/switzerland/tax-tables/2026/neuchatel?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/switzerland/2026/ne.csv) · [JSON](json/switzerland/2026/ne.json) |
 | Geneva | 2026 | 47 | 2 | unverified | 2026-11-22 | [page](https://calcbloc.com/switzerland/tax-tables/2026/geneva?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/switzerland/2026/ge.csv) · [JSON](json/switzerland/2026/ge.json) |
 | Jura | 2026 | 39 | 2 | unverified | 2026-11-22 | [page](https://calcbloc.com/switzerland/tax-tables/2026/jura?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/switzerland/2026/ju.csv) · [JSON](json/switzerland/2026/ju.json) |
+| National | 2027 | 195 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/switzerland/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/switzerland/2027.csv) · [JSON](json/switzerland/2027.json) |
 
-**Official sources (79):**
+**Official sources (85):**
 
 - [Appenzell Innerrhoden Steuergesetz (StG, GS 640.000), Stand 1. Januar 2024, Art. 112-115](https://ai.clex.ch/app/de/texts_of_law/640.000)
 - [Appenzell Ausserrhoden Steuergesetz (bGS 621.11), Stand 1. Januar 2025, Art. 238](https://ar.clex.ch/app/de/texts_of_law/621.11)
@@ -5503,6 +5924,7 @@ Currency CHF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Repubblica e Cantone Ticino, Gran Consiglio: Rapporto 8163 R (30 marzo 2026) on the cantonal minimum wage law](https://m4.ti.ch/fileadmin/POTERI/GC/allegati/rapporti/29926_8163%20R.pdf)
 - [Luzern Gesetz über die Handänderungssteuer (HStG, SRL 645), Stand 1. Januar 2025](https://srl.lu.ch/app/de/texts_of_law/645)
 - [Der Bundesrat: Bundesrat setzt Abschaffung des Eigenmietwerts auf 2029 in Kraft (press release, 1 April 2026); ESTV/SSK Dossier Steuerinformationen: Besteuerung der Eigenmietwerte (2026)](https://www.admin.ch/de/newnsb/yGTqBPowRqyVh0zPokW-q)
+- [Informationsstelle AHV/IV: Merkblatt 1.2027 Änderungen auf 1. Januar 2027 bei Beiträgen und Leistungen](https://www.ahv-iv.ch/p/1.2027.d)
 - [Informationsstelle AHV/IV: Merkblatt 2.01 Lohnbeiträge an die AHV, die IV und die EO (Stand am 1. Januar 2026); BSV: Übersicht über die schweizerische soziale Sicherheit (Stand 1.1.2026)](https://www.ahv-iv.ch/p/2.01.d)
 - [Informationsstelle AHV/IV: Merkblatt 2.02 Beiträge der Selbstständigerwerbenden an die AHV, die IV und die EO (Stand am 1. Januar 2026)](https://www.ahv-iv.ch/p/2.02.d)
 - [Informationsstelle AHV/IV: Merkblatt 2.07 Vereinfachtes Abrechnungsverfahren für Arbeitgebende (Stand am 1. Januar 2026); DBG Art. 37a](https://www.ahv-iv.ch/p/2.07.d)
@@ -5515,11 +5937,15 @@ Currency CHF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [BAZG: Mehrwertsteuer: Wertfreigrenze 150 Franken](https://www.bazg.admin.ch/de/wertfreigrenze-mehrwertsteuer-einreise-150-franken)
 - [Bern Handänderungssteuergesetz (HStG, BSG 215.326.2), Stand 01.04.2023](https://www.belex.sites.be.ch/app/de/texts_of_law/215.326.2)
 - [Kanton Basel-Stadt, Amt für Wirtschaft und Arbeit: Häufige Fragen zum Kantonalen Mindestlohn (FAQ) (Inhalt aktualisiert 13.08.2026)](https://www.bs.ch/wsu/awa/arbeitsbeziehungen/loehne/mindestlohn/haeufige-fragen-zum-kantonalen-mindestlohn-faq)
+- [BSV: Wichtige Masszahlen im Bereich der beruflichen Vorsorge 2026-2027](https://www.bsv.admin.ch/dam/de/sd-web/GZplHByBJoFc/Internet_Masszahlenarticles_26_27_d.pdf)
 - [BSV: Übersicht über die schweizerische soziale Sicherheit (Stand 1.1.2026), Finanzierung: Unfälle und Berufskrankheiten; UVV Art. 22 (Stand 1. Januar 2026)](https://www.bsv.admin.ch/dam/de/sd-web/pOeFN0JP-S5E/uebersicht-schweizerische-soziale-sicherheit.pdf)
 - [BSV: Beträge gültig ab dem 1. Januar 2026 (Datum 06.11.2025); BSV: Wichtige Masszahlen im Bereich der beruflichen Vorsorge (2025/2026 column)](https://www.bsv.admin.ch/dam/de/sd-web/sAgdISSXenMT/d_Betr%C3%A4ge%202026.pdf)
+- [BSV: Altersvorsorge der beruflichen Vorsorge (page with the 2027 amounts)](https://www.bsv.admin.ch/de/altersvorsorge-beruflichen-vorsorge)
+- [ElCom: Leicht sinkende Strompreise 2027 (8 September 2026)](https://www.elcom.admin.ch/de/newnsb/1miE201yRzoA)
 - [ElCom: Leicht sinkende Strompreise 2026 (media release on the 2026 electricity tariffs)](https://www.elcom.admin.ch/de/newnsb/8nuE_fvwnfqCu8OHNOwKu)
 - [ESTV: Steuerfüsse der Kantonshauptorte 1995 - 2026 der juristischen Personen (XLSX, sheet JP 2026)](https://www.estv.admin.ch/dam/de/sd-web/4oSgyA16UbBY/steuerfuesse-jp-1995-2026.xlsx)
 - [ESTV: Steuerfüsse der Kantonshauptorte 1995 - 2026 der natürlichen Personen (XLSX, sheet NP 2026; updated 14 September 2026)](https://www.estv.admin.ch/dam/de/sd-web/FZNWlk7WvHJA/steuerfuesse-np-1995-2026.xlsx)
+- [ESTV Rundschreiben 2-220-D-2026-d (22 September 2026): Ausgleich der Folgen der kalten Progression sowie Zinssätze bei der direkten Bundessteuer für das Steuerjahr 2027, Beilage 'Tarif 2027 (Art. 36 DBG)'](https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf)
 - [ESTV Rundschreiben 2-215-D-2025-d (11 September 2025): Ausgleich der Folgen der kalten Progression sowie Zinssätze bei der direkten Bundessteuer für das Steuerjahr 2026, Beilage 'Tarif 2026 (Art. 36 DBG)'](https://www.estv.admin.ch/dam/de/sd-web/vFK3ntWLQ4s4/2-215-D-2025-d.pdf)
 - [ESTV: Ergänzungssteuer; ESTV/SSK Dossier Steuerinformationen: Besteuerung der juristischen Personen (Stand der Gesetzgebung: 1. Januar 2026, April 2026); Verordnung über die Mindestbesteuerung grosser Unternehmensgruppen (MindStV) vom 22. Dezember 2023](https://www.estv.admin.ch/de/ergaenzungssteuer)
 - [ESTV: Schweizer Mehrwertsteuersätze (updated 5 Nov 2026); ESTV: MWST-Steuerpflicht (updated 5 Nov 2026)](https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz)
@@ -5566,6 +5992,7 @@ Currency CHF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [SEM: FAQ Work (non-EU/EFTA nationals) (last modification 05.07.2026)](https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html)
 - [SEM: FAQ EU/EFTA citizens in Switzerland (last modification 06.07.2026)](https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html)
 - [Etat de Vaud, Administration cantonale des impôts: Transferts immobiliers, droit de mutation (LMSD)](https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-societes/les-impots/transferts-immobiliers)
+- [Kanton Zürich: Aktuelle Gemeinde-Steuerfüsse](https://www.zh.ch/de/steuern-finanzen/steuern/steuerstatistiken/aktuelle-gemeinde-steuerfuesse.html)
 
 ## Taiwan
 
@@ -5573,12 +6000,14 @@ Currency TWD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 100 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/taiwan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/taiwan/2026.csv) · [JSON](json/taiwan/2026.json) |
+| National | 2026 | 165 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/taiwan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/taiwan/2026.csv) · [JSON](json/taiwan/2026.json) |
+| National | 2027 | 95 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/taiwan/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/taiwan/2027.csv) · [JSON](json/taiwan/2027.json) |
 
-**Official sources (20):**
+**Official sources (31):**
 
 - [財政部公告：公告115年度綜合所得稅免稅額、標準扣除額、薪資所得特別扣除額、身心障礙特別扣除額、課稅級距及計算退職所得定額免稅之金額 (2026 exemption, deductions and brackets)](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031224/ch04/type3/gov30/num12/Eg.pdf)
 - [財政部公告：公告115年發生之繼承或贈與案件，應適用遺產及贈與稅法第12條之1第1項各款所列之金額 (2026 estate and gift tax amounts)](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031225/ch04/type3/gov30/num11/Eg.pdf)
+- [衛生福利部公告：預告修正「全民健康保險投保金額分級表」(with the table in force in 2026)](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch08/type3/gov70/num34/Eg.pdf)
 - [房屋稅條例 (House Tax Act, as amended 2024-01-03)](https://law-out.mof.gov.tw/EngLawContent.aspx?id=20657&lan=C)
 - [外國特定專業人才減免所得稅辦法 (Regulations on income tax relief for foreign special professionals, 2026-03-02)](https://law-out.mof.gov.tw/EngLawContent.aspx?id=20809&lan=C)
 - [菸酒稅法 (Tobacco and Alcohol Tax Act, as amended 2025-01)](https://law-out.mof.gov.tw/LawContent.aspx?id=FL005920)
@@ -5591,12 +6020,22 @@ Currency TWD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [入境旅客攜帶行李物品報驗稅放辦法 (Regulations on inbound passengers' baggage, as amended 2026-01-30)](https://law-out.mof.gov.tw/LawContent.aspx?id=FL006260)
 - [勞工退休金 (Labour pension: overview and FAQ)](https://www.bli.gov.tw/0000007.html)
 - [保險費費率及負擔比例 (Labour insurance premium rate and shares)](https://www.bli.gov.tw/0005478.html)
+- [積欠工資墊償基金提繳及墊償管理辦法](https://www.bli.gov.tw/0005613.html)
+- [自116年1月1日起，勞工保險費率依法調整為13%(含就業保險費率1%)](https://www.bli.gov.tw/0110278.html)
 - [保險費負擔比例一覽表 (Premium share table)](https://www.bli.gov.tw/Files/11372)
+- [勞工職業災害保險適用行業別及費率表 (自114年1月1日起施行)](https://www.bli.gov.tw/Files/24759)
 - [勞工保險投保薪資分級表 (115年1月1日起適用) (Labour insurance insured salary grades from 2026-01-01)](https://www.bli.gov.tw/Files/25661)
+- [勞工職業災害保險投保薪資分級表 (自115年1月1日施行)](https://www.bli.gov.tw/Files/25664)
+- [就業保險保險費被保險人與投保單位分擔金額表 (自115年1月1日起適用)](https://www.bli.gov.tw/Files/25690)
 - [勞工退休金月提繳分級表 (115年1月1日生效) (Labour pension monthly contribution wage grades from 2026-01-01)](https://www.bli.gov.tw/Files/25709)
 - [勞工保險投保薪資分級表 (116年1月1日起適用) (Labour insurance insured salary grades from 2027-01-01)](https://www.bli.gov.tw/Files/26684)
+- [勞工退休金月提繳分級表 (116年1月1日生效) (Labour pension contribution wage grades from 1 January 2027)](https://www.bli.gov.tw/Files/26719)
 - [營業稅節稅手冊：課稅方式 (Business tax handbook: tax calculation table)](https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/business-tax/6opmkDW)
 - [行政院核定自116年1月起調升最低工資 (Executive Yuan approves the minimum wage rise from January 2027)](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f64a5c43-ba27-48fe-8827-150818b8b1b7)
+- [全民健康保險 (國情簡介：衛生醫療保健)](https://www.ey.gov.tw/state/A01F61B9E9A9758D/a8110473-da2f-4c3f-84da-aeebbd92aab9)
+- [116年度綜合所得稅及所得基本稅額相關免稅額、扣除額及課稅級距金額一覽表 (2027 income tax amounts)](https://www.mof.gov.tw/download/0ee171de292b4237845ccddfdfd7d7ea)
+- [116年發生之繼承或贈與案件適用免稅額、不計入遺產總額之金額、各項扣除額及課稅級距金額一覽表 (2027 estate and gift tax amounts)](https://www.mof.gov.tw/download/38d2cb6cc0ce4bc09db7ca65f18780bd)
+- [衛生福利部全民健康保險會第7屆115年第1次委員會議議事錄](https://www.mohw.gov.tw/dl-98958-6755418d-3a63-4df7-bf22-b305fdd5af51.html)
 
 ## Tajikistan
 
@@ -5617,6 +6056,7 @@ Currency TZS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 70 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/tanzania/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/tanzania/2026.csv) · [JSON](json/tanzania/2026.json) |
+| National | 2027 | 62 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/tanzania/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/tanzania/2027.csv) · [JSON](json/tanzania/2027.json) |
 
 **Official sources (18):**
 
@@ -5646,8 +6086,9 @@ Currency THB · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 72 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/thailand/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/thailand/2026.csv) · [JSON](json/thailand/2026.json) |
+| National | 2027 | 58 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/thailand/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/thailand/2027.csv) · [JSON](json/thailand/2027.json) |
 
-**Official sources (15):**
+**Official sources (22):**
 
 - [Departing from Thailand: foreign and Thai currency](http://en.customs.go.th/cont_strc_simple.php?lang=en&left_menu=&current_id=14232832404e505f47)
 - [Duty free allowance](http://en.customs.go.th/content.php?ini_content=allowance&lang=en&left_menu=menu_allowance)
@@ -5656,6 +6097,10 @@ Currency THB · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [ค่าธรรมเนียม ภาษี และอากร (land registration fees, taxes and duties)](https://www.dol.go.th/dol-services/public-service-manual/land-registration/fees-taxes-duties/)
 - [พระราชกฤษฎีกากำหนดอัตราภาษีที่ดินและสิ่งปลูกสร้าง พ.ศ. 2564 (Royal Decree on land and building tax rates, Royal Gazette vol. 138 part 84 A, 13 December 2021)](https://www.fpo.go.th/main/getattachment/General-information-public-service/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%84%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%B9%E0%B9%89/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87/%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%99%E0%B8%9A-2-%E0%B8%9E-%E0%B8%A3-%E0%B8%8E-2564.PDF.aspx?lang=th-TH)
 - [Notification of the Wage Committee on Minimum Wage Rate (No. 14), unofficial English translation](https://www.mol.go.th/wp-content/uploads/sites/2/2025/08/%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-14-_1_-1.pdf)
+- [พระราชกฤษฎีกา ฉบับที่ 11 พ.ศ. 2502 (Royal Decree No. 11, standard expense deductions), as amended](https://www.rd.go.th/2375.html)
+- [กฎกระทรวง ฉบับที่ 126 พ.ศ. 2509 (Ministerial Regulation No. 126, exempt income), as amended](https://www.rd.go.th/2502.html)
+- [ประมวลรัษฎากร ภาษีเงินได้ (Revenue Code, income tax on individuals)](https://www.rd.go.th/5937.html)
+- [บัญชีอัตราภาษีเงินได้ (Revenue Code, income tax rate schedule)](https://www.rd.go.th/5938.html)
 - [Stamp Duty (English site)](https://www.rd.go.th/english/21986.html)
 - [Value Added Tax (English site)](https://www.rd.go.th/english/6043.html)
 - [Corporate Income Tax (English site)](https://www.rd.go.th/english/6044.html)
@@ -5663,7 +6108,10 @@ Currency THB · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Guide to Personal Income Tax Return 2024 (PND 91), English](https://www.rd.go.th/fileadmin/download/english_form/2024/GUIDE_91_67_Complete.pdf)
 - [ภ.ง.ด.90 วิธีกรอกแบบแสดงรายการภาษีเงินได้บุคคลธรรมดา ปีภาษี 2568 (instructions for the PND 90 personal income tax return, tax year 2025)](https://www.rd.go.th/fileadmin/tax_pdf/pit/2568/Ins90_241268.pdf)
 - [Inheritance Tax Act B.E. 2558 (2015), English translation](https://www.rd.go.th/fileadmin/user_upload/kormor/eng/ITA_Kung_Proofed.pdf)
+- [พระราชกฤษฎีกา ว่าด้วยการลดอัตราภาษีมูลค่าเพิ่ม (ฉบับที่ 807) พ.ศ. 2569 (Royal Decree No. 807 on the VAT rate reduction)](https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/dc807.pdf)
 - [สรุปมติการประชุมคณะกรรมการประกันสังคม (ชุดที่ 14) ครั้งที่ 27/2568 (Social Security Board resolutions, meeting 27/2568, 9 December 2025)](https://www.sso.go.th/wpr/Upload/sso/2026-01-078483.pdf)
+- [กฎกระทรวง กำหนดค่าจ้างขั้นต่ำและขั้นสูงที่ใช้เป็นฐานในการคำนวณเงินสมทบของผู้ประกันตนตามมาตรา 33 พ.ศ. 2568 (Ministerial Regulation on minimum and maximum wages for section 33 contributions)](https://www.sso.go.th/wpr/download/download_by_pool_file/47755)
+- [ผู้ประกันตนโดยสมัครใจ มาตรา 39 (voluntary insured persons, section 39)](https://www.sso.go.th/wpr/main/service/%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1_detail_detail_1_125_697/237_237)
 
 ## The Gambia
 
@@ -5742,8 +6190,9 @@ Currency TTD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 22 | 1 | verified | 2026-11-26 | [page](https://calcbloc.com/trinidad-and-tobago/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/trinidad-and-tobago/2026.csv) · [JSON](json/trinidad-and-tobago/2026.json) |
+| National | 2027 | 8 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/trinidad-and-tobago/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/trinidad-and-tobago/2027.csv) · [JSON](json/trinidad-and-tobago/2027.json) |
 
-**Official sources (6):**
+**Official sources (7):**
 
 - [Value Added Tax (VAT)](https://www.ird.gov.tt/VAT)
 - [Corporations: Corporation Tax, Business Levy, Green Fund Levy, PAYE and Health Surcharge](https://www.ird.gov.tt/corporations)
@@ -5751,6 +6200,7 @@ Currency TTD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Self-Employed Individuals / Sole Traders](https://www.ird.gov.tt/self-employed-sole-trader)
 - [Small Business Person](https://www.ird.gov.tt/small-business-person)
 - [Earnings classes and contributions from 5 January 2026 (contribution rate 16.2%)](https://www.nibtt.net/Contribution_Rates/NISContributions_20260105.pdf)
+- [Finance Act, 2025 (Act No. 14 of 2025), Table A11](https://www.ttparliament.org/wp-content/uploads/2025/12/a2025-14.pdf)
 
 ## Tunisia
 
@@ -5759,6 +6209,7 @@ Currency TND · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 54 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/tunisia/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/tunisia/2026.csv) · [JSON](json/tunisia/2026.json) |
+| National | 2027 | 50 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/tunisia/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/tunisia/2027.csv) · [JSON](json/tunisia/2027.json) |
 
 **Official sources (5):**
 
@@ -5835,6 +6286,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 16 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/turks-and-caicos-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/turks-and-caicos-islands/2026.csv) · [JSON](json/turks-and-caicos-islands/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/turks-and-caicos-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/turks-and-caicos-islands/2027.csv) · [JSON](json/turks-and-caicos-islands/2027.json) |
 
 **Official sources (6):**
 
@@ -5852,6 +6304,7 @@ Currency AUD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 27 | 1 | verified | 2026-11-27 | [page](https://calcbloc.com/tuvalu/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/tuvalu/2026.csv) · [JSON](json/tuvalu/2026.json) |
+| National | 2027 | 26 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/tuvalu/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/tuvalu/2027.csv) · [JSON](json/tuvalu/2027.json) |
 
 **Official sources (7):**
 
@@ -6064,12 +6517,12 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Georgia | 2026 | 35 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/georgia?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ga.csv) · [JSON](json/us/2026/ga.json) |
 | Hawaii | 2026 | 64 | 5 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/hawaii?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/hi.csv) · [JSON](json/us/2026/hi.json) |
 | Idaho | 2026 | 26 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/idaho?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/id.csv) · [JSON](json/us/2026/id.json) |
-| Illinois | 2026 | 31 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/illinois?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/il.csv) · [JSON](json/us/2026/il.json) |
+| Illinois | 2026 | 30 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/illinois?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/il.csv) · [JSON](json/us/2026/il.json) |
 | Indiana | 2026 | 114 | 6 | unverified | 2026-11-21 | [page](https://calcbloc.com/us/tax-tables/2026/indiana?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/in.csv) · [JSON](json/us/2026/in.json) |
 | Iowa | 2026 | 35 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/iowa?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ia.csv) · [JSON](json/us/2026/ia.json) |
 | Kansas | 2026 | 34 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/kansas?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ks.csv) · [JSON](json/us/2026/ks.json) |
 | Kentucky | 2026 | 38 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/kentucky?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ky.csv) · [JSON](json/us/2026/ky.json) |
-| Louisiana | 2026 | 25 | 6 | unverified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/louisiana?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/la.csv) · [JSON](json/us/2026/la.json) |
+| Louisiana | 2026 | 24 | 4 | unverified | 2026-12-25 | [page](https://calcbloc.com/us/tax-tables/2026/louisiana?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/la.csv) · [JSON](json/us/2026/la.json) |
 | Maine | 2026 | 46 | 1 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/maine?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/me.csv) · [JSON](json/us/2026/me.json) |
 | Maryland | 2026 | 87 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/maryland?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/md.csv) · [JSON](json/us/2026/md.json) |
 | Massachusetts | 2026 | 31 | 13 | unverified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/massachusetts?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ma.csv) · [JSON](json/us/2026/ma.json) |
@@ -6086,7 +6539,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | New York | 2026 | 75 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/new-york?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ny.csv) · [JSON](json/us/2026/ny.json) |
 | North Carolina | 2026 | 33 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/north-carolina?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/nc.csv) · [JSON](json/us/2026/nc.json) |
 | North Dakota | 2026 | 35 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/north-dakota?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/nd.csv) · [JSON](json/us/2026/nd.json) |
-| Ohio | 2026 | 66 | 2 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/ohio?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/oh.csv) · [JSON](json/us/2026/oh.json) |
+| Ohio | 2026 | 67 | 2 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/ohio?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/oh.csv) · [JSON](json/us/2026/oh.json) |
 | Oklahoma | 2026 | 38 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/oklahoma?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/ok.csv) · [JSON](json/us/2026/ok.json) |
 | Oregon | 2026 | 51 | 2 | unverified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/oregon?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/or.csv) · [JSON](json/us/2026/or.json) |
 | Pennsylvania | 2026 | 53 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/pennsylvania?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/pa.csv) · [JSON](json/us/2026/pa.json) |
@@ -6102,8 +6555,9 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | West Virginia | 2026 | 36 | 1 | unverified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/west-virginia?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/wv.csv) · [JSON](json/us/2026/wv.json) |
 | Wisconsin | 2026 | 41 | 7 | unverified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/wisconsin?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/wi.csv) · [JSON](json/us/2026/wi.json) |
 | Wyoming | 2026 | 18 | 0 | verified | 2026-11-22 | [page](https://calcbloc.com/us/tax-tables/2026/wyoming?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2026/wy.csv) · [JSON](json/us/2026/wy.json) |
+| National | 2027 | 82 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/us/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us/2027.csv) · [JSON](json/us/2027.json) |
 
-**Official sources (732):**
+**Official sources (739):**
 
 - [City of Gadsden business registration form (Revenue Department), footnote on occupation tax](http://www.cityofgadsden.com/DocumentCenter/View/752)
 - [Florida Statutes section 210.02: Cigarette tax imposed](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.02.html)
@@ -6274,6 +6728,7 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Revenue and Taxation Code section 6359 (food products)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359)
 - [Revenue and Taxation Code section 6369 (prescription medicines)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6369)
 - [California Constitution, Article XIII A (Proposition 13), California Legislative Information](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XIII%20A)
+- [Louisiana Revised Statutes 47:301](https://legis.la.gov/Legis/Law.aspx?d=101815)
 - [Louisiana Legislature: bill digest on the homestead exemption (legis.la.gov document)](https://legis.la.gov/Legis/ViewDocument.aspx?d=1117928)
 - [Louisiana Legislature: Constitution Art. VII, Sec. 2.3 (Power to tax; limitation; sale or transfer of immovable property)](https://legis.la.gov/legis/LawPrint.aspx?d=765125)
 - [Maine Revised Statutes, Title 36, §5200: Imposition and rate of tax](https://legislature.maine.gov/statutes/36/title36sec5200.html)
@@ -6345,7 +6800,6 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Connecticut Office of Policy and Management: What is OPM's role in property taxes and refunds? (March 31, 2026)](https://portal.ct.gov/opm/knowledge-base/articles/general-services/what-is-opms-role-in-property-taxes-and-refunds)
 - [Utah State Tax Commission: Property Tax Division](https://propertytax.utah.gov/)
 - [New Mexico Taxation and Revenue, FYI-104 (Rev. 11/2025): New Mexico Withholding Tax, for wages paid on or after January 1, 2026](https://realfile.tax.newmexico.gov/FYI-104%202026.pdf)
-- [Announcements: Louisiana Sales and Use Tax Commission for Remote Sellers](https://remotesellers.louisiana.gov/Announcement)
 - [Delaware Division of Revenue: First-Time Home Buyer Tax Credit](https://revenue.delaware.gov/RTT/FHB_credit.shtml)
 - [Delaware Division of Revenue: Corporate Income Tax](https://revenue.delaware.gov/business-tax-forms/corporate-income-tax/)
 - [Exemption Certificates](https://revenue.delaware.gov/business-tax-forms/exemption-certificates/)
@@ -6558,10 +7012,13 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [31 CFR 1010.340, Reports of transportation of currency or monetary instruments (FinCEN, eCFR)](https://www.ecfr.gov/current/title-31/section-1010.340)
 - [CBP interim final rule: Indefinite Suspension of the De Minimis Exemption for Merchandise Arriving Through All Modes Other Than the International Postal Network (91 FR 37789, 24 June 2026)](https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other)
 - [CBP Dec. 26-14: Customs User Fees To Be Adjusted for Inflation in Fiscal Year 2027 (Federal Register, 31 July 2026)](https://www.federalregister.gov/documents/2026/07/31/2026-15530/customs-user-fees-to-be-adjusted-for-inflation-in-fiscal-year-2027)
+- [FHFA: Conforming Loan Limit addendum, calendar year 2027](https://www.fhfa.gov/document/d/cll/fhfa-cll-addendum-cy2027.pdf)
+- [FHFA: Conforming Loan Limit for 2027](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)
 - [California Franchise Tax Board, Tax News October 2026: 2026 Indexing (2026 California tax rate schedules)](https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html)
 - [California Franchise Tax Board: Business tax rates (last updated 09/24/2025)](https://www.ftb.ca.gov/file/business/tax-rates.html)
 - [California Franchise Tax Board: Corporations](https://www.ftb.ca.gov/file/business/types/corporations/index.html)
 - [City of Glendale, Colorado: Occupational Privilege Tax](https://www.glendale.co.us/355/Occupational-Privilege-Tax)
+- [Public Law 119-21 (July 4, 2025)](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)
 - [26 U.S.C. chapter 34, Taxes on Certain Insurance Policies (United States Code, 2024 edition, GovInfo): editorial notes on the former Documentary Stamp Taxes](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap34.htm)
 - [City of Grand Rapids Income Tax Department, Income Tax Guide for Withholders](https://www.grandrapidsmi.gov/departments/fiscal-services/income-tax/employers-and-withholders/income-tax-guide-for-withholders/)
 - [City of Greenwood Village: Occupational Privilege Tax (OPT)](https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT)
@@ -6585,13 +7042,17 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [IRS: Foreign housing exclusion or deduction](https://www.irs.gov/individuals/international-taxpayers/foreign-housing-exclusion-or-deduction)
 - [IRS: NRA withholding (withholding on payments of U.S. source income to foreign persons under IRC 1441 to 1443)](https://www.irs.gov/individuals/international-taxpayers/nra-withholding)
 - [IRS IR-2025-111 (Nov. 13, 2025): 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500)
+- [IRS IR-2026-136 (Nov. 12, 2026): 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)
 - [IRS: Qualified business income deduction (page last reviewed 30 Oct 2026)](https://www.irs.gov/newsroom/qualified-business-income-deduction)
 - [Rev. Proc. 2025-19, section 2 (2026 HSA inflation-adjusted amounts)](https://www.irs.gov/pub/irs-drop/rp-25-19.pdf)
 - [Rev. Proc. 2025-32 (2026 inflation adjustments), sections 4.01 and 4.14; Publication 1040 (2026) Tax and Earned Income Credit Tables (early-release draft): 2026 Tax Table and 2026 Tax Computation Worksheet](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)
+- [Rev. Proc. 2026-24, section 3.01(1) (2027 HSA inflation-adjusted amounts)](https://www.irs.gov/pub/irs-drop/rp-26-24.pdf)
+- [Rev. Proc. 2026-35 (2027 inflation adjustments), sections 3.01 and 3.15](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)
 - [IRS: Schedule SE (Form 1040) 2026, Self-Employment Tax, line 4a](https://www.irs.gov/pub/irs-pdf/f1040sse.pdf)
 - [Form 2290 (Rev. July 2026), Heavy Highway Vehicle Use Tax Return](https://www.irs.gov/pub/irs-pdf/f2290.pdf)
 - [Form 6197 (Rev. October 2023), Gas Guzzler Tax](https://www.irs.gov/pub/irs-pdf/f6197.pdf)
 - [Form 720 (Rev. June 2026), Part I: Foreign Insurance Taxes, policies issued by foreign insurers (IRS No. 30)](https://www.irs.gov/pub/irs-pdf/f720.pdf)
+- [Form W-4 (2027), Deductions Worksheet line 6b](https://www.irs.gov/pub/irs-pdf/fw4.pdf)
 - [IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)](https://www.irs.gov/pub/irs-pdf/i1099mec.pdf)
 - [IRS: Instructions for Form 1120 (2025), Schedule J, line 1a](https://www.irs.gov/pub/irs-pdf/i1120.pdf)
 - [IRS: Instructions for Form 1120-F (2025), Section III: Branch Profits Tax and Tax on Excess Interest](https://www.irs.gov/pub/irs-pdf/i1120f.pdf)
@@ -6845,6 +7306,7 @@ Currency UYU · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 57 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/uruguay/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/uruguay/2026.csv) · [JSON](json/uruguay/2026.json) |
+| National | 2027 | 20 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/uruguay/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/uruguay/2027.csv) · [JSON](json/uruguay/2027.json) |
 
 **Official sources (11):**
 
@@ -6866,18 +7328,25 @@ Currency USD · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 36 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/us-virgin-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us-virgin-islands/2026.csv) · [JSON](json/us-virgin-islands/2026.json) |
+| National | 2026 | 42 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/us-virgin-islands/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us-virgin-islands/2026.csv) · [JSON](json/us-virgin-islands/2026.json) |
+| National | 2027 | 37 | 0 | verified | 2026-12-25 | [page](https://calcbloc.com/us-virgin-islands/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/us-virgin-islands/2027.csv) · [JSON](json/us-virgin-islands/2027.json) |
 
-**Official sources (8):**
+**Official sources (14):**
 
 - [Form 724, Vehicle Rental Tax Return (rev. 01/2025)](https://bir.vi.gov/content/form/202cacde-d788-4df8-a21a-d18d3a0a3063/index.pdf)
 - [Form 420, Cannabis Tax Return (8/2026)](https://bir.vi.gov/content/form/41f8adb5-aeb2-4413-aa17-f079d78c07a5/index.pdf)
 - [Form 720 V.I., Gross Receipts Monthly Tax Return (rev. 08/2026)](https://bir.vi.gov/content/form/54318eff-3ff8-4a04-ac40-9b51edc8bc18/index.pdf)
+- [Final 2026 Federal Unemployment Tax Act (FUTA) Credit Reductions](https://oui.doleta.gov/unemploy/docs/final_credit_states_2026.xlsx)
+- [Maximum Weekly Benefit Amount and Taxable Wage Base for 2026](https://unemployment.vidol.gov/2025/12/22/virgin-islands-department-of-labor-commissioner-announces-the-maximum-weekly-benefit-amount-mwba-and-taxable-wage-base-twb/)
+- [Virgin Islands minimum wage increase to $12.00 per hour effective April 24, 2026](https://vidol.gov/news/virgin-islands-minimum-wage-increase-to-12-00-per-hour-effective-april-24-2026)
 - [State Minimum Wage Laws (updated November 5, 2026)](https://www.dol.gov/agencies/whd/minimum-wage/state)
 - [Self-employment tax (Social Security and Medicare taxes)](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
 - [Revenue Procedure 2025-32: 2026 inflation-adjusted tax items](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)
+- [Rev. Proc. 2026-35: 2027 adjusted items](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)
 - [Publication 15 (2026), (Circular E), Employer's Tax Guide](https://www.irs.gov/pub/irs-pdf/p15.pdf)
 - [Publication 570 (2025), Tax Guide for Individuals With Income From U.S. Territories](https://www.irs.gov/pub/irs-pdf/p570.pdf)
+- [Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
+- [VIDOL Announces 2026 Unemployment Insurance Tax Rates](https://www.vidol.gov/2025/12/30/vidol-announces-2026-unemployment-insurance-tax-rates/)
 
 ## Uzbekistan
 
@@ -6885,10 +7354,12 @@ Currency UZS · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 34 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/uzbekistan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/uzbekistan/2026.csv) · [JSON](json/uzbekistan/2026.json) |
+| National | 2026 | 35 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/uzbekistan/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/uzbekistan/2026.csv) · [JSON](json/uzbekistan/2026.json) |
+| National | 2027 | 17 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/uzbekistan/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/uzbekistan/2027.csv) · [JSON](json/uzbekistan/2027.json) |
 
-**Official sources (1):**
+**Official sources (2):**
 
+- [ПҚ-4086-сон 26.12.2018 (Presidential Resolution on the main macroeconomic indicators and budget parameters)](https://lex.uz/docs/4131684)
 - [Ўзбекистон Республикасининг Солиқ кодекси (Tax Code of the Republic of Uzbekistan), current text with the amendments of Law ЎРҚ-1108 of 25 December 2025](https://lex.uz/docs/4674902)
 
 ## Vanuatu
@@ -6898,6 +7369,7 @@ Currency VUV · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 19 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/vanuatu/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/vanuatu/2026.csv) · [JSON](json/vanuatu/2026.json) |
+| National | 2027 | 19 | 0 | verified | 2026-11-26 | [page](https://calcbloc.com/vanuatu/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/vanuatu/2027.csv) · [JSON](json/vanuatu/2027.json) |
 
 **Official sources (7):**
 
@@ -6915,11 +7387,17 @@ Currency VND · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
-| National | 2026 | 55 | 1 | verified | 2026-11-22 | [page](https://calcbloc.com/vietnam/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/vietnam/2026.csv) · [JSON](json/vietnam/2026.json) |
+| National | 2026 | 62 | 1 | verified | 2026-12-26 | [page](https://calcbloc.com/vietnam/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/vietnam/2026.csv) · [JSON](json/vietnam/2026.json) |
+| National | 2027 | 60 | 0 | verified | 2026-12-26 | [page](https://calcbloc.com/vietnam/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/vietnam/2027.csv) · [JSON](json/vietnam/2027.json) |
 
-**Official sources (16):**
+**Official sources (23):**
 
 - [Luật Thuế thu nhập cá nhân số 109/2025/QH15 (Công báo số 37, 22-01-2026)](https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/24/109signed-17692403594311667615452.pdf)
+- [Luật số 51/2024/QH15 sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43559/53646-1-20241523-152451-2024-qh15.pdf)
+- [Luật Công đoàn số 50/2024/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat50.pdf)
+- [Văn bản hợp nhất số 05/VBHN-BNV: Nghị định quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/05-vbhn-bnv.pdf)
+- [Văn bản hợp nhất số 12/VBHN-VPQH: Luật Thuế giá trị gia tăng (consolidated Law on Value Added Tax)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/12-vbhn-vpqh.pdf)
+- [Nghị định số 424/2026/NĐ-CP quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf)
 - [Chính phủ ban hành Nghị định mới về lệ phí trước bạ (Decree No. 10/2022/ND-CP)](https://vpcp.chinhphu.vn/chinh-phu-ban-hanh-nghi-dinh-moi-ve-le-phi-truoc-ba-115220115150149134.htm)
 - [Định mức hành lý được miễn thuế nhập khẩu (06/08/2015)](https://vpcp.chinhphu.vn/dinh-muc-hanh-ly-duoc-mien-thue-nhap-khau-11513042.htm)
 - [Nghị định 188/2025/NĐ-CP: quy định mới về đối tượng, mức đóng, mức hỗ trợ đóng bảo hiểm y tế](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-188-2025-nd-cp-quy-dinh-moi-ve-doi-tuong-muc-dong-muc-ho-tro-dong-bao-hiem-y-te-119250711175642187.htm)
@@ -6933,6 +7411,8 @@ Currency VND · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 - [Quốc hội giảm Thuế giá trị gia tăng (Resolution of the National Assembly on VAT reduction, 17/06/2025)](https://xaydungchinhsach.chinhphu.vn/thong-qua-nghi-quyet-cua-quoc-hoi-ve-giam-thue-gia-tri-gia-tang-119250617102022144.htm)
 - [Thuế suất thuế thu nhập doanh nghiệp mới áp dụng từ 1/10/2025](https://xaydungchinhsach.chinhphu.vn/thue-suat-thue-thu-nhap-doanh-nghiep-moi-ap-dung-tu-1-10-2025-119250730082233732.htm)
 - [TOÀN VĂN: Luật Bảo hiểm xã hội số 41/2024/QH15](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-41-2024-qh15-bao-hiem-xa-hoi-119240723163650489.htm)
+- [TOÀN VĂN: Luật Việc làm số 74/2025/QH15](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-viec-lam-119250711173403835.htm)
+- [Nghị quyết số 43/2026/QH16 về giảm thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-43-2026-qh16-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-119260830184758301.htm)
 - [Mức đóng Bảo hiểm xã hội bắt buộc đối với chủ hộ kinh doanh cá thể](https://xaydungchinhsach.chinhphu.vn/tu-1-7-chu-ho-kinh-doanh-ca-the-tham-gia-bhxh-bat-buoc-119250603163607248.htm)
 - [Từ 1/7, nhiều khoản trợ cấp BHXH thay đổi thế nào khi lương cơ sở tăng? (25/05/2026)](https://xaydungchinhsach.chinhphu.vn/tu-1-7-nhieu-khoan-tro-cap-bhxh-thay-doi-the-nao-khi-luong-co-so-tang-119260523163024829.htm)
 
@@ -6943,6 +7423,7 @@ Currency XPF · current tax year 2026 · [tax tables on calcbloc.com](https://ca
 | Table | Tax year | Rows | Under review | Status | Last verified | Page | Files |
 |---|---|---:|---:|---|---|---|---|
 | National | 2026 | 20 | 15 | verified | 2026-11-27 | [page](https://calcbloc.com/wallis-and-futuna/tax-tables/2026?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/wallis-and-futuna/2026.csv) · [JSON](json/wallis-and-futuna/2026.json) |
+| National | 2027 | 2 | 0 | verified | 2026-11-27 | [page](https://calcbloc.com/wallis-and-futuna/tax-tables/2027?utm_source=calcbloc-data&utm_medium=docs&utm_campaign=itmarkerz-oss) | [CSV](csv/wallis-and-futuna/2027.csv) · [JSON](json/wallis-and-futuna/2027.json) |
 
 **Official sources (3):**
 

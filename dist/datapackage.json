@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "calcbloc-tax-tables",
   "title": "CalcBloc Tax Tables: 2026 income tax and social security data for 217 countries",
-  "description": "Income tax brackets, allowances and social security contribution rates for 217 countries (422 tables, 27052 rows), from official government sources. Every row carries its source URL, retrieval date and review status. Rates are decimal fractions (0.2 = 20%).",
-  "version": "2026.11.27",
-  "created": "2026-11-27",
+  "description": "Income tax brackets, allowances and social security contribution rates for 217 countries (544 tables, 33056 rows), from official government sources. Every row carries its source URL, retrieval date and review status. Rates are decimal fractions (0.2 = 20%).",
+  "version": "2026.12.26",
+  "created": "2026-12-26",
   "homepage": "https://calcbloc.com/data",
   "keywords": [
     "income tax",
@@ -106,7 +106,7 @@
           {
             "name": "is_current_year",
             "type": "boolean",
-            "description": "true for the country's current tax year; false for an earlier year kept for reference.",
+            "description": "true for the country's current tax year; false for another year: an earlier one kept for reference, or the next one, which may hold only the figures published so far.",
             "constraints": {
               "required": true
             }
@@ -480,6 +480,29 @@
       ]
     },
     {
+      "name": "albania-2027",
+      "title": "Albania tax tables 2027",
+      "path": "csv/albania/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Albania tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/albania/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "algeria-2026",
       "title": "Algeria tax tables 2026",
       "path": "csv/algeria/2026.csv",
@@ -526,6 +549,29 @@
       ]
     },
     {
+      "name": "american-samoa-2027",
+      "title": "American Samoa tax tables 2027",
+      "path": "csv/american-samoa/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "American Samoa tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/american-samoa/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "andorra-2026",
       "title": "Andorra tax tables 2026",
       "path": "csv/andorra/2026.csv",
@@ -545,6 +591,29 @@
         {
           "title": "Andorra tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/andorra/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "andorra-2027",
+      "title": "Andorra tax tables 2027",
+      "path": "csv/andorra/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Andorra tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/andorra/tax-tables/2027"
         }
       ]
     },
@@ -595,6 +664,29 @@
       ]
     },
     {
+      "name": "anguilla-2027",
+      "title": "Anguilla tax tables 2027",
+      "path": "csv/anguilla/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Anguilla tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/anguilla/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "antigua-and-barbuda-2026",
       "title": "Antigua and Barbuda tax tables 2026",
       "path": "csv/antigua-and-barbuda/2026.csv",
@@ -614,6 +706,29 @@
         {
           "title": "Antigua and Barbuda tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/antigua-and-barbuda/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "antigua-and-barbuda-2027",
+      "title": "Antigua and Barbuda tax tables 2027",
+      "path": "csv/antigua-and-barbuda/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Antigua and Barbuda tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/antigua-and-barbuda/tax-tables/2027"
         }
       ]
     },
@@ -641,6 +756,29 @@
       ]
     },
     {
+      "name": "argentina-2027",
+      "title": "Argentina tax tables 2027",
+      "path": "csv/argentina/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Argentina tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/argentina/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "armenia-2026",
       "title": "Armenia tax tables 2026",
       "path": "csv/armenia/2026.csv",
@@ -664,6 +802,29 @@
       ]
     },
     {
+      "name": "armenia-2027",
+      "title": "Armenia tax tables 2027",
+      "path": "csv/armenia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Armenia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/armenia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "aruba-2026",
       "title": "Aruba tax tables 2026",
       "path": "csv/aruba/2026.csv",
@@ -683,6 +844,29 @@
         {
           "title": "Aruba tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/aruba/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "aruba-2027",
+      "title": "Aruba tax tables 2027",
+      "path": "csv/aruba/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Aruba tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/aruba/tax-tables/2027"
         }
       ]
     },
@@ -733,6 +917,29 @@
       ]
     },
     {
+      "name": "austria-2027",
+      "title": "Austria tax tables 2027",
+      "path": "csv/austria/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Austria tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/austria/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "azerbaijan-2026",
       "title": "Azerbaijan tax tables 2026",
       "path": "csv/azerbaijan/2026.csv",
@@ -752,6 +959,29 @@
         {
           "title": "Azerbaijan tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/azerbaijan/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "azerbaijan-2027",
+      "title": "Azerbaijan tax tables 2027",
+      "path": "csv/azerbaijan/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Azerbaijan tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/azerbaijan/tax-tables/2027"
         }
       ]
     },
@@ -779,6 +1009,29 @@
       ]
     },
     {
+      "name": "bahamas-2027",
+      "title": "Bahamas tax tables 2027",
+      "path": "csv/bahamas/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Bahamas tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/bahamas/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "bahrain-2026",
       "title": "Bahrain tax tables 2026",
       "path": "csv/bahrain/2026.csv",
@@ -798,6 +1051,29 @@
         {
           "title": "Bahrain tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/bahrain/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "bahrain-2027",
+      "title": "Bahrain tax tables 2027",
+      "path": "csv/bahrain/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Bahrain tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/bahrain/tax-tables/2027"
         }
       ]
     },
@@ -848,6 +1124,29 @@
       ]
     },
     {
+      "name": "barbados-2027",
+      "title": "Barbados tax tables 2027",
+      "path": "csv/barbados/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Barbados tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/barbados/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "belarus-2026",
       "title": "Belarus tax tables 2026",
       "path": "csv/belarus/2026.csv",
@@ -890,6 +1189,29 @@
         {
           "title": "Belize tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/belize/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "belize-2027",
+      "title": "Belize tax tables 2027",
+      "path": "csv/belize/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Belize tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/belize/tax-tables/2027"
         }
       ]
     },
@@ -963,6 +1285,29 @@
       ]
     },
     {
+      "name": "bhutan-2027",
+      "title": "Bhutan tax tables 2027",
+      "path": "csv/bhutan/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Bhutan tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/bhutan/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "bolivia-2026",
       "title": "Bolivia tax tables 2026",
       "path": "csv/bolivia/2026.csv",
@@ -986,6 +1331,29 @@
       ]
     },
     {
+      "name": "bolivia-2027",
+      "title": "Bolivia tax tables 2027",
+      "path": "csv/bolivia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Bolivia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/bolivia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "bosnia-and-herzegovina-2026",
       "title": "Bosnia and Herzegovina tax tables 2026",
       "path": "csv/bosnia-and-herzegovina/2026.csv",
@@ -1005,6 +1373,29 @@
         {
           "title": "Bosnia and Herzegovina tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "bosnia-and-herzegovina-2027",
+      "title": "Bosnia and Herzegovina tax tables 2027",
+      "path": "csv/bosnia-and-herzegovina/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Bosnia and Herzegovina tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2027"
         }
       ]
     },
@@ -1055,6 +1446,29 @@
       ]
     },
     {
+      "name": "brazil-2027",
+      "title": "Brazil tax tables 2027",
+      "path": "csv/brazil/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Brazil tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/brazil/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "british-virgin-islands-2026",
       "title": "British Virgin Islands tax tables 2026",
       "path": "csv/british-virgin-islands/2026.csv",
@@ -1074,6 +1488,29 @@
         {
           "title": "British Virgin Islands tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/british-virgin-islands/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "british-virgin-islands-2027",
+      "title": "British Virgin Islands tax tables 2027",
+      "path": "csv/british-virgin-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "British Virgin Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/british-virgin-islands/tax-tables/2027"
         }
       ]
     },
@@ -1101,6 +1538,29 @@
       ]
     },
     {
+      "name": "brunei-2027",
+      "title": "Brunei tax tables 2027",
+      "path": "csv/brunei/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Brunei tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/brunei/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "bulgaria-2026",
       "title": "Bulgaria tax tables 2026",
       "path": "csv/bulgaria/2026.csv",
@@ -1120,6 +1580,29 @@
         {
           "title": "Bulgaria tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/bulgaria/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "bulgaria-2027",
+      "title": "Bulgaria tax tables 2027",
+      "path": "csv/bulgaria/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Bulgaria tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/bulgaria/tax-tables/2027"
         }
       ]
     },
@@ -1212,6 +1695,29 @@
         {
           "title": "Cambodia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/cambodia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "cambodia-2027",
+      "title": "Cambodia tax tables 2027",
+      "path": "csv/cambodia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Cambodia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/cambodia/tax-tables/2027"
         }
       ]
     },
@@ -1561,6 +2067,29 @@
       ]
     },
     {
+      "name": "canada-2027",
+      "title": "Canada tax tables 2027",
+      "path": "csv/canada/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Canada tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/canada/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "caribbean-netherlands-2026",
       "title": "Caribbean Netherlands tax tables 2026",
       "path": "csv/caribbean-netherlands/2026.csv",
@@ -1603,6 +2132,29 @@
         {
           "title": "Cayman Islands tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/cayman-islands/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "cayman-islands-2027",
+      "title": "Cayman Islands tax tables 2027",
+      "path": "csv/cayman-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Cayman Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/cayman-islands/tax-tables/2027"
         }
       ]
     },
@@ -1676,6 +2228,29 @@
       ]
     },
     {
+      "name": "chile-2027",
+      "title": "Chile tax tables 2027",
+      "path": "csv/chile/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Chile tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/chile/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "china-2026",
       "title": "China tax tables 2026",
       "path": "csv/china/2026.csv",
@@ -1699,6 +2274,29 @@
       ]
     },
     {
+      "name": "china-2027",
+      "title": "China tax tables 2027",
+      "path": "csv/china/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "China tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/china/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "colombia-2026",
       "title": "Colombia tax tables 2026",
       "path": "csv/colombia/2026.csv",
@@ -1718,6 +2316,29 @@
         {
           "title": "Colombia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/colombia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "colombia-2027",
+      "title": "Colombia tax tables 2027",
+      "path": "csv/colombia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Colombia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/colombia/tax-tables/2027"
         }
       ]
     },
@@ -1791,6 +2412,29 @@
       ]
     },
     {
+      "name": "cook-islands-2027",
+      "title": "Cook Islands tax tables 2027",
+      "path": "csv/cook-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Cook Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/cook-islands/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "costa-rica-2026",
       "title": "Costa Rica tax tables 2026",
       "path": "csv/costa-rica/2026.csv",
@@ -1810,6 +2454,29 @@
         {
           "title": "Costa Rica tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/costa-rica/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "costa-rica-2027",
+      "title": "Costa Rica tax tables 2027",
+      "path": "csv/costa-rica/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Costa Rica tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/costa-rica/tax-tables/2027"
         }
       ]
     },
@@ -2343,6 +3010,29 @@
       ]
     },
     {
+      "name": "croatia-2027",
+      "title": "Croatia tax tables 2027",
+      "path": "csv/croatia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Croatia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/croatia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "cuba-2026",
       "title": "Cuba tax tables 2026",
       "path": "csv/cuba/2026.csv",
@@ -2573,6 +3263,29 @@
       ]
     },
     {
+      "name": "denmark-2027",
+      "title": "Denmark tax tables 2027",
+      "path": "csv/denmark/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Denmark tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/denmark/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "djibouti-2026",
       "title": "Djibouti tax tables 2026",
       "path": "csv/djibouti/2026.csv",
@@ -2619,6 +3332,29 @@
       ]
     },
     {
+      "name": "dominica-2027",
+      "title": "Dominica tax tables 2027",
+      "path": "csv/dominica/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Dominica tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/dominica/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "dominican-republic-2026",
       "title": "Dominican Republic tax tables 2026",
       "path": "csv/dominican-republic/2026.csv",
@@ -2638,6 +3374,29 @@
         {
           "title": "Dominican Republic tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/dominican-republic/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "dominican-republic-2027",
+      "title": "Dominican Republic tax tables 2027",
+      "path": "csv/dominican-republic/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Dominican Republic tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/dominican-republic/tax-tables/2027"
         }
       ]
     },
@@ -2688,6 +3447,29 @@
       ]
     },
     {
+      "name": "ecuador-2027",
+      "title": "Ecuador tax tables 2027",
+      "path": "csv/ecuador/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Ecuador tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/ecuador/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "egypt-2026",
       "title": "Egypt tax tables 2026",
       "path": "csv/egypt/2026.csv",
@@ -2707,6 +3489,29 @@
         {
           "title": "Egypt tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/egypt/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "egypt-2027",
+      "title": "Egypt tax tables 2027",
+      "path": "csv/egypt/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Egypt tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/egypt/tax-tables/2027"
         }
       ]
     },
@@ -2734,6 +3539,29 @@
       ]
     },
     {
+      "name": "el-salvador-2027",
+      "title": "El Salvador tax tables 2027",
+      "path": "csv/el-salvador/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "El Salvador tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/el-salvador/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "estonia-2026",
       "title": "Estonia tax tables 2026",
       "path": "csv/estonia/2026.csv",
@@ -2753,6 +3581,29 @@
         {
           "title": "Estonia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/estonia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "estonia-2027",
+      "title": "Estonia tax tables 2027",
+      "path": "csv/estonia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Estonia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/estonia/tax-tables/2027"
         }
       ]
     },
@@ -2826,6 +3677,29 @@
       ]
     },
     {
+      "name": "falkland-islands-2027",
+      "title": "Falkland Islands tax tables 2027",
+      "path": "csv/falkland-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Falkland Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/falkland-islands/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "faroe-islands-2026",
       "title": "Faroe Islands tax tables 2026",
       "path": "csv/faroe-islands/2026.csv",
@@ -2868,6 +3742,29 @@
         {
           "title": "Fiji tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/fiji/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "fiji-2027",
+      "title": "Fiji tax tables 2027",
+      "path": "csv/fiji/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Fiji tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/fiji/tax-tables/2027"
         }
       ]
     },
@@ -3332,6 +4229,29 @@
       ]
     },
     {
+      "name": "finland-2027",
+      "title": "Finland tax tables 2027",
+      "path": "csv/finland/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Finland tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/finland/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "france-2026",
       "title": "France tax tables 2026",
       "path": "csv/france/2026.csv",
@@ -3351,6 +4271,29 @@
         {
           "title": "France tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/france/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "france-2027",
+      "title": "France tax tables 2027",
+      "path": "csv/france/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "France tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/france/tax-tables/2027"
         }
       ]
     },
@@ -3378,6 +4321,29 @@
       ]
     },
     {
+      "name": "french-polynesia-2027",
+      "title": "French Polynesia tax tables 2027",
+      "path": "csv/french-polynesia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "French Polynesia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/french-polynesia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "french-southern-territories-2026",
       "title": "French Southern Territories tax tables 2026",
       "path": "csv/french-southern-territories/2026.csv",
@@ -3397,6 +4363,29 @@
         {
           "title": "French Southern Territories tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/french-southern-territories/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "french-southern-territories-2027",
+      "title": "French Southern Territories tax tables 2027",
+      "path": "csv/french-southern-territories/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "French Southern Territories tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/french-southern-territories/tax-tables/2027"
         }
       ]
     },
@@ -3493,6 +4482,29 @@
       ]
     },
     {
+      "name": "germany-2027",
+      "title": "Germany tax tables 2027",
+      "path": "csv/germany/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Germany tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/germany/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "ghana-2026",
       "title": "Ghana tax tables 2026",
       "path": "csv/ghana/2026.csv",
@@ -3512,6 +4524,29 @@
         {
           "title": "Ghana tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/ghana/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "ghana-2027",
+      "title": "Ghana tax tables 2027",
+      "path": "csv/ghana/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Ghana tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/ghana/tax-tables/2027"
         }
       ]
     },
@@ -3562,6 +4597,29 @@
       ]
     },
     {
+      "name": "greece-2027",
+      "title": "Greece tax tables 2027",
+      "path": "csv/greece/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Greece tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/greece/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "greenland-2026",
       "title": "Greenland tax tables 2026",
       "path": "csv/greenland/2026.csv",
@@ -3581,6 +4639,29 @@
         {
           "title": "Greenland tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/greenland/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "greenland-2027",
+      "title": "Greenland tax tables 2027",
+      "path": "csv/greenland/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Greenland tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/greenland/tax-tables/2027"
         }
       ]
     },
@@ -3608,6 +4689,29 @@
       ]
     },
     {
+      "name": "grenada-2027",
+      "title": "Grenada tax tables 2027",
+      "path": "csv/grenada/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Grenada tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/grenada/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "guam-2026",
       "title": "Guam tax tables 2026",
       "path": "csv/guam/2026.csv",
@@ -3631,6 +4735,29 @@
       ]
     },
     {
+      "name": "guam-2027",
+      "title": "Guam tax tables 2027",
+      "path": "csv/guam/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Guam tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/guam/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "guatemala-2026",
       "title": "Guatemala tax tables 2026",
       "path": "csv/guatemala/2026.csv",
@@ -3650,6 +4777,29 @@
         {
           "title": "Guatemala tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/guatemala/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "guatemala-2027",
+      "title": "Guatemala tax tables 2027",
+      "path": "csv/guatemala/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Guatemala tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/guatemala/tax-tables/2027"
         }
       ]
     },
@@ -3746,6 +4896,29 @@
       ]
     },
     {
+      "name": "guyana-2027",
+      "title": "Guyana tax tables 2027",
+      "path": "csv/guyana/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Guyana tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/guyana/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "haiti-2026-27",
       "title": "Haiti tax tables 2026-27",
       "path": "csv/haiti/2026-27.csv",
@@ -3792,6 +4965,29 @@
       ]
     },
     {
+      "name": "honduras-2027",
+      "title": "Honduras tax tables 2027",
+      "path": "csv/honduras/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Honduras tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/honduras/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "hong-kong-2026-27",
       "title": "Hong Kong tax tables 2026-27",
       "path": "csv/hong-kong/2026-27.csv",
@@ -3834,6 +5030,29 @@
         {
           "title": "Hungary tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/hungary/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "hungary-2027",
+      "title": "Hungary tax tables 2027",
+      "path": "csv/hungary/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Hungary tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/hungary/tax-tables/2027"
         }
       ]
     },
@@ -3907,6 +5126,29 @@
       ]
     },
     {
+      "name": "indonesia-2027",
+      "title": "Indonesia tax tables 2027",
+      "path": "csv/indonesia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Indonesia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/indonesia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "ireland-2026",
       "title": "Ireland tax tables 2026",
       "path": "csv/ireland/2026.csv",
@@ -3926,6 +5168,29 @@
         {
           "title": "Ireland tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/ireland/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "ireland-2027",
+      "title": "Ireland tax tables 2027",
+      "path": "csv/ireland/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Ireland tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/ireland/tax-tables/2027"
         }
       ]
     },
@@ -3972,6 +5237,29 @@
         {
           "title": "Israel tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/israel/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "israel-2027",
+      "title": "Israel tax tables 2027",
+      "path": "csv/israel/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Israel tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/israel/tax-tables/2027"
         }
       ]
     },
@@ -4505,6 +5793,29 @@
       ]
     },
     {
+      "name": "jamaica-2027",
+      "title": "Jamaica tax tables 2027",
+      "path": "csv/jamaica/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Jamaica tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/jamaica/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "japan-2026",
       "title": "Japan tax tables 2026",
       "path": "csv/japan/2026.csv",
@@ -4524,6 +5835,29 @@
         {
           "title": "Japan tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/japan/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "japan-2027",
+      "title": "Japan tax tables 2027",
+      "path": "csv/japan/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Japan tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/japan/tax-tables/2027"
         }
       ]
     },
@@ -4597,6 +5931,29 @@
       ]
     },
     {
+      "name": "kazakhstan-2027",
+      "title": "Kazakhstan tax tables 2027",
+      "path": "csv/kazakhstan/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Kazakhstan tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/kazakhstan/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "kenya-2026",
       "title": "Kenya tax tables 2026",
       "path": "csv/kenya/2026.csv",
@@ -4620,6 +5977,29 @@
       ]
     },
     {
+      "name": "kenya-2027",
+      "title": "Kenya tax tables 2027",
+      "path": "csv/kenya/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Kenya tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/kenya/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "kiribati-2026",
       "title": "Kiribati tax tables 2026",
       "path": "csv/kiribati/2026.csv",
@@ -4639,6 +6019,29 @@
         {
           "title": "Kiribati tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/kiribati/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "kiribati-2027",
+      "title": "Kiribati tax tables 2027",
+      "path": "csv/kiribati/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Kiribati tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/kiribati/tax-tables/2027"
         }
       ]
     },
@@ -4685,6 +6088,29 @@
         {
           "title": "Kuwait tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/kuwait/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "kuwait-2027",
+      "title": "Kuwait tax tables 2027",
+      "path": "csv/kuwait/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Kuwait tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/kuwait/tax-tables/2027"
         }
       ]
     },
@@ -4804,6 +6230,29 @@
       ]
     },
     {
+      "name": "liberia-2027",
+      "title": "Liberia tax tables 2027",
+      "path": "csv/liberia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Liberia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/liberia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "liechtenstein-2026",
       "title": "Liechtenstein tax tables 2026",
       "path": "csv/liechtenstein/2026.csv",
@@ -4850,6 +6299,29 @@
       ]
     },
     {
+      "name": "lithuania-2027",
+      "title": "Lithuania tax tables 2027",
+      "path": "csv/lithuania/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Lithuania tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/lithuania/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "luxembourg-2026",
       "title": "Luxembourg tax tables 2026",
       "path": "csv/luxembourg/2026.csv",
@@ -4892,6 +6364,29 @@
         {
           "title": "Macao tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/macao/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "macao-2027",
+      "title": "Macao tax tables 2027",
+      "path": "csv/macao/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Macao tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/macao/tax-tables/2027"
         }
       ]
     },
@@ -4961,6 +6456,29 @@
         {
           "title": "Malaysia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/malaysia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "malaysia-2027",
+      "title": "Malaysia tax tables 2027",
+      "path": "csv/malaysia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Malaysia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/malaysia/tax-tables/2027"
         }
       ]
     },
@@ -5126,6 +6644,29 @@
       ]
     },
     {
+      "name": "mexico-2027",
+      "title": "Mexico tax tables 2027",
+      "path": "csv/mexico/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Mexico tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/mexico/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "micronesia-2026",
       "title": "Micronesia tax tables 2026",
       "path": "csv/micronesia/2026.csv",
@@ -5145,6 +6686,29 @@
         {
           "title": "Micronesia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/micronesia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "micronesia-2027",
+      "title": "Micronesia tax tables 2027",
+      "path": "csv/micronesia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Micronesia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/micronesia/tax-tables/2027"
         }
       ]
     },
@@ -5195,6 +6759,29 @@
       ]
     },
     {
+      "name": "monaco-2027",
+      "title": "Monaco tax tables 2027",
+      "path": "csv/monaco/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Monaco tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/monaco/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "montenegro-2026",
       "title": "Montenegro tax tables 2026",
       "path": "csv/montenegro/2026.csv",
@@ -5241,6 +6828,29 @@
       ]
     },
     {
+      "name": "montserrat-2027",
+      "title": "Montserrat tax tables 2027",
+      "path": "csv/montserrat/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Montserrat tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/montserrat/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "morocco-2026",
       "title": "Morocco tax tables 2026",
       "path": "csv/morocco/2026.csv",
@@ -5283,6 +6893,29 @@
         {
           "title": "Mozambique tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/mozambique/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "mozambique-2027",
+      "title": "Mozambique tax tables 2027",
+      "path": "csv/mozambique/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Mozambique tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/mozambique/tax-tables/2027"
         }
       ]
     },
@@ -5402,6 +7035,29 @@
       ]
     },
     {
+      "name": "netherlands-2027",
+      "title": "Netherlands tax tables 2027",
+      "path": "csv/netherlands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Netherlands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/netherlands/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "new-caledonia-2026",
       "title": "New Caledonia tax tables 2026",
       "path": "csv/new-caledonia/2026.csv",
@@ -5421,6 +7077,29 @@
         {
           "title": "New Caledonia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/new-caledonia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "new-caledonia-2027",
+      "title": "New Caledonia tax tables 2027",
+      "path": "csv/new-caledonia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "New Caledonia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/new-caledonia/tax-tables/2027"
         }
       ]
     },
@@ -5563,6 +7242,29 @@
       ]
     },
     {
+      "name": "north-macedonia-2027",
+      "title": "North Macedonia tax tables 2027",
+      "path": "csv/north-macedonia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "North Macedonia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/north-macedonia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "northern-mariana-islands-2026",
       "title": "Northern Mariana Islands tax tables 2026",
       "path": "csv/northern-mariana-islands/2026.csv",
@@ -5582,6 +7284,29 @@
         {
           "title": "Northern Mariana Islands tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/northern-mariana-islands/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "northern-mariana-islands-2027",
+      "title": "Northern Mariana Islands tax tables 2027",
+      "path": "csv/northern-mariana-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Northern Mariana Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/northern-mariana-islands/tax-tables/2027"
         }
       ]
     },
@@ -5609,6 +7334,29 @@
       ]
     },
     {
+      "name": "norway-2027",
+      "title": "Norway tax tables 2027",
+      "path": "csv/norway/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Norway tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/norway/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "oman-2026",
       "title": "Oman tax tables 2026",
       "path": "csv/oman/2026.csv",
@@ -5628,6 +7376,29 @@
         {
           "title": "Oman tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/oman/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "oman-2027",
+      "title": "Oman tax tables 2027",
+      "path": "csv/oman/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Oman tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/oman/tax-tables/2027"
         }
       ]
     },
@@ -5678,6 +7449,29 @@
       ]
     },
     {
+      "name": "palau-2027",
+      "title": "Palau tax tables 2027",
+      "path": "csv/palau/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Palau tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/palau/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "palestine-2026",
       "title": "Palestine tax tables 2026",
       "path": "csv/palestine/2026.csv",
@@ -5720,6 +7514,29 @@
         {
           "title": "Panama tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/panama/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "panama-2027",
+      "title": "Panama tax tables 2027",
+      "path": "csv/panama/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Panama tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/panama/tax-tables/2027"
         }
       ]
     },
@@ -5793,6 +7610,29 @@
       ]
     },
     {
+      "name": "peru-2027",
+      "title": "Peru tax tables 2027",
+      "path": "csv/peru/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Peru tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/peru/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "philippines-2026",
       "title": "Philippines tax tables 2026",
       "path": "csv/philippines/2026.csv",
@@ -5812,6 +7652,29 @@
         {
           "title": "Philippines tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/philippines/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "philippines-2027",
+      "title": "Philippines tax tables 2027",
+      "path": "csv/philippines/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Philippines tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/philippines/tax-tables/2027"
         }
       ]
     },
@@ -5839,6 +7702,29 @@
       ]
     },
     {
+      "name": "pitcairn-islands-2027",
+      "title": "Pitcairn Islands tax tables 2027",
+      "path": "csv/pitcairn-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Pitcairn Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/pitcairn-islands/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "poland-2026",
       "title": "Poland tax tables 2026",
       "path": "csv/poland/2026.csv",
@@ -5858,6 +7744,29 @@
         {
           "title": "Poland tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/poland/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "poland-2027",
+      "title": "Poland tax tables 2027",
+      "path": "csv/poland/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Poland tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/poland/tax-tables/2027"
         }
       ]
     },
@@ -5954,6 +7863,29 @@
       ]
     },
     {
+      "name": "puerto-rico-2027",
+      "title": "Puerto Rico tax tables 2027",
+      "path": "csv/puerto-rico/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Puerto Rico tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/puerto-rico/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "qatar-2026",
       "title": "Qatar tax tables 2026",
       "path": "csv/qatar/2026.csv",
@@ -5977,6 +7909,29 @@
       ]
     },
     {
+      "name": "qatar-2027",
+      "title": "Qatar tax tables 2027",
+      "path": "csv/qatar/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Qatar tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/qatar/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "romania-2026",
       "title": "Romania tax tables 2026",
       "path": "csv/romania/2026.csv",
@@ -5996,6 +7951,29 @@
         {
           "title": "Romania tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/romania/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "romania-2027",
+      "title": "Romania tax tables 2027",
+      "path": "csv/romania/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Romania tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/romania/tax-tables/2027"
         }
       ]
     },
@@ -6046,6 +8024,29 @@
       ]
     },
     {
+      "name": "rwanda-2027",
+      "title": "Rwanda tax tables 2027",
+      "path": "csv/rwanda/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Rwanda tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/rwanda/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "saint-barthelemy-2026",
       "title": "Saint-Barthélemy tax tables 2026",
       "path": "csv/saint-barthelemy/2026.csv",
@@ -6065,6 +8066,29 @@
         {
           "title": "Saint-Barthélemy tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/saint-barthelemy/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "saint-barthelemy-2027",
+      "title": "Saint-Barthélemy tax tables 2027",
+      "path": "csv/saint-barthelemy/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saint-Barthélemy tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saint-barthelemy/tax-tables/2027"
         }
       ]
     },
@@ -6115,6 +8139,29 @@
       ]
     },
     {
+      "name": "saint-kitts-and-nevis-2027",
+      "title": "Saint Kitts and Nevis tax tables 2027",
+      "path": "csv/saint-kitts-and-nevis/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saint Kitts and Nevis tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "saint-lucia-2026",
       "title": "Saint Lucia tax tables 2026",
       "path": "csv/saint-lucia/2026.csv",
@@ -6134,6 +8181,29 @@
         {
           "title": "Saint Lucia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/saint-lucia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "saint-lucia-2027",
+      "title": "Saint Lucia tax tables 2027",
+      "path": "csv/saint-lucia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saint Lucia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saint-lucia/tax-tables/2027"
         }
       ]
     },
@@ -6161,6 +8231,29 @@
       ]
     },
     {
+      "name": "saint-martin-2027",
+      "title": "Saint-Martin tax tables 2027",
+      "path": "csv/saint-martin/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saint-Martin tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saint-martin/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "saint-pierre-and-miquelon-2026",
       "title": "Saint Pierre and Miquelon tax tables 2026",
       "path": "csv/saint-pierre-and-miquelon/2026.csv",
@@ -6180,6 +8273,29 @@
         {
           "title": "Saint Pierre and Miquelon tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "saint-pierre-and-miquelon-2027",
+      "title": "Saint Pierre and Miquelon tax tables 2027",
+      "path": "csv/saint-pierre-and-miquelon/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saint Pierre and Miquelon tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2027"
         }
       ]
     },
@@ -6207,6 +8323,29 @@
       ]
     },
     {
+      "name": "saint-vincent-and-the-grenadines-2027",
+      "title": "Saint Vincent and the Grenadines tax tables 2027",
+      "path": "csv/saint-vincent-and-the-grenadines/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saint Vincent and the Grenadines tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "samoa-2026",
       "title": "Samoa tax tables 2026",
       "path": "csv/samoa/2026.csv",
@@ -6226,6 +8365,29 @@
         {
           "title": "Samoa tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/samoa/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "samoa-2027",
+      "title": "Samoa tax tables 2027",
+      "path": "csv/samoa/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Samoa tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/samoa/tax-tables/2027"
         }
       ]
     },
@@ -6253,6 +8415,29 @@
       ]
     },
     {
+      "name": "san-marino-2027",
+      "title": "San Marino tax tables 2027",
+      "path": "csv/san-marino/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "San Marino tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/san-marino/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "saudi-arabia-2026",
       "title": "Saudi Arabia tax tables 2026",
       "path": "csv/saudi-arabia/2026.csv",
@@ -6272,6 +8457,29 @@
         {
           "title": "Saudi Arabia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/saudi-arabia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "saudi-arabia-2027",
+      "title": "Saudi Arabia tax tables 2027",
+      "path": "csv/saudi-arabia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Saudi Arabia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/saudi-arabia/tax-tables/2027"
         }
       ]
     },
@@ -6345,6 +8553,29 @@
       ]
     },
     {
+      "name": "seychelles-2027",
+      "title": "Seychelles tax tables 2027",
+      "path": "csv/seychelles/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Seychelles tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/seychelles/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "sierra-leone-2026",
       "title": "Sierra Leone tax tables 2026",
       "path": "csv/sierra-leone/2026.csv",
@@ -6391,6 +8622,29 @@
       ]
     },
     {
+      "name": "singapore-2027",
+      "title": "Singapore tax tables 2027",
+      "path": "csv/singapore/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Singapore tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/singapore/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "sint-maarten-2026",
       "title": "Sint Maarten tax tables 2026",
       "path": "csv/sint-maarten/2026.csv",
@@ -6410,6 +8664,29 @@
         {
           "title": "Sint Maarten tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/sint-maarten/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "sint-maarten-2027",
+      "title": "Sint Maarten tax tables 2027",
+      "path": "csv/sint-maarten/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Sint Maarten tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/sint-maarten/tax-tables/2027"
         }
       ]
     },
@@ -6437,6 +8714,29 @@
       ]
     },
     {
+      "name": "slovakia-2027",
+      "title": "Slovakia tax tables 2027",
+      "path": "csv/slovakia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Slovakia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/slovakia/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "slovenia-2026",
       "title": "Slovenia tax tables 2026",
       "path": "csv/slovenia/2026.csv",
@@ -6456,6 +8756,29 @@
         {
           "title": "Slovenia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/slovenia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "slovenia-2027",
+      "title": "Slovenia tax tables 2027",
+      "path": "csv/slovenia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Slovenia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/slovenia/tax-tables/2027"
         }
       ]
     },
@@ -6483,6 +8806,29 @@
       ]
     },
     {
+      "name": "solomon-islands-2027",
+      "title": "Solomon Islands tax tables 2027",
+      "path": "csv/solomon-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Solomon Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/solomon-islands/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "somalia-2026",
       "title": "Somalia tax tables 2026",
       "path": "csv/somalia/2026.csv",
@@ -6502,6 +8848,29 @@
         {
           "title": "Somalia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/somalia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "somalia-2027",
+      "title": "Somalia tax tables 2027",
+      "path": "csv/somalia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Somalia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/somalia/tax-tables/2027"
         }
       ]
     },
@@ -6548,6 +8917,29 @@
         {
           "title": "South Korea tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/south-korea/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "south-korea-2027",
+      "title": "South Korea tax tables 2027",
+      "path": "csv/south-korea/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "South Korea tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/south-korea/tax-tables/2027"
         }
       ]
     },
@@ -7081,6 +9473,29 @@
       ]
     },
     {
+      "name": "spain-2027",
+      "title": "Spain tax tables 2027",
+      "path": "csv/spain/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Spain tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/spain/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "sri-lanka-2026-27",
       "title": "Sri Lanka tax tables 2026-27",
       "path": "csv/sri-lanka/2026-27.csv",
@@ -7146,6 +9561,29 @@
         {
           "title": "Suriname tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/suriname/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "suriname-2027",
+      "title": "Suriname tax tables 2027",
+      "path": "csv/suriname/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Suriname tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/suriname/tax-tables/2027"
         }
       ]
     },
@@ -7652,6 +10090,29 @@
         {
           "title": "Sweden, Norrbotten County tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/sweden/tax-tables/2026/norrbotten"
+        }
+      ]
+    },
+    {
+      "name": "sweden-2027",
+      "title": "Sweden tax tables 2027",
+      "path": "csv/sweden/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Sweden tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/sweden/tax-tables/2027"
         }
       ]
     },
@@ -8277,6 +10738,29 @@
       ]
     },
     {
+      "name": "switzerland-2027",
+      "title": "Switzerland tax tables 2027",
+      "path": "csv/switzerland/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Switzerland tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/switzerland/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "taiwan-2026",
       "title": "Taiwan tax tables 2026",
       "path": "csv/taiwan/2026.csv",
@@ -8296,6 +10780,29 @@
         {
           "title": "Taiwan tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/taiwan/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "taiwan-2027",
+      "title": "Taiwan tax tables 2027",
+      "path": "csv/taiwan/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Taiwan tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/taiwan/tax-tables/2027"
         }
       ]
     },
@@ -8346,6 +10853,29 @@
       ]
     },
     {
+      "name": "tanzania-2027",
+      "title": "Tanzania tax tables 2027",
+      "path": "csv/tanzania/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Tanzania tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/tanzania/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "thailand-2026",
       "title": "Thailand tax tables 2026",
       "path": "csv/thailand/2026.csv",
@@ -8365,6 +10895,29 @@
         {
           "title": "Thailand tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/thailand/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "thailand-2027",
+      "title": "Thailand tax tables 2027",
+      "path": "csv/thailand/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Thailand tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/thailand/tax-tables/2027"
         }
       ]
     },
@@ -8461,6 +11014,29 @@
       ]
     },
     {
+      "name": "trinidad-and-tobago-2027",
+      "title": "Trinidad and Tobago tax tables 2027",
+      "path": "csv/trinidad-and-tobago/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Trinidad and Tobago tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/trinidad-and-tobago/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "tunisia-2026",
       "title": "Tunisia tax tables 2026",
       "path": "csv/tunisia/2026.csv",
@@ -8480,6 +11056,29 @@
         {
           "title": "Tunisia tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/tunisia/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "tunisia-2027",
+      "title": "Tunisia tax tables 2027",
+      "path": "csv/tunisia/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Tunisia tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/tunisia/tax-tables/2027"
         }
       ]
     },
@@ -8553,6 +11152,29 @@
       ]
     },
     {
+      "name": "turks-and-caicos-islands-2027",
+      "title": "Turks and Caicos Islands tax tables 2027",
+      "path": "csv/turks-and-caicos-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Turks and Caicos Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/turks-and-caicos-islands/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "tuvalu-2026",
       "title": "Tuvalu tax tables 2026",
       "path": "csv/tuvalu/2026.csv",
@@ -8572,6 +11194,29 @@
         {
           "title": "Tuvalu tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/tuvalu/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "tuvalu-2027",
+      "title": "Tuvalu tax tables 2027",
+      "path": "csv/tuvalu/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Tuvalu tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/tuvalu/tax-tables/2027"
         }
       ]
     },
@@ -8802,6 +11447,29 @@
         {
           "title": "Uruguay tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/uruguay/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "uruguay-2027",
+      "title": "Uruguay tax tables 2027",
+      "path": "csv/uruguay/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Uruguay tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/uruguay/tax-tables/2027"
         }
       ]
     },
@@ -10002,6 +12670,29 @@
       ]
     },
     {
+      "name": "us-2027",
+      "title": "United States tax tables 2027",
+      "path": "csv/us/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "United States tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/us/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "us-virgin-islands-2026",
       "title": "US Virgin Islands tax tables 2026",
       "path": "csv/us-virgin-islands/2026.csv",
@@ -10021,6 +12712,29 @@
         {
           "title": "US Virgin Islands tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/us-virgin-islands/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "us-virgin-islands-2027",
+      "title": "US Virgin Islands tax tables 2027",
+      "path": "csv/us-virgin-islands/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "US Virgin Islands tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/us-virgin-islands/tax-tables/2027"
         }
       ]
     },
@@ -10048,6 +12762,29 @@
       ]
     },
     {
+      "name": "uzbekistan-2027",
+      "title": "Uzbekistan tax tables 2027",
+      "path": "csv/uzbekistan/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Uzbekistan tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/uzbekistan/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "vanuatu-2026",
       "title": "Vanuatu tax tables 2026",
       "path": "csv/vanuatu/2026.csv",
@@ -10067,6 +12804,29 @@
         {
           "title": "Vanuatu tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/vanuatu/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "vanuatu-2027",
+      "title": "Vanuatu tax tables 2027",
+      "path": "csv/vanuatu/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Vanuatu tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/vanuatu/tax-tables/2027"
         }
       ]
     },
@@ -10094,6 +12854,29 @@
       ]
     },
     {
+      "name": "vietnam-2027",
+      "title": "Vietnam tax tables 2027",
+      "path": "csv/vietnam/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Vietnam tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/vietnam/tax-tables/2027"
+        }
+      ]
+    },
+    {
       "name": "wallis-and-futuna-2026",
       "title": "Wallis and Futuna tax tables 2026",
       "path": "csv/wallis-and-futuna/2026.csv",
@@ -10113,6 +12896,29 @@
         {
           "title": "Wallis and Futuna tax tables 2026 on calcbloc.com",
           "path": "https://calcbloc.com/wallis-and-futuna/tax-tables/2026"
+        }
+      ]
+    },
+    {
+      "name": "wallis-and-futuna-2027",
+      "title": "Wallis and Futuna tax tables 2027",
+      "path": "csv/wallis-and-futuna/2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "tax-table-rows.schema.json",
+      "sources": [
+        {
+          "title": "Wallis and Futuna tax tables 2027 on calcbloc.com",
+          "path": "https://calcbloc.com/wallis-and-futuna/tax-tables/2027"
         }
       ]
     },

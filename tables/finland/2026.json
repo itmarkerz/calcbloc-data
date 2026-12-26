@@ -3083,7 +3083,8 @@
   "requested_year": "2026",
   "current_year": "2026",
   "years_available": [
-    "2026"
+    "2026",
+    "2027"
   ],
   "table_version": 3,
   "version_date": "2026-11-22",
@@ -3101,7 +3102,7 @@
       "date": "2026-11-22"
     }
   ],
-  "dataset_version": "2026.11.27",
+  "dataset_version": "2026.12.25",
   "is_current_version": true,
   "rows": [
     {

@@ -45,7 +45,7 @@
     {
       "name": "is_current_year",
       "type": "boolean",
-      "description": "true for the country's current tax year; false for an earlier year kept for reference.",
+      "description": "true for the country's current tax year; false for another year: an earlier one kept for reference, or the next one, which may hold only the figures published so far.",
       "constraints": {
         "required": true
       }

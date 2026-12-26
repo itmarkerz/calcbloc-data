@@ -46,6 +46,11 @@
       "retrievedAt": "2026-11-26"
     },
     {
+      "title": "Value Added Tax (Amendment of Third Schedule) Regulations 2025",
+      "url": "https://president.gov.ki/images/Gazettes/2026/VAT_Regulation.pdf",
+      "retrievedAt": "2026-12-26"
+    },
+    {
       "title": "Individual income tax return and instructions 2023",
       "url": "https://tax.gov.ki/wp-content/uploads/2025/05/Individual-income-tax-return-and-instructions-2023.pdf",
       "retrievedAt": "2026-11-26"
@@ -724,10 +729,10 @@
       "value": "Zero-rated (0%): exports, stores for ships, aircraft and fishing vessels leaving Kiribati, services used outside Kiribati, international transport, transfers of a going concern, fishing licences used mainly for fish exports, and bus, truck and taxi passenger transport (other than by tour operators)",
       "unit": "text",
       "basis": "",
-      "note": "The source gives no start date for this figure; stored from the start of the 2026 tax year (calendar year).",
+      "note": "The source gives no start date for this figure; stored from the start of the 2026 tax year (calendar year). Under review: the Value Added Tax (Amendment of Third Schedule) Regulations 2025, in force from 1 January 2026, add menstrual health and hygiene products to the Third Schedule of the Value Added Tax Act 2013. The list here (August 2024) is left as published because the Act could not be opened to confirm that the Third Schedule is the zero-rated list.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "verified",
+      "status": "under_review",
       "source_title": "Value Added Tax (VAT) and Excise: exemptions and zero-rated items (August 2024)",
       "source_url": "https://tax.gov.ki/wp-content/uploads/2025/05/Exempt-0-rated-supplies_AUG-2024-1.pdf",
       "retrieved_at": "2026-11-26",
@@ -751,10 +756,10 @@
       "value": "Exempt: uncooked rice and wheat flour, kerosene, bicycles, mosquito nets, exercise books, financial services, residential rents and sales (not new premises), unimproved land, education, medical services and pharmacy-only medicine, and services of state-owned enterprises and island councils",
       "unit": "text",
       "basis": "",
-      "note": "The source gives no start date for this figure; stored from the start of the 2026 tax year (calendar year). The 2026 Budget Speech says the VAT (Amendment) Act removes the VAT exemptions of state-owned enterprises; the list as published (August 2024) still shows them.",
+      "note": "The source gives no start date for this figure; stored from the start of the 2026 tax year (calendar year). Under review: the 2026 Budget Speech and the VAT (Amendment) Act 2025 differ on the exemption of state-owned enterprises. The list is left as published (August 2024).",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "verified",
+      "status": "under_review",
       "source_title": "Value Added Tax (VAT) and Excise: exemptions and zero-rated items (August 2024)",
       "source_url": "https://tax.gov.ki/wp-content/uploads/2025/05/Exempt-0-rated-supplies_AUG-2024-1.pdf",
       "retrieved_at": "2026-11-26",

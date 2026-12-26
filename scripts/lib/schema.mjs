@@ -39,7 +39,7 @@ export const ROW_COLUMNS = [
   { name: "region_name", type: "string", kaggle: "province", example: "California", description: "Region name; empty for national tables." },
   { name: "currency", type: "string", kaggle: "string", required: true, example: "EUR", description: "ISO 4217 currency code of every money amount in the table (value where unit is money, and the from/to band limits)." },
   { name: "tax_year", type: "string", kaggle: "string", required: true, example: "2026-27", description: "Tax year of the table: 2026 for a calendar tax year, 2026-27 for a split year (e.g. UK 6 April 2026 to 5 April 2027)." },
-  { name: "is_current_year", type: "boolean", kaggle: "boolean", required: true, example: "true", description: "true for the country's current tax year; false for an earlier year kept for reference." },
+  { name: "is_current_year", type: "boolean", kaggle: "boolean", required: true, example: "true", description: "true for the country's current tax year; false for another year: an earlier one kept for reference, or the next one, which may hold only the figures published so far." },
   { name: "section_id", type: "string", kaggle: "string", required: true, example: "income-tax-england", description: "Stable identifier of the table section the row belongs to (also the anchor on the calcbloc.com page)." },
   { name: "section", type: "string", kaggle: "string", required: true, example: "Income Tax bands: England and Northern Ireland", description: "Section title." },
   { name: "group", type: "string", kaggle: "string", required: true, example: "income-tax", enum: GROUP_VALUES.map(([v]) => v), description: "What the section covers: income-tax, employee, employer or other (see Groups)." },

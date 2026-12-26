@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-27",
-  "row_count": 17,
+  "last_verified": "2026-12-26",
+  "row_count": 18,
   "page_url": "https://calcbloc.com/anguilla/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/anguilla/2026",
   "sources": [
@@ -51,6 +51,16 @@
       "retrievedAt": "2026-11-27"
     },
     {
+      "title": "Goods and Services Tax (GST) White Paper, March 2021",
+      "url": "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
+      "retrievedAt": "2026-12-26"
+    },
+    {
+      "title": "2026 Estimates of Recurrent Revenue, Expenditure and Capital",
+      "url": "https://www.gov.ai/document/2026-03-18-011937_1898942126.pdf",
+      "retrievedAt": "2026-12-26"
+    },
+    {
       "title": "HM Treasury support for the UK Overseas Territories (April 2012)",
       "url": "https://assets.publishing.service.gov.uk/media/5a7c6e67ed915d6969f44cf9/about_treasury_support_ukoverseas_territories_030412.pdf",
       "retrievedAt": "2026-11-26"
@@ -87,6 +97,33 @@
     "page_url"
   ],
   "rows": [
+    {
+      "country": "anguilla",
+      "country_name": "Anguilla",
+      "region_code": "",
+      "region_name": "",
+      "currency": "XCD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "income-tax",
+      "section": "Personal income tax",
+      "group": "income-tax",
+      "label": "Personal income tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text",
+      "basis": "",
+      "note": "income of individuals, including salaries. Statement of March 2021. The ISL is now the Universal Social Levy (usl facts). The 2026 Estimates list under \"Taxes on income, profits and capital gains\" only taxes \"Payable by corporations\" (Bank Deposit Levy, gross revenue taxes), and on pay the Universal Social Levy.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "not_applicable",
+      "source_title": "Goods and Services Tax (GST) White Paper, March 2021",
+      "source_url": "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
+      "retrieved_at": "2026-12-26",
+      "page_url": "https://calcbloc.com/anguilla/tax-tables/2026"
+    },
     {
       "country": "anguilla",
       "country_name": "Anguilla",

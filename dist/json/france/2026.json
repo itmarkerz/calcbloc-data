@@ -10,7 +10,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-25",
   "row_count": 511,
   "page_url": "https://calcbloc.com/france/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/france/2026",
@@ -326,9 +326,9 @@
       "retrievedAt": "2026-11-22"
     },
     {
-      "title": "Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE) (vérifié le 22 juillet 2026)",
+      "title": "Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE)",
       "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23546",
-      "retrievedAt": "2026-11-22"
+      "retrievedAt": "2026-12-25"
     },
     {
       "title": "Entreprendre.Service-Public.fr: Cotisation foncière des entreprises (CFE) (vérifié le 02 avril 2026)",
@@ -480,9 +480,9 @@
       "effectiveTo": null
     },
     {
-      "title": "Service-Public.fr: Smic (arrêté du 22 mai 2026)",
-      "url": "https://www.service-public.fr/particuliers/vosdroits/F2300",
-      "retrievedAt": "2026-11-22"
+      "title": "Code du travail numérique (ministère du Travail): SMIC, une augmentation au 1er décembre 2026",
+      "url": "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires",
+      "retrievedAt": "2026-12-25"
     }
   ],
   "licence": "CC BY 4.0",
@@ -3933,16 +3933,16 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": 12.31,
+      "value": 12.51,
       "unit": "money",
       "basis": "",
       "note": "",
       "effective_from": "2026-01-01",
       "effective_to": "2026-12-31",
       "status": "verified",
-      "source_title": "Service-Public.fr: Smic (arrêté du 22 mai 2026)",
-      "source_url": "https://www.service-public.fr/particuliers/vosdroits/F2300",
-      "retrieved_at": "2026-11-22",
+      "source_title": "Code du travail numérique (ministère du Travail): SMIC, une augmentation au 1er décembre 2026",
+      "source_url": "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/france/tax-tables/2026"
     },
     {
@@ -3960,16 +3960,16 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": 1867.02,
+      "value": 1897.35,
       "unit": "money",
       "basis": "",
       "note": "",
       "effective_from": "2026-01-01",
       "effective_to": "2026-12-31",
       "status": "verified",
-      "source_title": "Service-Public.fr: Smic (arrêté du 22 mai 2026)",
-      "source_url": "https://www.service-public.fr/particuliers/vosdroits/F2300",
-      "retrieved_at": "2026-11-22",
+      "source_title": "Code du travail numérique (ministère du Travail): SMIC, une augmentation au 1er décembre 2026",
+      "source_url": "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/france/tax-tables/2026"
     },
     {
@@ -3987,16 +3987,16 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": "2026-06-01",
+      "value": "2026-12-01",
       "unit": "text",
       "basis": "",
       "note": "",
       "effective_from": "2026-01-01",
       "effective_to": "2026-12-31",
       "status": "verified",
-      "source_title": "Service-Public.fr: Smic (arrêté du 22 mai 2026)",
-      "source_url": "https://www.service-public.fr/particuliers/vosdroits/F2300",
-      "retrieved_at": "2026-11-22",
+      "source_title": "Code du travail numérique (ministère du Travail): SMIC, une augmentation au 1er décembre 2026",
+      "source_url": "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/france/tax-tables/2026"
     },
     {
@@ -4743,7 +4743,7 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": 1867.02,
+      "value": 1897.35,
       "unit": "money",
       "basis": "",
       "note": "Micro-entrepreneurs pay contributions and, if they opt, income tax as a share of turnover; taxable profit is otherwise turnover less a flat allowance (71% sales, 50% BIC services, 34% BNC).",
@@ -10817,7 +10817,7 @@
       "label": "CVAE (tax on value added): maximum rate for 2026 and 2027",
       "from": null,
       "to": null,
-      "rate": 0.0019,
+      "rate": 0.0028,
       "value": null,
       "unit": "rate",
       "basis": "",
@@ -10825,9 +10825,9 @@
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
-      "source_title": "Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE) (vérifié le 22 juillet 2026)",
+      "source_title": "Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE)",
       "source_url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23546",
-      "retrieved_at": "2026-11-22",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/france/tax-tables/2026"
     },
     {
@@ -10852,9 +10852,9 @@
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
-      "source_title": "Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE) (vérifié le 22 juillet 2026)",
+      "source_title": "Entreprendre.Service-Public.fr: Cotisation sur la valeur ajoutée des entreprises (CVAE)",
       "source_url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23546",
-      "retrieved_at": "2026-11-22",
+      "retrieved_at": "2026-12-25",
       "page_url": "https://calcbloc.com/france/tax-tables/2026"
     },
     {
@@ -13167,7 +13167,7 @@
       "from": null,
       "to": null,
       "rate": null,
-      "value": "CFE at the commune's rate on the rental value of business property (minimum base set locally); CVAE 0% to 0.19% of value added in 2026 and 2027, none below €500,000 turnover. Paid by businesses. Code général des impôts (cotisation foncière des entreprises and cotisation sur la valeur ajoutée des entreprises).",
+      "value": "CFE at the commune's rate on the rental value of business property (minimum base set locally); CVAE 0% to 0.28% of value added in 2026 and 2027, none below €500,000 turnover. Paid by businesses. Code général des impôts (cotisation foncière des entreprises and cotisation sur la valeur ajoutée des entreprises).",
       "unit": "text",
       "basis": "",
       "note": "Checklist item C2; detailed table: local-business-tax",

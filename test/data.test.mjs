@@ -94,7 +94,9 @@ test("manifest matches the files in tables/", () => {
   const onDisk = listFiles(path.join(ROOT, "tables")).filter((f) => f !== "manifest.json").sort();
   assert.deepEqual(onDisk, listed, "tables/ files differ from manifest files lists");
   for (const c of manifest.countries) {
-    const expected = c.years.flatMap((y) => [`${c.country}/${y}.json`, ...c.regions.map((r) => `${c.country}/${y}/${r.code}.json`)]).sort();
+    // Every year has a national table; the current year has every region, another year all of them or none.
+    const regional = (y) => c.regions.map((r) => `${c.country}/${y}/${r.code}.json`);
+    const expected = c.years.flatMap((y) => [`${c.country}/${y}.json`, ...(y === c.current_year || regional(y).some((f) => c.files.includes(f)) ? regional(y) : [])]).sort();
     assert.deepEqual([...c.files].sort(), expected, `${c.country}: files do not cover every year and region`);
     assert.ok(c.years.includes(c.current_year), `${c.country}: current_year not in years`);
     const national = loaded.tables.find((t) => t.entry.country === c.country && t.year === c.current_year && !t.region);

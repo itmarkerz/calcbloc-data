@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-26",
-  "row_count": 71,
+  "last_verified": "2026-12-26",
+  "row_count": 72,
   "page_url": "https://calcbloc.com/jersey/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/jersey/2026",
   "sources": [
@@ -69,6 +69,11 @@
       "title": "Class 2 Social Security contributions (rates for 2027)",
       "url": "https://www.gov.je/Working/Contributions/Payments/Pages/Class2ContributionsStatement.aspx",
       "retrievedAt": "2026-11-26"
+    },
+    {
+      "title": "Long-Term Care Scheme: funding and contributions",
+      "url": "https://www.gov.je/Benefits/LongTermCareScheme/pages/funding.aspx",
+      "retrievedAt": "2026-12-26"
     },
     {
       "title": "Minimum wage",
@@ -741,6 +746,33 @@
       "source_title": "Moving to Jersey: money and tax (tax and contribution rates at a glance)",
       "source_url": "https://www.gov.je/LifeEvents/MovingToJersey/LivingInJersey/Pages/MoneyTax.aspx",
       "retrieved_at": "2026-11-26",
+      "page_url": "https://calcbloc.com/jersey/tax-tables/2026"
+    },
+    {
+      "country": "jersey",
+      "country_name": "Jersey",
+      "region_code": "",
+      "region_name": "",
+      "currency": "GBP",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "social-security",
+      "section": "Social insurance contributions",
+      "group": "employee",
+      "label": "Long-term care contribution: marginal rate",
+      "from": null,
+      "to": null,
+      "rate": 0.0195,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "income above the exemption threshold; the contribution is the smaller of this and the standard rate on the whole income. The page also says: \"This works in the same way as income tax where the standard tax rate is 20%\", and that the upper income limit \"is the same amount as the social security upper earnings limit\".",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Long-Term Care Scheme: funding and contributions",
+      "source_url": "https://www.gov.je/Benefits/LongTermCareScheme/pages/funding.aspx",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/jersey/tax-tables/2026"
     },
     {

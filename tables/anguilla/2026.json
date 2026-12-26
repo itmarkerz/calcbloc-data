@@ -13,6 +13,42 @@
   "dataVerified": true,
   "sections": [
     {
+      "id": "income-tax",
+      "title": "Personal income tax",
+      "group": "income-tax",
+      "kind": "values",
+      "rows": [
+        {
+          "label": "Personal income tax",
+          "value": "None",
+          "unit": "text",
+          "note": "income of individuals, including salaries. Statement of March 2021. The ISL is now the Universal Social Levy (usl facts). The 2026 Estimates list under \"Taxes on income, profits and capital gains\" only taxes \"Payable by corporations\" (Bank Deposit Levy, gross revenue taxes), and on pay the Universal Social Levy.",
+          "source": {
+            "title": "Goods and Services Tax (GST) White Paper, March 2021",
+            "url": "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
+            "retrievedAt": "2026-12-26",
+            "effectiveFrom": "2026-01-01",
+            "effectiveTo": null
+          },
+          "status": "not_applicable",
+          "fact": {
+            "id": "ai.income.pit.none.2026-01-01",
+            "taxType": "income.pit",
+            "jurisdiction": "ai",
+            "level": "national"
+          }
+        }
+      ],
+      "source": {
+        "title": "Goods and Services Tax (GST) White Paper, March 2021",
+        "url": "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
+        "retrievedAt": "2026-12-26",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": null
+      },
+      "verified": true
+    },
+    {
       "id": "social-security",
       "title": "Social insurance contributions",
       "group": "employee",
@@ -470,6 +506,16 @@
       "retrievedAt": "2026-11-27"
     },
     {
+      "title": "Goods and Services Tax (GST) White Paper, March 2021",
+      "url": "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
+      "retrievedAt": "2026-12-26"
+    },
+    {
+      "title": "2026 Estimates of Recurrent Revenue, Expenditure and Capital",
+      "url": "https://www.gov.ai/document/2026-03-18-011937_1898942126.pdf",
+      "retrievedAt": "2026-12-26"
+    },
+    {
       "title": "HM Treasury support for the UK Overseas Territories (April 2012)",
       "url": "https://assets.publishing.service.gov.uk/media/5a7c6e67ed915d6969f44cf9/about_treasury_support_ukoverseas_territories_030412.pdf",
       "retrievedAt": "2026-11-26"
@@ -478,19 +524,50 @@
   "requested_year": "2026",
   "current_year": "2026",
   "years_available": [
-    "2026"
+    "2026",
+    "2027"
   ],
-  "table_version": 1,
-  "version_date": "2026-11-26",
+  "table_version": 2,
+  "version_date": "2026-12-25",
   "versions_available": [
     {
       "version": 1,
       "date": "2026-11-26"
+    },
+    {
+      "version": 2,
+      "date": "2026-12-25"
     }
   ],
-  "dataset_version": "2026.11.27",
+  "dataset_version": "2026.12.25",
   "is_current_version": true,
   "rows": [
+    {
+      "section_id": "income-tax",
+      "section": "Personal income tax",
+      "group": "income-tax",
+      "basis": "",
+      "note": "income of individuals, including salaries. Statement of March 2021. The ISL is now the Universal Social Levy (usl facts). The 2026 Estimates list under \"Taxes on income, profits and capital gains\" only taxes \"Payable by corporations\" (Bank Deposit Levy, gross revenue taxes), and on pay the Universal Social Levy.",
+      "tax_year": "2026",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "source_title": "Goods and Services Tax (GST) White Paper, March 2021",
+      "source_url": "https://gov.ai/document/GST%20White%20Paper%20for%20Anguilla-Revised_v2_09.03.2021%20(002).pdf",
+      "retrieved_at": "2026-12-26",
+      "status": "not_applicable",
+      "checked_on": "2026-12-26",
+      "stated_effective_from": "2026-01-01",
+      "table_version": 2,
+      "tax_type": "income.pit",
+      "jurisdiction": "ai",
+      "level": "national",
+      "label": "Personal income tax",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": "None",
+      "unit": "text"
+    },
     {
       "section_id": "social-security",
       "section": "Social insurance contributions",
@@ -506,7 +583,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.ss.combined",
       "jurisdiction": "ai",
       "level": "national",
@@ -532,7 +609,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.ss.combined",
       "jurisdiction": "ai",
       "level": "national",
@@ -558,7 +635,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2027-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.ss.combined",
       "jurisdiction": "ai",
       "level": "national",
@@ -584,7 +661,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2027-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.ss.combined",
       "jurisdiction": "ai",
       "level": "national",
@@ -610,7 +687,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.ss.combined",
       "jurisdiction": "ai",
       "level": "national",
@@ -636,7 +713,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.ss.combined",
       "jurisdiction": "ai",
       "level": "national",
@@ -662,7 +739,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.employee_levy",
       "jurisdiction": "ai",
       "level": "national",
@@ -688,7 +765,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.employee_levy",
       "jurisdiction": "ai",
       "level": "national",
@@ -714,7 +791,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.employer_levy",
       "jurisdiction": "ai",
       "level": "national",
@@ -740,7 +817,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.employer_levy",
       "jurisdiction": "ai",
       "level": "national",
@@ -766,7 +843,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2025-08-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "consumption.vat",
       "jurisdiction": "ai",
       "level": "national",
@@ -792,7 +869,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2022-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "consumption.ftt",
       "jurisdiction": "ai",
       "level": "national",
@@ -818,7 +895,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "other.summary",
       "jurisdiction": "ai",
       "level": "national",
@@ -844,7 +921,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.self_employed",
       "jurisdiction": "ai",
       "level": "national",
@@ -870,7 +947,7 @@
       "status": "verified",
       "checked_on": "2026-11-27",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.self_employed",
       "jurisdiction": "ai",
       "level": "national",
@@ -896,7 +973,7 @@
       "status": "verified",
       "checked_on": "2026-11-27",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.self_employed",
       "jurisdiction": "ai",
       "level": "national",
@@ -922,7 +999,7 @@
       "status": "verified",
       "checked_on": "2026-11-26",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 2,
       "tax_type": "payroll.self_employed",
       "jurisdiction": "ai",
       "level": "national",

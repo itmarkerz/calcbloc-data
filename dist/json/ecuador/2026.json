@@ -13,7 +13,7 @@
     "income-tax",
     "inheritance-gift"
   ],
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-26",
   "row_count": 38,
   "page_url": "https://calcbloc.com/ecuador/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/ecuador/2026",
@@ -36,7 +36,7 @@
     {
       "title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrievedAt": "2026-11-26"
+      "retrievedAt": "2026-12-26"
     },
     {
       "title": "Informe ejecutivo de las canastas analíticas básica y vital, febrero 2026 (ingreso familiar con el SBU 2026)",
@@ -400,13 +400,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employee. Pension 6.64%, unemployment 2.00%, peasant insurance 0.35%, administration 0.36%, disability law 0.10%.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employee. Pension 6.64%, unemployment 2.00%, peasant insurance 0.35%, administration 0.36%, disability law 0.10%.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -427,13 +427,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employer. Pension 3.10%, health 5.71%, work risks 0.55%, unemployment 1.00%, peasant insurance 0.35%, administration 0.44%.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employer. Pension 3.10%, health 5.71%, work risks 0.55%, unemployment 1.00%, peasant insurance 0.35%, administration 0.44%.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -454,13 +454,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employee.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employee.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -481,13 +481,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employer.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employer.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -508,13 +508,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employer.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employer.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -535,13 +535,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employee.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employee.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -562,13 +562,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employer.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employer.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {
@@ -589,13 +589,13 @@
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "monthly remuneration, private-sector employees. Under review: read on the Internet Archive copy (25 March 2025) of the IESS contribution rates PDF; the official host resets automated connections, so the figure is to be confirmed on the live page. Paid by: employer.",
+      "note": "monthly remuneration, private-sector employees. Paid by: employer.",
       "effective_from": "2026-01-01",
       "effective_to": null,
-      "status": "under_review",
+      "status": "verified",
       "source_title": "Tasas de aportación de los trabajadores del sector privado bajo relación de dependencia",
       "source_url": "https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/ecuador/tax-tables/2026"
     },
     {

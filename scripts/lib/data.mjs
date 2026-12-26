@@ -28,6 +28,8 @@ export function loadTables(root) {
     for (const year of c.years) {
       for (const region of [null, ...c.regions]) {
         const file = region ? `${c.country}/${year}/${region.code}.json` : `${c.country}/${year}.json`;
+        // A new year can have its national table before the regional ones; the manifest lists the files that exist.
+        if (region && !c.files.includes(file)) continue;
         const data = JSON.parse(fs.readFileSync(path.join(tablesDir, file), "utf8"));
         const base = region ? `${c.country}/${year}/${region.code}` : `${c.country}/${year}`;
         tables.push({

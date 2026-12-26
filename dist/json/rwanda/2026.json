@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-26",
-  "row_count": 64,
+  "last_verified": "2026-12-26",
+  "row_count": 66,
   "page_url": "https://calcbloc.com/rwanda/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/rwanda/2026",
   "sources": [
@@ -89,6 +89,21 @@
       "title": "Rental Income Tax",
       "url": "https://www.rra.gov.rw/en/domestic-tax-services/local-government-taxes/rental-income-tax",
       "retrievedAt": "2026-11-26"
+    },
+    {
+      "title": "Publications: Separate Declaration and Payment of Pension and Occupational Hazards Contributions (November 2026)",
+      "url": "https://www.rssb.rw/publications",
+      "retrievedAt": "2026-12-26"
+    },
+    {
+      "title": "Republic of Rwanda, U.S.$620,000,000 5.500 per cent. Notes due 2031: prospectus, section on social security",
+      "url": "https://economicdashboard.minecofin.gov.rw/debt-dashboard/publications/106/download/",
+      "retrievedAt": "2026-12-26"
+    },
+    {
+      "title": "CBHI contribution",
+      "url": "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/cbhi-contribution",
+      "retrievedAt": "2026-12-26"
     },
     {
       "title": "Law nº 010/2025 of 27/05/2025 establishing an environmental levy on imported items",
@@ -766,6 +781,60 @@
       "source_title": "Maternity Leave contribution",
       "source_url": "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/maternity-leave-contribution",
       "retrieved_at": "2026-11-26",
+      "page_url": "https://calcbloc.com/rwanda/tax-tables/2026"
+    },
+    {
+      "country": "rwanda",
+      "country_name": "Rwanda",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RWF",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "social-security",
+      "section": "Social insurance contributions",
+      "group": "employee",
+      "label": "Occupational hazards: employer contribution",
+      "from": null,
+      "to": null,
+      "rate": 0.02,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "salary. Paid by the employer only: the prospectus of the Republic of Rwanda (second source) says the contribution 'is solely made by the employer, at the rate of 2.0 per cent of the employee's remuneration'.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Publications: Separate Declaration and Payment of Pension and Occupational Hazards Contributions (November 2026)",
+      "source_url": "https://www.rssb.rw/publications",
+      "retrieved_at": "2026-12-26",
+      "page_url": "https://calcbloc.com/rwanda/tax-tables/2026"
+    },
+    {
+      "country": "rwanda",
+      "country_name": "Rwanda",
+      "region_code": "",
+      "region_name": "",
+      "currency": "RWF",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "social-security",
+      "section": "Social insurance contributions",
+      "group": "employee",
+      "label": "Community-based health insurance (CBHI): employee contribution",
+      "from": null,
+      "to": null,
+      "rate": 0.005,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "net salary.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "CBHI contribution",
+      "source_url": "https://www.rra.gov.rw/en/domestic-tax-services/rssb-contributions/cbhi-contribution",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/rwanda/tax-tables/2026"
     },
     {

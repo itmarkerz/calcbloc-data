@@ -10,7 +10,7 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-26",
   "row_count": 31,
   "page_url": "https://calcbloc.com/greenland/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/greenland/2026",
@@ -46,13 +46,18 @@
       "retrievedAt": "2026-11-26"
     },
     {
-      "title": "Mandatory pension (obligatorisk pension): savings basis and contribution rates by year",
-      "url": "https://aka.gl/en/individuals/pension/obligatorisk-pension",
-      "retrievedAt": "2026-11-26"
+      "title": "Inatsisartutlov nr. 19 af 29. maj 2026 om ændring af Inatsisartutlov om obligatorisk pensionsordning (Act amending the Act on the obligatory pension scheme)",
+      "url": "https://nalunaarutit.gl/Groenlandsk-lovgivning/2026/Inatsisartutlov-nr-19-af-29_05_2026?sc_lang=da",
+      "retrievedAt": "2026-12-26"
     },
     {
       "title": "Skattekort og obligatorisk pensionsordning (2026: collection of missing pension contributions suspended)",
       "url": "https://aka.gl/da/nyheder/skattekort-og-obligatorisk-pensionsordning",
+      "retrievedAt": "2026-11-26"
+    },
+    {
+      "title": "Mandatory pension (obligatorisk pension): savings basis and contribution rates by year",
+      "url": "https://aka.gl/en/individuals/pension/obligatorisk-pension",
       "retrievedAt": "2026-11-26"
     },
     {
@@ -754,17 +759,17 @@
       "label": "Mandatory pension saving: employees",
       "from": null,
       "to": null,
-      "rate": 0.1,
+      "rate": 0.09,
       "value": null,
       "unit": "rate",
       "basis": "",
-      "note": "pension savings basis of employees (A-income and B-income) over DKK 125,000; the rate rises linearly from 0% between DKK 125,000 and 175,000.",
+      "note": "pension savings basis of employees (A-income and B-income) over DKK 125,000; the rate rises linearly from 0% between DKK 125,000 and 175,000. The Act of 29 May 2026 removed the step to 10% planned for 2026, with effect from the income year 2026, so the rate stays at 9%. The Greenland Tax Agency's English page still showed 10% for 2026 when read on 2026-11-26.",
       "effective_from": "2026-01-01",
       "effective_to": null,
       "status": "verified",
-      "source_title": "Mandatory pension (obligatorisk pension): savings basis and contribution rates by year",
-      "source_url": "https://aka.gl/en/individuals/pension/obligatorisk-pension",
-      "retrieved_at": "2026-11-26",
+      "source_title": "Inatsisartutlov nr. 19 af 29. maj 2026 om ændring af Inatsisartutlov om obligatorisk pensionsordning (Act amending the Act on the obligatory pension scheme)",
+      "source_url": "https://nalunaarutit.gl/Groenlandsk-lovgivning/2026/Inatsisartutlov-nr-19-af-29_05_2026?sc_lang=da",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/greenland/tax-tables/2026"
     },
     {

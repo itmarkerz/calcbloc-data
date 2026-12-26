@@ -10,8 +10,8 @@
   "effective_to": "2026-12-31",
   "table_status": "verified",
   "under_review_sections": [],
-  "last_verified": "2026-11-26",
-  "row_count": 53,
+  "last_verified": "2026-12-26",
+  "row_count": 54,
   "page_url": "https://calcbloc.com/fiji/tax-tables/2026",
   "api_url": "https://calcbloc.com/api/v1/tax-tables/fiji/2026",
   "sources": [
@@ -49,6 +49,11 @@
       "title": "Fiji National Provident Fund (Budget Amendment) Bill 2026 (Bill No. 22 of 2026)",
       "url": "https://frcs.org.fj/files/2026/07/Bill-No.-22-Fiji-National-Provident-Fund-Budget-Amendment-Bill-2026.pdf",
       "retrievedAt": "2026-11-26"
+    },
+    {
+      "title": "Department of Levy and Grants",
+      "url": "https://www.fnu.ac.fj/about-fnu/professional-services/finance/departments/levy-and-grants/",
+      "retrievedAt": "2026-12-26"
     },
     {
       "title": "Capital Gains Tax",
@@ -856,6 +861,33 @@
       "source_title": "Tax Rates: corporate and personal income tax, VAT, FBT, CGT, telecommunications levy, gambling turnover tax, withholding taxes and the tourism services tax",
       "source_url": "https://frcs.org.fj/tax-rates-and-codes",
       "retrieved_at": "2026-11-26",
+      "page_url": "https://calcbloc.com/fiji/tax-tables/2026"
+    },
+    {
+      "country": "fiji",
+      "country_name": "Fiji",
+      "region_code": "",
+      "region_name": "",
+      "currency": "FJD",
+      "tax_year": "2026",
+      "is_current_year": true,
+      "section_id": "employer-levies",
+      "section": "Employer payroll taxes and levies",
+      "group": "employer",
+      "label": "Fiji National University levy (training levy)",
+      "from": null,
+      "to": null,
+      "rate": 0.01,
+      "value": null,
+      "unit": "rate",
+      "basis": "",
+      "note": "gross emoluments, paid by the employer.",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "verified",
+      "source_title": "Department of Levy and Grants",
+      "source_url": "https://www.fnu.ac.fj/about-fnu/professional-services/finance/departments/levy-and-grants/",
+      "retrieved_at": "2026-12-26",
       "page_url": "https://calcbloc.com/fiji/tax-tables/2026"
     },
     {

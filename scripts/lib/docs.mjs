@@ -71,6 +71,8 @@ export function context(loaded, stats, config) {
     regionalExample: regional ? regional.regions[0] : null,
     doi: config.doi || null,
     tableList: loaded.tables,
+    /** National tables of a 2027 tax year that is not the country's current one yet. */
+    nextYearTables: loaded.tables.filter((t) => !t.region && t.year.startsWith("2027") && t.year !== t.entry.current_year).length,
   };
 }
 
@@ -159,7 +161,7 @@ export function readme(ctx) {
 
 ${badges}
 
-Free, machine-readable **income tax tables** and **social security contribution rates** for ${ctx.countries} countries, compiled by [CalcBloc](${rd("")}) from official government sources. Each table covers one country and tax year (the ${ctx.yearList} tax years) and lists the **tax brackets**, personal allowances and credits, employee and employer contributions with their ceilings, and other payroll figures, with regional tables for states, provinces and cantons where they set their own rates.
+Free, machine-readable **income tax tables** and **social security contribution rates** for ${ctx.countries} countries, compiled by [CalcBloc](${rd("")}) from official government sources. Each table covers one country and tax year (the ${ctx.yearList} tax years) and lists the **tax brackets**, personal allowances and credits, employee and employer contributions with their ceilings, and other payroll figures, with regional tables for states, provinces and cantons where they set their own rates.${ctx.nextYearTables ? ` **2027:** ${ctx.nextYearTables} countries also have a separate 2027 file with the figures officially published so far.` : ""}
 
 Every row states its official source URL, the date it was retrieved and a review status, so each figure can be traced back to the government page it came from. The data is the same that powers the tax-table pages and calculators on [calcbloc.com](${rd("")}) and the [CalcBloc API](${rd("/developers")}).
 
@@ -352,7 +354,7 @@ A national table (\`region_code\` empty) holds the figures that apply nationwide
 
 - \`tax_year\` names the tax year; \`effective_from\` / \`effective_to\` give the period a figure applies to. Usually that is the tax year; a figure that has its own period (for example a rate in force since an earlier year, or a mid-year change) carries that period instead. An empty \`effective_to\` means in force until changed.
 - \`retrieved_at\` is the day the figure was taken from \`source_url\`. \`last_verified\` (summary and JSON files) is the latest \`retrieved_at\` in a table.
-- Only the current tax year has \`is_current_year\` = \`true\`. Earlier years are kept for reference where calcbloc.com still serves them.
+- Only the current tax year has \`is_current_year\` = \`true\`. Earlier years are kept for reference where calcbloc.com still serves them. ${ctx.nextYearTables ? `The next tax year has its own files (${ctx.nextYearTables} national tables for 2027) and never changes the current year's: most hold only the figures officially published so far, and the table's \`notice\` in \`dist/json/\` says what is still missing.` : ""}
 
 ## Summary columns (\`tables-summary.csv\`)
 

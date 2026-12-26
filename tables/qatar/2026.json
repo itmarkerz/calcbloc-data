@@ -215,6 +215,25 @@
             "jurisdiction": "qa",
             "level": "national"
           }
+        },
+        {
+          "label": "Social insurance (GRSIA): maximum contribution salary",
+          "value": 100000,
+          "unit": "money",
+          "note": "monthly contribution salary. The page describes nationals of other GCC states working in Qatar; it names the maximum contribution salary of the State of Qatar as 100,000 riyals. Above it such an employee bears both shares.",
+          "source": {
+            "title": "الحماية التأمينية (insurance protection extension for GCC nationals)",
+            "url": "https://www.daman.gov.qa/Arabic/Pensions/InsuranceProtection/Pages/default.aspx",
+            "retrievedAt": "2026-12-26",
+            "effectiveFrom": "2023-01-03",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "qa.payroll.ss.pension.grsia-maximum-contribution-salary.2023-01-03",
+            "taxType": "payroll.ss.pension",
+            "jurisdiction": "qa",
+            "level": "national"
+          }
         }
       ],
       "source": {
@@ -450,20 +469,57 @@
           }
         },
         {
-          "label": "Excise tax: carbonated drinks",
+          "label": "Excise tax: carbonated drinks, until 5 July 2026",
           "value": 0.5,
           "unit": "rate",
-          "note": "the higher of the standard price and the retail price before tax. Under review: the GCC states moved sweetened drinks to a sugar-content tiered tax per litre from 2026; the GTA law text and investors guide still show 50%.",
+          "note": "the higher of the standard price and the retail price before tax. Replaced on 6 July 2026 by an amount per litre that depends on the sugar content.",
           "source": {
             "title": "Excise Tax Law and its Executive Regulations, 2024 edition (Law No. 25 of 2018)",
             "url": "https://gta.gov.qa/assets/pdf/Excise%20Tax%20Law%20EN%202024.pdf",
             "retrievedAt": "2026-11-22",
             "effectiveFrom": "2026-01-01",
-            "effectiveTo": null
+            "effectiveTo": "2026-07-05"
           },
-          "status": "under_review",
           "fact": {
             "id": "qa.consumption.excise.sugar.excise-tax-carbonated-drinks.2026-01-01",
+            "taxType": "consumption.excise.sugar",
+            "jurisdiction": "qa",
+            "level": "national"
+          }
+        },
+        {
+          "label": "Excise tax: sweetened drinks, 5 to 7.99 g of sugar per 100 ml",
+          "value": 0.77,
+          "unit": "money",
+          "note": "sweetened drinks with 5 to 7.99 g of sugar per 100 ml. In line with the tiered volumetric model effective from 6 July 2026. Unit: per litre.",
+          "source": {
+            "title": "Taxes info: excise tax",
+            "url": "https://gta.gov.qa/en/taxes-info",
+            "retrievedAt": "2026-12-25",
+            "effectiveFrom": "2026-07-06",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "qa.consumption.excise.sugar.sweetened-drinks-medium-sugar.2026-07-06",
+            "taxType": "consumption.excise.sugar",
+            "jurisdiction": "qa",
+            "level": "national"
+          }
+        },
+        {
+          "label": "Excise tax: sweetened drinks, 8 g of sugar or more per 100 ml",
+          "value": 1.06,
+          "unit": "money",
+          "note": "sweetened drinks with 8 g or more of sugar per 100 ml. In line with the tiered volumetric model effective from 6 July 2026. Unit: per litre.",
+          "source": {
+            "title": "Taxes info: excise tax",
+            "url": "https://gta.gov.qa/en/taxes-info",
+            "retrievedAt": "2026-12-25",
+            "effectiveFrom": "2026-07-06",
+            "effectiveTo": null
+          },
+          "fact": {
+            "id": "qa.consumption.excise.sugar.sweetened-drinks-high-sugar.2026-07-06",
             "taxType": "consumption.excise.sugar",
             "jurisdiction": "qa",
             "level": "national"
@@ -502,25 +558,44 @@
       "retrievedAt": "2026-11-22"
     },
     {
+      "title": "Taxes info: excise tax",
+      "url": "https://gta.gov.qa/en/taxes-info",
+      "retrievedAt": "2026-12-25"
+    },
+    {
       "title": "Qatari employees who work in GCC: insurance protection and contribution rates",
       "url": "https://www.daman.gov.qa/English/Pensions/InsuranceProtection/Pages/QatariEmployeesWhoWorkinGCC.aspx",
       "retrievedAt": "2026-11-22"
+    },
+    {
+      "title": "الحماية التأمينية (insurance protection extension for GCC nationals)",
+      "url": "https://www.daman.gov.qa/Arabic/Pensions/InsuranceProtection/Pages/default.aspx",
+      "retrievedAt": "2026-12-26"
     }
   ],
   "requested_year": "2026",
   "current_year": "2026",
   "years_available": [
-    "2026"
+    "2026",
+    "2027"
   ],
-  "table_version": 1,
-  "version_date": "2026-11-22",
+  "table_version": 3,
+  "version_date": "2026-12-25",
   "versions_available": [
     {
       "version": 1,
       "date": "2026-11-22"
+    },
+    {
+      "version": 2,
+      "date": "2026-12-25"
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25"
     }
   ],
-  "dataset_version": "2026.11.27",
+  "dataset_version": "2026.12.25",
   "is_current_version": true,
   "rows": [
     {
@@ -538,7 +613,7 @@
       "status": "not_applicable",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "income.pit",
       "jurisdiction": "qa",
       "level": "national",
@@ -564,7 +639,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "income.pit",
       "jurisdiction": "qa",
       "level": "national",
@@ -590,7 +665,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "capital.gains",
       "jurisdiction": "qa",
       "level": "national",
@@ -616,7 +691,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "capital.gains",
       "jurisdiction": "qa",
       "level": "national",
@@ -642,7 +717,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "capital.wht_nonresident",
       "jurisdiction": "qa",
       "level": "national",
@@ -668,7 +743,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "payroll.ss.pension",
       "jurisdiction": "qa",
       "level": "national",
@@ -694,7 +769,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "payroll.ss.pension",
       "jurisdiction": "qa",
       "level": "national",
@@ -720,7 +795,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "payroll.ss.other",
       "jurisdiction": "qa",
       "level": "national",
@@ -730,6 +805,32 @@
       "rate": null,
       "value": "Qatari nationals working in another GCC state stay insured with GRSIA (old age, illness, incapacity and death) under the GCC extension; GCC nationals working in Qatar stay insured under their home state's law",
       "unit": "text"
+    },
+    {
+      "section_id": "social-security",
+      "section": "Social insurance contributions",
+      "group": "employee",
+      "basis": "",
+      "note": "monthly contribution salary. The page describes nationals of other GCC states working in Qatar; it names the maximum contribution salary of the State of Qatar as 100,000 riyals. Above it such an employee bears both shares.",
+      "tax_year": "2026",
+      "effective_from": "2023-01-03",
+      "effective_to": null,
+      "source_title": "الحماية التأمينية (insurance protection extension for GCC nationals)",
+      "source_url": "https://www.daman.gov.qa/Arabic/Pensions/InsuranceProtection/Pages/default.aspx",
+      "retrieved_at": "2026-12-26",
+      "status": "verified",
+      "checked_on": "2026-12-26",
+      "stated_effective_from": "2023-01-03",
+      "table_version": 3,
+      "tax_type": "payroll.ss.pension",
+      "jurisdiction": "qa",
+      "level": "national",
+      "label": "Social insurance (GRSIA): maximum contribution salary",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 100000,
+      "unit": "money"
     },
     {
       "section_id": "corporate-tax",
@@ -746,7 +847,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "business.cit",
       "jurisdiction": "qa",
       "level": "national",
@@ -772,7 +873,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "business.cit",
       "jurisdiction": "qa",
       "level": "national",
@@ -798,7 +899,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "business.cit",
       "jurisdiction": "qa",
       "level": "national",
@@ -824,7 +925,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2025-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "business.minimum_tax",
       "jurisdiction": "qa",
       "level": "national",
@@ -850,7 +951,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2025-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "business.minimum_tax",
       "jurisdiction": "qa",
       "level": "national",
@@ -889,7 +990,7 @@
       "status": "not_applicable",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "consumption.vat",
       "jurisdiction": "qa",
       "level": "national",
@@ -915,7 +1016,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "consumption.excise.tobacco",
       "jurisdiction": "qa",
       "level": "national",
@@ -941,7 +1042,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "consumption.excise.other",
       "jurisdiction": "qa",
       "level": "national",
@@ -967,7 +1068,7 @@
       "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "consumption.excise.other",
       "jurisdiction": "qa",
       "level": "national",
@@ -983,26 +1084,78 @@
       "section": "Excise duties",
       "group": "other",
       "basis": "",
-      "note": "the higher of the standard price and the retail price before tax. Under review: the GCC states moved sweetened drinks to a sugar-content tiered tax per litre from 2026; the GTA law text and investors guide still show 50%.",
+      "note": "the higher of the standard price and the retail price before tax. Replaced on 6 July 2026 by an amount per litre that depends on the sugar content.",
       "tax_year": "2026",
       "effective_from": "2026-01-01",
-      "effective_to": null,
+      "effective_to": "2026-07-05",
       "source_title": "Excise Tax Law and its Executive Regulations, 2024 edition (Law No. 25 of 2018)",
       "source_url": "https://gta.gov.qa/assets/pdf/Excise%20Tax%20Law%20EN%202024.pdf",
       "retrieved_at": "2026-11-22",
-      "status": "under_review",
+      "status": "verified",
       "checked_on": "2026-11-22",
       "stated_effective_from": "2026-01-01",
-      "table_version": 1,
+      "table_version": 3,
       "tax_type": "consumption.excise.sugar",
       "jurisdiction": "qa",
       "level": "national",
-      "label": "Excise tax: carbonated drinks",
+      "label": "Excise tax: carbonated drinks, until 5 July 2026",
       "from": null,
       "to": null,
       "rate": 0.5,
       "value": null,
       "unit": "rate"
+    },
+    {
+      "section_id": "excise",
+      "section": "Excise duties",
+      "group": "other",
+      "basis": "",
+      "note": "sweetened drinks with 5 to 7.99 g of sugar per 100 ml. In line with the tiered volumetric model effective from 6 July 2026. Unit: per litre.",
+      "tax_year": "2026",
+      "effective_from": "2026-07-06",
+      "effective_to": null,
+      "source_title": "Taxes info: excise tax",
+      "source_url": "https://gta.gov.qa/en/taxes-info",
+      "retrieved_at": "2026-12-25",
+      "status": "verified",
+      "checked_on": "2026-12-25",
+      "stated_effective_from": "2026-07-06",
+      "table_version": 3,
+      "tax_type": "consumption.excise.sugar",
+      "jurisdiction": "qa",
+      "level": "national",
+      "label": "Excise tax: sweetened drinks, 5 to 7.99 g of sugar per 100 ml",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 0.77,
+      "unit": "money"
+    },
+    {
+      "section_id": "excise",
+      "section": "Excise duties",
+      "group": "other",
+      "basis": "",
+      "note": "sweetened drinks with 8 g or more of sugar per 100 ml. In line with the tiered volumetric model effective from 6 July 2026. Unit: per litre.",
+      "tax_year": "2026",
+      "effective_from": "2026-07-06",
+      "effective_to": null,
+      "source_title": "Taxes info: excise tax",
+      "source_url": "https://gta.gov.qa/en/taxes-info",
+      "retrieved_at": "2026-12-25",
+      "status": "verified",
+      "checked_on": "2026-12-25",
+      "stated_effective_from": "2026-07-06",
+      "table_version": 3,
+      "tax_type": "consumption.excise.sugar",
+      "jurisdiction": "qa",
+      "level": "national",
+      "label": "Excise tax: sweetened drinks, 8 g of sugar or more per 100 ml",
+      "from": null,
+      "to": null,
+      "rate": null,
+      "value": 1.06,
+      "unit": "money"
     }
   ],
   "pageUrl": "https://calcbloc.com/qatar/tax-tables/2026",
